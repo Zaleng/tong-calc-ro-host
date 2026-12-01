@@ -51617,6 +51617,140 @@
       ]
     }
   },
+  "24908": {
+    "id": 24908,
+    "aegisName": "Savage_Shadow_Armor",
+    "name": "Savage Shadow Armor",
+    "unidName": "Savage Shadow Armor",
+    "resName": "Savage_Shadow_Armor",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Savage Impact 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น CRI + 1, ATK + 4\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Savage Impact ขึ้นอีก 1%\r\n\r\nเมื่อสวมใส่ร่วมกับ Savage Shadow Shoes, ATK + 2%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางกายภาพของศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n\r\nเมื่อสวมใส่ร่วมกับ Savage Shadow Shoes, Master Shadow Shield, CRI + 3, C.RATE + 1,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Armor น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Shadow Cross",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Armor",
+    "compositionPos": null,
+    "usableClass": [
+      "ShadowCross"
+    ],
+    "script": {
+      "Savage Impact": [
+        "5",
+        "3---1"
+      ],
+      "cri": [
+        "2---1",
+        "EQUIP[Savage Shadow Shoes&&Master Shadow Shield]===3"
+      ],
+      "atk": [
+        "2---4"
+      ],
+      "atkPercent": [
+        "EQUIP[Savage Shadow Shoes]===2"
+      ],
+      "pAtk": [
+        "EQUIP[Savage Shadow Shoes]===2"
+      ],
+      "p_size_all": [
+        "EQUIP[Savage Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+      ],
+      "p_pene_race_all": [
+        "EQUIP[Savage Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+      ],
+      "cRate": [
+        "EQUIP[Savage Shadow Shoes&&Master Shadow Shield]===1"
+      ],
+      "pene_res": [
+        "EQUIP[Savage Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+      ]
+    }
+  },
+  "24909": {
+    "id": 24909,
+    "aegisName": "Savage_Shadow_Shoes",
+    "name": "Savage Shadow Shoes",
+    "unidName": "Savage Shadow Shoes",
+    "resName": "Savage_Shadow_Shoes",
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Savage Impact 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น CRI + 1, ATK + 4\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Savage Impact ขึ้นอีก 1%\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Shoes น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Shadow Cross",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Shoes",
+    "compositionPos": null,
+    "usableClass": [
+      "ShadowCross"
+    ],
+    "script": {
+      "Savage Impact": [
+        "5",
+        "3---1"
+      ],
+      "cri": [
+        "2---1"
+      ],
+      "atk": [
+        "2---4"
+      ]
+    }
+  },
+  "24910": {
+    "id": 24910,
+    "aegisName": "Gale_Shadow_Earring",
+    "name": "Gale Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "Gale_Shadow_Earring",
+    "description": "ต่างหูศักดิ์สิทธิ์ที่เล่าขานกันว่าสามารถปกป้องผู้สวมใส่ได้ ช่วยดึงพลังที่หลับใหลอยู่ของผู้สวมใส่ออกมา\r\nเพิ่ม Damage สกิล Gale Storm 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Gale Storm ขึ้นอีก1%\r\n \r\nเมื่อสวมใส่ร่วมกับ Gale Shadow Pendant, ATK + 2%, P.ATK + 2, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางกายภาพของศัตรูทุกเผ่า 50% (ยกเว้น Player). \r\n \r\nเมื่อสวมใส่ร่วมกับ Gale Shadow Pendant, Master Shadow Weapon, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 3%, P.ATK + 2, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n \r\n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Windhawk^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "usableClass": [
+      "Windhawk"
+    ],
+    "script": {
+      "Gale Storm": [
+        "5",
+        "3---1"
+      ],
+      "atk": [
+        "2---10"
+      ],
+      "atkPercent": [
+        "EQUIP[Gale Shadow Pendant]===2"
+      ],
+      "pAtk": [
+        "EQUIP[Gale Shadow Pendant]===2",
+        "EQUIP[Gale Shadow Pendant&&Master Shadow Weapon]===2"
+      ],
+      "p_size_all": [
+        "EQUIP[Gale Shadow Pendant]REFINE[shadowEarring,shadowPendant==15]===7"
+      ],
+      "p_pene_race_all": [
+        "EQUIP[Gale Shadow Pendant]REFINE[shadowEarring,shadowPendant==18]===50"
+      ],
+      "p_element_all": [
+        "EQUIP[Gale Shadow Pendant&&Master Shadow Weapon]===3"
+      ],
+      "pene_res": [
+        "EQUIP[Gale Shadow Pendant&&Master Shadow Weapon]REFINE[shadowEarring,shadowPendant,shadowWeapon==27]===10"
+      ]
+    }
+  },
   "24911": {
     "id": 24911,
     "aegisName": "Gale_Shadow_Pendant",
@@ -51647,6 +51781,58 @@
       ]
     }
   },
+  "24912": {
+    "id": 24912,
+    "aegisName": "Crescive_Shadow_Armor",
+    "name": "Crescive Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "Crescive_Shadow_Armor",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Crescive Bolt 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น CRI + 1, ATK + 4\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Crescive Bolt ขึ้นอีก 1%\r\n \r\nเมื่อสวมใส่ร่วมกับ Crescive Shadow Shoes, ATK + 2%, P.ATK + 2, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางกายภาพของศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n \r\nเมื่อสวมใส่ร่วมกับ Crescive Shadow Shoes, Crescive Shadow Shield, CRI + 3, C.RATE + 1, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n \r\n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Windhawk^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Armor",
+    "compositionPos": null,
+    "usableClass": [
+      "Windhawk"
+    ],
+    "script": {
+      "Crescive Bolt": [
+        "5",
+        "3---1"
+      ],
+      "cri": [
+        "2---1",
+        "EQUIP[Crescive Shadow Shoes&&Crescive Shadow Shield]===3"
+      ],
+      "atk": [
+        "2---4"
+      ],
+      "atkPercent": [
+        "EQUIP[Crescive Shadow Shoes]===2"
+      ],
+      "pAtk": [
+        "EQUIP[Crescive Shadow Shoes]===2"
+      ],
+      "p_size_all": [
+        "EQUIP[Crescive Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+      ],
+      "p_pene_race_all": [
+        "EQUIP[Crescive Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+      ],
+      "cRate": [
+        "EQUIP[Crescive Shadow Shoes&&Crescive Shadow Shield]===1"
+      ],
+      "pene_res": [
+        "EQUIP[Crescive Shadow Shoes&&Crescive Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+      ]
+    }
+  },
   "24913": {
     "id": 24913,
     "aegisName": "Crescive_Shadow_Shoes",
@@ -51669,6 +51855,91 @@
     ],
     "script": {
       "Crescive Bolt": [
+        "5",
+        "3---1"
+      ],
+      "cri": [
+        "2---1"
+      ],
+      "atk": [
+        "2---4"
+      ]
+    }
+  },
+  "24952": {
+    "id": 24952,
+    "aegisName": "Explosion_Shadow_Earring",
+    "name": "Explosion Shadow Earring",
+    "unidName": "Explosion Shadow Earring",
+    "resName": "Explosion_Shadow_Earring",
+    "description": "ต่างหูศักดิ์สิทธิ์ที่เล่าขานกันว่าสามารถปกป้องผู้สวมใส่ได้ ช่วยดึงพลังที่หลับใหลอยู่ของผู้สวมใส่ออกมา\r\nเพิ่ม Damage สกิล Explosion Blaster 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น CRI + 1, ATK + 4\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Explosion Blaster ขึ้นอีก 1%\r\n\r\nเมื่อสวมใส่ร่วมกับ Explosion Shadow Pendant, ATK + 2%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางกายภาพของศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n\r\nเมื่อสวมใส่ร่วมกับ Explosion Shadow Pendant, Master Shadow Weapon, CRI + 3, C.RATE + 1,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Eariing น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Inquisitor",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "usableClass": [
+      "Inquisitor"
+    ],
+    "script": {
+      "Explosion Blaster": [
+        "5",
+        "3---1"
+      ],
+      "cri": [
+        "2---1",
+        "EQUIP[Explosion Shadow Pendant&&Master Shadow Weapon]===3"
+      ],
+      "atk": [
+        "2---4"
+      ],
+      "atkPercent": [
+        "EQUIP[Explosion Shadow Pendant]===2"
+      ],
+      "pAtk": [
+        "EQUIP[Explosion Shadow Pendant]===2"
+      ],
+      "p_size_all": [
+        "EQUIP[Explosion Shadow Pendant]REFINE[shadowEarring,shadowPendant==15]===7"
+      ],
+      "p_pene_race_all": [
+        "EQUIP[Explosion Shadow Pendant]REFINE[shadowEarring,shadowPendant==18]===50"
+      ],
+      "cRate": [
+        "EQUIP[Explosion Shadow Pendant&&Master Shadow Weapon]===1"
+      ],
+      "pene_res": [
+        "EQUIP[Explosion Shadow Pendant&&Master Shadow Weapon]REFINE[shadowEarring,shadowPendant,shadowWeapon==27]===10"
+      ]
+    }
+  },
+  "24953": {
+    "id": 24953,
+    "aegisName": "Explosion_Shadow_Pendant",
+    "name": "Explosion Shadow Pendant",
+    "unidName": "Explosion Shadow Pendant",
+    "resName": "Explosion_Shadow_Pendant",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่เล่าขานกันว่าสามารถปกป้องผู้สวมใส่ได้ ช่วยดึงพลังที่หลับใหลอยู่ของผู้สวมใส่ออกมา\r\nเพิ่ม Damage สกิล Explosion Blaster 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น CRI + 1, ATK + 4\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Explosion Blaster ขึ้นอีก 1%\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Pendant น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Inquisitor",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "usableClass": [
+      "Inquisitor"
+    ],
+    "script": {
+      "Explosion Blaster": [
         "5",
         "3---1"
       ],
@@ -78146,6 +78417,50 @@
       ]
     }
   },
+  "300482": {
+    "id": 300482,
+    "aegisName": "Low_Grade_Rune_Card",
+    "name": "Low-Grade Rune Card",
+    "unidName": "Low-Grade Rune Card",
+    "resName": "Low_Grade_Rune_Card",
+    "description": "การ์ดที่ไม่มีความสามารถใด ๆ\r\nดูเหมือนว่าจะสามารถใช้ Rune Tablet เพื่อแยกการ์ดได้\r\nประเภท : ^777777Card^000000\r\nใช้กับ : ^777777Weapon^000000\r\nน้ำหนัก : ^7777770^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "300483": {
+    "id": 300483,
+    "aegisName": "Mid_Grade_Rune_Card",
+    "name": "Mid-Grade Rune Card",
+    "unidName": "Mid-Grade Rune Card",
+    "resName": "Mid_Grade_Rune_Card",
+    "description": "การ์ดที่ไม่มีความสามารถใด ๆ\r\nดูเหมือนว่าจะสามารถใช้ Rune Tablet เพื่อแยกการ์ดได้\r\nประเภท : ^777777Card^000000\r\nใช้กับ : ^777777Headgear^000000\r\nน้ำหนัก : ^7777770^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "300487": {
     "id": 300487,
     "aegisName": "S_Elena_Card",
@@ -83172,6 +83487,1055 @@
       ],
       "m_pene_race_formless": [
         "30"
+      ]
+    }
+  },
+  "300911": {
+    "id": 300911,
+    "aegisName": "Item_300911",
+    "name": "Item #300911",
+    "unidName": "Item #300911",
+    "resName": "Item_300911",
+    "description": "เพิ่ม Damage สกิล Explosive Powder, Mayhemic Thorns, Acidified Zone (Ground), Acidified Zone (Wind), Acidified Zone (Fire), Acidified Zone (Water) 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Explosive Powder": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Mayhemic Thorns": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Acidified Zone (Ground)": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Acidified Zone (Wind)": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Acidified Zone (Fire)": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Acidified Zone (Water)": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300967": {
+    "id": 300967,
+    "aegisName": "Item_300967",
+    "name": "Item #300967",
+    "unidName": "Item #300967",
+    "resName": "Item_300967",
+    "description": "เพิ่ม Damage สกิล Sound Blend, Metalic Fury 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\n\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Sound Blend": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Metalic Fury": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300968": {
+    "id": 300968,
+    "aegisName": "Item_300968",
+    "name": "Item #300968",
+    "unidName": "Item #300968",
+    "resName": "Item_300968",
+    "description": "เพิ่ม Damage สกิล Rhythm Shooting, Rose Blossom 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Rhythm Shooting": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Rose Blossom": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300969": {
+    "id": 300969,
+    "aegisName": "Item_300969",
+    "name": "Item #300969",
+    "unidName": "Item #300969",
+    "resName": "Item_300969",
+    "description": "เพิ่ม Damage สกิล Framen, Arbitrium, Petitio 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Framen": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Arbitrium": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Petitio": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300970": {
+    "id": 300970,
+    "aegisName": "Item_300970",
+    "name": "Item #300970",
+    "unidName": "Item #300970",
+    "resName": "Item_300970",
+    "description": "เพิ่ม Damage สกิล Soul Vulcan Strike, Mystery Illusion, Deadly Projection, Floral Flare Road, Rain of Crystal, Tornado Storm, Stratum Tremor, Crimson Arrow, Frozen Slash, Storm Cannon, Rock Down, All Bloom, Crystal Impact, Destructive Hurricane, Violent Quake 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Soul Vulcan Strike": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Mystery Illusion": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Deadly Projection": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Floral Flare Road": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Rain of Crystal": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Tornado Storm": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Stratum Tremor": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Crimson Arrow": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Frozen Slash": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Storm Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Rock Down": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "All Bloom": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Crystal Impact": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Destructive Hurricane": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Violent Quake": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300972": {
+    "id": 300972,
+    "aegisName": "Item_300972",
+    "name": "Item #300972",
+    "unidName": "Item #300972",
+    "resName": "Item_300972",
+    "description": "เพิ่ม Damage สกิล Axe Stomp, Mighty Smash, Spark Blaster, Triple Laser 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Axe Stomp": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Mighty Smash": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Spark Blaster": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Triple Laser": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300973": {
+    "id": 300973,
+    "aegisName": "Item_300973",
+    "name": "Item #300973",
+    "unidName": "Item #300973",
+    "resName": "Item_300973",
+    "description": "เพิ่ม Damage สกิล Overslash, Shield Shooting, Cross Rain 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Overslash": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Shield Shooting": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Cross Rain": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300974": {
+    "id": 300974,
+    "aegisName": "Item_300974",
+    "name": "Item #300974",
+    "unidName": "Item #300974",
+    "resName": "Item_300974",
+    "description": "เพิ่ม Damage สกิล Diamond Storm, Conflagration, Lightning Land, Terra Drive, Venom Swamp 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Diamond Storm": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Conflagration": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Lightning Land": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Terra Drive": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Venom Swamp": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300975": {
+    "id": 300975,
+    "aegisName": "Item_300975",
+    "name": "Item #300975",
+    "unidName": "Item #300975",
+    "resName": "Item_300975",
+    "description": "เพิ่ม Damage สกิล First Brand, Second Faith, Second Judgement, Second Flame, Third Punishment, Third Consecration, Third Flame Bomb, Oleum Sanctum, Explosion Blaster 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "First Brand": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Second Faith": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Second Judgement": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Second Flame": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Third Punishment": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Third Consecration": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Third Flame Bomb": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Oleum Sanctum": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Explosion Blaster": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300976": {
+    "id": 300976,
+    "aegisName": "Item_300976",
+    "name": "Item #300976",
+    "unidName": "Item #300976",
+    "resName": "Item_300976",
+    "description": "เพิ่ม Damage สกิล Abyss Dagger, Deft Stab, Unlucky Rush, Frenzy Shot, Chain Reaction Shot, From the Abyss, Abyss Square 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Abyss Dagger": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Deft Stab": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Unlucky Rush": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Frenzy Shot": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Chain Reaction Shot": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "From the Abyss": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Abyss Square": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300977": {
+    "id": 300977,
+    "aegisName": "Item_300977",
+    "name": "Item #300977",
+    "unidName": "Item #300977",
+    "resName": "Item_300977",
+    "description": "เพิ่ม Damage สกิล Dancing Knife, Shadow Stab, Eternal Slash, Savage Impact, Impact Crater 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Dancing Knife": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Shadow Stab": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Eternal Slash": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Savage Impact": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Impact Crater": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300978": {
+    "id": 300978,
+    "aegisName": "Item_300978",
+    "name": "Item #300978",
+    "unidName": "Item #300978",
+    "resName": "Item_300978",
+    "description": "เพิ่ม Damage สกิล Crescive Bolt, Gale Storm, Solid Trap, Deep Blind Trap, Flame Trap, Swift Trap, Hawk Rush 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Crescive Bolt": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Gale Storm": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Solid Trap": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Deep Blind Trap": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Flame Trap": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Swift Trap": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Hawk Rush": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300979": {
+    "id": 300979,
+    "aegisName": "Item_300979",
+    "name": "Item #300979",
+    "unidName": "Item #300979",
+    "resName": "Item_300979",
+    "description": "เพิ่ม Damage สกิล Hack And Slasher, Storm Slash, Madness Crusher, Dragonic Breath, Servant Weapon, Servant Weapon - Phantom, Servant Weapon - Demolition 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Hack And Slasher": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Storm Slash": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Madness Crusher": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Dragonic Breath": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Servant Weapon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Servant Weapon - Phantom": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Servant Weapon - Demolition": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300980": {
+    "id": 300980,
+    "aegisName": "Item_300980",
+    "name": "Item #300980",
+    "unidName": "Item #300980",
+    "resName": "Item_300980",
+    "description": "เพิ่ม Damage สกิล The Vigilante at Night, Only One Bullet, Spiral Shooting, Hasty Fire in the Hole, Grenades Dropping, Magazine for One, Wild Fire, Basic Grenade 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "The Vigilante at Night": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Only One Bullet": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Spiral Shooting": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Hasty Fire in the Hole": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Grenades Dropping": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Magazine for One": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Wild Fire": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Basic Grenade": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300981": {
+    "id": 300981,
+    "aegisName": "Item_300981",
+    "name": "Item #300981",
+    "unidName": "Item #300981",
+    "resName": "Item_300981",
+    "description": "เพิ่ม Damage สกิล Double Bowling Bash, Mega Sonic Blow, Shield Chain Rush, Spiral Pierce Max, Meteor Storm Buster, Ground Gravitation, Jupitel Thunderstorm, Napalm Vulcan Strike, Jack Frost Nova, Hell's Drive 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Double Bowling Bash": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Mega Sonic Blow": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Shield Chain Rush": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Spiral Pierce Max": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Meteor Storm Buster": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Ground Gravitation": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Jupitel Thunderstorm": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Napalm Vulcan Strike": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Jack Frost Nova": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Hell's Drive": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300982": {
+    "id": 300982,
+    "aegisName": "Item_300982",
+    "name": "Item #300982",
+    "unidName": "Item #300982",
+    "resName": "Item_300982",
+    "description": "เพิ่ม Damage สกิล Kunai - Distortion, Kunai - Rotation, Kunai - Refraction, Huuma Shuriken - Grasp, Huuma Shuriken - Construct, Shadow Dance, Shadow Flash, Red Flame Cannon, Cold Blooded Cannon, Thundering Cannon, Golden Dragon Cannon, Darkening Cannon, Shadow Hunting 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Kunai - Distortion": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Kunai - Rotation": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Kunai - Refraction": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Huuma Shuriken - Grasp": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Huuma Shuriken - Construct": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Shadow Dance": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Shadow Flash": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Red Flame Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Cold Blooded Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Thundering Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Golden Dragon Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Darkening Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Shadow Hunting": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300983": {
+    "id": 300983,
+    "aegisName": "Item_300983",
+    "name": "Item #300983",
+    "unidName": "Item #300983",
+    "resName": "Item_300983",
+    "description": "เพิ่ม Damage สกิล Rising Sun, Noon Blast, Sunset Blast, Rising Moon, Midnight Kick, Dawn Break, Twinkling Galaxy, Star Burst, Star Cannon, Exorcism of Malicious Soul, Talisman of Blue Dragon, Talisman of Soul Stealing, Talisman of Black Tortoise, Talisman of White Tiger, Talisman of Red Phoenix, Talisman of Four Bearing God 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Rising Sun": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Noon Blast": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Sunset Blast": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Rising Moon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Midnight Kick": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Dawn Break": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Twinkling Galaxy": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Star Burst": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Star Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Exorcism of Malicious Soul": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Talisman of Blue Dragon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Talisman of Soul Stealing": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Talisman of Black Tortoise": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Talisman of White Tiger": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Talisman of Red Phoenix": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Talisman of Four Bearing God": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ]
+    }
+  },
+  "300984": {
+    "id": 300984,
+    "aegisName": "Item_300984",
+    "name": "Item #300984",
+    "unidName": "Item #300984",
+    "resName": "Item_300984",
+    "description": "เพิ่ม Damage สกิล Chulho Sonic Claw, Howling of Chulho, Hogogong Strike, Hyunrok Breeze, Hyunrok Cannon 10%\r\nเมื่ออาวุธเลเวล 5 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nเมื่ออาวุธขั้นอัพเกรด 10 ขึ้นไป เพิ่ม Damage สกิลดังกล่าวอีก 10%\r\nประเภท : Card\r\nใช้กับ : Weapon\r\nน้ำหนัก : 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "Chulho Sonic Claw": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Howling of Chulho": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Hogogong Strike": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Hyunrok Breeze": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
+      ],
+      "Hyunrok Cannon": [
+        "10",
+        "WEAPON_LEVEL[5]===10",
+        "10===10"
       ]
     }
   },
@@ -211098,6 +212462,50 @@
       ]
     }
   },
+  "590137": {
+    "id": 590137,
+    "aegisName": "Event_YONIA",
+    "name": "[Event] YONIA",
+    "unidName": "[Event] YONIA",
+    "resName": "Event_YONIA",
+    "description": "ไอเท็มนี้ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้\r\nไม่สามารถตีบวกทั่วไปได้\r\nสามารถนำไปตีบวกกับ นายช่างเกษียณ ในเมือง Prontera ซึ่งอยู่ด้านหลังร้านตีเหล็กที่ดีที่สุดของเมือง\r\nว่ากันว่าค้อนโยเนียชิ้นนี้เคยเรียกสายฟ้าฟาดลงใส่เจ้านายของมันมาแล้ว\r\n\r\nเมื่อตีบวกจนพอใจแล้ว สามารถนำไปใช้งานร่วมกับ [Event] Yonia Box เพื่อเตรียมแลกเป็นของรางวัลได้\r\n[Event] Yonia Box สามารถคราฟได้ที่ ผู้ช่วยนายช่าง\r\n\r\n(สามารถตีบวกไอเท็มนี้ได้เฉพาะกับ NPC กิจกรรมเท่านั้น)\r\n(ไอเท็มนี้จะถูกลบออกหลังสิ้นสุดระยะเวลากิจกรรม)\r\nประเภท : Mace พลังโจมตี : 1\r\nน้ำหนัก : 50\r\nเลเวล Weapon : 5\r\nเลเวลที่ต้องการ : 1\r\nอาชีพที่ใส่ได้ : ทุกอาชีพ",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 5,
+    "attack": 1,
+    "defense": null,
+    "weight": 50,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "590138": {
+    "id": 590138,
+    "aegisName": "Event_RE_YONIA",
+    "name": "[Event] RE-YONIA",
+    "unidName": "[Event] RE-YONIA",
+    "resName": "Event_RE_YONIA",
+    "description": "ไอเท็มนี้ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้\r\nไม่สามารถตีบวกทั่วไปได้\r\nว่ากันว่าค้อน RE-Yonia ได้รับการปรับแต่งอย่างประณีต จนกลายเป็นค้อนที่ทรงพลัง และมีเพียงผู้ที่คู่ควรเท่านั้นที่จะสามารถยกมันขึ้นมาใช้งานได้\r\nสามารถนำไปแลกของรางวัลกับ นายช่างเกษียณ ในเมือง Prontera ซึ่งอยู่ด้านหลังร้านตีเหล็กที่ดีที่สุดของเมือง\r\nระดับการตีบวกที่สูงขึ้น จะได้รับเหรียญรางวัลที่มากขึ้น\r\n\r\n(ไอเท็มนี้จะถูกลบออกหลังสิ้นสุดระยะเวลากิจกรรม)\r\nประเภท : Mace พลังโจมตี : 1\r\nน้ำหนัก : 50\r\nเลเวล Weapon : 5\r\nเลเวลที่ต้องการ : 1\r\nอาชีพที่ใส่ได้ : ทุกอาชีพ",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 5,
+    "attack": 1,
+    "defense": null,
+    "weight": 50,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "600001": {
     "id": 600001,
     "aegisName": "Boost_TH_Sword",
@@ -223514,6 +224922,322 @@
       "Ninja"
     ],
     "script": {}
+  },
+  "1270043": {
+    "id": 1270043,
+    "aegisName": "Talisman_of_Red_Blue_Shadow_Earring",
+    "name": "Talisman of Red Blue Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "Talisman_of_Red_Blue_Shadow_Earring",
+    "description": "ต่างหูศักดิ์สิทธิ์ที่เล่าขานกันว่าสามารถปกป้องผู้สวมใส่ได้ ช่วยดึงพลังที่หลับใหลอยู่ของผู้สวมใส่ออกมา\r\nเพิ่ม Damage สกิล Talisman of Red Phoenix 8%\r\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 7\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Talisman of Red Phoenix ขึ้นอีก 2%\r\n \r\nเมื่อสวมใส่ร่วมกับ Talisman of Red Blue Shadow Pendant, MATK + 2%, S.MATK + 2, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางเวทมนตร์ของศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n \r\nเมื่อสวมใส่ร่วมกับ Talisman of Red Blue Shadow Pendant, Master Shadow Weapon, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 3%, S.MATK + 2, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานเวทมนตร์ต่อศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n \r\n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Talisman of Red Phoenix": [
+        "8",
+        "3---2"
+      ],
+      "matk": [
+        "2---7"
+      ],
+      "matkPercent": [
+        "EQUIP[Talisman of Red Blue Shadow Pendant]===2"
+      ],
+      "sMatk": [
+        "EQUIP[Talisman of Red Blue Shadow Pendant]===2",
+        "EQUIP[Talisman of Red Blue Shadow Pendant&&Master Shadow Weapon]===2"
+      ],
+      "m_size_all": [
+        "EQUIP[Talisman of Red Blue Shadow Pendant]REFINE[shadowEarring,shadowPendant==15]===7"
+      ],
+      "m_pene_race_all": [
+        "EQUIP[Talisman of Red Blue Shadow Pendant]REFINE[shadowEarring,shadowPendant==18]===50"
+      ],
+      "m_element_all": [
+        "EQUIP[Talisman of Red Blue Shadow Pendant&&Master Shadow Weapon]===3"
+      ],
+      "pene_mres": [
+        "EQUIP[Talisman of Red Blue Shadow Pendant&&Master Shadow Weapon]REFINE[shadowEarring,shadowPendant,shadowWeapon==27]===10"
+      ]
+    }
+  },
+  "1270044": {
+    "id": 1270044,
+    "aegisName": "Talisman_of_Red_Blue_Shadow_Pendant",
+    "name": "Talisman of Red Blue Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "Talisman_of_Red_Blue_Shadow_Pendant",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่เล่าขานกันว่าสามารถปกป้องผู้สวมใส่ได้ ช่วยดึงพลังที่หลับใหลอยู่ของผู้สวมใส่ออกมา\r\nเพิ่ม Damage สกิล Talisman of Blue Dragon 8%\r\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 7\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Talisman of Blue Dragon ขึ้นอีก 2%\r\n \r\n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Talisman of Blue Dragon": [
+        "8",
+        "3---2"
+      ],
+      "matk": [
+        "2---7"
+      ]
+    }
+  },
+  "1270045": {
+    "id": 1270045,
+    "aegisName": "Exorcism_of_Malicious_Soul_Shadow_Armor",
+    "name": "Exorcism of Malicious Soul Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "Exorcism_of_Malicious_Soul_Shadow_Armor",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Exorcism of Malicious Soul 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Exorcism of Malicious Soul ขึ้นอีก 1%\r\n \r\nเมื่อสวมใส่ร่วมกับ Exorcism of Malicious Soul Shadow Shoes, MATK + 2%, S.MATK + 2, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางเวทมนตร์ต่อศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n \r\nเมื่อสวมใส่ร่วมกับ Exorcism of Malicious Soul Shadow Shoes, Master Shadow Shield, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 3%, S.MATK + 2, \r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางเวทมนตร์ของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n \r\n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Armor",
+    "compositionPos": null,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Exorcism of Malicious Soul": [
+        "5",
+        "3---1"
+      ],
+      "matk": [
+        "2---10"
+      ],
+      "matkPercent": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]===2"
+      ],
+      "sMatk": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]===2",
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]===2"
+      ],
+      "m_size_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+      ],
+      "m_pene_race_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+      ],
+      "m_element_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]===3"
+      ],
+      "pene_mres": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+      ]
+    }
+  },
+  "1270046": {
+    "id": 1270046,
+    "aegisName": "Exorcism_of_Malicious_Soul_Shadow_Shoes",
+    "name": "Exorcism of Malicious Soul Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "Exorcism_of_Malicious_Soul_Shadow_Shoes",
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Exorcism of Malicious Soul 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Exorcism of Malicious Soul ขึ้นอีก 1%\r\n \r\n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Shoes",
+    "compositionPos": null,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Exorcism of Malicious Soul": [
+        "5",
+        "3---1"
+      ],
+      "matk": [
+        "2---10"
+      ]
+    }
+  },
+  "1270081": {
+    "id": 1270081,
+    "aegisName": "Stab_Shadow_Armor",
+    "name": "Stab Shadow Armor",
+    "unidName": "Stab Shadow Armor",
+    "resName": "Stab_Shadow_Armor",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Shadow Stab 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Shadow Stab ขึ้นอีก 1%\r\n\r\nเมื่อสวมใส่ร่วมกับ Stab Shadow Shoes, ATK + 2%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางกายภาพของศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n\r\nเมื่อสวมใส่ร่วมกับ Stab Shadow Shoes, Master Shadow Shield, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 3%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Armor น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Shadow Cross",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Armor",
+    "compositionPos": null,
+    "usableClass": [
+      "ShadowCross"
+    ],
+    "script": {
+      "Shadow Stab": [
+        "5",
+        "3---1"
+      ],
+      "atk": [
+        "2---10"
+      ],
+      "atkPercent": [
+        "EQUIP[Stab Shadow Shoes]===2"
+      ],
+      "pAtk": [
+        "EQUIP[Stab Shadow Shoes]===2",
+        "EQUIP[Stab Shadow Shoes&&Master Shadow Shield]===2"
+      ],
+      "p_size_all": [
+        "EQUIP[Stab Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+      ],
+      "p_pene_race_all": [
+        "EQUIP[Stab Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+      ],
+      "p_element_all": [
+        "EQUIP[Stab Shadow Shoes&&Master Shadow Shield]===3"
+      ],
+      "pene_res": [
+        "EQUIP[Stab Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+      ]
+    }
+  },
+  "1270082": {
+    "id": 1270082,
+    "aegisName": "Stab_Shadow_Shoes",
+    "name": "Stab Shadow Shoes",
+    "unidName": "Stab Shadow Shoes",
+    "resName": "Stab_Shadow_Shoes",
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Shadow Stab 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Shadow Stab ขึ้นอีก 1%\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Shoes น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Shadow Cross",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Shoes",
+    "compositionPos": null,
+    "usableClass": [
+      "ShadowCross"
+    ],
+    "script": {
+      "Shadow Stab": [
+        "5",
+        "3---1"
+      ],
+      "atk": [
+        "2---10"
+      ]
+    }
+  },
+  "1270085": {
+    "id": 1270085,
+    "aegisName": "Flame_Bomb_Shadow_Armor",
+    "name": "Flame Bomb Shadow Armor",
+    "unidName": "Flame Bomb Shadow Armor",
+    "resName": "Flame_Bomb_Shadow_Armor",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Third Flame Bomb 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Third Flame Bomb ขึ้นอีก 1%\r\n\r\nเมื่อสวมใส่ร่วมกับ Flame Bomb Shadow Shoes, ATK + 2%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางกายภาพของศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n\r\nเมื่อสวมใส่ร่วมกับ Flame Bomb Shadow Shoes, Master Shadow Shield, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 3%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Armor น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Inquisitor",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Armor",
+    "compositionPos": null,
+    "usableClass": [
+      "Inquisitor"
+    ],
+    "script": {
+      "Third Flame Bomb": [
+        "5",
+        "3---1"
+      ],
+      "atk": [
+        "2---10"
+      ],
+      "atkPercent": [
+        "EQUIP[Flame Bomb Shadow Shoes]===2"
+      ],
+      "pAtk": [
+        "EQUIP[Flame Bomb Shadow Shoes]===2",
+        "EQUIP[Flame Bomb Shadow Shoes&&Master Shadow Shield]===2"
+      ],
+      "p_size_all": [
+        "EQUIP[Flame Bomb Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+      ],
+      "p_pene_race_all": [
+        "EQUIP[Flame Bomb Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+      ],
+      "p_element_all": [
+        "EQUIP[Flame Bomb Shadow Shoes&&Master Shadow Shield]===3"
+      ],
+      "pene_res": [
+        "EQUIP[Flame Bomb Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+      ]
+    }
+  },
+  "1270086": {
+    "id": 1270086,
+    "aegisName": "Flame_Bomb_Shadow_Shoes",
+    "name": "Flame Bomb Shadow Shoes",
+    "unidName": "Flame Bomb Shadow Shoes",
+    "resName": "Flame_Bomb_Shadow_Shoes",
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Third Flame Bomb 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Third Flame Bomb ขึ้นอีก 1%\r\n\r\nShadow Spellbook\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\nประเภท : Shadow Equipment\r\nตำแหน่ง : Shoes น้ำหนัก : 0\r\nเลเวลที่ต้องการ : 200\r\nอาชีพที่ใส่ได้ : Inquisitor",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Shoes",
+    "compositionPos": null,
+    "usableClass": [
+      "Inquisitor"
+    ],
+    "script": {
+      "Third Flame Bomb": [
+        "5",
+        "3---1"
+      ],
+      "atk": [
+        "2---10"
+      ]
+    }
   },
   "1270142": {
     "id": 1270142,
