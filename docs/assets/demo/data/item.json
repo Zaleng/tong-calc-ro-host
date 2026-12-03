@@ -21197,12 +21197,6 @@
         "3---5",
         "EQUIP[Clergy's Boots&&Clergy's Manteau]8"
       ],
-      "p_race_angel": [
-        "4---8"
-      ],
-      "p_race_demon": [
-        "4---8"
-      ],
       "m_race_angel": [
         "4---8"
       ],
@@ -21260,7 +21254,8 @@
         "2---4"
       ],
       "luk": [
-        "3---5"
+        "3---5",
+        "EQUIP[Clergy's Boots&&Clergy's Manteau]5"
       ],
       "p_race_angel": [
         "4---8"
@@ -65330,7 +65325,7 @@
         "7",
         "9===8"
       ],
-      "chance__p_size_all": [
+      "chance__m_size_all": [
         "9===15"
       ],
       "acd": [
@@ -89906,10 +89901,10 @@
         "1"
       ],
       "def": [
-        "-30"
+        "-100"
       ],
       "flee": [
-        "-30"
+        "-100"
       ],
       "p_element_all": [
         "1---1"
@@ -99745,10 +99740,10 @@
     "compositionPos": null,
     "script": {
       "Musical Strike": [
-        "20"
+        "15"
       ],
       "Dart Arrow": [
-        "20"
+        "15"
       ]
     }
   },
@@ -106010,7 +106005,7 @@
     "compositionPos": 65535,
     "script": {
       "spPercent": [
-        "3"
+        "5"
       ],
       "hplus": [
         "1"
@@ -119209,7 +119204,7 @@
     "compositionPos": 65535,
     "script": {
       "acd": [
-        "LEARN_SKILL[Axe Mastery==1]---1"
+        "LEARN_SKILL[Axe Mastery==2]---1"
       ],
       "Power Swing": [
         "EQUIP[Mechanic Stone (Garment)]===15"
