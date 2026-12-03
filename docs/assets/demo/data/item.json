@@ -91225,11 +91225,9 @@
         "EQUIP[4th Anniversary Card]6"
       ],
       "atk": [
-        "166",
         "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]60"
       ],
       "matk": [
-        "166",
         "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]60"
       ],
       "p_race_all": [
@@ -91240,9 +91238,6 @@
       ],
       "acd": [
         "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]6"
-      ],
-      "allTrait": [
-        "16"
       ]
     }
   },
@@ -106490,14 +106485,7 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {
-      "melee": [
-        "15"
-      ],
-      "range": [
-        "15"
-      ]
-    }
+    "script": {}
   },
   "310849": {
     "id": 310849,
@@ -106518,11 +106506,7 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {
-      "m_my_element_all": [
-        "15"
-      ]
-    }
+    "script": {}
   },
   "310851": {
     "id": 310851,
@@ -239509,43 +239493,13 @@
         "5"
       ],
       "cri": [
-        "5",
-        "10"
+        "5"
       ],
       "aspdPercent": [
-        "5",
-        "10"
+        "5"
       ],
       "vct": [
-        "5",
-        "10"
-      ],
-      "atk": [
-        "20"
-      ],
-      "matk": [
-        "20"
-      ],
-      "p_race_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "m_race_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "p_size_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "m_size_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "p_element_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "m_element_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "exp": [
-        "15"
+        "5"
       ]
     }
   },
