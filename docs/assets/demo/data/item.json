@@ -76784,6 +76784,68 @@
       ]
     }
   },
+  "104601": {
+    "id": 104601,
+    "aegisName": "All_In_One_Potion",
+    "name": "All In One Potion",
+    "unidName": "All In One Potion",
+    "resName": "",
+    "description": "^ff0000ไอเท็มนี้ไม่สามารถแลกเปลี่ยนกับคนอื่นได้^000000\nยาวิเศษที่เมื่อใช้งานจะได้รับผลดังต่อไปนี้ เป็นเวลา 60 นาที\n----------------------------\nSmall Life Potion, Medium Life Potion, Mysterious Water, DEF Scroll, Almighty, Unlimited Drink, Tyr's Blessing, Power Booster, Small Mana Potion, MSPD Increase\n----------------------------\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 3,
+    "itemSubTypeId": 768,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "script": {
+      "allStatus": [
+        "10"
+      ],
+      "atk": [
+        "80"
+      ],
+      "matk": [
+        "80"
+      ],
+      "hit": [
+        "60"
+      ],
+      "flee": [
+        "60"
+      ],
+      "atkPercent": [
+        "1"
+      ],
+      "matkPercent": [
+        "1"
+      ],
+      "aspd": [
+        "1"
+      ],
+      "fctPercent": [
+        "30"
+      ],
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "m_my_element_all": [
+        "5"
+      ],
+      "range": [
+        "5"
+      ],
+      "criDmg": [
+        "5"
+      ]
+    }
+  },
   "105522": {
     "id": 105522,
     "aegisName": "aegis105522",
@@ -91172,9 +91234,6 @@
       ]
     }
   },
-  
-
-
   "300834": {
     "id": 300834,
     "aegisName": null,
@@ -302924,68 +302983,6 @@
     "script": {
       "aspd": [
         "1"
-      ]
-    }
-  },
-  "104601": {
-    "id": 104601,
-    "aegisName": "All_In_One_Potion",
-    "name": "All In One Potion",
-    "unidName": "All In One Potion",
-    "resName": "",
-    "description": "^ff0000\u0e44\u0e2d\u0e40\u0e17\u0e47\u0e21\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e41\u0e25\u0e01\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e01\u0e31\u0e1a\u0e04\u0e19\u0e2d\u0e37\u0e48\u0e19\u0e44\u0e14\u0e49^000000\n\u0e22\u0e32\u0e27\u0e34\u0e40\u0e28\u0e29\u0e17\u0e35\u0e48\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e08\u0e30\u0e44\u0e14\u0e49\u0e23\u0e31\u0e1a\u0e1c\u0e25\u0e14\u0e31\u0e07\u0e15\u0e48\u0e2d\u0e44\u0e1b\u0e19\u0e35\u0e49 \u0e40\u0e1b\u0e47\u0e19\u0e40\u0e27\u0e25\u0e32 60 \u0e19\u0e32\u0e17\u0e35\n----------------------------\nSmall Life Potion, Medium Life Potion, Mysterious Water, DEF Scroll, Almighty, Unlimited Drink, Tyr's Blessing, Power Booster, Small Mana Potion, MSPD Increase\n----------------------------\n\u0e19\u0e49\u0e33\u0e2b\u0e19\u0e31\u0e01 : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 3,
-    "itemSubTypeId": 768,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": null,
-    "script": {
-      "allStatus": [
-        "10"
-      ],
-      "atk": [
-        "80"
-      ],
-      "matk": [
-        "80"
-      ],
-      "hit": [
-        "60"
-      ],
-      "flee": [
-        "60"
-      ],
-      "atkPercent": [
-        "1"
-      ],
-      "matkPercent": [
-        "1"
-      ],
-      "aspd": [
-        "1"
-      ],
-      "fctPercent": [
-        "30"
-      ],
-      "hpPercent": [
-        "5"
-      ],
-      "spPercent": [
-        "5"
-      ],
-      "m_my_element_all": [
-        "5"
-      ],
-      "range": [
-        "5"
-      ],
-      "criDmg": [
-        "5"
       ]
     }
   }
