@@ -21197,12 +21197,6 @@
         "3---5",
         "EQUIP[Clergy's Boots&&Clergy's Manteau]8"
       ],
-      "p_race_angel": [
-        "4---8"
-      ],
-      "p_race_demon": [
-        "4---8"
-      ],
       "m_race_angel": [
         "4---8"
       ],
@@ -21260,7 +21254,8 @@
         "2---4"
       ],
       "luk": [
-        "3---5"
+        "3---5",
+        "EQUIP[Clergy's Boots&&Clergy's Manteau]5"
       ],
       "p_race_angel": [
         "4---8"
@@ -65330,7 +65325,7 @@
         "7",
         "9===8"
       ],
-      "chance__p_size_all": [
+      "chance__m_size_all": [
         "9===15"
       ],
       "acd": [
@@ -89844,10 +89839,10 @@
         "1"
       ],
       "def": [
-        "-30"
+        "-100"
       ],
       "flee": [
-        "-30"
+        "-100"
       ],
       "p_element_all": [
         "1---1"
@@ -91172,9 +91167,85 @@
       ]
     }
   },
-  
-
-
+  "300798": {
+    "id": 300798,
+    "aegisName": null,
+    "flavorText": null,
+    "name": "6th Anniversary Card",
+    "unidName": null,
+    "resName": "이름없는카드",
+    "unidResName": null,
+    "description": "^ff0000ไอเท็มนี้ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nการ์ดที่ถูกสร้างขึ้นเพื่อฉลองครบรอบ 6 ปีของการเดินทางในโลก Midgard ตลอดเวลาที่ผ่านมานักผจญภัยมากมายได้พบทั้งความท้าทาย มิตรภาพ และ เรื่องราวที่น่าจดจำ\nการ์ดใบนี้จึงถูกมอบขึ้นเพื่อเป็นเหมือนเครื่องหมายแห่งความทรงจำให้ทุกคนได้นึกถึงช่วงเวลาที่เคยต่อสู้ ล่ามอนสเตอร์ และผจญภัยร่วมกัน\nว่ากันว่าพลังของการ์ดจะยิ่งตอบสนองมากขึ้นเมื่อถูกสวมใส่ร่วมกับการ์ดฉลองครบรอบปีอื่น ๆ ราวกับเรื่องราวจากแต่ละปีค่อย ๆ ถูกนำมารวมกันอยู่ในการ์ดใบเดียว\n\nP.ATK, S.MATK + 6,\nMHP + 666,\nMSP + 66\n\nเมื่อสวมใส่ร่วมกับ 1st Anniversary Card,\nAll Status + 6,\nลดระยะเวลาร่ายแบบแปรผัน 10%\n\nเมื่อสวมใส่ร่วมกับ 2nd Anniversary Card,\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกทุกขนาด 6%\n\nเมื่อสวมใส่ร่วมกับ 4th Anniversary Card,\nRES, MRES + 6,\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูประเภท Boss 6%\n\nเมื่อสวมใส่ร่วมกับ 1st Anniversary Card, 2nd Anniversary Card, 4th Anniversary Card,\nATK, MATK + 60,\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 6% (ยกเว้น Player),\nลด Global Cooldown 6%\n\n[ความสามารถพิเศษในช่วง 27 พฤษภาคม - 26 สิงหาคม 2569 ก่อนปิดปรับปรุงเซิฟเวอร์]\nATK, MATK + 166,\nAll Trait + 16,\nเมื่อได้รับ Damage ที่เกินกว่า 60% ของ MaxHP ของตัวละคร ผู้ใช้จะได้รับความเสียหายเพียง 60% ของ MaxHP เท่านั้น,\nการโจมตีแบบ Fixed Damage จะไม่สามารถลดความเสียหายได้\n(ความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 26 สิงหาคม 2569)\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "canGrade": false,
+    "script": {
+      "pAtk": [
+        "6"
+      ],
+      "sMatk": [
+        "6"
+      ],
+      "hp": [
+        "666"
+      ],
+      "sp": [
+        "66"
+      ],
+      "allStatus": [
+        "EQUIP[1st Anniversary Card]6"
+      ],
+      "vct": [
+        "EQUIP[1st Anniversary Card]10"
+      ],
+      "p_size_all": [
+        "EQUIP[2nd Anniversary Card]6"
+      ],
+      "m_size_all": [
+        "EQUIP[2nd Anniversary Card]6"
+      ],
+      "res": [
+        "EQUIP[4th Anniversary Card]6"
+      ],
+      "mres": [
+        "EQUIP[4th Anniversary Card]6"
+      ],
+      "p_class_boss": [
+        "EQUIP[4th Anniversary Card]6"
+      ],
+      "m_class_boss": [
+        "EQUIP[4th Anniversary Card]6"
+      ],
+      "atk": [
+        "166",
+        "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]60"
+      ],
+      "matk": [
+        "166",
+        "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]60"
+      ],
+      "p_race_all": [
+        "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]6"
+      ],
+      "m_race_all": [
+        "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]6"
+      ],
+      "acd": [
+        "EQUIP[1st Anniversary Card&&2nd Anniversary Card&&4th Anniversary Card]6"
+      ],
+      "allTrait": [
+        "16"
+      ]
+    }
+  },
   "300834": {
     "id": 300834,
     "aegisName": null,
@@ -99686,10 +99757,10 @@
     "compositionPos": null,
     "script": {
       "Musical Strike": [
-        "20"
+        "15"
       ],
       "Dart Arrow": [
-        "20"
+        "15"
       ]
     }
   },
@@ -105951,7 +106022,7 @@
     "compositionPos": 65535,
     "script": {
       "spPercent": [
-        "3"
+        "5"
       ],
       "hplus": [
         "1"
@@ -119161,7 +119232,7 @@
     "compositionPos": 65535,
     "script": {
       "acd": [
-        "LEARN_SKILL[Axe Mastery==1]---1"
+        "LEARN_SKILL[Axe Mastery==2]---1"
       ],
       "Power Swing": [
         "EQUIP[Mechanic Stone (Garment)]===15"
@@ -302480,7 +302551,7 @@
     "id": 3300798,
     "aegisName": null,
     "flavorText": null,
-    "name": "6th Anniversary Card",
+    "name": "6th Anniversary Card (No Event)",
     "unidName": null,
     "resName": "이름없는카드",
     "unidResName": null,
@@ -302924,68 +302995,6 @@
     "script": {
       "aspd": [
         "1"
-      ]
-    }
-  },
-  "104601": {
-    "id": 104601,
-    "aegisName": "All_In_One_Potion",
-    "name": "All In One Potion",
-    "unidName": "All In One Potion",
-    "resName": "",
-    "description": "^ff0000\u0e44\u0e2d\u0e40\u0e17\u0e47\u0e21\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e41\u0e25\u0e01\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e01\u0e31\u0e1a\u0e04\u0e19\u0e2d\u0e37\u0e48\u0e19\u0e44\u0e14\u0e49^000000\n\u0e22\u0e32\u0e27\u0e34\u0e40\u0e28\u0e29\u0e17\u0e35\u0e48\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e08\u0e30\u0e44\u0e14\u0e49\u0e23\u0e31\u0e1a\u0e1c\u0e25\u0e14\u0e31\u0e07\u0e15\u0e48\u0e2d\u0e44\u0e1b\u0e19\u0e35\u0e49 \u0e40\u0e1b\u0e47\u0e19\u0e40\u0e27\u0e25\u0e32 60 \u0e19\u0e32\u0e17\u0e35\n----------------------------\nSmall Life Potion, Medium Life Potion, Mysterious Water, DEF Scroll, Almighty, Unlimited Drink, Tyr's Blessing, Power Booster, Small Mana Potion, MSPD Increase\n----------------------------\n\u0e19\u0e49\u0e33\u0e2b\u0e19\u0e31\u0e01 : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 3,
-    "itemSubTypeId": 768,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": null,
-    "script": {
-      "allStatus": [
-        "10"
-      ],
-      "atk": [
-        "80"
-      ],
-      "matk": [
-        "80"
-      ],
-      "hit": [
-        "60"
-      ],
-      "flee": [
-        "60"
-      ],
-      "atkPercent": [
-        "1"
-      ],
-      "matkPercent": [
-        "1"
-      ],
-      "aspd": [
-        "1"
-      ],
-      "fctPercent": [
-        "30"
-      ],
-      "hpPercent": [
-        "5"
-      ],
-      "spPercent": [
-        "5"
-      ],
-      "m_my_element_all": [
-        "5"
-      ],
-      "range": [
-        "5"
-      ],
-      "criDmg": [
-        "5"
       ]
     }
   }
