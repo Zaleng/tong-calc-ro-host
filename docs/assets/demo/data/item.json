@@ -21197,6 +21197,12 @@
         "3---5",
         "EQUIP[Clergy's Boots&&Clergy's Manteau]8"
       ],
+      "p_race_angel": [
+        "4---8"
+      ],
+      "p_race_demon": [
+        "4---8"
+      ],
       "m_race_angel": [
         "4---8"
       ],
@@ -21254,8 +21260,7 @@
         "2---4"
       ],
       "luk": [
-        "3---5",
-        "EQUIP[Clergy's Boots&&Clergy's Manteau]5"
+        "3---5"
       ],
       "p_race_angel": [
         "4---8"
@@ -65325,7 +65330,7 @@
         "7",
         "9===8"
       ],
-      "chance__m_size_all": [
+      "chance__p_size_all": [
         "9===15"
       ],
       "acd": [
@@ -89901,10 +89906,10 @@
         "1"
       ],
       "def": [
-        "-100"
+        "-30"
       ],
       "flee": [
-        "-100"
+        "-30"
       ],
       "p_element_all": [
         "1---1"
@@ -99740,10 +99745,10 @@
     "compositionPos": null,
     "script": {
       "Musical Strike": [
-        "15"
+        "20"
       ],
       "Dart Arrow": [
-        "15"
+        "20"
       ]
     }
   },
@@ -106005,7 +106010,7 @@
     "compositionPos": 65535,
     "script": {
       "spPercent": [
-        "5"
+        "3"
       ],
       "hplus": [
         "1"
@@ -106473,14 +106478,7 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {
-      "melee": [
-        "15"
-      ],
-      "range": [
-        "15"
-      ]
-    }
+    "script": {}
   },
   "310849": {
     "id": 310849,
@@ -106501,11 +106499,7 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {
-      "m_my_element_all": [
-        "15"
-      ]
-    }
+    "script": {}
   },
   "310851": {
     "id": 310851,
@@ -119215,7 +119209,7 @@
     "compositionPos": 65535,
     "script": {
       "acd": [
-        "LEARN_SKILL[Axe Mastery==2]---1"
+        "LEARN_SKILL[Axe Mastery==1]---1"
       ],
       "Power Swing": [
         "EQUIP[Mechanic Stone (Garment)]===15"
@@ -239492,43 +239486,13 @@
         "5"
       ],
       "cri": [
-        "5",
-        "10"
+        "5"
       ],
       "aspdPercent": [
-        "5",
-        "10"
+        "5"
       ],
       "vct": [
-        "5",
-        "10"
-      ],
-      "atk": [
-        "20"
-      ],
-      "matk": [
-        "20"
-      ],
-      "p_race_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "m_race_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "p_size_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "m_size_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "p_element_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "m_element_all": [
-        "EQUIP[Summer Vacation Pope Card]10"
-      ],
-      "exp": [
-        "15"
+        "5"
       ]
     }
   },
