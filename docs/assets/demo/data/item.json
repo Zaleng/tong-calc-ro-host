@@ -302740,44 +302740,6 @@
       ]
     }
   },
-  "90490557": {
-    "id": 90490557,
-    "aegisName": "Sesrumnir_Evt_Ring",
-    "flavorText": null,
-    "name": "(No event) Sessrumnir Commemoration Ring [1]",
-    "unidName": null,
-    "resName": "RingOfAdoramus",
-    "unidResName": null,
-    "description": "แหวนที่ทำขึ้นมาเพื่อเป็นที่ระลึกงาน Sessrumnir Ocean Week\n^ffffff_^000000\nATK + 5%, MATK + 5%\nCRI + 5, ASPD + 5%, ลดระยะเวลาร่ายแบบแปรผัน 5%\n^ffffff_^000000\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวล Armor : ^7777771^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 511,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 10,
-    "requiredLevel": 100,
-    "location": null,
-    "compositionPos": null,
-    "canGrade": false,
-    "script": {
-      "atkPercent": [
-        "5"
-      ],
-      "matkPercent": [
-        "5"
-      ],
-      "cri": [
-        "5"
-      ],
-      "aspdPercent": [
-        "5"
-      ],
-      "vct": [
-        "5"
-      ]
-    }
-  },
   "480799999": {
     "id": 4807,
     "aegisName": "Atk_Speed1",
