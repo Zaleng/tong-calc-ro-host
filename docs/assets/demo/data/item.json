@@ -1,81 +1,4 @@
 {
-  "490966": {
-    "id": 490966,
-    "aegisName": "itemid_1",
-    "flavorText": null,
-    "name": "6th Anniversary Ayothaya Ring [1]",
-    "unidName": "Accessory",
-    "resName": "",
-    "description": "^ff0000ไอเท็มนี้ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nแหวนที่ถูกสร้างขึ้นเพื่อเฉลิมฉลองการครบรอบปีที่ 6\nเต็มไปด้วยพลังแห่งคำอวยพรและความทรงจำของการผจญภัยที่ผ่านมา\n\n[สามารถ Refine ได้]\nAll State + 6, All Trait Status + 6\nทุก ๆ การอัพเกรด 1 ขั้น, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 1%, MATK + 1%\nเมื่ออัพเกรดถึงขั้น 7, P.ATK, S.MATK + 3\nเมื่ออัพเกรดถึงขั้น 9, ลด Global Cooldown 10%\nเมื่ออัพเกรดถึงขั้น 12, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10% (ยกเว้น Player)\n\n[Option เพิ่มเติมตาม Grade]\n[Grade D] ลดระยะเวลาร่ายแบบคงที่ 0.3 วินาที\n[Grade C] เพิ่มความต้านทานต่อศัตรูประเภท Boss 10%\n[Grade B] RES/MRES + 60, Perfect Dodge + 20\n[Grade A] เพิ่มอัตรา Drop 3%, เพิกเฉยต่อพลังป้องกันทางกายภาพ/เวทมนตร์ของศัตรูทุกเผ่า 40% (ยกเว้น Player)\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 511,
-    "itemLevel": 2,
-    "attack": null,
-    "defense": 0,
-    "weight": 20,
-    "requiredLevel": 200,
-    "location": null,
-    "compositionPos": null,
-    "isRefinable": true,
-    "canGrade": true,
-    "usableClass": [
-      "all"
-    ],
-    "script": {
-      "allStatus": [
-        "6"
-      ],
-      "allTrait": [
-        "6"
-      ],
-      "melee": [
-        "1---1"
-      ],
-      "range": [
-        "1---1"
-      ],
-      "matkPercent": [
-        "1---1"
-      ],
-      "pAtk": [
-        "7===3"
-      ],
-      "sMatk": [
-        "7===3"
-      ],
-      "acd": [
-        "9===10"
-      ],
-      "p_race_all": [
-        "12===10"
-      ],
-      "m_race_all": [
-        "12===10"
-      ],
-      "fct": [
-        "GRADE[me==D]===0.3"
-      ],
-      "res": [
-        "GRADE[me==B]===60"
-      ],
-      "mres": [
-        "GRADE[me==B]===60"
-      ],
-      "perfectDodge": [
-        "GRADE[me==B]===20"
-      ],
-      "p_pene_race_all": [
-        "GRADE[me==A]===40"
-      ],
-      "m_pene_race_all": [
-        "GRADE[me==A]===40"
-      ],
-      "drop": [
-        "GRADE[me==A]===3"
-      ]
-    }
-  },
   "645": {
     "id": 645,
     "aegisName": "Center_Potion",
@@ -198858,6 +198781,196 @@
       ]
     }
   },
+  "410798": {
+    "id": 410798,
+    "aegisName": "Wishing_Tree_LT",
+    "name": "Wishing Tree-LT [1]",
+    "unidName": "Hat",
+    "resName": "Wishing_Tree_LT",
+    "description": "หมวกหน้าตาคล้ายกับต้นไผ่ที่ถูกแขวนเต็มไปด้วยคำอวยพรในวันเทศกาลแห่งความรักและดวงดาว\r\nINT + 15\r\nMATK + 100\r\nลดระยะเวลาร่ายแบบแปรผัน 15%\r\n\r\nทุก ๆ Base DEX 5, MATK + 1%, S.MATK + 1, ลดระยะเวลาร่ายแบบแปรผัน 1%\r\nเมื่อ Base DEX ตั้งแต่ 120 ขึ้นไป, INT + 15, MATK + 150 เพิ่มเติม, ลดระยะเวลาร่ายแบบแปรผันลงอีก 15%, ลด Global Cooldown 5%\r\n\r\nเมื่อสวมใส่ร่วมกับ Tendrillion Card,\r\nทุก ๆ การอัพเกรด Weapon 1 ขั้น เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 4%\r\n\r\nเมื่อสวมใส่ร่วมกับ Sakray Card,\r\nMATK + 100 เพิ่มเติม, ลด Global Cooldown 10%, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 20%\r\n\r\nเมื่อสวมใส่ร่วมกับ Tiara Card,\r\nMATK + 100 เพิ่มเติม, ลด Global Cooldown 10%, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูประเภท Boss 20%\r\n\r\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\r\nตำแหน่ง : ^777777Middle^000000 น้ำหนัก : ^77777710^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^777777100^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": "Middle",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "15",
+        "SUM[dex==120]===15"
+      ],
+      "matk": [
+        "100",
+        "SUM[dex==120]===150",
+        "EQUIP[Sakray Card]===100",
+        "EQUIP[Tiara Card]===100"
+      ],
+      "matkPercent": [
+        "SUM[dex==5]---1"
+      ],
+      "sMatk": [
+        "SUM[dex==5]---1"
+      ],
+      "vct": [
+        "15",
+        "SUM[dex==5]---1",
+        "SUM[dex==120]===15"
+      ],
+      "acd": [
+        "SUM[dex==120]===5",
+        "EQUIP[Sakray Card]===10",
+        "EQUIP[Tiara Card]===10"
+      ],
+      "m_element_all": [
+        "EQUIP[Tendrillion Card]REFINE[weapon==1]---4"
+      ],
+      "m_size_all": [
+        "EQUIP[Sakray Card]===20"
+      ],
+      "m_class_boss": [
+        "EQUIP[Tiara Card]===20"
+      ]
+    }
+  },
+  "410799": {
+    "id": 410799,
+    "aegisName": "Eye_of_Necromancer_LT",
+    "name": "Eye of Necromancer-LT [1]",
+    "unidName": "Ribbon",
+    "resName": "Eye_of_Necromancer_LT",
+    "description": "ดวงตาที่เต็มไปด้วยเงามืด\r\nแฝงพลังปลุกทหารเงาจากซากศพ ผู้ใดถือครอง จะสามารถเรียกเหล่าทหารรับใช้จากความตายได้\r\n\r\nATK + 100\r\nลด Global Cooldown 10%\r\n\r\nทุก ๆ 20 ผลรวมของ Base STR และ DEX, เพิ่ม HIT Damage ทางกายภาพ 1%, HIT + 8\r\nทุก ๆ 10 ผลรวมของ Base POW และ CON, ATK + 3, P.ATK + 1\r\nเมื่อ Base CON 100, เพิ่ม HIT Damage ทางกายภาพ 10%, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 15%\r\nเมื่อ Base POW 100, เพิ่ม HIT Damage ทางกายภาพ 10%, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกเผ่า 15% (ยกเว้น Player)\r\n\r\nเมื่อสวมใส่ร่วมกับ Ultra Limacina Card,\r\nATK + 100 เพิ่มเติม, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 20%,\r\nเพิ่ม HIT Damage ทางกายภาพ 12%\r\n\r\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\r\nตำแหน่ง : ^777777Middle^000000 น้ำหนัก : ^77777710^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^777777100^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": "Middle",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "100",
+        "SUM[pow,con==10]---3",
+        "EQUIP[Ultra Limacina Card]===100"
+      ],
+      "pAtk": [
+        "SUM[pow,con==10]---1"
+      ],
+      "acd": [
+        "10"
+      ],
+      "hit": [
+        "SUM[str,dex==20]---8"
+      ],
+      "hitDmg": [
+        "SUM[str,dex==20]---1",
+        "SUM[con==100]===10",
+        "SUM[pow==100]===10",
+        "EQUIP[Ultra Limacina Card]===12"
+      ],
+      "p_element_all": [
+        "SUM[con==100]===15"
+      ],
+      "p_race_all": [
+        "SUM[pow==100]===15"
+      ],
+      "p_size_all": [
+        "EQUIP[Ultra Limacina Card]===20"
+      ]
+    }
+  },
+  "410800": {
+    "id": 410800,
+    "aegisName": "Ear_of_Abyss_LT",
+    "name": "Ear of Abyss-LT [1]",
+    "unidName": "Ear of Abyss-LT",
+    "resName": "Ear_of_Abyss_LT",
+    "description": "เมื่อปีศาจเข้าสิง ร่างของผู้ถูกสิงกลายเป็นภาชนะแห่งความมืด ปลดปล่อยพลังอันน่าสะพรึงกลัวที่สามารถสั่นสะเทือนสรรพสิ่งได้\r\nลด Global Cooldown 15%,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกขนาด 10%\r\n\r\nทุก ๆ 8 ผลรวมของ Base VIT และ AGI, All Trait + 1\r\nทุก ๆ 10 ผลรวมของ Base VIT และ AGI, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 1%, MATK + 1%\r\nเมื่อผลรวมของ Base VIT และ AGI ตั้งแต่ 180 ขึ้นไป, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกประเภท 20%, ATK, MATK + 120\r\n\r\nเมื่อสวมใส่ร่วมกันกับ Upgrade Kiel-D-01 Card,\r\nลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกธาตุ 15%\r\n\r\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\r\nตำแหน่ง : ^777777Middle^000000 น้ำหนัก : ^77777710^000000\r\nเลเวลที่ต้องการ : ^777777190^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 190,
+    "location": "Middle",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "acd": [
+        "15"
+      ],
+      "p_size_all": [
+        "10"
+      ],
+      "m_size_all": [
+        "10"
+      ],
+      "pow": [
+        "SUM[vit,agi==8]---1"
+      ],
+      "sta": [
+        "SUM[vit,agi==8]---1"
+      ],
+      "wis": [
+        "SUM[vit,agi==8]---1"
+      ],
+      "spl": [
+        "SUM[vit,agi==8]---1"
+      ],
+      "con": [
+        "SUM[vit,agi==8]---1"
+      ],
+      "crt": [
+        "SUM[vit,agi==8]---1"
+      ],
+      "melee": [
+        "SUM[vit,agi==10]---1"
+      ],
+      "range": [
+        "SUM[vit,agi==10]---1"
+      ],
+      "matkPercent": [
+        "SUM[vit,agi==10]---1"
+      ],
+      "p_class_all": [
+        "SUM[vit,agi==180]===20"
+      ],
+      "m_class_all": [
+        "SUM[vit,agi==180]===20"
+      ],
+      "atk": [
+        "SUM[vit,agi==180]===120"
+      ],
+      "matk": [
+        "SUM[vit,agi==180]===120"
+      ],
+      "fct": [
+        "EQUIP[Upgrade Kiel-D-01 Card]===0.5"
+      ],
+      "p_element_all": [
+        "EQUIP[Upgrade Kiel-D-01 Card]===15"
+      ],
+      "m_element_all": [
+        "EQUIP[Upgrade Kiel-D-01 Card]===15"
+      ]
+    }
+  },
   "420003": {
     "id": 420003,
     "aegisName": "CD_In_MouthK",
@@ -200787,38 +200900,6 @@
       ]
     }
   },
-  "420597": {
-    "id": 420597,
-    "aegisName": "C_Halloween_Pumpkin",
-    "flavorText": null,
-    "name": "Costume Halloween Pumpkin",
-    "unidName": null,
-    "resName": "C_Halloween_Pumpkin",
-    "unidResName": null,
-    "description": "ฟักทองฮาโลวีนยักษ์ที่จะปรากฏขึ้นมาเมื่อกำลังนั่งพักอยู่\nรอบ ๆ ฟักทองที่สวมหมวกแม่มด มีวิสเปอร์และค้างคาวคอยเฝ้าปกป้องอยู่\n\nเพิ่มปริมาณฟื้นฟู HP ของ Pumpkin 3113%\nเพิ่ม EXP ที่ได้รับ 20%\nเพิ่มอัตรา Drop ไอเทม 20%\nเมื่อใช้งานสกิล First Aid จะเปลี่ยนร่างเป็น Drake 60 วินาที\n\n(ความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 9 ธันวาคม 2569)\n^ffffff<NAVI>^4D4DFF[Designer Heidam]^000000<INFO>mal_in01,20,124,0,100,0,0</INFO></NAVI>^000000\n^b4b4b4สามารถแลกเปลี่ยนเป็น Costume Enchant Stone Box 33 ได้^000000\n\nประเภท : ^777777Costume^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Lower^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 0,
-    "itemTypeId": 9,
-    "itemSubTypeId": 521,
-    "itemLevel": null,
-    "attack": 0,
-    "defense": 0,
-    "weight": 0,
-    "requiredLevel": 1,
-    "location": null,
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {
-      "drop": [
-        "20"
-      ],
-      "exp": [
-        "20"
-      ]
-    }
-  },
   "420601": {
     "id": 420601,
     "aegisName": "WL_Security_LT_TH",
@@ -201632,6 +201713,83 @@
       ],
       "exp": [
         "EQUIP[Costume Vera Minimi]===10"
+      ]
+    }
+  },
+  "421081": {
+    "id": 421081,
+    "aegisName": "Baphomet_Depth_27_Hankie",
+    "name": "Baphomet Depth'27 Hankie [1]",
+    "unidName": "Ribbon",
+    "resName": "Baphomet_Depth_27_Hankie",
+    "description": "สามารถใช้สกิล Greed Lv.1 ได้,\r\nเมื่อกำจัดมอนสเตอร์ด้วยการโจมตีกายภาพ/เวทมนตร์, ฟื้นฟู HP 777 หน่วย, SP 17 หน่วย\r\n\r\nลด Global Cooldown 10%,\r\nเพิ่มค่าประสบการณ์ที่ได้รับเมื่อกำจัดมอนสเตอร์ 10%,\r\nเพิ่มอัตราดรอป 10%\r\n\r\nเมื่อสวมใส่ร่วมกับ Baphomet Depth'27,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10%\r\nทุก ๆ การอัพเกรด Garment 1 ขั้น,  ATK, MATK + 10\r\nทุก ๆ การอัพเกรด Garment 2 ขั้น, CRI + 5, C.RATE + 2, MATK + 2%, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 2%\r\nเมื่อ Garment มีขั้น Grade A, EXP + 10%, All Trait Status + 10, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูประเภทบอส 25%\r\n\r\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\r\nตำแหน่ง : ^777777Lower^000000 น้ำหนัก : ^77777710^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^7777771^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 1,
+    "location": "Lower",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "acd": [
+        "10"
+      ],
+      "p_race_all": [
+        "EQUIP[Baphomet Depth'27]===10"
+      ],
+      "m_race_all": [
+        "EQUIP[Baphomet Depth'27]===10"
+      ],
+      "atk": [
+        "REFINE[garment==1]---10"
+      ],
+      "matk": [
+        "REFINE[garment==1]---10"
+      ],
+      "cri": [
+        "REFINE[garment==2]---5"
+      ],
+      "cRate": [
+        "REFINE[garment==2]---2"
+      ],
+      "matkPercent": [
+        "REFINE[garment==2]---2"
+      ],
+      "melee": [
+        "REFINE[garment==2]---2"
+      ],
+      "range": [
+        "REFINE[garment==2]---2"
+      ],
+      "pow": [
+        "GRADE[garment==A]===10"
+      ],
+      "sta": [
+        "GRADE[garment==A]===10"
+      ],
+      "wis": [
+        "GRADE[garment==A]===10"
+      ],
+      "spl": [
+        "GRADE[garment==A]===10"
+      ],
+      "con": [
+        "GRADE[garment==A]===10"
+      ],
+      "crt": [
+        "GRADE[garment==A]===10"
+      ],
+      "p_class_boss": [
+        "GRADE[garment==A]===25"
+      ],
+      "m_class_boss": [
+        "GRADE[garment==A]===25"
       ]
     }
   },
@@ -215565,6 +215723,107 @@
       ]
     }
   },
+  "460191": {
+    "id": 460191,
+    "aegisName": "Fluffy_Powder_Shield",
+    "name": "Fluffy Powder Shield [1]",
+    "unidName": "Fluffy Powder Shield",
+    "resName": "Fluffy_Powder_Shield",
+    "description": "ATK + 5%\r\nลด Damage ทางกายภาพ/เวทมนตร์ที่ได้รับจากมอนสเตอร์ทั่วไป 10%\r\n\r\nเมื่อขั้นอัพเกรดตั้งแต่ 7 ขึ้นไป, ASPD + 2\r\nเมื่อขั้นอัพเกรดตั้งแต่ 9 ขึ้นไป, ลด Cooldown สกิล Explosive Powder 0.1 วินาที\r\nเมื่อขั้นอัพเกรดตั้งแต่ 11 ขึ้นไป, ลด Global Cooldown 5%, เพิ่ม HIT Damage ทางกายภาพ 5%\r\nเมื่อขั้นอัพเกรดตั้งแต่ 12 ขึ้นไป, เพิ่ม Damage สกิล Explosive Powder 15%\r\n\r\nประเภท : ^777777Shield^000000  พลังป้องกัน : ^77777745^000000\r\nน้ำหนัก : ^777777120^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Biolo^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 514,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 45,
+    "weight": 120,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Biolo"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "aspd": [
+        "7===2"
+      ],
+      "cd__Explosive Powder": [
+        "9===0.1"
+      ],
+      "acd": [
+        "11===5"
+      ],
+      "hitDmg": [
+        "11===5"
+      ],
+      "Explosive Powder": [
+        "12===15"
+      ]
+    }
+  },
+  "460192": {
+    "id": 460192,
+    "aegisName": "Fluffy_Powder_Shield_LT",
+    "name": "Fluffy Powder Shield-LT [1]",
+    "unidName": "Fluffy Powder Shield-LT",
+    "resName": "Fluffy_Powder_Shield_LT",
+    "description": "ATK + 15%,\r\nลด Damage ทางกายภาพ/เวทมนตร์ที่ได้รับจากมอนสเตอร์ทั่วไป/Boss 15%\r\n\r\nเมื่อขั้นอัพเกรดตั้งแต่ 7 ขึ้นไป,  ASPD + 2, MaxHP + 5%\r\nเมื่อขั้นอัพเกรดตั้งแต่ 9 ขึ้นไป, ลด Cooldown สกิล Explosive Powder 0.2 วินาที\r\nเมื่อขั้นอัพเกรดตั้งแต่ 11 ขึ้นไป, ลด Global Cooldown 10%, เพิ่ม HIT Damage ทางกายภาพ 10%\r\nเมื่อขั้นอัพเกรดตั้งแต่ 12 ขึ้นไป, เพิ่ม Damage สกิล Explosive Powder 20%\r\n\r\n[Option เพิ่มเติมตาม Grade]\r\n[Grade D] MaxHP + 10%\r\n[Grade C] POW + 10, P.ATK + 4\r\n[Grade B] ลด Global Cooldown 10%, P.ATK + 6\r\n[Grade A] เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 20%, MaxHP + 5000\r\n\r\nประเภท : ^777777Shield^000000  พลังป้องกัน : ^77777745^000000\r\nน้ำหนัก : ^777777120^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 514,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 45,
+    "weight": 120,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "15"
+      ],
+      "aspd": [
+        "7===2"
+      ],
+      "hpPercent": [
+        "7===5",
+        "GRADE[shield==D]===10"
+      ],
+      "cd__Explosive Powder": [
+        "9===0.2"
+      ],
+      "acd": [
+        "11===10",
+        "GRADE[shield==B]===10"
+      ],
+      "hitDmg": [
+        "11===10"
+      ],
+      "Explosive Powder": [
+        "12===20"
+      ],
+      "pow": [
+        "GRADE[shield==C]===10"
+      ],
+      "pAtk": [
+        "GRADE[shield==C]===4",
+        "GRADE[shield==B]===6"
+      ],
+      "p_size_all": [
+        "GRADE[shield==A]===20"
+      ],
+      "hp": [
+        "GRADE[shield==A]===5000"
+      ]
+    }
+  },
   "470000": {
     "id": 470000,
     "aegisName": "Atker_Greave",
@@ -221232,6 +221491,118 @@
       "cRate": [
         "GRADE[me==C]===4",
         "EQUIP[Signet of Circulation: Winter]===5"
+      ]
+    }
+  },
+  "470417": {
+    "id": 470417,
+    "aegisName": "Fierce_Boots",
+    "name": "Fierce Boots [1]",
+    "unidName": "Boots",
+    "resName": "Fierce_Boots",
+    "description": "MHP, MSP +10%.\r\nเพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 10%, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 10%\r\nลด Global Cooldown 15%\r\nลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\r\nเพิ่มความเร็วในการเคลื่อนที่ (เอฟเฟกต์จะไม่ซ้อนทับกับ Increase Agility)\r\nทุก ๆ การอัพเกรด 2 ขั้น, ลดระยะเวลาร่ายแบบแปรผัน 10%\r\nทุก ๆ การอัพเกรด 3 ขั้น, P.ATK, S.MATK +2.\r\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 15%\r\nเมื่ออัพเกรดถึงขั้น 11, P.ATK, S.MATK +5.\r\nเมื่ออัพเกรดถึงขั้น 13, เพิกเฉยต่อพลังป้องกันทางกายภาพ/เวทมนตร์ของศัตรูทุกประเภท 50%\r\n\r\nเมื่อสวมใส่ร่วมกับ Nightmare Card,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกธาตุ 10%\r\n\r\nเมื่อสวมใส่ร่วมกับ Sweet Nightmare Card,\r\nS.MATK +8, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 30%,\r\nเมื่อ Shoes มีขั้นอัพเกรด 12 ขั้นไป, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 30%\r\n\r\nเมื่อสวมใส่ร่วมกับ Nightmare Terror Card,\r\nP.ATK +8, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 30%,\r\nเมื่อ Shoes มีขั้นอัพเกรด 12 ขั้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 30%\r\n\r\n\r\n[Option เพิ่มเติมตาม Grade]\r\n[Grade D] P.ATK, S.MATK + 2, ลดระยะเวลาร่ายแบบคงที่ 0.3 วินาที\r\n[Grade C] เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกขนาด 12%, ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\r\n[Grade B] เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกประเภท 20%\r\n[Grade A] เพิกเฉยต่อพลังต้านทานทางกายภาพ/เวทมนตร์ของศัตรูทุกเผ่า 12% (ยกเว้น Player, Doram), \r\nเมื่อโจมตีทางกายภาพ/เวทมนตร์ มีโอกาส 3% ที่จะได้รับเอฟเฟกต์ [Horseshoe Awakening]\r\n\r\n[เอฟเฟกต์ Horseshoe Awakening]\r\nยกเลิกการลงโทษขนาดของอาวุธ, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 15%,\r\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 15%, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15% เป็นเวลา 10 วินาที\r\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777725^000000\r\nน้ำหนัก : ^77777740^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^777777150^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 25,
+    "weight": 40,
+    "requiredLevel": 150,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "10"
+      ],
+      "spPercent": [
+        "10"
+      ],
+      "melee": [
+        "10",
+        "EQUIP[Nightmare Terror Card]===30"
+      ],
+      "range": [
+        "10",
+        "EQUIP[Nightmare Terror Card]===30"
+      ],
+      "m_my_element_all": [
+        "10",
+        "EQUIP[Sweet Nightmare Card]===30"
+      ],
+      "acd": [
+        "15"
+      ],
+      "fct": [
+        "0.5",
+        "GRADE[boot==D]===0.3",
+        "GRADE[boot==C]===0.5"
+      ],
+      "vct": [
+        "2---10"
+      ],
+      "pAtk": [
+        "3---2",
+        "11===5",
+        "GRADE[boot==D]===2",
+        "EQUIP[Nightmare Terror Card]===8"
+      ],
+      "sMatk": [
+        "3---2",
+        "11===5",
+        "GRADE[boot==D]===2",
+        "EQUIP[Sweet Nightmare Card]===8"
+      ],
+      "p_race_all": [
+        "9===15"
+      ],
+      "m_race_all": [
+        "9===15"
+      ],
+      "p_pene_class_all": [
+        "13===50"
+      ],
+      "m_pene_class_all": [
+        "13===50"
+      ],
+      "p_element_all": [
+        "EQUIP[Nightmare Card]===10"
+      ],
+      "m_element_all": [
+        "EQUIP[Nightmare Card]===10"
+      ],
+      "p_size_all": [
+        "EQUIP[Nightmare Terror Card]REFINE[boot==12]===30",
+        "GRADE[boot==C]===12"
+      ],
+      "m_size_all": [
+        "EQUIP[Sweet Nightmare Card]REFINE[boot==12]===30",
+        "GRADE[boot==C]===12"
+      ],
+      "m_class_all": [
+        "GRADE[boot==B]===20"
+      ],
+      "p_pene_race_all": [
+        "GRADE[boot==A]===12"
+      ],
+      "m_pene_race_all": [
+        "GRADE[boot==A]===12"
+      ],
+      "chance__melee": [
+        "GRADE[boot==A]===15"
+      ],
+      "chance__range": [
+        "GRADE[boot==A]===15"
+      ],
+      "chance__m_size_all": [
+        "GRADE[boot==A]===15"
+      ],
+      "chance__m_my_element_all": [
+        "GRADE[boot==A]===15"
       ]
     }
   },
@@ -244340,6 +244711,92 @@
       ]
     }
   },
+  "490810": {
+    "id": 490810,
+    "aegisName": "Colourful_Ring",
+    "name": "Colourful Ring [1]",
+    "unidName": "Ring",
+    "resName": "Colourful_Ring",
+    "description": "ลด Global Cooldown 5%\r\nเพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 15%, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\r\nทุก ๆ Base STR 15, POW + 1\r\nทุก ๆ Base INT 15, SPL + 1\r\nทุก ๆ Base DEX 15, CON + 1\r\n\r\nเมื่อสวมใส่ร่วมกับ Dark Lord Egg,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10%,\r\nเพิกเฉยต่อพลังป้องกันทางกายภาพ/เวทมนตร์ของศัตรูทุกประเภท 30%,\r\nเพิ่ม Damage สกิล Midnight Kick, Exorcism of Malicious Soul 25%\r\n\r\nเมื่อสวมใส่ร่วมกับ Bacsojin Egg,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10%,\r\nเพิกเฉยต่อพลังป้องกันทางกายภาพ/เวทมนตร์ของศัตรูทุกประเภท 30%,\r\nเพิ่ม Damage สกิล Shadow Flash, Cold Blooded Cannon 25%\r\n\r\nเมื่อสวมใส่ร่วมกับ Mistress Egg,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกเผ่า 10%,\r\nเพิกเฉยต่อพลังป้องกันทางกายภาพของศัตรูทุกประเภท 30%,\r\nเพิ่ม Damage สกิล Only One Bullet, Spiral Shooting 25%\r\n\r\nเมื่อสวมใส่ร่วมกับ Eddga Egg,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10%,\r\nเพิกเฉยต่อพลังป้องกันทางกายภาพ/เวทมนตร์ของศัตรูทุกประเภท 30%,\r\nเพิ่ม Damage สกิล Hogogong Strike, Hyunrok Breeze 20%\r\n\r\nเมื่อสวมใส่ร่วมกับ Angeling Egg,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10%,\r\nเพิกเฉยต่อพลังป้องกันทางกายภาพ/เวทมนตร์ของศัตรูทุกประเภท 30%,\r\nเพิ่ม Damage สกิล Shield Chain Rush, Napalm Vulcan Strike 30%\r\nประเภท : ^777777Accessory^000000  พลังป้องกัน : ^7777770^000000\r\nน้ำหนัก : ^77777710^000000\r\nเลเวล Armor : ^7777771^000000\r\nเลเวลที่ต้องการ : ^777777150^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": 1,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 150,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "acd": [
+        "5"
+      ],
+      "melee": [
+        "15"
+      ],
+      "range": [
+        "15"
+      ],
+      "m_my_element_all": [
+        "15"
+      ],
+      "pow": [
+        "SUM[str==15]---1"
+      ],
+      "spl": [
+        "SUM[int==15]---1"
+      ],
+      "con": [
+        "SUM[dex==15]---1"
+      ],
+      "p_race_all": [
+        "EQUIP[Dark Lord Egg||Bacsojin Egg||Mistress Egg||Eddga Egg||Angeling Egg]===10"
+      ],
+      "m_race_all": [
+        "EQUIP[Dark Lord Egg||Bacsojin Egg||Eddga Egg||Angeling Egg]===10"
+      ],
+      "p_pene_class_all": [
+        "EQUIP[Dark Lord Egg||Bacsojin Egg||Mistress Egg||Eddga Egg||Angeling Egg]===30"
+      ],
+      "m_pene_class_all": [
+        "EQUIP[Dark Lord Egg||Bacsojin Egg||Eddga Egg||Angeling Egg]===30"
+      ],
+      "Midnight Kick": [
+        "EQUIP[Dark Lord Egg]===25"
+      ],
+      "Exorcism of Malicious Soul": [
+        "EQUIP[Dark Lord Egg]===25"
+      ],
+      "Shadow Flash": [
+        "EQUIP[Bacsojin Egg]===25"
+      ],
+      "Cold Blooded Cannon": [
+        "EQUIP[Bacsojin Egg]===25"
+      ],
+      "Only One Bullet": [
+        "EQUIP[Mistress Egg]===25"
+      ],
+      "Spiral Shooting": [
+        "EQUIP[Mistress Egg]===25"
+      ],
+      "Hogogong Strike": [
+        "EQUIP[Eddga Egg]===20"
+      ],
+      "Hyunrok Breeze": [
+        "EQUIP[Eddga Egg]===20"
+      ],
+      "Shield Chain Rush": [
+        "EQUIP[Angeling Egg]===30"
+      ],
+      "Napalm Vulcan Strike": [
+        "EQUIP[Angeling Egg]===30"
+      ]
+    }
+  },
   "490812": {
     "id": 490812,
     "aegisName": null,
@@ -247864,6 +248321,83 @@
       ],
       "fct": [
         "EQUIP[Snow Flower Necklace]===0.5"
+      ]
+    }
+  },
+  "490966": {
+    "id": 490966,
+    "aegisName": "itemid_1",
+    "flavorText": null,
+    "name": "6th Anniversary Ayothaya Ring [1]",
+    "unidName": "Accessory",
+    "resName": "",
+    "description": "^ff0000ไอเท็มนี้ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nแหวนที่ถูกสร้างขึ้นเพื่อเฉลิมฉลองการครบรอบปีที่ 6\nเต็มไปด้วยพลังแห่งคำอวยพรและความทรงจำของการผจญภัยที่ผ่านมา\n\n[สามารถ Refine ได้]\nAll State + 6, All Trait Status + 6\nทุก ๆ การอัพเกรด 1 ขั้น, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 1%, MATK + 1%\nเมื่ออัพเกรดถึงขั้น 7, P.ATK, S.MATK + 3\nเมื่ออัพเกรดถึงขั้น 9, ลด Global Cooldown 10%\nเมื่ออัพเกรดถึงขั้น 12, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10% (ยกเว้น Player)\n\n[Option เพิ่มเติมตาม Grade]\n[Grade D] ลดระยะเวลาร่ายแบบคงที่ 0.3 วินาที\n[Grade C] เพิ่มความต้านทานต่อศัตรูประเภท Boss 10%\n[Grade B] RES/MRES + 60, Perfect Dodge + 20\n[Grade A] เพิ่มอัตรา Drop 3%, เพิกเฉยต่อพลังป้องกันทางกายภาพ/เวทมนตร์ของศัตรูทุกเผ่า 40% (ยกเว้น Player)\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "isRefinable": true,
+    "canGrade": true,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "6"
+      ],
+      "allTrait": [
+        "6"
+      ],
+      "melee": [
+        "1---1"
+      ],
+      "range": [
+        "1---1"
+      ],
+      "matkPercent": [
+        "1---1"
+      ],
+      "pAtk": [
+        "7===3"
+      ],
+      "sMatk": [
+        "7===3"
+      ],
+      "acd": [
+        "9===10"
+      ],
+      "p_race_all": [
+        "12===10"
+      ],
+      "m_race_all": [
+        "12===10"
+      ],
+      "fct": [
+        "GRADE[me==D]===0.3"
+      ],
+      "res": [
+        "GRADE[me==B]===60"
+      ],
+      "mres": [
+        "GRADE[me==B]===60"
+      ],
+      "perfectDodge": [
+        "GRADE[me==B]===20"
+      ],
+      "p_pene_race_all": [
+        "GRADE[me==A]===40"
+      ],
+      "m_pene_race_all": [
+        "GRADE[me==A]===40"
+      ],
+      "drop": [
+        "GRADE[me==A]===3"
       ]
     }
   },
@@ -252062,6 +252596,210 @@
       ],
       "chance__matk": [
         "LEARN_SKILL[Pure Soul==5]===100"
+      ]
+    }
+  },
+  "491150": {
+    "id": 491150,
+    "aegisName": "White_Furious_Ring_Windhawk",
+    "name": "White Furious Ring (Windhawk) [1]",
+    "unidName": "White Furious Ring (Windhawk)",
+    "resName": "White_Furious_Ring_Windhawk",
+    "description": "แหวนที่สั่นพ้องกับ Furious Weapon เพื่อปลุกพลังที่หลับใหลภายใน\r\n\r\nATK + 100\r\nลด Global Cooldown 10%\r\nPOW + 10\r\nCRI + 15\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท 15%\r\n\r\nเมื่อสวมใส่ร่วมกับ Furious Storm Bow,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 15%,\r\nเพิ่ม Damage สกิล Gale Storm 20%\r\n\r\nเมื่อ Furious Storm Bow มีขั้นอัพเกรดตั้งแต่ 10 ขึ้นไป,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 15%,\r\nเพิ่ม Damage สกิล Gale Storm 20%\r\n\r\nเมื่อ Furious Storm Bow มี Grade C ขึ้นไป,\r\nP.ATK + 10,\r\nลด Cooldown สกิล Gale Storm 1.2 วินาที,\r\nเพิ่ม Damage สกิล Gale Storm 20%\r\n\r\nเมื่อ Furious Storm Bow มี Grade B ขึ้นไป,\r\nCritical Damage + 20%,\r\nสามารถใช้งานสกิล Power Lv.2,\r\nเมื่อโจมตีทางกายภาพ มีโอกาส 3% ที่จะ P.ATK + 50, CON + 100, เพิ่ม Damage สกิล Gale Storm 100% เป็นเวลา 10 วินาที,\r\nเมื่อใช้งานสกิล Calamity Gale จะได้รับสถานะป้องกันเวทมนตร์ทุกชนิด เป็นระยะเวลา 10 วินาที\r\nเพิ่ม Damage สกิล Gale Storm 20%\r\n\r\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\r\nน้ำหนัก : ^77777720^000000\r\nเลเวลที่ต้องการ : ^777777205^000000\r\nอาชีพที่ใส่ได้ : ^777777Windhawk^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 205,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Windhawk"
+    ],
+    "script": {
+      "atk": [
+        "100"
+      ],
+      "acd": [
+        "10"
+      ],
+      "pow": [
+        "10"
+      ],
+      "cri": [
+        "15"
+      ],
+      "p_class_all": [
+        "15"
+      ],
+      "p_size_all": [
+        "EQUIP[Furious Storm Bow]===15"
+      ],
+      "p_element_all": [
+        "EQUIP[Furious Storm Bow]REFINE[weapon==10]===15"
+      ],
+      "Gale Storm": [
+        "EQUIP[Furious Storm Bow]===20",
+        "EQUIP[Furious Storm Bow]REFINE[weapon==10]===20",
+        "EQUIP[Furious Storm Bow]GRADE[weapon==C]===20",
+        "EQUIP[Furious Storm Bow]GRADE[weapon==B]===20"
+      ],
+      "pAtk": [
+        "EQUIP[Furious Storm Bow]GRADE[weapon==C]===10"
+      ],
+      "cd__Gale Storm": [
+        "EQUIP[Furious Storm Bow]GRADE[weapon==C]===1.2"
+      ],
+      "criDmg": [
+        "EQUIP[Furious Storm Bow]GRADE[weapon==B]===20"
+      ],
+      "power": [
+        "EQUIP[Furious Storm Bow]GRADE[weapon==B]===40"
+      ],
+      "chance__pAtk": [
+        "EQUIP[Furious Storm Bow]GRADE[weapon==B]===50"
+      ],
+      "chance__con": [
+        "EQUIP[Furious Storm Bow]GRADE[weapon==B]===100"
+      ],
+      "chance__Gale Storm": [
+        "EQUIP[Furious Storm Bow]GRADE[weapon==B]===100"
+      ]
+    }
+  },
+  "491151": {
+    "id": 491151,
+    "aegisName": "Furious_Ring_Biolo",
+    "name": "Furious Ring (Biolo) [1]",
+    "unidName": "Furious Ring (Biolo)",
+    "resName": "Furious_Ring_Biolo",
+    "description": "แหวนที่สั่นพ้องกับ Furious Weapon เพื่อปลุกพลังที่หลับใหลภายใน\r\n\r\nATK + 100\r\nลด Global Cooldown 10%\r\nPOW + 10\r\nATK + 10%\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท 15%\r\n\r\nเมื่อสวมใส่ร่วมกับ Furious Rapier,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 15%,\r\nเพิ่ม Damage สกิล Explosive Powder 25%\r\n\r\nเมื่อ Furious Rapier มีขั้นอัพเกรดตั้งแต่ 10 ขึ้นไป,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 15%,\r\nเพิ่ม Damage สกิล Explosive Powder 25%\r\n\r\nเมื่อ Furious Rapier มี Grade C ขึ้นไป,\r\nP.ATK + 10,\r\nลด Cooldown สกิล Explosive Powder 0.6 วินาที,\r\nเพิ่ม Damage สกิล Explosive Powder 25%\r\n\r\nเมื่อ Furious Rapier มี Grade B ขึ้นไป,\r\nสามารถใช้งานสกิล Power Lv.4 ได้,\r\nสามารถใช้งานสกิล Flying Kick Lv.7 ได้,\r\nเมื่อใช้งานสกิล Flying Kick จะ Autospell สกิล Explosive Powder Lv.1 (เมื่อเรียนรู้สกิลในเลเวลที่สูงกว่า จะร่ายในเลเวลสูงสุด),\r\nเมื่อโจมตีทางกายภาพ มีโอกาส 3% ที่จะ P.ATK + 25, POW + 50, เพิ่ม Damage สกิล Explosive Powder 50% เป็นเวลา 10 วินาที\r\nเพิ่ม Damage สกิล Explosive Powder 25%\r\n\r\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\r\nน้ำหนัก : ^77777720^000000\r\nเลเวลที่ต้องการ : ^777777205^000000\r\nอาชีพที่ใส่ได้ : ^777777Biolo^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 205,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Biolo"
+    ],
+    "script": {
+      "atk": [
+        "100"
+      ],
+      "acd": [
+        "10"
+      ],
+      "pow": [
+        "10"
+      ],
+      "atkPercent": [
+        "10"
+      ],
+      "p_class_all": [
+        "15"
+      ],
+      "p_size_all": [
+        "EQUIP[Furious Rapier]===15"
+      ],
+      "p_element_all": [
+        "EQUIP[Furious Rapier]REFINE[weapon==10]===15"
+      ],
+      "Explosive Powder": [
+        "EQUIP[Furious Rapier]===25",
+        "EQUIP[Furious Rapier]REFINE[weapon==10]===25",
+        "EQUIP[Furious Rapier]GRADE[weapon==C]===25",
+        "EQUIP[Furious Rapier]GRADE[weapon==B]===25"
+      ],
+      "pAtk": [
+        "EQUIP[Furious Rapier]GRADE[weapon==C]===10"
+      ],
+      "cd__Explosive Powder": [
+        "EQUIP[Furious Rapier]GRADE[weapon==C]===0.6"
+      ],
+      "power": [
+        "EQUIP[Furious Rapier]GRADE[weapon==B]===80"
+      ],
+      "chance__pAtk": [
+        "EQUIP[Furious Rapier]GRADE[weapon==B]===25"
+      ],
+      "chance__pow": [
+        "EQUIP[Furious Rapier]GRADE[weapon==B]===50"
+      ],
+      "chance__Explosive Powder": [
+        "EQUIP[Furious Rapier]GRADE[weapon==B]===50"
+      ]
+    }
+  },
+  "491152": {
+    "id": 491152,
+    "aegisName": "Furious_Ring_Hyper_Novice",
+    "name": "Furious Ring (Hyper Novice) [1]",
+    "unidName": "Furious Ring (Hyper Novice)",
+    "resName": "Furious_Ring_Hyper_Novice",
+    "description": "แหวนที่สั่นพ้องกับ Furious Weapon เพื่อปลุกพลังที่หลับใหลภายใน\r\n\r\nMATK + 100\r\nMATK + 10%\r\nSPL + 10\r\nลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\r\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกประเภท 15%\r\n\r\nเมื่อสวมใส่ร่วมกับ Furious Stick,\r\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 15%,\r\nเพิ่ม Damage สกิล Jupitel Thunderstorm, Hell's Drive 25%\r\n\r\nเมื่อ Furious Stick มีขั้นอัพเกรดตั้งแต่ 10 ขึ้นไป,\r\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 15%,\r\nเพิ่ม Damage สกิล Jupitel Thunderstorm, Hell's Drive 25%\r\n\r\nเมื่อ Furious Stick มี Grade C ขึ้นไป,\r\nS.MATK + 10,\r\nลด Cooldown สกิล Jupitel Thunderstorm 1.1 วินาที,\r\nลด Cooldown สกิล Hell's Drive 0.6 วินาที,\r\nเพิ่ม Damage สกิล Jupitel Thunderstorm, Hell's Drive 25%\r\n\r\nเมื่อ Furious Stick มี Grade B ขึ้นไป,\r\nสามารถใช้งานสกิล Water Insignia Lv.3 ได้,\r\nลด Cooldown สกิล Water Insignia 45 วินาที,\r\nเมื่อใช้งานสกิล Jupitel Thunderstorm มีโอกาส 30% ที่จะ Autospell สกิล Jupitel Thunderstorm Lv.1 (เมื่อเรียนรู้สกิลในเลเวลที่สูงกว่า จะร่ายในเลเวลสูงสุด),\r\nเพิ่ม Damage สกิล Jupitel Thunderstorm, Hell's Drive 25%\r\n\r\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\r\nน้ำหนัก : ^77777720^000000\r\nเลเวลที่ต้องการ : ^777777205^000000\r\nอาชีพที่ใส่ได้ : ^777777Hyper Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 205,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hyper Novice"
+    ],
+    "script": {
+      "matk": [
+        "100"
+      ],
+      "matkPercent": [
+        "10"
+      ],
+      "spl": [
+        "10"
+      ],
+      "fct": [
+        "0.5"
+      ],
+      "m_class_all": [
+        "15"
+      ],
+      "m_size_all": [
+        "EQUIP[Furious Stick]===15"
+      ],
+      "m_element_all": [
+        "EQUIP[Furious Stick]REFINE[weapon==10]===15"
+      ],
+      "Jupitel Thunderstorm": [
+        "EQUIP[Furious Stick]===25",
+        "EQUIP[Furious Stick]REFINE[weapon==10]===25",
+        "EQUIP[Furious Stick]GRADE[weapon==C]===25",
+        "EQUIP[Furious Stick]GRADE[weapon==B]===25"
+      ],
+      "Hell's Drive": [
+        "EQUIP[Furious Stick]===25",
+        "EQUIP[Furious Stick]REFINE[weapon==10]===25",
+        "EQUIP[Furious Stick]GRADE[weapon==C]===25",
+        "EQUIP[Furious Stick]GRADE[weapon==B]===25"
+      ],
+      "sMatk": [
+        "EQUIP[Furious Stick]GRADE[weapon==C]===10"
+      ],
+      "cd__Jupitel Thunderstorm": [
+        "EQUIP[Furious Stick]GRADE[weapon==C]===1.1"
+      ],
+      "cd__Hell's Drive": [
+        "EQUIP[Furious Stick]GRADE[weapon==C]===0.6"
       ]
     }
   },
