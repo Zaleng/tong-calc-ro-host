@@ -201719,11 +201719,11 @@
   "421081": {
     "id": 421081,
     "aegisName": "Baphomet_Depth_27_Hankie",
-    "name": "Baphomet Depth'27 Hankie [1]",
+    "name": "Baphomet Depth'27 Hankie",
     "unidName": "Ribbon",
     "resName": "Baphomet_Depth_27_Hankie",
     "description": "สามารถใช้สกิล Greed Lv.1 ได้,\r\nเมื่อกำจัดมอนสเตอร์ด้วยการโจมตีกายภาพ/เวทมนตร์, ฟื้นฟู HP 777 หน่วย, SP 17 หน่วย\r\n\r\nลด Global Cooldown 10%,\r\nเพิ่มค่าประสบการณ์ที่ได้รับเมื่อกำจัดมอนสเตอร์ 10%,\r\nเพิ่มอัตราดรอป 10%\r\n\r\nเมื่อสวมใส่ร่วมกับ Baphomet Depth'27,\r\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 10%\r\nทุก ๆ การอัพเกรด Garment 1 ขั้น,  ATK, MATK + 10\r\nทุก ๆ การอัพเกรด Garment 2 ขั้น, CRI + 5, C.RATE + 2, MATK + 2%, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 2%\r\nเมื่อ Garment มีขั้น Grade A, EXP + 10%, All Trait Status + 10, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูประเภทบอส 25%\r\n\r\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\r\nตำแหน่ง : ^777777Lower^000000 น้ำหนัก : ^77777710^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^7777771^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
+    "slots": 0,
     "itemTypeId": 2,
     "itemSubTypeId": 512,
     "itemLevel": 2,
