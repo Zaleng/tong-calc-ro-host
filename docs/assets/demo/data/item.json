@@ -215770,7 +215770,7 @@
     "name": "Fluffy Powder Shield-LT [1]",
     "unidName": "Fluffy Powder Shield-LT",
     "resName": "Fluffy_Powder_Shield_LT",
-    "description": "ATK + 15%,\r\nลด Damage ทางกายภาพ/เวทมนตร์ที่ได้รับจากมอนสเตอร์ทั่วไป/Boss 15%\r\n\r\nเมื่อขั้นอัพเกรดตั้งแต่ 7 ขึ้นไป,  ASPD + 2, MaxHP + 5%\r\nเมื่อขั้นอัพเกรดตั้งแต่ 9 ขึ้นไป, ลด Cooldown สกิล Explosive Powder 0.2 วินาที\r\nเมื่อขั้นอัพเกรดตั้งแต่ 11 ขึ้นไป, ลด Global Cooldown 10%, เพิ่ม HIT Damage ทางกายภาพ 10%\r\nเมื่อขั้นอัพเกรดตั้งแต่ 12 ขึ้นไป, เพิ่ม Damage สกิล Explosive Powder 20%\r\n\r\n[Option เพิ่มเติมตาม Grade]\r\n[Grade D] MaxHP + 10%\r\n[Grade C] POW + 10, P.ATK + 4\r\n[Grade B] ลด Global Cooldown 10%, P.ATK + 6\r\n[Grade A] เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 20%, MaxHP + 5000\r\n\r\nประเภท : ^777777Shield^000000  พลังป้องกัน : ^77777745^000000\r\nน้ำหนัก : ^777777120^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "description": "ATK + 15%,\r\nลด Damage ทางกายภาพ/เวทมนตร์ที่ได้รับจากมอนสเตอร์ทั่วไป/Boss 15%\r\n\r\nเมื่อขั้นอัพเกรดตั้งแต่ 7 ขึ้นไป,  ASPD + 2, MaxHP + 5%\r\nเมื่อขั้นอัพเกรดตั้งแต่ 9 ขึ้นไป, ลด Cooldown สกิล Explosive Powder 0.2 วินาที\r\nเมื่อขั้นอัพเกรดตั้งแต่ 11 ขึ้นไป, ลด Global Cooldown 10%, เพิ่ม HIT Damage ทางกายภาพ 10%\r\nเมื่อขั้นอัพเกรดตั้งแต่ 12 ขึ้นไป, เพิ่ม Damage สกิล Explosive Powder 20%\r\n\r\n[Option เพิ่มเติมตาม Grade]\r\n[Grade D] MaxHP + 10%\r\n[Grade C] POW + 10, P.ATK + 4\r\n[Grade B] ลด Global Cooldown 10%, P.ATK + 6\r\n[Grade A] เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 20%, MaxHP + 5000\r\n\r\nประเภท : ^777777Shield^000000  พลังป้องกัน : ^77777745^000000\r\nน้ำหนัก : ^777777120^000000\r\nเลเวล Armor : ^7777772^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Biolo^000000",
     "slots": 1,
     "itemTypeId": 2,
     "itemSubTypeId": 514,
@@ -215783,7 +215783,7 @@
     "compositionPos": null,
     "canGrade": true,
     "usableClass": [
-      "all"
+      "Biolo"
     ],
     "script": {
       "atkPercent": [
@@ -224736,44 +224736,6 @@
       ],
       "con": [
         "GRADE[me==B]===3"
-      ]
-    }
-  },
-  "480177": {
-    "id": 480177,
-    "aegisName": "C_Clutch_Bouquet",
-    "flavorText": null,
-    "name": "Costume Clutch Bouquet",
-    "unidName": null,
-    "resName": "C_Clutch_Bouquet",
-    "unidResName": null,
-    "description": "ช่อทิวลิปสีแดงและสีเหลือง\nประดับด้วยริบบิ้นผืนใหญ่ที่ผูกช่อดอกไม้เอาไว้ เพิ่มความโดดเด่นและเสน่ห์ให้กับช่อดอกไม้นี้\n\n[ความสามารถพิเศษจำกัดเวลา]\nเพิ่มความเร็วในการเคลื่อนที่,\nATK / MATK + 88,\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกเผ่า 15% (ยกเว้น Player),\nเพิ่มค่าประสบการณ์ที่ได้รับเมื่อกำจัดมอนสเตอร์ 15%\nเมื่อกำจัดมอนสเตอร์ มีโอกาส 0.5% ที่จะดรอป KRATHONG\n\n(ความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 16 ธันวาคม 2569)\n\nประเภท : ^777777Costume^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Garment^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 0,
-    "itemTypeId": 9,
-    "itemSubTypeId": 522,
-    "itemLevel": null,
-    "attack": 0,
-    "defense": 0,
-    "weight": 0,
-    "requiredLevel": 1,
-    "location": null,
-    "compositionPos": null,
-    "canGrade": false,
-    "script": {
-      "atk": [
-        "88"
-      ],
-      "matk": [
-        "88"
-      ],
-      "p_race_all": [
-        "15"
-      ],
-      "m_race_all": [
-        "15"
-      ],
-      "exp": [
-        "15"
       ]
     }
   },
