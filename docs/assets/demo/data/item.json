@@ -201790,6 +201790,13 @@
       ],
       "m_class_boss": [
         "GRADE[garment==A]===25"
+      ],
+      "exp": [
+        "10",
+        "GRADE[garment==A]===10"
+      ],
+      "drop": [
+        "10"
       ]
     }
   },
