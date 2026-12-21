@@ -1,0 +1,101 @@
+/* color-theme.js
+ * เพิ่มหัวข้อ "สีธีม" ในแผงตั้งค่า สีค่าเริ่มต้นคือธีมเดิม (vela-green)
+ * สีอื่นสร้างจาก vela-green โดยแทนค่าสีแล้ววางทับ
+ */
+(() => {
+  const KEY = 'colorTheme';
+  const DIR = 'assets/layout/styles/theme/vela-green/';
+
+  // ground = พื้นหลัง, card = กล่อง, border = เส้นขอบ, main = สีเน้น
+  const THEMES = {
+    default: { name: 'ค่าเริ่มต้น', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#81c784' },
+    ocean:   { name: 'ฟ้าทะเล',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
+    violet:  { name: 'ม่วง',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
+    sakura:  { name: 'ซากุระ',    ground: '#261a22', card: '#33222d', border: '#57394b', main: '#f48fb1', light: '#f8b6cc', dark: '#ee6c98' },
+    gold:    { name: 'ทอง',        ground: '#1f1b14', card: '#2b251b', border: '#4a402d', main: '#ffd54f', light: '#ffe38a', dark: '#f5c518' },
+    crimson: { name: 'แดง',        ground: '#231718', card: '#301f21', border: '#533437', main: '#ef8a80', light: '#f5b1aa', dark: '#e76a5e' },
+    black:   { name: 'ดำสนิท',    ground: '#000000', card: '#111315', border: '#2c3035', main: '#81c784', light: '#a7d8a9', dark: '#6abd6e' },
+  };
+
+  let baseCss = null;
+  let wanted = 'default';
+
+  const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ');
+
+  function recolor(css, t) {
+    const hex = {
+      '#17212f': t.ground, '#1f2d40': t.card, '#304562': t.border,
+      '#81c784': t.main, '#a7d8a9': t.light, '#6abd6e': t.dark, '#54b358': t.dark,
+    };
+    return css
+      .replace(/#(17212f|1f2d40|304562|81c784|a7d8a9|6abd6e|54b358)\b/gi, (m) => hex[m.toLowerCase()])
+      .replace(/rgba\(129, 199, 132,/g, `rgba(${rgb(t.main)},`)
+      .replace(/rgba\(48, 69, 98,/g, `rgba(${rgb(t.border)},`)
+      .replace(/rgba\(31, 45, 64,/g, `rgba(${rgb(t.card)},`)
+      .replace(/url\((["']?)(\.\/)?(?!data:|https?:|\/)/g, `url($1${DIR}`);
+  }
+
+  async function apply(id) {
+    if (!THEMES[id]) id = 'default';
+    wanted = id;
+    try { localStorage.setItem(KEY, id); } catch (e) {}
+    mark();
+    if (id === 'default') {
+      document.getElementById('color-theme-css')?.remove();
+      return;
+    }
+    if (!baseCss) {
+      const res = await fetch(DIR + 'theme.css');
+      if (!res.ok) return;
+      baseCss = await res.text();
+    }
+    if (wanted !== id) return; // มีการกดสีอื่นระหว่างรอโหลด
+    let style = document.getElementById('color-theme-css');
+    if (!style) {
+      style = document.createElement('style');
+      style.id = 'color-theme-css';
+      document.getElementById('theme-css').insertAdjacentElement('afterend', style);
+    }
+    style.textContent = recolor(baseCss, THEMES[id]);
+  }
+
+  function mark() {
+    document.querySelectorAll('[data-color-theme]').forEach((b) => {
+      const on = b.dataset.colorTheme === wanted;
+      b.setAttribute('aria-pressed', on);
+      b.style.outline = on ? '2px solid var(--text-color)' : 'none';
+    });
+  }
+
+  function addSection() {
+    if (document.getElementById('color-theme-box')) return;
+    const scale = [...document.querySelectorAll('.p-sidebar h5')].find((h) => h.textContent.trim() === 'Scale');
+    if (!scale) return;
+    const box = document.createElement('div');
+    box.id = 'color-theme-box';
+    box.innerHTML = '<h5>สีธีม</h5><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin-bottom:1.5rem"></div>';
+    for (const [id, t] of Object.entries(THEMES)) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.colorTheme = id;
+      b.style.cssText = 'background:none;border:0;border-radius:6px;padding:4px 0;cursor:pointer;color:inherit;font:inherit;font-size:12px;outline-offset:2px';
+      b.innerHTML = `<span style="display:block;width:32px;height:32px;margin:0 auto 4px;border-radius:50%;border:2px solid ${t.border};background:linear-gradient(135deg,${t.main} 50%,${t.card} 50%)"></span>${t.name}`;
+      b.onclick = () => apply(id);
+      box.lastChild.appendChild(b);
+    }
+    scale.parentNode.insertBefore(box, scale);
+    mark();
+  }
+
+  // กดธีมเดิม (Bootstrap, Material ฯลฯ) ให้ยกเลิกสีที่วางทับ
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest?.('.p-sidebar button');
+    if (btn && btn.querySelector('img')) apply('default');
+  }, true);
+
+  new MutationObserver(addSection).observe(document.body, { childList: true, subtree: true });
+
+  let saved = 'default';
+  try { saved = localStorage.getItem(KEY) || 'default'; } catch (e) {}
+  apply(saved);
+})();
