@@ -303470,5 +303470,27 @@
         "1"
       ]
     }
+  },
+  "5364": {
+    "id": 5364,
+    "aegisName": "Dark_Snake_Lord_Hat",
+    "name": "Dark Snake Lordl Hat [1]",
+    "unidName": "Hat",
+    "resName": "",
+    "description": "หมวกที่ Dark Snake Lord สวมใส่ ให้ความรู้สึกเหมือนจักรพรรดิ์เมื่อสวมหมวกนี้\nเมื่อเอาชนะมอนสเตอร์มีโอกาสที่จะดรอป 'Siege Supply Box'\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777150^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 50,
+    "requiredLevel": 150,
+    "location": "Upper",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   }
 }
