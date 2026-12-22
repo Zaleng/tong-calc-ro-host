@@ -77,13 +77,13 @@
     if (!scale) return;
     const box = document.createElement('div');
     box.id = 'color-theme-box';
-    box.innerHTML = '<h5>Color Theme</h5><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin-bottom:1.5rem"></div>';
+    box.innerHTML = '<h5>Color Theme</h5><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;align-items:start;margin-bottom:1.5rem"></div>';
     for (const [id, t] of Object.entries(THEMES)) {
       const b = document.createElement('button');
       b.type = 'button';
       b.dataset.colorTheme = id;
-      b.style.cssText = 'background:none;border:0;border-radius:6px;padding:4px 0;cursor:pointer;color:inherit;font:inherit;font-size:12px;outline-offset:2px';
-      b.innerHTML = `<span style="display:block;width:32px;height:32px;margin:0 auto 4px;border-radius:50%;border:2px solid ${t.border};background:linear-gradient(135deg,${t.main} 50%,${t.card} 50%)"></span>${t.name}`;
+      b.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;min-height:68px;background:none;border:0;border-radius:6px;padding:4px 0;cursor:pointer;color:inherit;font:inherit;font-size:12px;line-height:1.25;text-align:center;outline-offset:2px';
+      b.innerHTML = `<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" style="flex:none"><circle cx="16" cy="16" r="15" fill="${t.card}"/><path d="M26.6 5.4A15 15 0 0 0 5.4 26.6Z" fill="${t.main}"/><circle cx="16" cy="16" r="15" fill="none" stroke="${t.border}" stroke-width="2"/></svg><span>${t.name}</span>`;
       b.onclick = () => apply(id);
       box.lastChild.appendChild(b);
     }
