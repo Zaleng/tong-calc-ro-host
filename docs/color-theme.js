@@ -1,5 +1,5 @@
 /* color-theme.js
- * เพิ่มหัวข้อ "สีธีม" ในแผงตั้งค่า สีค่าเริ่มต้นคือธีมเดิม (vela-green)
+ * Adds a "Color Theme" section to the settings panel. Default is the original theme (vela-green).
  * สีอื่นสร้างจาก vela-green โดยแทนค่าสีแล้ววางทับ
  */
 (() => {
@@ -8,16 +8,17 @@
 
   // ground = พื้นหลัง, card = กล่อง, border = เส้นขอบ, main = สีเน้น
   const THEMES = {
-    default: { name: 'ค่าเริ่มต้น', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#81c784' },
-    ocean:   { name: 'ฟ้าทะเล',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
-    violet:  { name: 'ม่วง',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
-    sakura:  { name: 'ซากุระ',    ground: '#261a22', card: '#33222d', border: '#57394b', main: '#f48fb1', light: '#f8b6cc', dark: '#ee6c98' },
-    gold:    { name: 'ทอง',        ground: '#1f1b14', card: '#2b251b', border: '#4a402d', main: '#ffd54f', light: '#ffe38a', dark: '#f5c518' },
-    crimson: { name: 'แดง',        ground: '#231718', card: '#301f21', border: '#533437', main: '#ef8a80', light: '#f5b1aa', dark: '#e76a5e' },
-    black:   { name: 'ดำสนิท',    ground: '#000000', card: '#111315', border: '#2c3035', main: '#81c784', light: '#a7d8a9', dark: '#6abd6e' },
-    ghdark:  { name: 'GitHub เข้ม', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#58a6ff', light: '#79c0ff', dark: '#388bfd' },
-    ghdim:   { name: 'GitHub เทา', ground: '#22272e', card: '#2d333b', border: '#444c56', main: '#539bf5', light: '#6cb6ff', dark: '#4184e4' },
-    ghgreen: { name: 'GitHub เขียว', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#3fb950', light: '#56d364', dark: '#2ea043' },
+    default: { name: 'Default', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#81c784' },
+    ocean:   { name: 'Ocean Blue',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
+    violet:  { name: 'Violet',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
+    sakura:  { name: 'Sakura Pink',    ground: '#261a22', card: '#33222d', border: '#57394b', main: '#f48fb1', light: '#f8b6cc', dark: '#ee6c98' },
+    gold:    { name: 'Gold',        ground: '#1f1b14', card: '#2b251b', border: '#4a402d', main: '#ffd54f', light: '#ffe38a', dark: '#f5c518' },
+    crimson: { name: 'Crimson Red',        ground: '#231718', card: '#301f21', border: '#533437', main: '#ef8a80', light: '#f5b1aa', dark: '#e76a5e' },
+    black:   { name: 'Pure Black',    ground: '#000000', card: '#111315', border: '#2c3035', main: '#81c784', light: '#a7d8a9', dark: '#6abd6e' },
+    mono:    { name: 'Monochrome', ground: '#0a0a0a', card: '#151515', border: '#3a3a3a', main: '#f5f5f5', light: '#ffffff', dark: '#d4d4d4' },
+    carbon:  { name: 'Carbon Blue', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#58a6ff', light: '#79c0ff', dark: '#388bfd' },
+    slate:   { name: 'Slate Gray', ground: '#22272e', card: '#2d333b', border: '#444c56', main: '#539bf5', light: '#6cb6ff', dark: '#4184e4' },
+    carbongreen: { name: 'Carbon Green', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#3fb950', light: '#56d364', dark: '#2ea043' },
   };
 
   let baseCss = null;
@@ -76,7 +77,7 @@
     if (!scale) return;
     const box = document.createElement('div');
     box.id = 'color-theme-box';
-    box.innerHTML = '<h5>สีธีม</h5><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin-bottom:1.5rem"></div>';
+    box.innerHTML = '<h5>Color Theme</h5><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin-bottom:1.5rem"></div>';
     for (const [id, t] of Object.entries(THEMES)) {
       const b = document.createElement('button');
       b.type = 'button';
