@@ -95,9 +95,21 @@
   // ---------- events ----------
   let current = null;
 
+  // หน้าจอสัมผัส: การแตะทำให้ browser ส่ง mouseover ปลอมตามมา ไม่ต้องแสดง tooltip
+  let lastTouch = 0;
+  const hide = () => { current = null; tip.style.display = 'none'; };
+  const noHover = window.matchMedia('(hover: none)');
+  document.addEventListener('touchstart', () => { lastTouch = Date.now(); hide(); }, true);
+  document.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse') lastTouch = Date.now();
+    hide();
+  }, true);
+  document.addEventListener('click', hide, true);
+
   document.addEventListener('mouseover', async e => {
     const target = e.target;
     if (!(target instanceof Element) || target.closest('#item-tip')) return;
+    if (noHover.matches || Date.now() - lastTouch < 1500) return;
     current = target;
 
     await load();
