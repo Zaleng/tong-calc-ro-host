@@ -15,6 +15,9 @@
     gold:    { name: 'ทอง',        ground: '#1f1b14', card: '#2b251b', border: '#4a402d', main: '#ffd54f', light: '#ffe38a', dark: '#f5c518' },
     crimson: { name: 'แดง',        ground: '#231718', card: '#301f21', border: '#533437', main: '#ef8a80', light: '#f5b1aa', dark: '#e76a5e' },
     black:   { name: 'ดำสนิท',    ground: '#000000', card: '#111315', border: '#2c3035', main: '#81c784', light: '#a7d8a9', dark: '#6abd6e' },
+    ghdark:  { name: 'GitHub เข้ม', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#58a6ff', light: '#79c0ff', dark: '#388bfd' },
+    ghdim:   { name: 'GitHub เทา', ground: '#22272e', card: '#2d333b', border: '#444c56', main: '#539bf5', light: '#6cb6ff', dark: '#4184e4' },
+    ghgreen: { name: 'GitHub เขียว', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#3fb950', light: '#56d364', dark: '#2ea043' },
   };
 
   let baseCss = null;
