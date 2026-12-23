@@ -15075,6 +15075,28 @@
       ]
     }
   },
+  "5364": {
+    "id": 5364,
+    "aegisName": "Dark_Snake_Lord_Hat",
+    "name": "Dark Snake Lordl Hat [1]",
+    "unidName": "Hat",
+    "resName": "",
+    "description": "หมวกที่ Dark Snake Lord สวมใส่ ให้ความรู้สึกเหมือนจักรพรรดิ์เมื่อสวมหมวกนี้\nเมื่อเอาชนะมอนสเตอร์มีโอกาสที่จะดรอป 'Siege Supply Box'\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777150^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 50,
+    "requiredLevel": 150,
+    "location": "Upper",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "5389": {
     "id": 5389,
     "aegisName": "Angel_Spirit",
@@ -252772,6 +252794,204 @@
       ]
     }
   },
+  "491156": {
+    "id": 491156,
+    "aegisName": "Furious_Ring_Spirit_Handler",
+    "name": "Furious Ring (Spirit Handler) [1]",
+    "unidName": "Furious Ring (Spirit Handler)",
+    "resName": "Furious_Ring_Spirit_Handler",
+    "description": "แหวนที่สั่นพ้องกับ Furious Weapon เพื่อปลุกพลังที่หลับใหลภายใน\r\n\r\nMATK + 100\r\nMATK + 10%\r\nSPL + 10\r\nลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\r\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกประเภท 15%\r\n\r\nเมื่อสวมใส่ร่วมกับ Furious Foxtail Model,\r\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 15%,\r\nเพิ่ม Damage สกิล Hyunrok Cannon, Hyunrok Breeze 25%\r\n\r\nเมื่อ Furious Foxtail Model มีขั้นอัพเกรดตั้งแต่ 10 ขึ้นไป,\r\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 15%,\r\nเพิ่ม Damage สกิล Hyunrok Cannon, Hyunrok Breeze 25%\r\n\r\nเมื่อ Furious Foxtail Model มี Grade C ขึ้นไป,\r\nS.MATK + 10,\r\nลด Cooldown สกิล Hyunrok Breeze 1.5 วินาที,\r\nลด Cooldown สกิล Hyunrok Cannon 0.3 วินาที,\r\nเพิ่ม Damage สกิล Hyunrok Cannon, Hyunrok Breeze 25%\r\n\r\nเมื่อ Furious Foxtail Model มี Grade B ขึ้นไป,\r\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 25%\r\nเมื่อใช้งานสกิล Hyunrok Breeze มีโอกาส 40% ที่จะ Autospell สกิล Comet Lv.5 (Comet ที่เกิดจาก Autospell จะร่ายลงที่ตำแหน่งของผู้ร่ายเท่านั้น),\r\nเมื่อใช้งานสกิล Hyunrok Cannon มีโอกาส 30% ที่จะ Autospell สกิล Hyunrok Cannon Lv.1 (เมื่อเรียนรู้สกิลในเลเวลที่สูงกว่า จะร่ายในเลเวลสูงสุด),\r\nเมื่อใช้งานสกิล Temporary Communion จะลด Cooldown ของสกิล Lope 6 วินาที เป็นเวลา 150 วินาที,\r\nเพิ่ม Damage สกิล Hyunrok Cannon, Hyunrok Breeze 25%\r\n\r\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\r\nน้ำหนัก : ^77777720^000000\r\nเลเวลที่ต้องการ : ^777777205^000000\r\nอาชีพที่ใส่ได้ : ^777777Spirit Handler^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 205,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "SpiritHandler"
+    ],
+    "script": {
+      "matk": [
+        "100"
+      ],
+      "matkPercent": [
+        "10"
+      ],
+      "spl": [
+        "10"
+      ],
+      "fct": [
+        "0.5"
+      ],
+      "m_size_all": [
+        "EQUIP[Furious Foxtail Model]===15"
+      ],
+      "Hyunrok Cannon": [
+        "EQUIP[Furious Foxtail Model]===25",
+        "EQUIP[Furious Foxtail Model]REFINE[weapon==10]===25",
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==C]===25",
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==B]===25"
+      ],
+      "Hyunrok Breeze": [
+        "EQUIP[Furious Foxtail Model]===25",
+        "EQUIP[Furious Foxtail Model]REFINE[weapon==10]===25",
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==C]===25",
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==B]===25"
+      ],
+      "m_class_all": [
+        "15"
+      ],
+      "m_element_all": [
+        "EQUIP[Furious Foxtail Model]REFINE[weapon==10]===15"
+      ],
+      "sMatk": [
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==C]===10"
+      ],
+      "cd__Hyunrok Breeze": [
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==C]===1.5"
+      ],
+      "cd__Hyunrok Cannon": [
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==C]===0.3"
+      ],
+      "m_my_element_all": [
+        "EQUIP[Furious Foxtail Model]GRADE[weapon==B]===25"
+      ]
+    }
+  },
+  "491157": {
+    "id": 491157,
+    "aegisName": "White_Furious_Ring_Biolo",
+    "name": "White Furious Ring (Biolo) [1]",
+    "unidName": "White Furious Ring (Biolo)",
+    "resName": "White_Furious_Ring_Biolo",
+    "description": "แหวนที่สั่นพ้องกับ Furious Weapon เพื่อปลุกพลังที่หลับใหลภายใน\r\n\r\nATK + 100\r\nลด Global Cooldown 10%\r\nPOW + 10\r\nCRI + 15\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท 15%\r\n\r\nเมื่อสวมใส่ร่วมกับ Furious Sharp Sword,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 15%\r\nเพิ่ม Damage สกิล Mayhemic Thorns 20%\r\n\r\nเมื่อ Furious Sharp Sword มีขั้นอัพเกรดตั้งแต่ 10 ขึ้นไป,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 15%\r\nเพิ่ม Damage สกิล Mayhemic Thorns 20%\r\n\r\nเมื่อ Furious Sharp Sword มี Grade C ขึ้นไป,\r\nP.ATK + 10,\r\nลด Cooldown สกิล Mayhemic Thorns 0.5 วินาที,\r\nเพิ่ม Damage สกิล Mayhemic Thorns 20%\r\n\r\nเมื่อ Furious Sharp Sword มี Grade B ขึ้นไป,\r\nCritical Damage + 20%,\r\nสามารถใช้งานสกิล Power Lv.2,\r\nเมื่อใช้งานสกิล Mayhemic Thorns มีโอกาส 30% ที่จะ Autospell สกิล Mayhemic Thorns Lv.1 (เมื่อเรียนสกิลในเลเวลที่สูงกว่า จะร่ายในเลเวลสูงสุด),\r\nเพิ่ม Damage สกิล Mayhemic Thorns 20%\r\n\r\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\r\nน้ำหนัก : ^77777720^000000\r\nเลเวลที่ต้องการ : ^777777205^000000\r\nอาชีพที่ใส่ได้ : ^777777Biolo^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 205,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Biolo"
+    ],
+    "script": {
+      "atk": [
+        "100"
+      ],
+      "acd": [
+        "10"
+      ],
+      "pow": [
+        "10"
+      ],
+      "cri": [
+        "15"
+      ],
+      "p_size_all": [
+        "EQUIP[Furious Sharp Sword]===15"
+      ],
+      "Mayhemic Thorns": [
+        "EQUIP[Furious Sharp Sword]===20",
+        "EQUIP[Furious Sharp Sword]REFINE[weapon==10]===20",
+        "EQUIP[Furious Sharp Sword]GRADE[weapon==C]===20",
+        "EQUIP[Furious Sharp Sword]GRADE[weapon==B]===20"
+      ],
+      "p_class_all": [
+        "15"
+      ],
+      "p_element_all": [
+        "EQUIP[Furious Sharp Sword]REFINE[weapon==10]===15"
+      ],
+      "pAtk": [
+        "EQUIP[Furious Sharp Sword]GRADE[weapon==C]===10"
+      ],
+      "cd__Mayhemic Thorns": [
+        "EQUIP[Furious Sharp Sword]GRADE[weapon==C]===0.5"
+      ],
+      "criDmg": [
+        "EQUIP[Furious Sharp Sword]GRADE[weapon==B]===20"
+      ],
+      "power": [
+        "EQUIP[Furious Sharp Sword]GRADE[weapon==B]===40"
+      ]
+    }
+  },
+  "491158": {
+    "id": 491158,
+    "aegisName": "White_Furious_Ring_Hyper_Novice",
+    "name": "White Furious Ring (Hyper Novice) [1]",
+    "unidName": "White Furious Ring (Hyper Novice)",
+    "resName": "White_Furious_Ring_Hyper_Novice",
+    "description": "แหวนที่สั่นพ้องกับ Furious Weapon เพื่อปลุกพลังที่หลับใหลภายใน\r\n\r\nATK + 100\r\nลด Global Cooldown 10%\r\nPOW + 10\r\nเพิ่ม HIT Damage ทางกายภาพ 10%\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท 15%\r\n\r\nเมื่อสวมใส่ร่วมกับ Furious White Sword,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 15%\r\nเพิ่ม Damage สกิล Double Bowling Bash 25%\r\n\r\nเมื่อ Furious White Sword มีขั้นอัพเกรดตั้งแต่ 10 ขึ้นไป,\r\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 15%\r\nเพิ่ม Damage สกิล Double Bowling Bash 25%\r\n\r\nเมื่อ Furious White Sword มี Grade C ขึ้นไป,\r\nP.ATK + 10,\r\nลด Cooldown สกิล Double Bowling Bash 0.6 วินาที,\r\nเพิ่ม Damage สกิล Double Bowling Bash 25%\r\n\r\nเมื่อ Furious White Sword มี Grade B ขึ้นไป,\r\nสามารถใช้งานสกิล Power Lv.4 ได้,\r\nสามารถใช้งานสกิล Flying Kick Lv.7 ได้,\r\nเมื่อใช้งานสกิล Flying Kick จะ Autospell สกิล Double Bowling Bash Lv.1 (เมื่อเรียนรู้สกิลในเลเวลที่สูงกว่า จะร่ายในเลเวลสูงสุด),\r\nเมื่อโจมตีทางกายภาพ มีโอกาส 3% ที่จะ P.ATK + 25, POW + 50, เพิ่ม Damage สกิล Double Bowling Bash 50% เป็นเวลา 10 วินาที,\r\nเพิ่ม Damage สกิล Double Bowling Bash 25%\r\n\r\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\r\nน้ำหนัก : ^77777720^000000\r\nเลเวลที่ต้องการ : ^777777205^000000\r\nอาชีพที่ใส่ได้ : ^777777Hyper Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 205,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hyper Novice"
+    ],
+    "script": {
+      "atk": [
+        "100"
+      ],
+      "acd": [
+        "10"
+      ],
+      "pow": [
+        "10"
+      ],
+      "hitDmg": [
+        "10"
+      ],
+      "p_size_all": [
+        "EQUIP[Furious White Sword]===15"
+      ],
+      "Double Bowling Bash": [
+        "EQUIP[Furious White Sword]===25",
+        "EQUIP[Furious White Sword]REFINE[weapon==10]===25",
+        "EQUIP[Furious White Sword]GRADE[weapon==C]===25",
+        "EQUIP[Furious White Sword]GRADE[weapon==B]===25"
+      ],
+      "p_class_all": [
+        "15"
+      ],
+      "p_element_all": [
+        "EQUIP[Furious White Sword]REFINE[weapon==10]===15"
+      ],
+      "pAtk": [
+        "EQUIP[Furious White Sword]GRADE[weapon==C]===10"
+      ],
+      "cd__Double Bowling Bash": [
+        "EQUIP[Furious White Sword]GRADE[weapon==C]===0.6"
+      ],
+      "power": [
+        "EQUIP[Furious White Sword]GRADE[weapon==B]===80"
+      ],
+      "chance__pAtk": [
+        "EQUIP[Furious White Sword]GRADE[weapon==B]===25"
+      ],
+      "chance__pow": [
+        "EQUIP[Furious White Sword]GRADE[weapon==B]===50"
+      ],
+      "chance__Double Bowling Bash": [
+        "EQUIP[Furious White Sword]GRADE[weapon==B]===50"
+      ]
+    }
+  },
   "500001": {
     "id": 500001,
     "aegisName": "Boost_Sword",
@@ -303470,27 +303690,5 @@
         "1"
       ]
     }
-  },
-  "5364": {
-    "id": 5364,
-    "aegisName": "Dark_Snake_Lord_Hat",
-    "name": "Dark Snake Lordl Hat [1]",
-    "unidName": "Hat",
-    "resName": "",
-    "description": "หมวกที่ Dark Snake Lord สวมใส่ ให้ความรู้สึกเหมือนจักรพรรดิ์เมื่อสวมหมวกนี้\nเมื่อเอาชนะมอนสเตอร์มีโอกาสที่จะดรอป 'Siege Supply Box'\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777150^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 4,
-    "weight": 50,
-    "requiredLevel": 150,
-    "location": "Upper",
-    "compositionPos": null,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   }
 }
