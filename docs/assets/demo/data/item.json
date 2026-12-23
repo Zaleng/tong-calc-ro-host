@@ -53336,7 +53336,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Savage Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Savage Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -53514,7 +53514,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Crescive Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Crescive Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -53869,7 +53869,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Hack Slasher Shadow&&Master Shadow Shield]===3"
+        "EQUIP[Hack Slasher Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -54223,7 +54223,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Wild Bullet Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Wild Bullet Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -55077,7 +55077,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Blazing Flame Blast Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Blazing Flame Blast Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -55259,7 +55259,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Hogogong Battering Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Hogogong Battering Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -55777,7 +55777,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Sunset Blast Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Sunset Blast Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -62461,7 +62461,7 @@
       ],
       "atk": [
         "1---5",
-        "EQUIP[ing Schmidt's Suit&&King Schmidt's Manteau]30"
+        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]30"
       ],
       "Rolling Cutter": [
         "9===20"
@@ -145320,7 +145320,7 @@
         "6"
       ],
       "p_race_all": [
-        "EQUIP[Star Cluster of Power Lv3]===10"
+        "EQUIP[Star Cluster of Power Lv.3]===10"
       ]
     }
   },
@@ -145349,7 +145349,7 @@
         "10"
       ],
       "p_race_all": [
-        "EQUIP[Star Cluster of Power Lv3]===15"
+        "EQUIP[Star Cluster of Power Lv.3]===15"
       ]
     }
   },
@@ -145378,7 +145378,7 @@
         "15"
       ],
       "p_race_all": [
-        "EQUIP[Star Cluster of Power Lv3]===20"
+        "EQUIP[Star Cluster of Power Lv.3]===20"
       ]
     }
   },
@@ -145737,7 +145737,7 @@
         "60"
       ],
       "hpPercent": [
-        "EQUIP[Star Cluster of Stamina Lv3]===5"
+        "EQUIP[Star Cluster of Stamina Lv.3]===5"
       ]
     }
   },
@@ -145769,7 +145769,7 @@
         "100"
       ],
       "hpPercent": [
-        "EQUIP[Star Cluster of Stamina Lv3]===7"
+        "EQUIP[Star Cluster of Stamina Lv.3]===7"
       ]
     }
   },
@@ -145801,7 +145801,7 @@
         "150"
       ],
       "hpPercent": [
-        "EQUIP[Star Cluster of Stamina Lv3]===10"
+        "EQUIP[Star Cluster of Stamina Lv.3]===10"
       ]
     }
   },
@@ -174334,10 +174334,10 @@
         "GRADE[me==A]===10"
       ],
       "p_class_normal": [
-        "EQUIP[Lucky Brooch Lv.5]===15"
+        "EQUIP[Luck Brooch Lv.5]===15"
       ],
       "p_class_boss": [
-        "EQUIP[Lucky Brooch Lv.5]===15"
+        "EQUIP[Luck Brooch Lv.5]===15"
       ]
     }
   },
@@ -193532,21 +193532,21 @@
       "melee": [
         "10",
         "9===10",
-        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling||Dim Glacier Launcher]REFINE[weapon==3]---10"
+        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling Gun||Dim Glacier Grenade Launcher]REFINE[weapon==3]---10"
       ],
       "range": [
         "10",
         "9===10",
-        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling||Dim Glacier Launcher]REFINE[weapon==3]---10"
+        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling Gun||Dim Glacier Grenade Launcher]REFINE[weapon==3]---10"
       ],
       "m_my_element_all": [
         "12",
         "9===12",
-        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling||Dim Glacier Launcher]REFINE[weapon==3]---12"
+        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling Gun||Dim Glacier Grenade Launcher]REFINE[weapon==3]---12"
       ],
       "atkPercent": [
         "2---3",
-        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling||Dim Glacier Launcher]===8"
+        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling Gun||Dim Glacier Grenade Launcher]===8"
       ],
       "matkPercent": [
         "2---3",
@@ -193570,13 +193570,13 @@
         "GRADE[me==D]===10"
       ],
       "atk": [
-        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling||Dim Glacier Launcher]===100"
+        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling Gun||Dim Glacier Grenade Launcher]===100"
       ],
       "matk": [
-        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling||Dim Glacier Launcher]===100"
+        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling Gun||Dim Glacier Grenade Launcher]===100"
       ],
       "aspdPercent": [
-        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling||Dim Glacier Launcher]REFINE[weapon==3]---8"
+        "EQUIP[Glacier Sword||Glacier Basic Sword||Glacier Rogue Knife||Glacier Basic Knife||Glacier Axe||Glacier Spear||Glacier Book||Glacier Wand||Glacier Foxtail||Glacier Knuckle||Glacier Violin||Glacier Whip||Glacier Mace||Glacier Mechanic Mace||Glacier Two-handed Sword||Glacier Katar||Glacier Mechanic Axe||Glacier Lance||Glacier Staff||Glacier Huuma Shuriken||Glacier Bow||Glacier Revolver||Glacier Rifle||Glacier Shotgun||Glacier Gatling||Glacier Launcher||Dim Glacier Sword||Dim Glacier Basic Sword||Dim Glacier Rogue Knife||Dim Glacier Basic Knife||Dim Glacier Axe||Dim Glacier Spear||Dim Glacier Book||Dim Glacier Wand||Dim Glacier Foxtail||Dim Glacier Knuckle||Dim Glacier Violin||Dim Glacier Whip||Dim Glacier Mace||Dim Glacier Mechanic Mace||Dim Glacier Two-handed Sword||Dim Glacier Katar||Dim Glacier Mechanic Axe||Dim Glacier Lance||Dim Glacier Staff||Dim Glacier Huuma Shuriken||Dim Glacier Bow||Dim Glacier Revolver||Dim Glacier Rifle||Dim Glacier Shotgun||Dim Glacier Gatling Gun||Dim Glacier Grenade Launcher]REFINE[weapon==3]---8"
       ],
       "def": [
         "GRADE[me==C]===150"
@@ -197942,8 +197942,8 @@
         "EQUIP[Dim Glacier Revolver]===5",
         "EQUIP[Dim Glacier Rifle]===5",
         "EQUIP[Dim Glacier Shotgun]===5",
-        "EQUIP[Dim Glacier Gatling]===5",
-        "EQUIP[Dim Glacier Launcher]===5",
+        "EQUIP[Dim Glacier Gatling Gun]===5",
+        "EQUIP[Dim Glacier Grenade Launcher]===5",
         "EQUIP[Dim Glacier Shotgun]===5"
       ],
       "acd": [
@@ -197998,8 +197998,8 @@
         "EQUIP[Dim Glacier Revolver]===10",
         "EQUIP[Dim Glacier Rifle]===10",
         "EQUIP[Dim Glacier Shotgun]===10",
-        "EQUIP[Dim Glacier Gatling]===10",
-        "EQUIP[Dim Glacier Launcher]===10",
+        "EQUIP[Dim Glacier Gatling Gun]===10",
+        "EQUIP[Dim Glacier Grenade Launcher]===10",
         "EQUIP[Dim Glacier Shotgun]===10"
       ],
       "atk": [
@@ -198054,8 +198054,8 @@
         "EQUIP[Dim Glacier Revolver]===200",
         "EQUIP[Dim Glacier Rifle]===200",
         "EQUIP[Dim Glacier Shotgun]===200",
-        "EQUIP[Dim Glacier Gatling]===200",
-        "EQUIP[Dim Glacier Launcher]===200",
+        "EQUIP[Dim Glacier Gatling Gun]===200",
+        "EQUIP[Dim Glacier Grenade Launcher]===200",
         "EQUIP[Dim Glacier Shotgun]===200"
       ],
       "matk": [
@@ -198110,8 +198110,8 @@
         "EQUIP[Dim Glacier Revolver]===200",
         "EQUIP[Dim Glacier Rifle]===200",
         "EQUIP[Dim Glacier Shotgun]===200",
-        "EQUIP[Dim Glacier Gatling]===200",
-        "EQUIP[Dim Glacier Launcher]===200",
+        "EQUIP[Dim Glacier Gatling Gun]===200",
+        "EQUIP[Dim Glacier Grenade Launcher]===200",
         "EQUIP[Dim Glacier Shotgun]===200"
       ]
     }
@@ -225921,11 +225921,11 @@
       ],
       "hpPercent": [
         "10",
-        "EQUIP[Astrea Shoes-LT]===10"
+        "EQUIP[Astraea Shoes-LT]===10"
       ],
       "spPercent": [
         "10",
-        "EQUIP[Astrea Shoes-LT]===10"
+        "EQUIP[Astraea Shoes-LT]===10"
       ],
       "atk": [
         "2---10"
@@ -229425,7 +229425,7 @@
       "atk": [
         "2---20",
         "EQUIP[Ancient Hero Boots]===60",
-        "EQUIP[Great Hero's Boots]===80",
+        "EQUIP[Great Hero Boots]===80",
         "EQUIP[Hero Boots-LT]===180"
       ],
       "atkPercent": [
@@ -229446,7 +229446,7 @@
       ],
       "fct": [
         "EQUIP[Ancient Hero Boots]===0.2",
-        "EQUIP[Great Hero's Boots]===0.2",
+        "EQUIP[Great Hero Boots]===0.2",
         "EQUIP[Hero Boots-LT]===0.2",
         "GRADE[me==D]===0.2"
       ],
@@ -229510,7 +229510,7 @@
       "matk": [
         "2---20",
         "EQUIP[Ancient Hero Boots]===60",
-        "EQUIP[Great Hero's Boots]===80",
+        "EQUIP[Great Hero Boots]===80",
         "EQUIP[Hero Boots-LT]===180"
       ],
       "matkPercent": [
@@ -229531,7 +229531,7 @@
       ],
       "fct": [
         "EQUIP[Ancient Hero Boots]===0.2",
-        "EQUIP[Great Hero's Boots]===0.2",
+        "EQUIP[Great Hero Boots]===0.2",
         "EQUIP[Hero Boots-LT]===0.2",
         "GRADE[me==D]===0.3"
       ],
@@ -297130,7 +297130,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Thorns Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Thorns Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -298611,7 +298611,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Frenzy Reaction Shot Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Frenzy Reaction Shot Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
@@ -298951,7 +298951,7 @@
       ],
       "cri": [
         "2---1",
-        "EQUIP[Effltio Shadow Pendant&&Master Shadow Shield]===3"
+        "EQUIP[Effltio Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "atk": [
         "2---4"
