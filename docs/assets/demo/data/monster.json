@@ -25937,5 +25937,60 @@
       "scaleName": "Medium",
       "raceName": "Brute"
     }
+  },
+  "221533": {
+    "id": 221533,
+    "dbname": "MD_BETELGEUSE_POWER_UP",
+    "name": "[Event] Betelgeuse Power Up",
+    "name_k": "베텔기우스",
+    "spawn": "MD_BETELGEUSE_POWER_UP",
+    "stats": {
+      "attackRange": 3,
+      "level": 250,
+      "health": 2000000000,
+      "sp": 0,
+      "str": 211,
+      "int": 152,
+      "vit": 132,
+      "dex": 279,
+      "agi": 211,
+      "luk": 108,
+      "rechargeTime": 720,
+      "atk1": 9748,
+      "atk2": 6481,
+      "attack": {
+        "minimum": 8259,
+        "maximum": 12158
+      },
+      "magicAttack": {
+        "minimum": 4938,
+        "maximum": 8827
+      },
+      "defense": 346,
+      "baseExperience": 0,
+      "jobExperience": 0,
+      "aggroRange": 10,
+      "escapeRange": 12,
+      "movementSpeed": 150,
+      "attackSpeed": 720,
+      "attackedSpeed": 360,
+      "element": 40,
+      "scale": 2,
+      "race": 9,
+      "magicDefense": 102,
+      "hit": 661,
+      "flee": 699,
+      "ai": "MONSTER_TYPE_21",
+      "mvp": 1,
+      "class": 1,
+      "attr": 1032,
+      "res": 10000,
+      "mres": 10000,
+      "dmgtaken": 0.1,
+      "elementName": "Neutral 2",
+      "elementShortName": "Neutral",
+      "scaleName": "Large",
+      "raceName": "Dragon"
+    }
   }
 }
