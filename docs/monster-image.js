@@ -1,16 +1,19 @@
 /* monster-image.js
  * ตัดพื้นหลังสีขาวของรูปมอนสเตอร์ให้โปร่งใส
  * ลบเฉพาะสีขาวที่ติดขอบรูปเข้าไปด้านใน (สีขาวในตัวมอนไม่ถูกลบ)
- * ถ้าเซิร์ฟเวอร์รูปไม่อนุญาตให้อ่านพิกเซล จะแสดงรูปเดิมตามปกติ
+ * ลำดับการหารูป:
+ *   1) ไฟล์ของเราเอง assets/demo/images/monsters/<รหัสมอน>.png (วางรูปที่ตัดพื้นหลังแล้วไว้ที่นี่ได้)
+ *   2) โหลดรูปจาก divine-pride แล้วลบพื้นขาว (ถ้าเซิร์ฟเวอร์อนุญาต)
+ *   3) โหลดผ่าน images.weserv.nl (บริการ proxy รูปที่ส่ง CORS header) แล้วลบพื้นขาว
+ *   4) ถ้าทำไม่ได้ทั้งหมด แสดงรูปเดิมตามปกติ
  */
 (() => {
   const WHITE = 238; // ค่า R,G,B ตั้งแต่เท่านี้ขึ้นไปถือว่าเป็นสีขาว
   const SOFT = 205; // ขอบที่ใกล้ขาวจะโปร่งแสงบางส่วนเพื่อไม่ให้เป็นรอยหยัก
   const cache = new Map();
 
-  function removeWhite(url) {
-    if (cache.has(url)) return cache.get(url);
-    const job = new Promise((resolve) => {
+  function removeWhiteFrom(url) {
+    return new Promise((resolve) => {
       const im = new Image();
       im.crossOrigin = 'anonymous';
       im.onerror = () => resolve(null);
@@ -66,7 +69,29 @@
       };
       im.src = url;
     });
-    cache.set(url, job);
+  }
+
+  function exists(url) {
+    return new Promise((resolve) => {
+      const im = new Image();
+      im.onload = () => resolve(true);
+      im.onerror = () => resolve(false);
+      im.src = url;
+    });
+  }
+
+  function resolveImage(src) {
+    if (cache.has(src)) return cache.get(src);
+    const job = (async () => {
+      const id = (src.match(/\/mobs\/png\/(\d+)\.png/) || [])[1];
+      if (!id) return null;
+      const local = `assets/demo/images/monsters/${id}.png`;
+      if (await exists(local)) return local;
+      const direct = await removeWhiteFrom(src);
+      if (direct) return direct;
+      return removeWhiteFrom(`https://images.weserv.nl/?output=png&url=${encodeURIComponent(src.replace(/^https?:\/\//, ''))}`);
+    })();
+    cache.set(src, job);
     return job;
   }
 
@@ -74,7 +99,7 @@
     const src = img.getAttribute('src') || '';
     if (!src.includes('/images/mobs/') || img.dataset.noWhite === src) return;
     img.dataset.noWhite = src;
-    const out = await removeWhite(src);
+    const out = await resolveImage(src);
     if (out && img.getAttribute('src') === src) {
       img.dataset.noWhite = out;
       img.src = out;
