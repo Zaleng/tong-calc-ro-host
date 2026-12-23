@@ -54713,7 +54713,7 @@
     "unidName": "Shadow Armor",
     "resName": "SV_Armor_Shadow",
     "unidResName": "아머쉐도우",
-    "description": "Increases Jupitel Thunderstorm damage by 5%.\r\nEvery 2 refine rate, Matk + 10.\r\nEvery 3 refine rate, increases Jupitel Thunderstorm damage by additional 1%.\r\n\r\nWhen equipped with Thunder Buster Shadow Shoes,  Matk + 2%, S.Matk + 2,\r\nif the sum of refine rate is 15 or higher, increases magical damage against all size enemies by 7%,\r\nif the sum of refine rate is 18 or higher, ignores magical defense of all race monsters (except players) by 50%.\r\n\r\nWhen equipped with Thunder Buster Shadow Shoes and Master Shadow Shield, increases magical damage against all property enemies by 3%, S.Matk + 2,\r\nif the sum of refine rate is 27 or higher, ignores magical resistance of all race monsters (except players) by 10%.\r\n\r\nClass: ^777777Shadow Equipment^000000\r\nLocation: ^777777Armor^000000 Weight: ^7777770^000000\r\nRequired Level: ^777777200^000000\r\nJobs: ^777777Hyper Novice^000000",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Jupitel Thunderstorm 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Jupitel Thunderstorm ขึ้นอีก 1%\r\n\r\nเมื่อสวมใส่ร่วมกับ Thunder Buster Cannon Shadow Shoes, MATK + 2%, S.MATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางเวทมนตร์ของศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางเวทมนตร์ของศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n\r\nเมื่อสวมใส่ร่วมกับ Thunder Buster Cannon Shadow Shoes, Master Shadow Shield, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 3%, S.MATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางเวทมนตร์ของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n\r\n[Shadow Spellbook]\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\n\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Hyper Novice^000000",
     "itemTypeId": 10,
     "itemSubTypeId": 526,
     "itemLevel": null,
@@ -54736,23 +54736,23 @@
         "2---10"
       ],
       "matkPercent": [
-        "EQUIP[Thunder Buster Shadow Shoes]===2"
+        "EQUIP[Thunder Buster Cannon Shadow Shoes]===2"
       ],
       "sMatk": [
-        "EQUIP[Thunder Buster Shadow Shoes]===2",
-        "EQUIP[Thunder Buster Shadow Shoes&&Master Shadow Shield]===2"
+        "EQUIP[Thunder Buster Cannon Shadow Shoes]===2",
+        "EQUIP[Thunder Buster Cannon Shadow Shoes&&Master Shadow Shield]===2"
       ],
       "m_size_all": [
-        "EQUIP[Thunder Buster Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+        "EQUIP[Thunder Buster Cannon Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
       ],
       "m_pene_race_all": [
-        "EQUIP[Thunder Buster Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+        "EQUIP[Thunder Buster Cannon Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
       ],
       "m_element_all": [
-        "EQUIP[Thunder Buster Shadow Shoes&&Master Shadow Shield]===3"
+        "EQUIP[Thunder Buster Cannon Shadow Shoes&&Master Shadow Shield]===3"
       ],
       "pene_mres": [
-        "EQUIP[Thunder Buster Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+        "EQUIP[Thunder Buster Cannon Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
       ]
     }
   },
@@ -54764,7 +54764,7 @@
     "unidName": "Shadow Shoes",
     "resName": "SV_Shoes_Shadow",
     "unidResName": "슈즈쉐도우",
-    "description": "Increases Meteor Storm Buster damage by 5%.\r\nEvery 2 refine rate, Matk + 10.\r\nEvery 3 refine rate, increases Meteor Storm Buster damage by additional 1%.\r\n\r\nClass: ^777777Shadow Equipment^000000\r\nLocation: ^777777Shoes^000000 Weight: ^7777770^000000\r\nRequired Level: ^777777200^000000\r\nJobs: ^777777Hyper Novice^000000",
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Meteor Storm Buster 5%\r\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Meteor Storm Buster ขึ้นอีก 1%\r\n\r\n[Shadow Spellbook]\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\n\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Hyper Novice^000000",
     "itemTypeId": 10,
     "itemSubTypeId": 528,
     "itemLevel": null,
@@ -298239,7 +298239,7 @@
     "unidName": "Shadow Armor",
     "resName": "SV_Armor_Shadow",
     "unidResName": "아머쉐도우",
-    "description": "Increases Double Bowling Bash damage by 8%.\r\nEvery 2 refine rate, Atk + 10.\r\nEvery 3 refine rate, increases Double Bowling Bash damage by additional 2%.\r\n\r\nWhen equipped with Double Blow Shadow Shoes, Atk + 2%, P.Atk + 2,\r\nif the sum of refine rate is 15 or higher, increases physical damage against all size enemies by 7%,\r\nif the sum of refine rate is 18 or higher, ignores physical defense of all race monsters (except players) by 50%.\r\n\r\nWhen equipped with Double Blow Shadow Shoes and Master Shadow Shield, increases physical damage against all property enemies by 3%, P.Atk + 2,\r\nif the sum of refine rate is 27 or higher, ignores physical resistance of all race monsters (except players) by 10%.\r\n\r\nClass: ^777777Shadow Equipment^000000\r\nLocation: ^777777Padded Armor^000000 Weight: ^7777770^000000\r\nRequired Level: ^777777200^000000\r\nJobs: ^777777Hyper Novice^000000",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Double Bowling Bash 8%\r\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Double Bowling Bash ขึ้นอีก 2%\r\n\r\nเมื่อสวมใส่ร่วมกับ Double Blow Shadow Shoes, ATK + 2%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 7%,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางกายภาพต่อศัตรูทุกเผ่า 50% (ยกเว้น Player)\r\n\r\nเมื่อสวมใส่ร่วมกับ Double Blow Shadow Shoes, Master Shadow Shield, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 3%, P.ATK + 2,\r\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางกายภาพของศัตรูทุกเผ่า 10% (ยกเว้น Player)\r\n\r\n[Shadow Spellbook]\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\n\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Hyper Novice^000000",
     "itemTypeId": 10,
     "itemSubTypeId": 526,
     "itemLevel": null,
@@ -298290,7 +298290,7 @@
     "unidName": "Shadow Shoes",
     "resName": "SV_Shoes_Shadow",
     "unidResName": "슈즈쉐도우",
-    "description": "Increases Mega Sonic Blow damage by 8%.\r\nEvery 2 refine rate, Cri + 1, Atk + 4.\r\nEvery 3 refine rate, increases Mega Sonic Blow damage by additional 2%.\r\n\r\nClass: ^777777Shadow Equipment^000000\r\nLocation: ^777777Shoes^000000 Weight: ^7777770^000000\r\nRequired Level: ^777777200^000000\r\nJobs: ^777777Hyper Novice^000000",
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\r\nเพิ่ม Damage สกิล Mega Sonic Blow 8%\r\nทุก ๆ การอัพเกรด 2 ขั้น CRI + 1, ATK + 4\r\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Mega Sonic Blow ขึ้นอีก 2%\r\n\r\n[Shadow Spellbook]\r\nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\r\n\r\nประเภท : ^777777Shadow Equipment^000000\r\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\r\nเลเวลที่ต้องการ : ^777777200^000000\r\nอาชีพที่ใส่ได้ : ^777777Hyper Novice^000000",
     "itemTypeId": 10,
     "itemSubTypeId": 528,
     "itemLevel": null,
