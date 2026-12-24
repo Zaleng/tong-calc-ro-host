@@ -26655,20 +26655,20 @@
       "matk": [
         "2---5"
       ],
-      "aspd": [
-        "3---2"
-      ],
-      "cd__Spirit of Savage": [
-        "REFINE[8]LEARN_SKILL[Lunatic Carrot Beat==1]---4"
-      ],
       "cd__Nyang Grass": [
         "REFINE[8]LEARN_SKILL[Catnip Meteor==1]---8"
       ],
       "cd__Tasty Shrimp Party": [
-        "REFINE[8]LEARN_SKILL[Fresh Shrimp==1]---4"
+        "REFINE[8]LEARN_SKILL[Frash Shrimp==1]---4"
       ],
       "acd": [
         "11===15"
+      ],
+      "cd__Sprit Of Savage": [
+        "REFINE[8]LEARN_SKILL[Lunatic Carrot Beat==1]---4"
+      ],
+      "aspdPercent": [
+        "3---2"
       ]
     }
   },
@@ -42800,9 +42800,6 @@
       "Varetyr Spear": [
         "EQUIP[Varetyr Shadow Pendant&&Varetyr Shadow Earring]REFINE[shadowWeapon,shadowPendant,shadowEarring==1]---1"
       ],
-      "Shield Press": [
-        "EQUIP[Chain Press Shadow Pendant&&Chain Press Shadow Earring]REFINE[shadowWeapon,shadowPendant,shadowEarring==1]---1"
-      ],
       "m_pene_race_all": [
         "EQUIP[Sorcerer Shadow Shield]40",
         "EQUIP[Sorcerer Shadow Shield]REFINE[shadowWeapon,shadowShield==1]---1"
@@ -57363,7 +57360,7 @@
         "9===15"
       ],
       "m_my_element_earth": [
-        "9===10"
+        "9===15"
       ],
       "Catnip Meteor": [
         "11===30"
@@ -135595,7 +135592,7 @@
     "compositionPos": null,
     "script": {
       "melee": [
-        "LEARN_SKILL[Break Through==1]---2"
+        "LEARN_SKILL[Transcendence==1]---2"
       ],
       "Wind Cutter": [
         "EQUIP[Super Novice Stone (Garment)]LEARN_SKILL[Break Through==1]---3"
@@ -153881,7 +153878,7 @@
     "compositionPos": null,
     "script": {
       "fct": [
-        "LEARN_SKILL[Fresh Shrimp==1]---0.1"
+        "LEARN_SKILL[Frash Shrimp==1]---0.1"
       ],
       "Lunatic Carrot Beat": [
         "EQUIP[Doram Stone (Garment)]===25"
@@ -162013,14 +162010,14 @@
     "location": null,
     "compositionPos": null,
     "script": {
-      "m_element_all": [
-        "LEARN_SKILL[Transcendence==1]---2"
-      ],
       "def": [
         "EQUIP[Super Novice Stone (Garment)]===120"
       ],
       "mdef": [
         "EQUIP[Super Novice Stone (Garment)]===15"
+      ],
+      "m_my_element_all": [
+        "LEARN_SKILL[Transcendence==1]---2"
       ]
     }
   },
@@ -169974,17 +169971,17 @@
       ],
       "Shield Shooting": [
         "EQUIP[Dim Glacier Spear]REFINE[weapon==2]---4",
-        "EQUIP[Dim Glacier Spear]GRADE[weapon==c]REFINE[weapon==12]===15"
+        "EQUIP[Dim Glacier Spear]GRADE[weapon==C]REFINE[weapon==12]===15"
       ],
       "Cannon Spear": [
         "EQUIP[Dim Glacier Spear]REFINE[weapon==2]---20",
-        "EQUIP[Dim Glacier Spear]GRADE[weapon==c]REFINE[weapon==12]===50"
+        "EQUIP[Dim Glacier Spear]GRADE[weapon==C]REFINE[weapon==12]===50"
       ],
       "cd__Shield Shooting": [
-        "EQUIP[Dim Glacier Spear]GRADE[weapon==c]===0.5"
+        "EQUIP[Dim Glacier Spear]GRADE[weapon==C]===0.5"
       ],
       "cri": [
-        "EQUIP[Dim Glacier Spear]GRADE[weapon==c]===30"
+        "EQUIP[Dim Glacier Spear]GRADE[weapon==C]===30"
       ]
     }
   },
@@ -170016,26 +170013,26 @@
       "Mega Sonic Blow": [
         "EQUIP[Dim Glacier Basic Knife]REFINE[weapon==2]---4",
         "EQUIP[Dim Glacier Basic Sword]REFINE[weapon==2]---4",
-        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==c]REFINE[weapon==12]===15",
-        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==c]REFINE[weapon==12]===15"
+        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==C]REFINE[weapon==12]===15",
+        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==C]REFINE[weapon==12]===15"
       ],
       "cd__Mega Sonic Blow": [
-        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==c]===0.15",
-        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==c]===0.15"
+        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==C]===0.15",
+        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==C]===0.15"
       ],
       "m_element_all": [
         "EQUIP[Dim Glacier Wand]===10"
       ],
       "Jack Frost Nova": [
         "EQUIP[Dim Glacier Wand]REFINE[weapon==2]---4",
-        "EQUIP[Dim Glacier Wand]GRADE[weapon==c]REFINE[weapon==12]===15"
+        "EQUIP[Dim Glacier Wand]GRADE[weapon==C]REFINE[weapon==12]===15"
       ],
       "cd__Jack Frost Nova": [
-        "EQUIP[Dim Glacier Wand]GRADE[weapon==c]===1.5",
-        "EQUIP[Dim Glacier Wand]GRADE[weapon==c]REFINE[weapon==12]===1"
+        "EQUIP[Dim Glacier Wand]GRADE[weapon==C]===1.5",
+        "EQUIP[Dim Glacier Wand]GRADE[weapon==C]REFINE[weapon==12]===1"
       ],
       "m_my_element_water": [
-        "EQUIP[Dim Glacier Wand]GRADE[weapon==c]REFINE[weapon==12]===20"
+        "EQUIP[Dim Glacier Wand]GRADE[weapon==C]REFINE[weapon==12]===20"
       ]
     }
   },
@@ -170065,19 +170062,19 @@
       ],
       "Twinkling Galaxy": [
         "EQUIP[Dim Glacier Book]REFINE[weapon==2]---5",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===15"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===15"
       ],
       "Star Cannon": [
         "EQUIP[Dim Glacier Book]REFINE[weapon==2]---5",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===15"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===15"
       ],
       "cd__Twinkling Galaxy": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===2",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===2"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===2",
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===2"
       ],
       "cd__Star Cannon": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===1.5",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===1.5"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===1.5",
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===1.5"
       ]
     }
   },
@@ -170107,23 +170104,23 @@
       ],
       "Conflagration": [
         "EQUIP[Dim Glacier Book]REFINE[weapon==2]---5",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===15"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===15"
       ],
       "Lightning Land": [
         "EQUIP[Dim Glacier Book]REFINE[weapon==2]---5",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===15"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===15"
       ],
       "cd__Conflagration": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===1"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===1"
       ],
       "cd__Lightning Land": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===1"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===1"
       ],
       "m_my_element_fire": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===20"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===20"
       ],
       "m_my_element_wind": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]REFINE[weapon==12]===20"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]REFINE[weapon==12]===20"
       ]
     }
   },
@@ -170153,14 +170150,14 @@
       ],
       "Hawk Rush": [
         "EQUIP[Dim Glacier Bow]REFINE[weapon==2]---5",
-        "EQUIP[Dim Glacier Bow]GRADE[weapon==c]REFINE[weapon==12]===20"
+        "EQUIP[Dim Glacier Bow]GRADE[weapon==C]REFINE[weapon==12]===20"
       ],
       "Gale Storm": [
         "EQUIP[Dim Glacier Bow]REFINE[weapon==2]---5",
-        "EQUIP[Dim Glacier Bow]GRADE[weapon==c]REFINE[weapon==12]===20"
+        "EQUIP[Dim Glacier Bow]GRADE[weapon==C]REFINE[weapon==12]===20"
       ],
       "cd__Gale Storm": [
-        "EQUIP[Dim Glacier Bow]GRADE[weapon==c]===1.2"
+        "EQUIP[Dim Glacier Bow]GRADE[weapon==C]===1.2"
       ]
     }
   },
@@ -190967,11 +190964,6 @@
         "12===15",
         "GRADE[me==B]===10"
       ],
-      "m_my_element_ghost": [
-        "7===10",
-        "12===15",
-        "GRADE[me==B]===10"
-      ],
       "m_my_element_dark": [
         "7===10",
         "12===15",
@@ -191006,6 +190998,11 @@
       ],
       "m_size_all": [
         "GRADE[me==A]===15"
+      ],
+      "m_my_element_wind": [
+        "7===10",
+        "12===15",
+        "GRADE[me==B]===10"
       ]
     }
   },
@@ -230824,7 +230821,7 @@
       ],
       "Hyunrok Cannon": [
         "9===20",
-        "LEARN_SKILL[Spirit Of Land==1]===30"
+        "LEARN_SKILL[Power of Land==1]===30"
       ],
       "Hogogong Strike": [
         "9===20",
@@ -230835,19 +230832,19 @@
       ],
       "matkPercent": [
         "11===12",
-        "LEARN_SKILL[Spirit Of Sea==1]===15"
+        "LEARN_SKILL[Power of Sea==1]===15"
       ],
       "p_race_all": [
         "12===15"
       ],
       "cd__Hyunrok Breeze": [
-        "LEARN_SKILL[Spirit Of Land==1]===0.1"
+        "LEARN_SKILL[Power of Land==1]===0.1"
       ],
       "cd__Howling of Chulho": [
         "LEARN_SKILL[Sprit Of Life==1]===0.5"
       ],
       "range": [
-        "LEARN_SKILL[Spirit Of Sea==1]===15"
+        "LEARN_SKILL[Power of Sea==1]===15"
       ],
       "res": [
         "GRADE[me==D]===30"
@@ -237960,9 +237957,6 @@
       "m_class_all": [
         "6"
       ],
-      "m_race_formless": [
-        "EQUIP[Patent Madogum]8"
-      ],
       "Psychic Wave": [
         "EQUIP[Patent Madogum]REFINE[weapon==11]SUM[int,agi==12]---1"
       ],
@@ -237971,6 +237965,9 @@
       ],
       "Fatal Manace": [
         "EQUIP[Patent Fatalist]REFINE[weapon==11]SUM[str,agi==12]---1"
+      ],
+      "m_race_all": [
+        "EQUIP[Patent Madogum]8"
       ]
     }
   },
@@ -246016,9 +246013,6 @@
       "cd__Howling of Chulho": [
         "EQUIP[Lightforce Foxtail Wand]GRADE[weapon==C]===1"
       ],
-      "cd__Hogogong Strike": [
-        "EQUIP[Lightforce Foxtail Wand]GRADE[weapon==C]===1"
-      ],
       "chance__pow": [
         "EQUIP[Good Spell]===50"
       ],
@@ -246526,7 +246520,7 @@
         "15"
       ],
       "m_size_all": [
-        "EQUIP[Soul Harvest]===15"
+        "EQUIP[Devil Cursed Sword]===15"
       ],
       "Napalm Vulcan Strike": [
         "EQUIP[Devil Cursed Sword]===15",
@@ -247689,13 +247683,13 @@
       "Shield Shooting": [
         "EQUIP[Dim Glacier Spear]===15",
         "EQUIP[Dim Glacier Spear]REFINE[weapon==10]===15",
-        "EQUIP[Dim Glacier Spear]GRADE[weapon==c]===20"
+        "EQUIP[Dim Glacier Spear]GRADE[weapon==C]===20"
       ],
       "p_element_all": [
         "EQUIP[Dim Glacier Spear]REFINE[weapon==10]===15"
       ],
       "pAtk": [
-        "EQUIP[Dim Glacier Spear]GRADE[weapon==c]===10"
+        "EQUIP[Dim Glacier Spear]GRADE[weapon==C]===10"
       ]
     }
   },
@@ -247762,13 +247756,13 @@
         "EQUIP[Dim Glacier Basic Sword]===15",
         "EQUIP[Dim Glacier Basic Knife]REFINE[weapon==10]===15",
         "EQUIP[Dim Glacier Basic Sword]REFINE[weapon==10]===15",
-        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==c]===20",
-        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==c]===20"
+        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==C]===20",
+        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==C]===20"
       ],
       "Jack Frost Nova": [
         "EQUIP[Dim Glacier Wand]===15",
         "EQUIP[Dim Glacier Wand]REFINE[weapon==10]===15",
-        "EQUIP[Dim Glacier Wand]GRADE[weapon==c]===20"
+        "EQUIP[Dim Glacier Wand]GRADE[weapon==C]===20"
       ],
       "p_element_all": [
         "EQUIP[Dim Glacier Basic Knife]REFINE[weapon==10]===15",
@@ -247778,11 +247772,11 @@
         "EQUIP[Dim Glacier Wand]REFINE[weapon==10]===15"
       ],
       "pAtk": [
-        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==c]===10",
-        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==c]===10"
+        "EQUIP[Dim Glacier Basic Knife]GRADE[weapon==C]===10",
+        "EQUIP[Dim Glacier Basic Sword]GRADE[weapon==C]===10"
       ],
       "sMatk": [
-        "EQUIP[Dim Glacier Wand]GRADE[weapon==c]===10"
+        "EQUIP[Dim Glacier Wand]GRADE[weapon==C]===10"
       ]
     }
   },
@@ -247831,13 +247825,13 @@
       "Star Cannon": [
         "EQUIP[Dim Glacier Book]===15",
         "EQUIP[Dim Glacier Book]REFINE[weapon==10]===15",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===20"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===20"
       ],
       "p_element_all": [
         "EQUIP[Dim Glacier Book]REFINE[weapon==10]===15"
       ],
       "pAtk": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===10"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===10"
       ]
     }
   },
@@ -247881,20 +247875,21 @@
         "15"
       ],
       "m_size_all": [
-        "EQUIP[Dim Glacier Book]===15"
+        "EQUIP[Dim Glacier Book]===15",
+        "EQUIP[Dim Glacier Book]REFINE[weapon==10]===15"
       ],
       "Conflagration": [
         "EQUIP[Dim Glacier Book]===15",
         "EQUIP[Dim Glacier Book]REFINE[weapon==10]===15",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===20"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===20"
       ],
       "Lightning Land": [
         "EQUIP[Dim Glacier Book]===15",
         "EQUIP[Dim Glacier Book]REFINE[weapon==10]===15",
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===20"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===20"
       ],
       "sMatk": [
-        "EQUIP[Dim Glacier Book]GRADE[weapon==c]===10"
+        "EQUIP[Dim Glacier Book]GRADE[weapon==C]===10"
       ]
     }
   },
@@ -253747,7 +253742,7 @@
         "150"
       ],
       "aspdPercent": [
-        "7===7"
+        "7===10"
       ],
       "Fire Bolt": [
         "9===60"
@@ -255034,6 +255029,9 @@
       ],
       "atkPercent": [
         "GRADE[me==D]===5"
+      ],
+      "perfectHit": [
+        "5"
       ]
     }
   },
@@ -263925,13 +263923,16 @@
         "SUM[level==230]===10"
       ],
       "m_my_element_fire": [
-        "7===10"
+        "7===10",
+        "GRADE[weapon==D]===10"
       ],
       "m_my_element_wind": [
-        "7===10"
+        "7===10",
+        "GRADE[weapon==D]===10"
       ],
       "m_my_element_poison": [
-        "7===10"
+        "7===10",
+        "GRADE[weapon==D]===10"
       ],
       "Venom Swamp": [
         "9===10",
@@ -263939,12 +263940,6 @@
       ],
       "vct": [
         "10===10"
-      ],
-      "m_my_element_water": [
-        "GRADE[weapon==D]===10"
-      ],
-      "m_my_element_earth": [
-        "GRADE[weapon==D]===10"
       ],
       "sMatk": [
         "GRADE[weapon==A]2---3"
@@ -264032,6 +264027,15 @@
       ],
       "sMatk": [
         "GRADE[weapon==A]2---3"
+      ],
+      "fct__Fire Bolt": [
+        "-2.5"
+      ],
+      "fct__Cold Bolt": [
+        "-2.5"
+      ],
+      "fct__Lightening Bolt": [
+        "-2.5"
       ]
     }
   },
@@ -265043,9 +265047,6 @@
         "7===40",
         "9===50"
       ],
-      "fct": [
-        "2.5"
-      ],
       "acd": [
         "3---2"
       ],
@@ -265088,6 +265089,15 @@
       ],
       "sMatk": [
         "GRADE[weapon==A]3---4"
+      ],
+      "fct__Fire Bolt": [
+        "-2.5"
+      ],
+      "fct__Cold Bolt": [
+        "-2.5"
+      ],
+      "fct__Lightening Bolt": [
+        "-2.5"
       ]
     }
   },
@@ -265295,7 +265305,7 @@
         "REFINE[7]LEARN_SKILL[Nyang Grass==1]---2"
       ],
       "range": [
-        "REFINE[7]LEARN_SKILL[Sprit Of Savage==1]---2"
+        "REFINE[7]LEARN_SKILL[Spirit of Savage==1]---2"
       ],
       "p_size_all": [
         "9===10"
@@ -266731,9 +266741,6 @@
       "Diamond Dust": [
         "3---12"
       ],
-      "m_my_element_all": [
-        "7===15"
-      ],
       "Varetyr Spear": [
         "7===15",
         "9===30"
@@ -266751,6 +266758,9 @@
       ],
       "cd__Varetyr Spear": [
         "11===2"
+      ],
+      "m_element_all": [
+        "7===15"
       ]
     }
   },
@@ -267354,7 +267364,7 @@
         "250"
       ],
       "matkPercent": [
-        "10"
+        "5"
       ],
       "Meteor Storm Buster": [
         "10",
@@ -267890,7 +267900,7 @@
         "350"
       ],
       "matkPercent": [
-        "10"
+        "7"
       ],
       "Silvervine Stem Spear": [
         "7===30"
