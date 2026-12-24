@@ -27634,6 +27634,9 @@
       ],
       "Espa": [
         "REFINE[11]ACTIVE_SKILL[Esma]30"
+      ],
+      "Eswhoo": [
+        "REFINE[11]ACTIVE_SKILL[Esma]30"
       ]
     }
   },
@@ -46157,6 +46160,9 @@
       ],
       "matk": [
         "1---1"
+      ],
+      "Espa": [
+        "EQUIP[Es Shadow Shield&&Es Shadow Armor]REFINE[shadowWeapon,shadowShield,shadowArmor==1]---1"
       ]
     }
   },
@@ -190835,6 +190841,11 @@
       ],
       "m_size_all": [
         "GRADE[me==A]===15"
+      ],
+      "m_my_element_wind": [
+        "7===10",
+        "12===15",
+        "GRADE[me==B]===10"
       ]
     }
   },
@@ -191971,9 +191982,6 @@
         "9===5",
         "GRADE[me==D]===5"
       ],
-      "spPercent": [
-        "11===10"
-      ],
       "cd__Star Light Kick": [
         "EQUIP[Sky Moon Book]GRADE[weapon==A]GRADE[headUpper==A]REFINE[weapon,headUpper==24]LEARN_SKILL[Sky Moon==5]===0.25"
       ],
@@ -192781,12 +192789,6 @@
       "matkPercent": [
         "3---2"
       ],
-      "m_element_all": [
-        "3---2",
-        "GRADE[me==C]===10",
-        "EQUIP[Sky Seonang Wand]===15",
-        "GRADE[me==A]===10"
-      ],
       "Talisman of Four Bearing God": [
         "4---5",
         "GRADE[me==C]===10",
@@ -192807,6 +192809,14 @@
       ],
       "m_size_all": [
         "GRADE[me==B]===10"
+      ],
+      "m_my_element_all": [
+        "3---2",
+        "GRADE[me==C]===10",
+        "EQUIP[Sky Seonang Wand]===15"
+      ],
+      "m_element_all": [
+        "GRADE[me==A]===10"
       ]
     }
   },
@@ -235142,9 +235152,6 @@
       "p_size_all": [
         "EQUIP[One Sky One Sun-LT]===15"
       ],
-      "melee": [
-        "EQUIP[One Sky One Sun-LT]REFINE[weapon==10]===10"
-      ],
       "Noon Blast": [
         "EQUIP[One Sky One Sun-LT]REFINE[weapon==10]===10",
         "EQUIP[One Sky One Sun-LT]GRADE[weapon==C]===10"
@@ -235158,6 +235165,9 @@
       ],
       "pAtk": [
         "EQUIP[One Sky One Sun-LT]GRADE[weapon==C]===5"
+      ],
+      "criDmg": [
+        "EQUIP[One Sky One Sun-LT]REFINE[weapon==10]===10"
       ]
     }
   },
@@ -242412,9 +242422,6 @@
         "100"
       ],
       "cd__Soul Gathering": [
-        "0.75"
-      ],
-      "cd__Exorcism of Malicious Soul": [
         "0.75"
       ],
       "spl": [
@@ -264439,9 +264446,6 @@
         "7===15",
         "GRADE[me==D]===10"
       ],
-      "criDmg": [
-        "7===15"
-      ],
       "melee": [
         "12===10",
         "GRADE[me==B]===15"
@@ -265150,7 +265154,7 @@
       "atkPercent": [
         "GRADE[me==D]===5"
       ],
-      "acd": [
+      "aspdPercent": [
         "GRADE[me==B]===10"
       ]
     }
@@ -269469,7 +269473,7 @@
         "GRADE[weapon==A]2---3"
       ],
       "Talisman of Black Tortoise": [
-        "SUM[level==220]===5",
+        "SUM[level==220]===10",
         "11===15",
         "GRADE[weapon==B]===10"
       ],
@@ -288552,7 +288556,7 @@
       "atkPercent": [
         "GRADE[me==D]===5"
       ],
-      "acd": [
+      "aspdPercent": [
         "9===10"
       ]
     }
@@ -291318,7 +291322,8 @@
         "2---10"
       ],
       "Fire Dance": [
-        "3---2"
+        "3---2",
+        "9===25"
       ],
       "atkPercent": [
         "7===5",
@@ -293484,9 +293489,8 @@
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]20"
       ],
       "range": [
-        "7===1",
         "9===10",
-        "LEARN_SKILL[7]LEARN_SKILL[Chain Action==1]---1"
+        "REFINE[7]LEARN_SKILL[Single Action==1]---1"
       ],
       "cd__Fire Rain": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]1"
