@@ -2579,7 +2579,6 @@
       ],
       "Knuckle Arrow": [
         "10",
-        "9===15",
         "9===15"
       ],
       "atk": [
@@ -3520,7 +3519,11 @@
     "unusableClass": [
       "Novice"
     ],
-    "script": {}
+    "script": {
+      "def": [
+        "USED[Swordman]===6"
+      ]
+    }
   },
   "2115": {
     "id": 2115,
@@ -7816,8 +7819,14 @@
     "compositionPos": 16,
     "cardPrefix": "Psychic",
     "script": {
-      "m_my_element_ghost": [
-        "3"
+      "Napalm Beat": [
+        "30"
+      ],
+      "Soul Strike": [
+        "30"
+      ],
+      "Soul Expansion": [
+        "30"
       ]
     }
   },
@@ -62307,8 +62316,7 @@
         "10"
       ],
       "criDmg": [
-        "3---4",
-        "11===10"
+        "3---4"
       ],
       "p_race_demihuman": [
         "7===15",
@@ -62320,6 +62328,12 @@
       ],
       "aspdPercent": [
         "9===10"
+      ],
+      "chance__criDmg": [
+        "EQUIP[Ancient Hero Boots]===10"
+      ],
+      "chance__luk": [
+        "EQUIP[Ancient Hero Boots]===20"
       ]
     }
   },
@@ -86135,7 +86149,7 @@
         "3",
         "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
       ],
-      "m_element_all": [
+      "m_my_element_all": [
         "3",
         "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
       ]
@@ -109545,7 +109559,7 @@
     "location": null,
     "compositionPos": 65535,
     "script": {
-      "Flamen": [
+      "Framen": [
         "5",
         "GRADE[weapon==D]===3",
         "GRADE[weapon==B]===4",
@@ -161676,708 +161690,6 @@
       ]
     }
   },
-  "314048": {
-    "id": 314048,
-    "aegisName": "5th_Enc_A_1",
-    "name": "[5th] Angel Sprit Group A I",
-    "unidName": "[5th] Angel Sprit Group A I",
-    "resName": "Wolf_Orb_Caster_1",
-    "description": "เพิ่ม Damage สกิล Arm Cannon 14%\n\nเพิ่ม Damage สกิล Dragonic Breath, Savage Impact, All Bloom, Gale Storm, Petitio 7%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Arm Cannon": [
-        "14"
-      ],
-      "Dragonic Breath": [
-        "7"
-      ],
-      "Savage Impact": [
-        "7"
-      ],
-      "All Bloom": [
-        "7"
-      ],
-      "Gale Storm": [
-        "7"
-      ],
-      "Petitio": [
-        "7"
-      ]
-    }
-  },
-  "314049": {
-    "id": 314049,
-    "aegisName": "5th_Enc_A_2",
-    "name": "[5th] Angel Sprit Group A II",
-    "unidName": "[5th] Angel Sprit Group A II",
-    "resName": "Wolf_Orb_Caster_1",
-    "description": "เพิ่ม Damage สกิล Arm Cannon 30%\n\nเพิ่ม Damage สกิล Dragonic Breath, Savage Impact, All Bloom, Gale Storm, Petitio 15%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Arm Cannon": [
-        "30"
-      ],
-      "Dragonic Breath": [
-        "15"
-      ],
-      "Savage Impact": [
-        "15"
-      ],
-      "All Bloom": [
-        "15"
-      ],
-      "Gale Storm": [
-        "15"
-      ],
-      "Petitio": [
-        "15"
-      ]
-    }
-  },
-  "314050": {
-    "id": 314050,
-    "aegisName": "5th_Enc_A_3",
-    "name": "[5th] Angel Sprit Group A III",
-    "unidName": "[5th] Angel Sprit Group A III",
-    "resName": "Wolf_Orb_Caster_1",
-    "description": "เพิ่ม Damage สกิล Arm Cannon 60%\n\nเพิ่ม Damage สกิล Dragonic Breath, Savage Impact, All Bloom, Gale Storm, Petitio 30%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Arm Cannon": [
-        "60"
-      ],
-      "Dragonic Breath": [
-        "30"
-      ],
-      "Savage Impact": [
-        "30"
-      ],
-      "All Bloom": [
-        "30"
-      ],
-      "Gale Storm": [
-        "30"
-      ],
-      "Petitio": [
-        "30"
-      ]
-    }
-  },
-  "314051": {
-    "id": 314051,
-    "aegisName": "5th_Enc_B_1",
-    "name": "[5th] Angel Sprit Group B I",
-    "unidName": "[5th] Angel Sprit Group B I",
-    "resName": "Wolf_Orb_Critical_1",
-    "description": "เพิ่ม Damage สกิล Cannon Spear, Cart Cannon 14%\n\nเพิ่ม Damage สกิล Frenzy Shot, Lightning Land, Metallic Fury, Third Flame Bomb 7%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Cannon Spear": [
-        "14"
-      ],
-      "Cart Cannon": [
-        "14"
-      ],
-      "Frenzy Shot": [
-        "7"
-      ],
-      "Lightning Land": [
-        "7"
-      ],
-      "Metallic Fury": [
-        "7"
-      ],
-      "Third Flame Bomb": [
-        "7"
-      ]
-    }
-  },
-  "314052": {
-    "id": 314052,
-    "aegisName": "5th_Enc_B_2",
-    "name": "[5th] Angel Sprit Group B II",
-    "unidName": "[5th] Angel Sprit Group B II",
-    "resName": "Wolf_Orb_Critical_1",
-    "description": "เพิ่ม Damage สกิล Cannon Spear, Cart Cannon 30%\n\nเพิ่ม Damage สกิล Frenzy Shot, Lightning Land, Metallic Fury, Third Flame Bomb 15%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Cannon Spear": [
-        "30"
-      ],
-      "Cart Cannon": [
-        "30"
-      ],
-      "Frenzy Shot": [
-        "15"
-      ],
-      "Lightning Land": [
-        "15"
-      ],
-      "Metallic Fury": [
-        "15"
-      ],
-      "Third Flame Bomb": [
-        "15"
-      ]
-    }
-  },
-  "314053": {
-    "id": 314053,
-    "aegisName": "5th_Enc_B_3",
-    "name": "[5th] Angel Sprit Group B III",
-    "unidName": "[5th] Angel Sprit Group B III",
-    "resName": "Wolf_Orb_Critical_1",
-    "description": "เพิ่ม Damage สกิล Cannon Spear, Cart Cannon 60%\n\nเพิ่ม Damage สกิล Frenzy Shot, Lightning Land, Metallic Fury, Third Flame Bomb 30%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Cannon Spear": [
-        "60"
-      ],
-      "Cart Cannon": [
-        "60"
-      ],
-      "Frenzy Shot": [
-        "30"
-      ],
-      "Lightning Land": [
-        "30"
-      ],
-      "Metallic Fury": [
-        "30"
-      ],
-      "Third Flame Bomb": [
-        "30"
-      ]
-    }
-  },
-  "314054": {
-    "id": 314054,
-    "aegisName": "5th_Enc_C_1",
-    "name": "[5th] Angel Sprit Group C I",
-    "unidName": "[5th] Angel Sprit Group C I",
-    "resName": "Wolf_Orb_Above_1",
-    "description": "เพิ่ม Damage สกิล Storm Slash, Triple Laser, Eternal Slash, Destructive Hurricane, Crescive Bolt, Arbitrium 7%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Storm Slash": [
-        "7"
-      ],
-      "Triple Laser": [
-        "7"
-      ],
-      "Eternal Slash": [
-        "7"
-      ],
-      "Destructive Hurricane": [
-        "7"
-      ],
-      "Crescive Bolt": [
-        "7"
-      ],
-      "Arbitrium": [
-        "7"
-      ]
-    }
-  },
-  "314055": {
-    "id": 314055,
-    "aegisName": "5th_Enc_C_2",
-    "name": "[5th] Angel Sprit Group C II",
-    "unidName": "[5th] Angel Sprit Group C II",
-    "resName": "Wolf_Orb_Above_1",
-    "description": "เพิ่ม Damage สกิล Storm Slash, Triple Laser, Eternal Slash, Destructive Hurricane, Crescive Bolt, Arbitrium 15%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Storm Slash": [
-        "15"
-      ],
-      "Triple Laser": [
-        "15"
-      ],
-      "Eternal Slash": [
-        "15"
-      ],
-      "Destructive Hurricane": [
-        "15"
-      ],
-      "Crescive Bolt": [
-        "15"
-      ],
-      "Arbitrium": [
-        "15"
-      ]
-    }
-  },
-  "314056": {
-    "id": 314056,
-    "aegisName": "5th_Enc_C_3",
-    "name": "[5th] Angel Sprit Group C III",
-    "unidName": "[5th] Angel Sprit Group C III",
-    "resName": "Wolf_Orb_Above_1",
-    "description": "เพิ่ม Damage สกิล Storm Slash, Triple Laser, Eternal Slash, Destructive Hurricane, Crescive Bolt, Arbitrium 30%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Storm Slash": [
-        "30"
-      ],
-      "Triple Laser": [
-        "30"
-      ],
-      "Eternal Slash": [
-        "30"
-      ],
-      "Destructive Hurricane": [
-        "30"
-      ],
-      "Crescive Bolt": [
-        "30"
-      ],
-      "Arbitrium": [
-        "30"
-      ]
-    }
-  },
-  "314057": {
-    "id": 314057,
-    "aegisName": "5th_Enc_D_1",
-    "name": "[5th] Angel Sprit Group D I",
-    "unidName": "[5th] Angel Sprit Group D I",
-    "resName": "Wolf_Orb_M_Counter_1",
-    "description": "เพิ่ม Damage สกิล Genesis Ray 14%\n\nเพิ่ม Damage สกิล Mayhemic Thorn, Abyss Square, Diamond Storm, Rhythm Shooting, Explosion Blaster 7%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Genesis Ray": [
-        "14"
-      ],
-      "Mayhemic Thorns": [
-        "7"
-      ],
-      "Abyss Square": [
-        "7"
-      ],
-      "Diamond Storm": [
-        "7"
-      ],
-      "Rhythm Shooting": [
-        "7"
-      ],
-      "Explosion Blaster": [
-        "7"
-      ]
-    }
-  },
-  "314058": {
-    "id": 314058,
-    "aegisName": "5th_Enc_D_2",
-    "name": "[5th] Angel Sprit Group D II",
-    "unidName": "[5th] Angel Sprit Group D II",
-    "resName": "Wolf_Orb_M_Counter_1",
-    "description": "เพิ่ม Damage สกิล Genesis Ray 30%\n\nเพิ่ม Damage สกิล Mayhemic Thorn, Abyss Square, Diamond Storm, Rhythm Shooting, Explosion Blaster 15%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Genesis Ray": [
-        "30"
-      ],
-      "Mayhemic Thorns": [
-        "15"
-      ],
-      "Abyss Square": [
-        "15"
-      ],
-      "Diamond Storm": [
-        "15"
-      ],
-      "Rhythm Shooting": [
-        "15"
-      ],
-      "Explosion Blaster": [
-        "15"
-      ]
-    }
-  },
-  "314059": {
-    "id": 314059,
-    "aegisName": "5th_Enc_D_3",
-    "name": "[5th] Angel Sprit Group D III",
-    "unidName": "[5th] Angel Sprit Group D III",
-    "resName": "Wolf_Orb_M_Counter_1",
-    "description": "เพิ่ม Damage สกิล Genesis Ray 60%\n\nเพิ่ม Damage สกิล Mayhemic Thorn, Abyss Square, Diamond Storm, Rhythm Shooting, Explosion Blaster 30%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Genesis Ray": [
-        "60"
-      ],
-      "Mayhemic Thorns": [
-        "30"
-      ],
-      "Abyss Square": [
-        "30"
-      ],
-      "Diamond Storm": [
-        "30"
-      ],
-      "Rhythm Shooting": [
-        "30"
-      ],
-      "Explosion Blaster": [
-        "30"
-      ]
-    }
-  },
-  "314060": {
-    "id": 314060,
-    "aegisName": "5th_Enc_E_1",
-    "name": "[5th] Angel Sprit Group E I",
-    "unidName": "[5th] Angel Sprit Group E I",
-    "resName": "Wolf_Orb_Sp_1",
-    "description": "เพิ่ม Damage สกิล Noon Blast, Exorcism of Malicious Soul, Magazine for One, Kunai - Rotation, Kunai - Refraction, Hogogong Strike, Mega Sonic Blow 7%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Noon Blast": [
-        "7"
-      ],
-      "Exorcism of Malicious Soul": [
-        "7"
-      ],
-      "Magazine for One": [
-        "7"
-      ],
-      "Kunai - Rotation": [
-        "7"
-      ],
-      "Kunai - Refraction": [
-        "7"
-      ],
-      "Hogogong Strike": [
-        "7"
-      ],
-      "Mega Sonic Blow": [
-        "7"
-      ]
-    }
-  },
-  "314061": {
-    "id": 314061,
-    "aegisName": "5th_Enc_E_2",
-    "name": "[5th] Angel Sprit Group E II",
-    "unidName": "[5th] Angel Sprit Group E II",
-    "resName": "Wolf_Orb_Sp_1",
-    "description": "เพิ่ม Damage สกิล Noon Blast, Exorcism of Malicious Soul, Magazine for One, Kunai - Rotation, Kunai - Refraction, Hogogong Strike, Mega Sonic Blow 15%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Noon Blast": [
-        "15"
-      ],
-      "Exorcism of Malicious Soul": [
-        "15"
-      ],
-      "Magazine for One": [
-        "15"
-      ],
-      "Kunai - Rotation": [
-        "15"
-      ],
-      "Kunai - Refraction": [
-        "15"
-      ],
-      "Hogogong Strike": [
-        "15"
-      ],
-      "Mega Sonic Blow": [
-        "15"
-      ]
-    }
-  },
-  "314062": {
-    "id": 314062,
-    "aegisName": "5th_Enc_E_3",
-    "name": "[5th] Angel Sprit Group E III",
-    "unidName": "[5th] Angel Sprit Group E III",
-    "resName": "Wolf_Orb_Sp_1",
-    "description": "เพิ่ม Damage สกิล Noon Blast, Exorcism of Malicious Soul, Magazine for One, Kunai - Rotation, Kunai - Refraction, Hogogong Strike, Mega Sonic Blow 30%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Noon Blast": [
-        "30"
-      ],
-      "Exorcism of Malicious Soul": [
-        "30"
-      ],
-      "Magazine for One": [
-        "30"
-      ],
-      "Kunai - Rotation": [
-        "30"
-      ],
-      "Kunai - Refraction": [
-        "30"
-      ],
-      "Hogogong Strike": [
-        "30"
-      ],
-      "Mega Sonic Blow": [
-        "30"
-      ]
-    }
-  },
-  "314063": {
-    "id": 314063,
-    "aegisName": "5th_Enc_F_1",
-    "name": "[5th] Angel Sprit Group F I",
-    "unidName": "[5th] Angel Sprit Group F I",
-    "resName": "Wolf_Orb_Hp_1",
-    "description": "เพิ่ม Damage สกิล Midnight Kick, Talisman of Four Bearing God, The Vigilante at Night, Cold Blooded Cannon, Darkening Cannon, Hyunrok Cannon, Jack frost Nova 7%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Midnight Kick": [
-        "7"
-      ],
-      "Talisman of Four Bearing God": [
-        "7"
-      ],
-      "The Vigilante at Night": [
-        "7"
-      ],
-      "Cold Blooded Cannon": [
-        "7"
-      ],
-      "Darkening Cannon": [
-        "7"
-      ],
-      "Hyunrok Cannon": [
-        "7"
-      ],
-      "Jack Frost Nova": [
-        "7"
-      ]
-    }
-  },
-  "314064": {
-    "id": 314064,
-    "aegisName": "5th_Enc_F_2",
-    "name": "[5th] Angel Sprit Group F II",
-    "unidName": "[5th] Angel Sprit Group F II",
-    "resName": "Wolf_Orb_Hp_1",
-    "description": "เพิ่ม Damage สกิล Midnight Kick, Talisman of Four Bearing God, The Vigilante at Night, Cold Blooded Cannon, Darkening Cannon, Hyunrok Cannon, Jack frost Nova 15%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Midnight Kick": [
-        "15"
-      ],
-      "Talisman of Four Bearing God": [
-        "15"
-      ],
-      "The Vigilante at Night": [
-        "15"
-      ],
-      "Cold Blooded Cannon": [
-        "15"
-      ],
-      "Darkening Cannon": [
-        "15"
-      ],
-      "Hyunrok Cannon": [
-        "15"
-      ],
-      "Jack Frost Nova": [
-        "15"
-      ]
-    }
-  },
-  "314065": {
-    "id": 314065,
-    "aegisName": "5th_Enc_F_3",
-    "name": "[5th] Angel Sprit Group F III",
-    "unidName": "[5th] Angel Sprit Group F III",
-    "resName": "Wolf_Orb_Hp_1",
-    "description": "เพิ่ม Damage สกิล Midnight Kick, Talisman of Four Bearing God, The Vigilante at Night, Cold Blooded Cannon, Darkening Cannon, Hyunrok Cannon, Jack frost Nova 30%\n\nความสามารถของไอเท็มชิ้นนี้จะถูกลบหลังปิดปรับปรุงเซิร์ฟเวอร์วันที่ 23 ตุลาคม 2568",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {
-      "Midnight Kick": [
-        "30"
-      ],
-      "Talisman of Four Bearing God": [
-        "30"
-      ],
-      "The Vigilante at Night": [
-        "30"
-      ],
-      "Cold Blooded Cannon": [
-        "30"
-      ],
-      "Darkening Cannon": [
-        "30"
-      ],
-      "Hyunrok Cannon": [
-        "30"
-      ],
-      "Jack Frost Nova": [
-        "30"
-      ]
-    }
-  },
   "314181": {
     "id": 314181,
     "aegisName": "",
@@ -168115,14 +167427,10 @@
         "GRADE[me==A]===5"
       ],
       "melee": [
-        "3",
-        "7===3",
-        "9===3"
+        "3"
       ],
       "range": [
-        "3",
-        "7===3",
-        "9===3"
+        "3"
       ],
       "perfectHit": [
         "GRADE[me==D]===3",
@@ -214795,9 +214103,6 @@
       "hp": [
         "1---100"
       ],
-      "m_element_all": [
-        "3---4"
-      ],
       "aspd": [
         "7===2"
       ],
@@ -214809,6 +214114,9 @@
       ],
       "Exorcism of Malicious Soul": [
         "12===15"
+      ],
+      "m_my_element_all": [
+        "3---4"
       ]
     }
   },
@@ -214956,9 +214264,6 @@
       "hp": [
         "1---500"
       ],
-      "m_element_all": [
-        "3---8"
-      ],
       "cd__Exorcism of Malicious Soul": [
         "9===0.3"
       ],
@@ -214984,6 +214289,9 @@
       ],
       "acd": [
         "GRADE[me==A]===15"
+      ],
+      "m_my_element_all": [
+        "3---8"
       ]
     }
   },
@@ -224625,7 +223933,7 @@
         "EQUIP[Old Bone Circlet]2---3"
       ],
       "p_race_all": [
-        "EQUIP[Old Rune Circlet]12===5"
+        "EQUIP[Old Bone Circlet]12===5"
       ],
       "Axe Tornado": [
         "EQUIP[Old Driver Band (Red)]2---3"
@@ -230560,13 +229868,13 @@
         "SUM[pow==100]===10",
         "SUM[con==100]===10"
       ],
-      "m_element_all": [
+      "criDmg": [
+        "SUM[crt==100]===10"
+      ],
+      "m_my_element_all": [
         "USED[Merchant||Super Novice]SUM[level==20]---1",
         "SUM[spl==100]===10",
         "SUM[con==100]===10"
-      ],
-      "criDmg": [
-        "SUM[crt==100]===10"
       ]
     }
   },
@@ -230603,13 +229911,13 @@
         "SUM[pow==100]===6",
         "SUM[con==100]===6"
       ],
-      "m_element_all": [
+      "criDmg": [
+        "SUM[crt==100]===6"
+      ],
+      "m_my_element_all": [
         "USED[Merchant||Super Novice]SUM[level==20]---1",
         "SUM[spl==100]===6",
         "SUM[con==100]===6"
-      ],
-      "criDmg": [
-        "SUM[crt==100]===6"
       ]
     }
   },
@@ -230646,13 +229954,13 @@
         "SUM[pow==100]===4",
         "SUM[con==100]===4"
       ],
-      "m_element_all": [
+      "criDmg": [
+        "SUM[crt==100]===4"
+      ],
+      "m_my_element_all": [
         "USED[Merchant||Super Novice]SUM[level==30]---1",
         "SUM[spl==100]===4",
         "SUM[con==100]===4"
-      ],
-      "criDmg": [
-        "SUM[crt==100]===4"
       ]
     }
   },
@@ -235594,6 +234902,9 @@
       ],
       "aspd": [
         "EQUIP[Lindy Hop]REFINE[weapon==12]===2"
+      ],
+      "chance__agi": [
+        "EQUIP[Juliette D Rachel]REFINE[weapon==10]===20"
       ]
     }
   },
@@ -266601,7 +265912,7 @@
       "matkPercent": [
         "10"
       ],
-      "Flamen": [
+      "Framen": [
         "10",
         "GRADE[weapon==D]===5",
         "GRADE[weapon==C]===8",
@@ -271126,10 +270437,6 @@
         "11===15",
         "GRADE[me==C]===10"
       ],
-      "m_element_all": [
-        "3---2",
-        "7===25"
-      ],
       "sMatk": [
         "9===5",
         "GRADE[me==A]===10"
@@ -271140,6 +270447,10 @@
       ],
       "spl": [
         "GRADE[me==B]===5"
+      ],
+      "m_my_element_all": [
+        "3---2",
+        "7===25"
       ]
     }
   },
@@ -272278,7 +271589,7 @@
         "level:15(1-195)---3"
       ],
       "range": [
-        "REFINE[7]LEARN_SKILL[Vigor condensation==1]---1"
+        "REFINE[7]LEARN_SKILL[Vigor condensation==1]---2"
       ],
       "spPercent": [
         "9===10"
@@ -272331,9 +271642,6 @@
       "sp": [
         "1---20"
       ],
-      "spPercent": [
-        "REFINE[7]LEARN_SKILL[Chain Combo==1]---2"
-      ],
       "Sky Blow": [
         "9===25",
         "13===15"
@@ -272347,6 +271655,9 @@
       ],
       "melee": [
         "11===15"
+      ],
+      "hpPercent": [
+        "REFINE[7]LEARN_SKILL[Chain Combo==1]---2"
       ]
     }
   },
@@ -273132,12 +272443,6 @@
         "11===20"
       ],
       "p_size_l": [
-        "11===20"
-      ],
-      "m_size_m": [
-        "11===20"
-      ],
-      "m_size_l": [
         "11===20"
       ]
     }
@@ -278205,7 +277510,7 @@
       "matk": [
         "210"
       ],
-      "Flamen": [
+      "Framen": [
         "2---5"
       ],
       "m_my_element_all": [
@@ -278730,9 +278035,6 @@
       ],
       "m_race_all": [
         "9===15"
-      ],
-      "m_my_element_neutral": [
-        "GRADE[weapon==C]===15"
       ]
     }
   },
@@ -278822,7 +278124,7 @@
       "matk": [
         "230"
       ],
-      "Flamen": [
+      "Framen": [
         "2---7",
         "GRADE[weapon==C]===10"
       ],
@@ -285913,6 +285215,14 @@
       ],
       "m_size_all": [
         "11===15"
+      ],
+      "Soul Expansion": [
+        "9===25",
+        "13===15"
+      ],
+      "m_my_element_ghost": [
+        "REFINE[7]LEARN_SKILL[Mystical Amplification==1]---1",
+        "11===15"
       ]
     }
   },
@@ -286942,9 +286252,6 @@
       "vct": [
         "7===15"
       ],
-      "m_size_all": [
-        "9===20"
-      ],
       "acd": [
         "11===15"
       ],
@@ -286953,6 +286260,12 @@
       ],
       "m_element_all": [
         "GRADE[me==B]===10"
+      ],
+      "m_my_element_fire": [
+        "9===15"
+      ],
+      "m_my_element_wind": [
+        "9===15"
       ]
     }
   },
@@ -287680,10 +286993,6 @@
         "EQUIP[Orrivane Crown (Arch Mage)]GRADE[headUpper==A]REFINE[weapon,headUpper==22]===10",
         "GRADE[weapon==C]===10"
       ],
-      "m_element_all": [
-        "7===15",
-        "GRADE[weapon==B]===10"
-      ],
       "m_my_element_dark": [
         "EQUIP[Orrivane Crown (Arch Mage)]===10"
       ],
@@ -287697,6 +287006,10 @@
       ],
       "cd__Mystery Illusion": [
         "EQUIP[Orrivane Crown (Arch Mage)]GRADE[headUpper==A]REFINE[weapon,headUpper==22]===1"
+      ],
+      "m_my_element_all": [
+        "7===15",
+        "GRADE[weapon==B]===10"
       ]
     }
   },
@@ -288121,9 +287434,6 @@
       ],
       "m_size_all": [
         "11===15"
-      ],
-      "m_my_element_dark": [
-        "13===25"
       ]
     }
   },
@@ -289100,10 +288410,6 @@
         "EQUIP[Orrivane Crown (Shinkiro & Shiranui)]GRADE[headUpper==A]REFINE[weapon,headUpper==22]===10",
         "GRADE[weapon==C]===10"
       ],
-      "m_element_all": [
-        "7===15",
-        "GRADE[weapon==B]===10"
-      ],
       "m_my_element_water": [
         "EQUIP[Orrivane Crown (Shinkiro & Shiranui)]===10"
       ],
@@ -289117,6 +288423,10 @@
       ],
       "cd__Cold Blooded Cannon": [
         "EQUIP[Orrivane Crown (Shinkiro & Shiranui)]GRADE[headUpper==A]REFINE[weapon,headUpper==22]===0.1"
+      ],
+      "m_my_element_all": [
+        "7===15",
+        "GRADE[weapon==B]===10"
       ]
     }
   },
@@ -301866,9 +301176,6 @@
       "all"
     ],
     "script": {
-      "m_element_all": [
-        "3---2"
-      ],
       "sMatk": [
         "3---2"
       ],
@@ -301886,6 +301193,9 @@
       ],
       "m_class_boss": [
         "10===10"
+      ],
+      "m_my_element_all": [
+        "3---2"
       ]
     }
   },
