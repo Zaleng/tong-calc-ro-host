@@ -106,7 +106,7 @@
   }, true);
   document.addEventListener('click', hide, true);
 
-  document.addEventListener('mouseover', async e => {
+  async function show(e) {
     const target = e.target;
     if (!(target instanceof Element) || target.closest('#item-tip')) return;
     if (noHover.matches || Date.now() - lastTouch < 1500) return;
@@ -121,15 +121,20 @@
     tip.innerHTML = render(it);
     tip.style.display = 'block';
     place(e);
-  });
+  }
+  document.addEventListener('mouseover', show);
 
   document.addEventListener('mousemove', e => {
     if (tip.style.display === 'block') place(e);
+    else if (current === e.target) show(e); // ถูกซ่อนไปโดยที่เมาส์ยังอยู่ที่เดิม
   });
 
   document.addEventListener('mouseout', e => {
     if (!e.relatedTarget) tip.style.display = 'none';
   });
 
-  document.addEventListener('scroll', () => { tip.style.display = 'none'; }, true);
+  // ซ่อนเฉพาะเมื่อส่วนที่เลื่อนมีไอเทมที่ชี้อยู่
+  document.addEventListener('scroll', e => {
+    if (current && e.target.contains(current)) tip.style.display = 'none';
+  }, true);
 })();

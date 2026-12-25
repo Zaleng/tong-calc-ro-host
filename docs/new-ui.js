@@ -19,7 +19,7 @@ ${N}[class*="item_label_weapon"],${N}[class*="item_label_leftWeapon"]{--c:#ff6b6
 ${N}[class*="item_label_head"]{--c:#5ec8ff!important}
 ${N}[class*="item_label_def"],${N}[class*="item_label_shield"]{--c:#69db8c!important}
 ${N}[class*="item_label_acc"]{--c:#f2c14e!important}
-${N}app-ro-calculator>div>div:first-child>[class*="item_label_"].ui-empty{display:none}
+${N}app-ro-calculator>div>div:first-child>[class*="item_label_"]:has(>[hidden]:only-child){display:none}
 ${N}.p-accordion-tab{margin-bottom:.6rem}
 ${N}.p-accordion .p-accordion-header .p-accordion-header-link{border-radius:10px;background:var(--surface-card);border:1px solid var(--surface-border);border-left:6px solid var(--primary-color);font-size:1.1rem}
 ${N}.p-accordion .p-accordion-content{background:var(--surface-card);border-color:var(--surface-border);border-radius:0 0 10px 10px}
@@ -77,7 +77,5 @@ ${N}::-webkit-scrollbar-button{display:none}
   }
 
   apply(mode);
-  const hideEmpty = () => document.querySelectorAll('app-ro-calculator>div>div:first-child>[class*="item_label_"]')
-    .forEach((el) => el.classList.toggle('ui-empty', ![...el.querySelectorAll('.p-dropdown')].some((d) => d.offsetHeight > 0)));
-  setInterval(() => { document.querySelectorAll('.ui-empty').forEach((el) => el.classList.remove('ui-empty')); hideEmpty(); addSetting(); }, 700);
+  setInterval(() => { addSetting(); }, 700);
 })();
