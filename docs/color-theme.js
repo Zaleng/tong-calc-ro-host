@@ -9,6 +9,7 @@
   // ground = พื้นหลัง, card = กล่อง, border = เส้นขอบ, main = สีเน้น
   const THEMES = {
     default: { name: 'Default', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#81c784' },
+    royal:   { name: 'Royal Gold',   ground: '#0e0c1d', card: '#1a1733', border: '#3b3566', main: '#f2c14e', light: '#f7d27e', dark: '#e0a92f' },
     ocean:   { name: 'Ocean Blue',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
     violet:  { name: 'Violet',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
     sakura:  { name: 'Sakura Pink',    ground: '#261a22', card: '#33222d', border: '#57394b', main: '#f48fb1', light: '#f8b6cc', dark: '#ee6c98' },
@@ -88,6 +89,12 @@
       box.lastChild.appendChild(b);
     }
     scale.parentNode.insertBefore(box, scale);
+    // ซ่อนธีมชุดเก่า (Bootstrap, Material, PrimeOne)
+    scale.parentNode.querySelectorAll('h5').forEach((h) => {
+      if (!/^(Bootstrap|Material Design|PrimeOne)/.test(h.textContent.trim())) return;
+      h.style.display = 'none';
+      if (h.nextElementSibling) h.nextElementSibling.style.display = 'none';
+    });
     mark();
   }
 
