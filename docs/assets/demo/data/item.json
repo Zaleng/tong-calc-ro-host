@@ -109543,14 +109543,14 @@
     "location": null,
     "compositionPos": 65535,
     "script": {
-      "Rapid Smiting": [
+      "p_size_all": [
+        "GRADE[weapon==C]===10"
+      ],
+      "Shield Chain": [
         "10",
         "GRADE[weapon==D]===7",
         "GRADE[weapon==B]===8",
         "GRADE[weapon==A]===10"
-      ],
-      "p_size_all": [
-        "GRADE[weapon==C]===10"
       ]
     }
   },
@@ -259789,7 +259789,7 @@
       "matk": [
         "160",
         "1---2",
-        "level:15---3",
+        "level:15(1-180)---3",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]20"
       ],
       "m_my_element_holy": [
@@ -259801,7 +259801,7 @@
       ],
       "atk": [
         "1---2",
-        "level:15---3"
+        "level:15(1-180)---3"
       ],
       "range": [
         "9===10",
@@ -259811,14 +259811,14 @@
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]10"
       ],
       "Genesis Ray": [
-        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15---1",
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15(1-180)---1",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]ACTIVE_SKILL[Cure]===20"
       ],
       "aspd": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]2"
       ],
       "Banishing Point": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---2",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---2",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Spear Quicken]===35"
       ]
     }
@@ -259908,6 +259908,9 @@
         "11===15"
       ],
       "range": [
+        "11===15"
+      ],
+      "melee": [
         "11===15"
       ]
     }
@@ -260388,9 +260391,6 @@
         "2---6",
         "GRADE[weapon==C]===10"
       ],
-      "Rapid Smiting": [
-        "3---15"
-      ],
       "range": [
         "4---3"
       ],
@@ -260399,6 +260399,9 @@
       ],
       "pAtk": [
         "GRADE[weapon==B]===2"
+      ],
+      "Shield Chain": [
+        "3---15"
       ]
     }
   },
