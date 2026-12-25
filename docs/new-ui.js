@@ -10,8 +10,8 @@
 ${N}body{font-family:'Chakra Petch',var(--font-family)}
 ${N}.p-inputtext,${N}.p-dropdown,${N}.p-button,${N}.p-multiselect{border-radius:8px}
 /* หน้าต่างตัวละคร */
-${N}app-ro-calculator>div>div:first-child>div:first-child{background:var(--surface-card);border:1px solid var(--surface-border);border-radius:14px;padding:0 .75rem .75rem;margin-bottom:1rem;overflow:hidden}
-${N}app-ro-calculator>div>div:first-child>div:first-child::before,${N}app-ro-calculator>div>div:last-child::before{display:block;width:calc(100% + 1.5rem);margin:0 -.75rem .7rem;padding:.55rem .9rem;background:linear-gradient(90deg,var(--primary-color),transparent 85%);color:var(--primary-color-text);font-weight:700;font-size:1.15rem}
+${N}app-ro-calculator>div>div:first-child>div:first-child{background:var(--surface-card);border:1px solid var(--surface-border);border-radius:14px;padding:0 .75rem .75rem;margin-bottom:1rem}
+${N}app-ro-calculator>div>div:first-child>div:first-child::before,${N}app-ro-calculator>div>div:last-child::before{display:block;width:calc(100% + 1.5rem);margin:0 -.75rem .7rem;padding:.55rem .9rem;background:linear-gradient(90deg,var(--primary-color),transparent 85%);color:var(--primary-color-text);font-weight:700;font-size:1.15rem;border-radius:13px 13px 0 0}
 ${N}app-ro-calculator>div>div:first-child>div:first-child::before{content:'Character'}
 /* การ์ดของสวมใส่ แถบสีบอกประเภท */
 ${N}app-ro-calculator>div>div:first-child>[class*="item_label_"]{--c:#8f86c9;background:var(--surface-card);border:1px solid var(--surface-border);border-left:6px solid var(--c);border-radius:12px;padding:.5rem .6rem;margin:0 0 .5rem}
