@@ -7,10 +7,7 @@
   const N = 'html.ui-new ';
   const css = `
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;700&display=swap');
-html.ui-palette.ui-new{--surface-ground:#0e0c1d;--surface-card:#1a1733;--surface-border:#3b3566;--primary-color:#f2c14e;--primary-color-text:#1a1306;--surface-hover:#2a2550}
-${N}body{font-family:'Chakra Petch',var(--font-family);background:radial-gradient(1200px 600px at 20% -10%,#2b2560,transparent),var(--surface-ground);background-attachment:fixed;padding-bottom:4rem}
-html.ui-palette.ui-new .p-inputtext,html.ui-palette.ui-new .p-dropdown,html.ui-palette.ui-new .p-inputgroup-addon,html.ui-palette.ui-new .p-cascadeselect,html.ui-palette.ui-new .p-multiselect{background:#100e24;border-color:#3b3566}
-html.ui-palette.ui-new .layout-topbar{background:#14112a;border-bottom:2px solid var(--primary-color)}
+${N}body{font-family:'Chakra Petch',var(--font-family);padding-bottom:4rem}
 ${N}.p-inputtext,${N}.p-dropdown,${N}.p-button,${N}.p-multiselect{border-radius:8px}
 /* หน้าต่างตัวละคร */
 ${N}app-ro-calculator>div>div:first-child>div:first-child{background:var(--surface-card);border:1px solid var(--surface-border);border-radius:14px;padding:0 .75rem .75rem;margin-bottom:1rem;overflow:hidden}
@@ -33,6 +30,13 @@ ${N}.p-accordion .p-accordion-content{background:var(--surface-card);border-colo
   ${N}app-ro-calculator>div>div:last-child{position:sticky;top:4.2rem;max-height:calc(100vh - 8.5rem);overflow-y:auto;background:var(--surface-ground);border:1px solid var(--surface-border);border-radius:14px;padding:0 .75rem .75rem;display:block}
   ${N}app-ro-calculator>div>div:last-child::before{content:'ยา สกิล และผลคำนวณ';position:sticky;top:0;z-index:5;background:linear-gradient(90deg,var(--primary-color),var(--surface-card) 85%)}
 }
+/* แถบเลื่อนแบบบาง */
+${N}::-webkit-scrollbar,html.ui-new::-webkit-scrollbar{width:6px;height:6px}
+${N}::-webkit-scrollbar-track{background:transparent}
+${N}::-webkit-scrollbar-thumb{background:var(--surface-border);border-radius:99px}
+${N}::-webkit-scrollbar-thumb:hover{background:var(--primary-color)}
+${N}::-webkit-scrollbar-button{display:none}
+@supports not selector(::-webkit-scrollbar){html.ui-new,${N}*{scrollbar-width:thin;scrollbar-color:var(--surface-border) transparent}}
 #ui-jump{display:none}
 ${N}#ui-jump{display:flex;gap:.25rem;position:fixed;left:50%;bottom:.6rem;transform:translateX(-50%);z-index:990;max-width:calc(100vw - 1rem);overflow-x:auto;padding:.3rem;border-radius:12px;background:var(--surface-card);border:1px solid var(--surface-border)}
 #ui-jump button{white-space:nowrap;border:0;border-radius:8px;padding:.55rem .8rem;cursor:pointer;background:transparent;color:var(--text-color);font:inherit}
@@ -104,13 +108,7 @@ ${N}#ui-jump{display:flex;gap:.25rem;position:fixed;left:50%;bottom:.6rem;transf
   }
 
   apply(mode);
-  const palette = () => {
-    let c = 'default';
-    try { c = localStorage.getItem('colorTheme') || 'default'; } catch (e) {}
-    document.documentElement.classList.toggle('ui-palette', c === 'default');
-  };
-  palette();
   const hideEmpty = () => document.querySelectorAll('app-ro-calculator>div>div:first-child>[class*="item_label_"]')
     .forEach((el) => el.classList.toggle('ui-empty', ![...el.querySelectorAll('.p-dropdown')].some((d) => d.offsetHeight > 0)));
-  setInterval(() => { document.querySelectorAll('.ui-empty').forEach((el) => el.classList.remove('ui-empty')); hideEmpty(); palette(); addSetting(); refreshNav(); }, 700);
+  setInterval(() => { document.querySelectorAll('.ui-empty').forEach((el) => el.classList.remove('ui-empty')); hideEmpty(); addSetting(); refreshNav(); }, 700);
 })();
