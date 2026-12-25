@@ -112361,9 +112361,6 @@
         "9===20",
         "11===20"
       ],
-      "Severe Rainstorm": [
-        "11===20"
-      ],
       "Rhythm Shooting": [
         "11===15"
       ]
@@ -182411,8 +182408,7 @@
         "7===15"
       ],
       "range": [
-        "9===20",
-        "EQUIP[AC-B44-OSAD]REFINE[weapon==2]---5"
+        "9===20"
       ],
       "p_size_s": [
         "10===20"
@@ -182437,6 +182433,9 @@
       ],
       "Severe Rainstorm": [
         "EQUIP[MH-P89-OSAD]REFINE[weapon==2]---5"
+      ],
+      "Triangle Shot": [
+        "EQUIP[AC-B44-OSAD]REFINE[weapon==2]---5"
       ]
     }
   },
@@ -194886,9 +194885,6 @@
         "9===5",
         "GRADE[me==D]===5"
       ],
-      "acd": [
-        "11===10"
-      ],
       "cd__Impact Crater": [
         "EQUIP[Radiant Dagger&&Radiant Dagger II]GRADES[weapon==A&&leftWeapon==A&&headUpper==A]REFINE[weapon,leftWeapon,headUpper==34]LEARN_SKILL[Venom Ignition==5]===0.5"
       ],
@@ -194897,6 +194893,9 @@
       ],
       "p_element_all": [
         "GRADE[me==A]===10"
+      ],
+      "aspdPercent": [
+        "11===10"
       ]
     }
   },
@@ -214174,11 +214173,11 @@
       "atkPercent": [
         "GRADE[me==C]===5"
       ],
-      "acd": [
-        "GRADE[me==C]===10"
-      ],
       "vct": [
         "GRADE[me==A]===10"
+      ],
+      "aspdPercent": [
+        "GRADE[me==C]===10"
       ]
     }
   },
@@ -214233,11 +214232,11 @@
       "atkPercent": [
         "GRADE[me==C]===5"
       ],
-      "acd": [
-        "GRADE[me==C]===10"
-      ],
       "vct": [
         "GRADE[me==A]===10"
+      ],
+      "aspdPercent": [
+        "GRADE[me==C]===10"
       ]
     }
   },
@@ -258885,15 +258884,15 @@
         "EQUIP[Radiant Dagger II]REFINE[weapon,leftWeapon==3]---1",
         "EQUIP[Radiant Dagger II]REFINE[weapon,leftWeapon==14]===25"
       ],
-      "acd": [
-        "EQUIP[Radiant Dagger II]REFINE[weapon,leftWeapon==18]===10"
-      ],
       "pAtk": [
         "EQUIP[Radiant Dagger II]REFINE[weapon,leftWeapon==18]===5",
         "GRADE[me==A]===10"
       ],
       "atkPercent": [
         "GRADE[me==D]===5"
+      ],
+      "aspdPercent": [
+        "EQUIP[Radiant Dagger II]REFINE[weapon,leftWeapon==18]===10"
       ]
     }
   },
@@ -258927,11 +258926,11 @@
       "Impact Crater": [
         "GRADE[me==C]===10"
       ],
-      "acd": [
-        "GRADE[me==B]===5"
-      ],
       "pAtk": [
         "GRADE[me==A]===8"
+      ],
+      "aspdPercent": [
+        "GRADE[me==B]===5"
       ]
     }
   },
@@ -265051,9 +265050,6 @@
         "7===40",
         "9===50"
       ],
-      "acd": [
-        "3---2"
-      ],
       "Diamond Storm": [
         "3---5",
         "12===10",
@@ -265102,6 +265098,9 @@
       ],
       "fct__Lightening Bolt": [
         "-2.5"
+      ],
+      "aspdPercent": [
+        "3---2"
       ]
     }
   },
@@ -265208,7 +265207,7 @@
       "atkPercent": [
         "GRADE[me==D]===5"
       ],
-      "acd": [
+      "aspdPercent": [
         "GRADE[me==B]===10"
       ]
     }
@@ -282418,8 +282417,9 @@
     ],
     "script": {
       "Savage Impact": [
-        "10",
+        "5",
         "SUM[level==220]===5",
+        "9===10",
         "11===10",
         "GRADE[weapon==C]===5",
         "GRADE[weapon==B]===10"
@@ -282437,9 +282437,6 @@
       "criDmg": [
         "7===10",
         "GRADE[weapon==D]===15"
-      ],
-      "aspdPercent": [
-        "9===10"
       ],
       "cri": [
         "10===10",
