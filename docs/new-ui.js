@@ -67,7 +67,7 @@ ${N}::-webkit-scrollbar-button{display:none}
     const box = document.createElement('div');
     box.id = 'ui-design';
     box.innerHTML = '<h5>Design</h5>';
-    [['new', 'แบบใหม่'], ['classic', 'แบบเดิม']].forEach(([m, text]) => {
+    [['new', 'New'], ['classic', 'Classic']].forEach(([m, text]) => {
       const b = button(text, () => apply(m));
       b.dataset.mode = m;
       box.appendChild(b);
