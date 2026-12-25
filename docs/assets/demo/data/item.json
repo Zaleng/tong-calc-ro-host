@@ -17629,13 +17629,13 @@
       ],
       "matk": [
         "EQUIP[Black Cat]5",
-        "1===-2",
-        "2===-2",
-        "3===-2",
-        "4===-2",
-        "5===-2",
-        "6===-2",
-        "1---2"
+        "1===-3",
+        "2===-3",
+        "3===-3",
+        "4===-3",
+        "5===-3",
+        "6===-3",
+        "1---3"
       ],
       "hit": [
         "EQUIP[Black Cat]5"
@@ -22338,7 +22338,11 @@
       "Merchant",
       "Druid"
     ],
-    "script": {}
+    "script": {
+      "p_race_brute": [
+        "15"
+      ]
+    }
   },
   "16018": {
     "id": 16018,
@@ -23455,6 +23459,12 @@
       ],
       "range": [
         "11===5"
+      ],
+      "chance__dex": [
+        "EQUIP[Ancient Hero Boots]===20"
+      ],
+      "chance__bowRange": [
+        "EQUIP[Ancient Hero Boots]===20"
       ]
     }
   },
@@ -30581,7 +30591,7 @@
     "name": "Claw Sword [2]",
     "unidName": "Bastard Sword",
     "resName": "Ein_BHSWORD",
-    "description": "เครื่องมือที่ใช้ในการจัดการเศษซากต่าง ๆ ที่เหลืออยู่เขตก่อสร้าง\nสามารถนำไปใช้ประโยชน์ได้อย่างหลากหลาย\n^ffffff_^000000\nATK +15%, CRI +5\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Critical Damage 25%, ASPD +10%\nเมื่ออัพเกรดถึงขั้น 9 เมื่อโจมตีทางกายภาพ มีโอกาสที่จะเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 20% เป็นเวลา 5 วินาที\nเมื่ออัพเกรดถึงขั้น 11, CRI +7, ลด Delay หลังใช้สกิล 20%\n^ffffff_^000000\nประเภท : ^777777Two-Handed Sword^000000 พลังโจมตี : ^777777300^000000\nน้ำหนัก : ^777777350^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777Rune Knight^000000",
+    "description": "เครื่องมือที่ใช้ในการจัดการเศษซากต่าง ๆ ที่เหลืออยู่เขตก่อสร้าง\nสามารถนำไปใช้ประโยชน์ได้อย่างหลากหลาย\n^ffffff_^000000\nATK +15%, CRI +5\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Critical Damage 25%, ASPD +10%\nเมื่ออัพเกรดถึงขั้น 9 เมื่อโจมตีทางกายภาพ มีโอกาสที่จะเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 20% เป็นเวลา 10 วินาที\nเมื่ออัพเกรดถึงขั้น 11, CRI +7, ลด Delay หลังใช้สกิล 20%\n^ffffff_^000000\nประเภท : ^777777Two-Handed Sword^000000 พลังโจมตี : ^777777300^000000\nน้ำหนัก : ^777777350^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777Rune Knight^000000",
     "slots": 2,
     "itemTypeId": 1,
     "itemSubTypeId": 258,
@@ -62652,7 +62662,7 @@
         "REFINE[7]LEARN_SKILL[Weaponry Research==1]---0.1"
       ],
       "atk": [
-        "level:10---6"
+        "level:10(1-160)---6"
       ]
     }
   },
@@ -76622,7 +76632,7 @@
     "unidName": "학술제 쌀과자",
     "resName": "24_A_Ev_Rice",
     "unidResName": "24_A_Ev_Rice",
-    "description": "A crispy and savory rice snack. Individually wrapped, making it easy to grab and eat.\n^ffffff_^000000\nFor 15 minutes, CRI + 15, increases Physical/Magical damage to all size enemies by 10%.\n^ffffff_^000000\n^ff0000(This item will be removed when the event ends.) ^000000\nWeight: ^7777771^000000",
+    "description": "ขนมข้าวกรอบหอมมัน บรรจุแยกเป็นชิ้น หยิบกินทีละชิ้นได้สะดวก\n^ffffff_^000000\nCRI + 15, เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกขนาด 10% เป็นเวลา 15 นาที\n^ffffff_^000000\n^ff0000(ไอเท็มนี้จะถูกลบออกหลังสิ้นสุดระยะเวลากิจกรรม) ^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 3333,
     "itemSubTypeId": 768,
@@ -76653,7 +76663,7 @@
     "unidName": "학술제 버터과자",
     "resName": "24_A_Ev_Butter",
     "unidResName": "24_A_Ev_Butter",
-    "description": "A rich and sweet butter cookie. It seems to be the most popular among the symposium snacks.\n^ffffff_^000000\nFor 15 minutes, FLEE + 30, increases melee and ranged physical damage by 12%, increases all elemental magic damage by 12%.\n^ffffff_^000000\n^ff0000(This item will be removed when the event ends.) ^000000\nWeight: ^7777771^000000",
+    "description": "ขนมเนยรสเข้มข้น หวานละมุน ดูเหมือนจะเป็นขนมที่ได้รับความนิยมที่สุดในงาน Academic Festival\n^ffffff_^000000\nFLEE + 30, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 12%, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 12% เป็นเวลา 15 นาที\n^ffffff_^000000\n^ff0000(ไอเท็มนี้จะถูกลบออกหลังสิ้นสุดระยะเวลากิจกรรม) ^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 3333,
     "itemSubTypeId": 768,
@@ -76687,7 +76697,7 @@
     "unidName": "학술제 커피스틱",
     "resName": "24_A_Ev_Coffee",
     "unidResName": "24_A_Ev_Coffee",
-    "description": "A reliable companion for overnight research. Highly praised at the symposium.\nIt dissolves well even in cold water.\n^ffffff_^000000\nFor 15 minutes, ATK + 15%, MATK + 15%, reduces variable casting time by 10%.\n^ffffff_^000000\n^ff0000(This item will be removed when the event ends.) ^000000\nWeight: ^7777771^000000",
+    "description": "เพื่อนคู่ใจสำหรับการวิจัยโต้รุ่ง ได้รับเสียงตอบรับอย่างดีในงาน Academic Festival\nแม้ใส่ลงในน้ำเย็นก็ละลายเข้ากันได้ดี\n^ffffff_^000000\nATK + 15%, MATK + 15%, ลดระยะเวลาร่ายแบบแปรผัน 10% เป็นเวลา 15 นาที\n^ffffff_^000000\n^ff0000(ไอเท็มนี้จะถูกลบออกหลังสิ้นสุดระยะเวลากิจกรรม) ^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 3333,
     "itemSubTypeId": 768,
@@ -91273,7 +91283,7 @@
     "unidName": null,
     "resName": "UnknownCard",
     "unidResName": null,
-    "description": "For every 10 Base Levels:\nATK +10, DEF +3, MDEF +1.\n(Effective up to Base Level 200.)\nClass : ^777777Card^000000\nEquipped on : ^777777Garment^000000\nWeight : ^7777771^000000",
+    "description": "ทุก ๆ Base Lv.10 ATK + 10, DEF + 3, MDEF + 1\n(สูงสุดถึง Base Lv.200)\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 6,
     "itemSubTypeId": 0,
@@ -91305,7 +91315,7 @@
     "unidName": null,
     "resName": "UnknownCard",
     "unidResName": null,
-    "description": "For every 10 Base Levels:\nMATK +10, DEF +3, MDEF +1.\n(Effective up to Base Level 200.)\nClass : ^777777Card^000000\nEquipped on : ^777777Garment^000000\nWeight : ^7777771^000000",
+    "description": "ทุก ๆ Base Lv.10 MATK + 10, DEF + 3, MDEF + 1\n(สูงสุดถึง Base Lv.200)\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 6,
     "itemSubTypeId": 0,
@@ -105982,7 +105992,7 @@
     "name": "Star of Spirit Lv1",
     "unidName": "Star of Spirit Lv1",
     "resName": "Star_Of_Spirit",
-    "description": "Increases heal effectiveness by 5%.\nMaxSP + 3%.\nIncreases SP recovery rate by 10%.",
+    "description": "เพิ่มปริมาณ Heal 5%\nMSP + 3%.\nเพิ่มพลังฟื้นฟู SP 10%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -106005,7 +106015,7 @@
     "name": "Star of Spirit Lv2",
     "unidName": "Star of Spirit Lv2",
     "resName": "Star_Of_Spirit",
-    "description": "Increases heal effectiveness by 7%.\nMaxSP + 5%.\nIncreases SP recovery rate by 15%.",
+    "description": "เพิ่มปริมาณ Heal 7%\nMSP + 5%.\nเพิ่มพลังฟื้นฟู SP 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -106028,7 +106038,7 @@
     "name": "Star of Spirit Lv3",
     "unidName": "Star of Spirit Lv3",
     "resName": "Star_Of_Spirit",
-    "description": "Increases heal effectiveness by 10%.\nMaxSP + 3%.\nH.Plus + 1.\nIncreases SP recovery rate by 15%.",
+    "description": "เพิ่มปริมาณ Heal 10%\nMSP + 5%.\nH.PLUS + 1.\nเพิ่มพลังฟื้นฟู SP 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -106054,7 +106064,7 @@
     "name": "Star of Spirit Lv4",
     "unidName": "Star of Spirit Lv4",
     "resName": "Star_Of_Spirit",
-    "description": "Increases heal effectiveness by 10%.\nMaxSP + 7%.\nH.Plus + 3.\nIncreases SP recovery rate by 15%.",
+    "description": "เพิ่มปริมาณ Heal 10%\nMSP + 7%.\nH.PLUS + 3.\nเพิ่มพลังฟื้นฟู SP 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -106080,7 +106090,7 @@
     "name": "Star of Spirit Lv5",
     "unidName": "Star of Spirit Lv5",
     "resName": "Star_Of_Spirit",
-    "description": "Increases heal effectiveness by 15%.\nMaxSP + 10%.\nH.Plus + 5.\nIncreases SP recovery rate by 20%.",
+    "description": "เพิ่มปริมาณ Heal 15%\nMSP + 10%.\nH.PLUS + 5.\nเพิ่มพลังฟื้นฟู SP 20%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -118901,7 +118911,7 @@
     "name": "Caster 1Lv",
     "unidName": "Caster 1Lv",
     "resName": "하늘색보석",
-    "description": "Reduces variable casting time by 2%.",
+    "description": "ลดระยะเวลาร่ายแบบแปรผัน 2%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -118924,7 +118934,7 @@
     "name": "Caster 2Lv",
     "unidName": "Caster 2Lv",
     "resName": "하늘색보석",
-    "description": "Reduces variable casting time by 4%.",
+    "description": "ลดระยะเวลาร่ายแบบแปรผัน 4%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -118947,7 +118957,7 @@
     "name": "Caster 3Lv",
     "unidName": "Caster 3Lv",
     "resName": "하늘색보석",
-    "description": "Reduces variable casting time by 6%.",
+    "description": "ลดระยะเวลาร่ายแบบแปรผัน 6%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -118970,7 +118980,7 @@
     "name": "Caster 4Lv",
     "unidName": "Caster 4Lv",
     "resName": "하늘색보석",
-    "description": "Reduces variable casting time by 8%.",
+    "description": "ลดระยะเวลาร่ายแบบแปรผัน 8%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -118993,7 +119003,7 @@
     "name": "Caster 5Lv",
     "unidName": "Caster 5Lv",
     "resName": "하늘색보석",
-    "description": "Reduces variable casting time by 10%.",
+    "description": "ลดระยะเวลาร่ายแบบแปรผัน 10%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -123886,7 +123896,7 @@
     "name": "Broken Biosphere Gem (Dragon Fishing)",
     "unidName": "Broken Biosphere Gem (Dragon Fishing)",
     "resName": "md_geffen_saph1",
-    "description": "Increases physical and magical damage against dragon and fish race monsters by 15%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Dragon, Fish 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -123918,7 +123928,7 @@
     "name": "Biosphere Gem (Dragon Fishing)",
     "unidName": "Biosphere Gem (Dragon Fishing)",
     "resName": "md_geffen_saph2",
-    "description": "Increases physical and magical damage against dragon and fish race monsters by 30%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Dragon, Fish 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -123950,7 +123960,7 @@
     "name": "Brilliant Biosphere Gem (Dragon Fishing)",
     "unidName": "Brilliant Biosphere Gem (Dragon Fishing)",
     "resName": "md_geffen_saph3",
-    "description": "Increases physical and magical damage against dragon and fish race monsters by 45%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Dragon, Fish 45%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -123982,7 +123992,7 @@
     "name": "Broken Biosphere Gem (Exor-scissor)",
     "unidName": "Broken Biosphere Gem (Exor-scissor)",
     "resName": "md_geffen_amet1",
-    "description": "Increases physical and magical damage against demon and plant race monsters by 15%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Demon, Plant 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124014,7 +124024,7 @@
     "name": "Biosphere Gem (Exor-scissor)",
     "unidName": "Biosphere Gem (Exor-scissor)",
     "resName": "md_geffen_amet2",
-    "description": "Increases physical and magical damage against demon and plant race monsters by 30%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Demon, Plant 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124046,7 +124056,7 @@
     "name": "Brilliant Biosphere Gem (Exor-scissor)",
     "unidName": "Brilliant Biosphere Gem (Exor-scissor)",
     "resName": "md_geffen_amet3",
-    "description": "Increases physical and magical damage against demon and plant race monsters by 45%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Demon, Plant 45%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124078,7 +124088,7 @@
     "name": "Broken Biosphere Gem (Vibra-rupt)",
     "unidName": "Broken Biosphere Gem (Vibra-rupt)",
     "resName": "md_geffen_jade1",
-    "description": "Increases physical and magical damage against formless and angel race monsters by 15%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Formless, Angel 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124110,7 +124120,7 @@
     "name": "Biosphere Gem (Vibra-rupt)",
     "unidName": "Biosphere Gem (Vibra-rupt)",
     "resName": "md_geffen_jade2",
-    "description": "Increases physical and magical damage against formless and angel race monsters by 30%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Formless, Angel 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124142,7 +124152,7 @@
     "name": "Brilliant Biosphere Gem (Vibra-rupt)",
     "unidName": "Brilliant Biosphere Gem (Vibra-rupt)",
     "resName": "md_geffen_jade3",
-    "description": "Increases physical and magical damage against formless and angel race monsters by 45%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Formless, Angel 45%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124174,7 +124184,7 @@
     "name": "Broken Biosphere Gem (Execu-sect)",
     "unidName": "Broken Biosphere Gem (Execu-sect)",
     "resName": "md_geffen_ruby1",
-    "description": "Increases physical and magical damage against demihuman and insect race monsters by 15%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Demi-Human, Insect 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124206,7 +124216,7 @@
     "name": "Biosphere Gem (Execu-sect)",
     "unidName": "Biosphere Gem (Execu-sect)",
     "resName": "md_geffen_ruby2",
-    "description": "Increases physical and magical damage against demihuman and insect race monsters by 30%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Demi-Human, Insect 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124238,7 +124248,7 @@
     "name": "Brilliant Biosphere Gem (Execu-sect)",
     "unidName": "Brilliant Biosphere Gem (Execu-sect)",
     "resName": "md_geffen_ruby3",
-    "description": "Increases physical and magical damage against demihuman and insect race monsters by 45%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Demi-Human, Insect 45%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124270,7 +124280,7 @@
     "name": "Broken Biosphere Gem (Hunting Divine)",
     "unidName": "Broken Biosphere Gem (Hunting Divine)",
     "resName": "md_geffen_topa1",
-    "description": "Increases physical and magical damage against brute and undead race monsters by 15%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Brute, Undead 15%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124302,7 +124312,7 @@
     "name": "Biosphere Gem (Hunting Divine)",
     "unidName": "Biosphere Gem (Hunting Divine)",
     "resName": "md_geffen_topa2",
-    "description": "Increases physical and magical damage against brute and undead race monsters by 30%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Brute, Undead 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -124334,7 +124344,7 @@
     "name": "Brilliant Biosphere Gem (Hunting Divine)",
     "unidName": "Brilliant Biosphere Gem (Hunting Divine)",
     "resName": "md_geffen_topa3",
-    "description": "Increases physical and magical damage against brute and undead race monsters by 45%.",
+    "description": "เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์เผ่า Brute, Undead 45%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -125888,7 +125898,7 @@
     "name": "Bishop's Blessing (Attack Speed)",
     "unidName": "Bishop's Blessing (Attack Speed)",
     "resName": "Cassock_Luk",
-    "description": "Increases attack speed (reduces delay after attack by 3%).\r\nIncreases attack speed (reduces delay after attack by additional 3%) depends on grade of enchanted weapon.",
+    "description": "ASPD + 3%\nASPD + 3% เพิ่มเติมต่อ Grade ของอาวุธที่สวมใส่",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -125936,7 +125946,7 @@
     "name": "Bishop's Blessing (Global Cooldown)",
     "unidName": "Bishop's Blessing (Global Cooldown)",
     "resName": "Cassock_Dex",
-    "description": "Reduces global cooldown by 3%.\r\nReduces global cooldown by additional 3% depends on grade of enchanted weapon.",
+    "description": "ลด Global Cooldown 3%\nลด Global Cooldown ลงอีก 3% ต่อ Grade ของอาวุธที่สวมใส่",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -125960,7 +125970,7 @@
     "name": "Bishop's Blessing (Perfect Hit)",
     "unidName": "Bishop's Blessing (Perfect Hit)",
     "resName": "Cassock_Agi",
-    "description": "Perfect Hit + 3.\r\nAdditional Perfect Hit + 3 depends on grade of enchanted weapon.",
+    "description": "Perfect Hit + 3%\nPerfect Hit + 3% เพิ่มเติมต่อ Grade ของอาวุธที่สวมใส่",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -125984,7 +125994,7 @@
     "name": "Bishop's Blessing (Cri)",
     "unidName": "Bishop's Blessing (Cri)",
     "resName": "Cassock_Str",
-    "description": "Cri + 3.\r\nAdditional Cri + 3 depends on grade of enchanted weapon.",
+    "description": "CRI + 3\nCRI +3 เพิ่มเติมต่อ Grade ของอาวุธที่สวมใส่",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151174,7 +151184,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Ignition Break, Dragon Breath, Dragon Breath - Water, Overbrand and Genesis Ray damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Ignition Break, Dragon Breath, Dragon Breath - Water, Overbrand, Genesis Ray 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151212,7 +151222,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Rolling Cutter, Psychic Wave and Fatal Manace damage by 30%.\nIncreases Cross Impact damage by 40%.\nIncreases Meteor Storm damage by 50%.",
+    "description": "เพิ่ม Damage สกิล Rolling Cutter, Psychic Wave, Fatal Menace 30%\nเพิ่ม Damage สกิล Cross Impact 40%\nเพิ่ม Damage สกิล Meteor Storm 50%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151250,7 +151260,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Arms Cannon, Axe Tornado, Cart Cannon, and Cart Tornado damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Arms Cannon, Axe Tornado, Cart Cannon, Cart Tornado 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151285,7 +151295,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Comet, Soul Expansion, Psychic Wave and Diamond Dust damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Comet, Soul Expansion, Psychic Wave, Diamond Dust 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151320,7 +151330,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Arrow Storm and Reverberation damage by 30%.\nIncreases Focused Arrow Strike damage by 40%.\nIncreases Severe Rainstorm damage by 50%.",
+    "description": "เพิ่ม Damage สกิล Arrow Storm, Reverberation 30%\nเพิ่ม Damage สกิล Focused Arrow Strike 40%\nเพิ่ม Damage สกิล Severe Rainstorm สกิล 50%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151355,7 +151365,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Adoramus, Tiger Cannon and Rampage Blast damage by 30%.\nIncreases Duple Light damage by 50%.",
+    "description": "เพิ่ม Damage สกิล Adoramus, Tiger Cannon, Rampage Blast 30%\nเพิ่ม Damage สกิล Duple Light 50%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151390,7 +151400,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Flaming Petals, Freezing Spear, Wind Blade and Swirling Petal damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Flaming Petals, Freezing Spear, Wind Blade, Swirling Petal 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151425,7 +151435,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Round Trip and Fire Dance damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Round Trip, Fire Dance 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151454,7 +151464,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Solar Burst and Full Moon Kick damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Solar Burst, Full Moon Kick 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151483,7 +151493,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Espa, Eswhoo and Curse Explosion damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Espa, Eswhoo, Curse Explosion 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -151515,7 +151525,7 @@
     "unidName": null,
     "resName": "Jewel_Of_Time_Ore",
     "unidResName": null,
-    "description": "Increases Catnip Meteor and Lunatic Carrot Beat damage by 30%.",
+    "description": "เพิ่ม Damage สกิล Catnip Meteor, Lunatic Carrot Beat 30%",
     "slots": 0,
     "itemTypeId": 11,
     "itemSubTypeId": 0,
@@ -187629,7 +187639,7 @@
     "unidName": "Headgear",
     "resName": "Rising_Circlet",
     "unidResName": "리본",
-    "description": "MaxHP + 500, MaxSP + 200.\r\nEvery 15 base levels, Atk + 5, Matk + 5. (Applies up to level 250)\r\nIf the user's base level is 100 or higher, Atk + 5%, Matk + 5%.\r\nIf the user's base level is 110 or higher, reduces fixed casting time by 0.5 seconds.\r\nIf the user's base level is 120 or higher, reduces variable casting time by 10%, increases attack speed (reduces delay after attack by 10%).\r\nATK + 40, MATK +40,\r\nglobal cooldown reduced by 10%,\r\nmelee/ranged physical damage increased by 15%,\r\nall attribute magic damage increased by 15%,\r\nexperience gained from monsters + 15%,\r\nphysical/magical damage to monsters of all races increased by 15% (excluding players),\r\nphysical/magical damage to enemies of all attributes and sizes increased by 15%.\r\n(Event-limited options will be deleted when the event ends.)\r\nClass: ^777777Headgear^000000 Defense: ^77777710^000000\r\nLocation: ^777777Upper^000000 Weight: ^7777770^000000\r\nArmor Level: ^7777771^000000\r\nRequired Level: ^777777100^000000\r\nJobs: ^777777All Jobs^000000",
+    "description": "Circlet ที่จัดทำขึ้นสำหรับนักผจญภัยที่เข้าร่วมงาน Academic Festival ฤดูใบไม้ร่วง\n^ffffff_^000000\nMHP + 500, MSP + 200\nทุก ๆ Base Lv.15, ATK + 5, MATK + 5 (สูงสุดจนถึง Lv.250)\nเมื่อ Base Lv.100 ขึ้นไป, ATK + 5%, MATK + 5%\nเมื่อ Base Lv.110 ขึ้นไป, ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\nเมื่อ Base Lv.120 ขึ้นไป, ลดระยะเวลาร่ายแบบแปรผัน 10%, ASPD + 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777710^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777100^000000\nเลเวล Armor : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
     "slots": 1,
     "itemTypeId": 2,
     "itemSubTypeId": 512,
@@ -217782,7 +217792,7 @@
     "name": "Boots of Good and Evil (Dragon Knight) [1]",
     "unidName": "Shoes",
     "resName": "FateSin_Boots_DK",
-    "description": "MaxHP + 500, MaxSP + 100.\r\nEvery 2 refine rate, MaxHP + 1%, MaxSP + 1%.\r\nIf refine rate is 7 or higher, Atk + 7%.\r\nIf refine rate is 9 or higher, increases melee / long ranged physical damage by 10%.\r\nIf refine rate is 11 or higher, reduces fixed casting time by 0.5 seconds.\r\n\r\n^CC3D3D[Bonus by grade]^000000\r\n[Grade D] Res + 50, Mres + 50.\r\n[Grade C] Increases physical damage against all size enemies by 10%.\r\n[Grade B] P.Atk + 7, S.Matk + 7.\r\n[Grade A] Reduces fixed casting time by 0.5 seconds.\r\nClass: ^777777Shoes^000000  Defense: ^77777720^000000\r\nWeight: ^77777760^000000\r\nArmor Level: ^7777772^000000\r\nRequired Level: ^777777210^000000\r\nJobs: ^777777Dragon Knight^000000",
+    "description": "รองเท้าที่แฝงพลังของธรรมะและอธรรมอยู่\n \nMHP + 500, MSP + 100\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 1%, MSP + 1%\nเมื่ออัพเกรดถึงขั้น 7, ATK + 7%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 10%\nเมื่ออัพเกรดถึงขั้น 11, ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\n \n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] RES + 50, MRES + 50\n[Grade C] เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%\n[Grade B] P.ATK + 7, S.MATK + 7\n[Grade A] ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777720^000000\nน้ำหนัก : ^77777760^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777210^000000\nอาชีพที่ใส่ได้ : ^777777Dragon Knight^000000",
     "slots": 1,
     "itemTypeId": 2,
     "itemSubTypeId": 516,
@@ -218381,7 +218391,7 @@
     "name": "Boots of Good and Evil (Troubadour & Trouvere) [1]",
     "unidName": "Shoes",
     "resName": "FateSin_Boots_TR",
-    "description": "MaxHP + 500, MaxSP + 100.\r\nEvery 2 refine rate, MaxHP + 1%, MaxSP + 1%.\r\nIf refine rate is 7 or higher, Atk + 7%, Matk + 7%.\r\nIf refine rate is 9 or higher, increases long ranged physical damage by 10%, increases all property magical damage by 10%.\r\nIf refine rate is 11 or higher, reduces fixed casting time by 0.5 seconds.\r\n\r\n^CC3D3D[Bonus by grade]^000000\r\n[Grade D] Res + 50, Mres + 50.\r\n[Grade C] Increases physical and magical damage against all size enemies by 10%.\r\n[Grade B] P.Atk + 7, S.Matk + 7.\r\n[Grade A] Reduces fixed casting time by 0.5 seconds.\r\nClass: ^777777Shoes^000000  Defense: ^77777720^000000\r\nWeight: ^77777760^000000\r\nRequired Level: ^777777210^000000\r\nArmor Level: ^7777772^000000\r\nJobs: ^777777Troubadour, Trouvere^000000",
+    "description": "รองเท้าที่แฝงพลังของธรรมะและอธรรมอยู่\n \nMHP + 500, MSP + 100\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 1%, MSP + 1%\nเมื่ออัพเกรดถึงขั้น 7, ATK, MATK + 7%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางกายภาพระยะไกล 10%, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 10%\nเมื่ออัพเกรดถึงขั้น 11, ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\n \n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] RES + 50, MRES + 50\n[Grade C] เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกขนาด 10%\n[Grade B] P.ATK + 7, S.MATK + 7\n[Grade A] ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777720^000000\nน้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^777777210^000000\nเลเวล Armor : ^7777772^000000\nอาชีพที่ใส่ได้ : ^777777Troubadour, Trouvere^000000",
     "slots": 1,
     "itemTypeId": 2,
     "itemSubTypeId": 516,
@@ -218524,7 +218534,7 @@
     "name": "Boots of Good and Evil (Imperial Guard) [1]",
     "unidName": "Shoes",
     "resName": "FateSin_Boots_IG",
-    "description": "MaxHP + 500, MaxSP + 100.\r\nEvery 2 refine rate, MaxHP + 1%, MaxSP + 1%.\r\nIf refine rate is 7 or higher, Atk + 7%, Matk + 7%.\r\nIf refine rate is 9 or higher, increases melee physical damage by 10%, increases holy property magical damage by 10%.\r\nIf refine rate is 11 or higher, reduces fixed casting time by 0.5 seconds.\r\n\r\n^CC3D3D[Bonus by grade]^000000\r\n[Grade D] Res + 50, Mres + 50.\r\n[Grade C] Increases physical and magical damage against all size enemies by 10%.\r\n[Grade B] P.Atk + 7, S.Matk + 7.\r\n[Grade A] Reduces fixed casting time by 0.5 seconds.\r\nClass: ^777777Shoes^000000  Defense: ^77777720^000000\r\nWeight: ^77777760^000000\r\nRequired Level: ^777777210^000000\r\nArmor Level: ^7777772^000000\r\nJobs: ^777777Imperial Guard^000000",
+    "description": "รองเท้าที่แฝงพลังของธรรมะและอธรรมอยู่\n \nMHP + 500, MSP + 100\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 1%, MSP + 1%\nเมื่ออัพเกรดถึงขั้น 7, ATK, MATK + 7%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 10%\nเมื่ออัพเกรดถึงขั้น 11, ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\n \n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] RES + 50, MRES + 50\n[Grade C] เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูทุกขนาด 10%\n[Grade B] P.ATK + 7, S.MATK + 7\n[Grade A] ลดระยะเวลาร่ายแบบคงที่ 0.5 วินาที\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777720^000000\nน้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^777777210^000000\nเลเวล Armor : ^7777772^000000\nอาชีพที่ใส่ได้ : ^777777Imperial Guard^000000",
     "slots": 1,
     "itemTypeId": 2,
     "itemSubTypeId": 516,
@@ -255139,8 +255149,7 @@
       "matk": [
         "160",
         "1---2",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]20"
       ],
       "m_my_element_fire": [
@@ -255153,8 +255162,7 @@
       ],
       "atk": [
         "1---2",
-        "level:15---3",
-        "level:195===-3"
+        "level:15(1-180)---3"
       ],
       "p_size_all": [
         "9===10"
@@ -255164,16 +255172,14 @@
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]10"
       ],
       "Meteor Storm": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15---2",
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:195===-2",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---2",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Preserve]===35"
       ],
       "acd": [
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]15"
       ],
       "Fatal Manace": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15---1",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:195===-1",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---1",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]ACTIVE_SKILL[Preserve]===20"
       ]
     }
@@ -255461,7 +255467,7 @@
         "level:15(1-195)---3"
       ],
       "m_my_element_neutral": [
-        "REFINE[7]LEARN_SKILL[Intimidate==1]---1"
+        "REFINE[7]LEARN_SKILL[Plagiarism==1]---1"
       ],
       "acd": [
         "REFINE[7]LEARN_SKILL[Back Stab==1]---1"
@@ -258960,8 +258966,7 @@
       ],
       "atk": [
         "1---3",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "REFINE[7]LEARN_SKILL[Weaponry Research==1]---3"
       ],
       "p_size_all": [
@@ -258975,16 +258980,14 @@
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]1"
       ],
       "Axe Tornado": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15---1",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:195===-1",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---1",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]ACTIVE_SKILL[Weapon Perfection]===20"
       ],
       "vct": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]10"
       ],
       "Arm Cannon": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---1",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:195===-1",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---1",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Weapon Perfection]===20"
       ]
     }
@@ -277289,6 +277292,10 @@
       ],
       "p_size_all": [
         "11===20"
+      ],
+      "Vulcan Arm": [
+        "9===25",
+        "13===15"
       ]
     }
   },
@@ -279795,8 +279802,7 @@
       ],
       "atk": [
         "1---3",
-        "SUM[level==15]---3",
-        "SUM[level==195]===-3"
+        "level:15(1-180)---3"
       ],
       "aspdPercent": [
         "REFINE[7]LEARN_SKILL[Two hand Quicken==1]---1"
@@ -279809,19 +279815,18 @@
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]===2"
       ],
       "Sonic Wave": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15---2",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:195===-2",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---2",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]ACTIVE_SKILL[Spear Dynamo]===35"
       ],
       "acd": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]===15"
       ],
       "Dragon Breath - WATER": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---1",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:195===-1",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---1",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Spear Dynamo]===20"
       ],
       "Dragon Breath": [
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---1",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Spear Dynamo]===20"
       ]
     }
@@ -279867,6 +279872,9 @@
       ],
       "chance__range": [
         "EQUIP[Ancient Hero Boots]===10"
+      ],
+      "chance__vit": [
+        "EQUIP[Ancient Hero Boots]===20"
       ]
     }
   },
@@ -280037,6 +280045,10 @@
       ],
       "p_size_all": [
         "11===15"
+      ],
+      "Wind Cutter": [
+        "9===25",
+        "13===15"
       ]
     }
   },
@@ -283184,9 +283196,6 @@
       "atkPercent": [
         "5"
       ],
-      "melee": [
-        "LEARN_SKILL[Weaponry Research==1]---1"
-      ],
       "cd__Axe Tornado": [
         "SUM[level==105]===1"
       ],
@@ -283203,6 +283212,9 @@
       "Power Swing": [
         "SUM[level==105]===25",
         "SUM[level==115]===15"
+      ],
+      "range": [
+        "LEARN_SKILL[Weaponry Research==1]---2"
       ]
     }
   },
@@ -283363,6 +283375,9 @@
       ],
       "acd": [
         "11===15"
+      ],
+      "atkPercent": [
+        "7===5"
       ]
     }
   },
@@ -283438,7 +283453,7 @@
         "7===15"
       ],
       "range": [
-        "9===10"
+        "9===15"
       ],
       "p_size_all": [
         "9===20"
@@ -288588,8 +288603,7 @@
       ],
       "atk": [
         "1---3",
-        "level:15---3",
-        "level:195===-3"
+        "level:15(1-180)---3"
       ],
       "aspdPercent": [
         "7===5"
@@ -288604,16 +288618,14 @@
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]10"
       ],
       "Focused Arrow Strike": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15---1",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:195===-1",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---1",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]ACTIVE_SKILL[Falcon Eyes]===20"
       ],
       "acd": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]15"
       ],
       "Aimed Bolt": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---2",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:195===-2",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---2",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Falcon Eyes]===35"
       ]
     }
@@ -289166,9 +289178,6 @@
         "2---3",
         "9===30"
       ],
-      "criDmg": [
-        "7===15"
-      ],
       "range": [
         "11===15"
       ],
@@ -289177,6 +289186,9 @@
       ],
       "con": [
         "GRADE[weapon==B]===1"
+      ],
+      "aspdPercent": [
+        "3---5"
       ]
     }
   },
@@ -302951,6 +302963,90 @@
     "script": {
       "aspd": [
         "1"
+      ]
+    }
+  },
+  "2747": {
+    "id": 2747,
+    "aegisName": "Black_Cat",
+    "name": "Black Cat",
+    "unidName": "Accessory",
+    "resName": "블랙캣",
+    "description": "สร้อยคอที่เป็นเครื่องหมายสัญลักษณ์ของสมาคม Rogue รู้จักกันดีในกลุ่มด้านมืด\nDex + 3\nเมื่อใส่คู่กับ Rogue's Treasure, เพิ่มความเสียหายให้กับมอนสเตอร์ขนาดใหญ่ 8% และลดระยะเวลาการร่ายเวทย์ลง 3%\nHIT +3, ความเร็วในการร่ายเพิ่มขึ้นตามอัตราการอัพเกรดของอาวุธ\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777780^000000\nอาชีพ : ^777777Stalker^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 80,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "ShadowChaser"
+    ],
+    "script": {
+      "dex": [
+        "3"
+      ]
+    }
+  },
+  "460041": {
+    "id": 460041,
+    "aegisName": null,
+    "name": "Dark Shield [1]",
+    "unidName": "Guard",
+    "resName": "죽은자의방패",
+    "description": "โล่ที่ถูกสร้างจากเจ้าแห่งความตายนามว่า Lord of the Dead\nMHP+500, MSP+150\nเมื่อทำการโจมตีทางกายภาพ มีโอกาสเล็กน้อยที่จะร่าย Coma ใส่ศัตรูเป้าหมาย\nเมื่อทำการโจมตีทางกายภาพ/เวทมนตร์ ทุก ๆ 1 วินาที มีโอกาสฟื้นฟู HP 500 เป็นเวลา 5 วินาที\nโอกาสฟื้นฟู HP เพิ่มขึ้นตามขั้นอัพเกรดของโล่\nเพิ่มความต้านทานการโจมตีธาตุ Shadow 10%\nลดความต้านทานการโจมตีธาตุ Holy 10%\n\nประเภท : ^777777Shield^000000  พลังป้องกัน : ^77777780^000000\nน้ำหนัก : ^777777180^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพที่สวมใส่ได้ : ^777777Hi-Class ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 514,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 80,
+    "weight": 180,
+    "requiredLevel": 60,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "hp": [
+        "500"
+      ],
+      "sp": [
+        "150"
+      ]
+    }
+  },
+  "460051": {
+    "id": 460051,
+    "aegisName": null,
+    "name": "Dark Shield [1]",
+    "unidName": "Guard",
+    "resName": "죽은자의방패",
+    "description": "^ff0000ไอเท็มนี้ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nโล่ที่ถูกสร้างจากเจ้าแห่งความตายนามว่า Lord of the Dead\nMHP+500, MSP+150\nเมื่อทำการโจมตีทางกายภาพ มีโอกาสเล็กน้อยที่จะร่าย Coma ใส่ศัตรูเป้าหมาย\nเมื่อทำการโจมตีทางกายภาพ/เวทมนตร์ ทุก ๆ 1 วินาที มีโอกาสฟื้นฟู HP 500 เป็นเวลา 5 วินาที\nโอกาสฟื้นฟู HP เพิ่มขึ้นตามขั้นอัพเกรดของโล่\nเพิ่มความต้านทานการโจมตีธาตุ Shadow 10%\nลดความต้านทานการโจมตีธาตุ Holy 10%\n\nประเภท : ^777777Shield^000000  พลังป้องกัน : ^77777780^000000\nน้ำหนัก : ^777777180^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 514,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 80,
+    "weight": 180,
+    "requiredLevel": 60,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "500"
+      ],
+      "sp": [
+        "150"
       ]
     }
   }
