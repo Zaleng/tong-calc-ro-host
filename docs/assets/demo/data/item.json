@@ -17143,13 +17143,13 @@
       "cri": [
         "3",
         "luk:108===5",
-        "luk:120===5",
+        "luk:120===10",
         "luk:10---1"
       ],
       "criDmg": [
         "3",
         "luk:108===10",
-        "luk:120===7",
+        "luk:120===17",
         "dex:10----2"
       ],
       "atk": [
@@ -20497,39 +20497,6 @@
         "95"
       ],
       "m_element_neutral": [
-        "10"
-      ],
-      "p_element_neutral": [
-        "10"
-      ],
-      "p_element_poison": [
-        "10"
-      ],
-      "p_element_holy": [
-        "10"
-      ],
-      "p_element_dark": [
-        "10"
-      ],
-      "p_element_ghost": [
-        "10"
-      ],
-      "p_element_undead": [
-        "10"
-      ],
-      "m_element_poison": [
-        "10"
-      ],
-      "m_element_holy": [
-        "10"
-      ],
-      "m_element_dark": [
-        "10"
-      ],
-      "m_element_ghost": [
-        "10"
-      ],
-      "m_element_undead": [
         "10"
       ]
     }
@@ -28140,12 +28107,6 @@
       ],
       "aspdPercent": [
         "3---2"
-      ],
-      "cd__Tetra Vortex": [
-        "8===10"
-      ],
-      "vct__Mystical Amplification": [
-        "11===50"
       ]
     }
   },
@@ -28837,8 +28798,7 @@
         "2---20"
       ],
       "vct": [
-        "7===10",
-        "EQUIP[Mikatsuki||Raksasa Dagger]REFINE[weapon==1]---1"
+        "7===10"
       ],
       "m_my_element_neutral": [
         "9===10"
@@ -28870,15 +28830,6 @@
         "13===0.1",
         "14===0.1",
         "15===0.1"
-      ],
-      "Flaming Petals": [
-        "EQUIP[Mikatsuki||Raksasa Dagger]REFINE[weapon==2]---5"
-      ],
-      "Freezing Spear": [
-        "EQUIP[Mikatsuki||Raksasa Dagger]REFINE[weapon==2]---5"
-      ],
-      "Wind Blade": [
-        "EQUIP[Mikatsuki||Raksasa Dagger]REFINE[weapon==2]---5"
       ]
     }
   },
@@ -29178,7 +29129,7 @@
       "atk": [
         "2---15",
         "7===30",
-        "EQUIP[Thanos Katar]REFINE[weapon==2]---20"
+        "EQUIP[Thanatos Katar]REFINE[weapon==2]---20"
       ],
       "atkPercent": [
         "9===5"
@@ -29387,8 +29338,7 @@
         "EQUIP[Illusion Goibne's Armor&&Illusion Goibne's Spaulders&&Illusion Goibne's Greaves]REFINE[headUpper,armor,garment,boot==40]20"
       ],
       "hpPercent": [
-        "EQUIP[Illusion Goibne's Armor&&Illusion Goibne's Spaulders&&Illusion Goibne's Greaves]===15",
-        "EQUIP[Illusion Goibne's Armor&&Illusion Goibne's Spaulders&&Illusion Goibne's Greaves]XREFINEX[armor==7]XREFINEX[garment==7]XREFINEX[boot==7]REFINE[headUpper==7]===10"
+        "EQUIP[Illusion Goibne's Armor&&Illusion Goibne's Spaulders&&Illusion Goibne's Greaves]===15"
       ],
       "spPercent": [
         "EQUIP[Illusion Goibne's Armor&&Illusion Goibne's Spaulders&&Illusion Goibne's Greaves]===5"
@@ -42865,7 +42815,8 @@
       "m_my_element_holy": [
         "3",
         "7===3",
-        "9===4"
+        "9===4",
+        "EQUIP[Adora Shadow Pendant&&Adora Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==2]---1"
       ],
       "m_pene_race_all": [
         "EQUIP[Arch Bishop Shadow Shield]40",
@@ -42876,9 +42827,6 @@
       ],
       "matk": [
         "1---1"
-      ],
-      "Adoramus": [
-        "EQUIP[Adora Shadow Pendant&&Adora Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==2]---1"
       ]
     }
   },
@@ -43044,7 +42992,8 @@
       "m_my_element_holy": [
         "3",
         "7===3",
-        "9===4"
+        "9===4",
+        "EQUIP[Magnus Shadow Pendant&&Magnus Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
       ],
       "m_pene_race_all": [
         "EQUIP[Arch Bishop Shadow Shield]40",
@@ -43055,9 +43004,6 @@
       ],
       "matk": [
         "1---1"
-      ],
-      "Magnus Exorcismus": [
-        "EQUIP[Magnus Shadow Pendant&&Magnus Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
       ]
     }
   },
@@ -47042,9 +46988,6 @@
       ],
       "matk": [
         "1---1"
-      ],
-      "Kunai Explosion": [
-        "EQUIP[Kunai Shadow Shield&&Kunai Shadow Armor]REFINE[shadowWeapon,shadowShield,shadowArmor==2]---1"
       ]
     }
   },
@@ -60264,6 +60207,9 @@
     "location": null,
     "compositionPos": 769,
     "script": {
+      "hp": [
+        "500"
+      ],
       "chance__p_element_neutral": [
         "EQUIP[Singing Pere Card&&Playing Pere Card]===200"
       ],
@@ -179962,7 +179908,7 @@
         "11===0.2"
       ],
       "Cart Cannon": [
-        "EQUIP[Saphir Mace-OS]REFINE[weapon==2]---4"
+        "EQUIP[Saphir Mace-OS]===4"
       ],
       "cd__Arrow Storm": [
         "EQUIP[Virtual Bow-OS]===2.5"
@@ -181318,7 +181264,7 @@
         "EQUIP[Wind Gale]===10"
       ],
       "m_my_element_neutral": [
-        "9===10",
+        "9===15",
         "EQUIP[Black Circle||Heart Whip]===10"
       ],
       "p_size_all": [
@@ -183674,8 +183620,8 @@
         "EQUIP[Vivatus Fides Scepter]===0.3"
       ],
       "Hell Plant": [
-        "EQUIP[Vivatus Fides Scepter]REFINE[weapon==3]---15",
-        "EQUIP[Vivatus Fides Scepter]GRADE[weapon==C]===25"
+        "EQUIP[Vivatus Fides Scepter]REFINE[weapon==3]---7",
+        "EQUIP[Vivatus Fides Scepter]GRADE[weapon==C]===15"
       ]
     }
   },
@@ -185625,7 +185571,7 @@
       ],
       "melee": [
         "4---7",
-        "EQUIP[The Ripper]REFINE[weapon==3]---5",
+        "EQUIP[The Ripper]REFINE[weapon==3]---10",
         "EQUIP[Evil Spell&&The Ripper]===20"
       ],
       "res": [
@@ -185648,7 +185594,7 @@
       "Impact Crater": [
         "EQUIP[The Ripper]REFINE[weapon==3]---4",
         "EQUIP[The Ripper]GRADE[weapon==B]===10",
-        "EQUIP[Evil Spell&&The Ripper]===15"
+        "EQUIP[Evil Spell&&The Ripper]===20"
       ],
       "Eternal Slash": [
         "EQUIP[Shining Light Katar]REFINE[weapon==3]---4",
@@ -189901,7 +189847,7 @@
     "id": 400715,
     "aegisName": "Rising_Circlet",
     "flavorText": "",
-    "name": "Rising Circlet [1]",
+    "name": "Event Rising Circlet [1]",
     "unidName": "Headgear",
     "resName": "Rising_Circlet",
     "unidResName": "리본",
@@ -189911,7 +189857,7 @@
     "itemSubTypeId": 512,
     "attack": null,
     "defense": 10,
-    "weight": 0,
+    "weight": 10,
     "requiredLevel": 100,
     "location": "Upper",
     "compositionPos": null,
@@ -189927,10 +189873,12 @@
         "200"
       ],
       "atk": [
-        "level:15(1-250)---5"
+        "level:15---5",
+        "40"
       ],
       "matk": [
-        "level:15(1-250)---5"
+        "level:15---5",
+        "40"
       ],
       "atkPercent": [
         "level:100===5"
@@ -189946,6 +189894,39 @@
       ],
       "aspdPercent": [
         "level:120===10"
+      ],
+      "acd": [
+        "10"
+      ],
+      "melee": [
+        "15"
+      ],
+      "range": [
+        "15"
+      ],
+      "m_my_element_all": [
+        "15"
+      ],
+      "m_race_all": [
+        "15"
+      ],
+      "p_class_all": [
+        "15"
+      ],
+      "m_element_all": [
+        "15"
+      ],
+      "p_element_all": [
+        "15"
+      ],
+      "p_size_all": [
+        "15"
+      ],
+      "m_size_all": [
+        "15"
+      ],
+      "exp": [
+        "15"
       ]
     }
   },
@@ -221735,13 +221716,19 @@
         "EQUIP[Eremes's Memory&&Twin Crown]REFINE[weapon,headUpper,boot==33]===10"
       ],
       "cd__Soul Destroyer": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]===0.1"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]===0.1",
+        "EQUIP[Eremes's Memory&&Agudo Filo]===0.1",
+        "EQUIP[Eremes's Memory&&Ripper Cross]===0.1"
       ],
       "cri": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]REFINE[weapon==4]---15"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]REFINE[weapon==4]---15",
+        "EQUIP[Eremes's Memory&&Agudo Filo]REFINE[weapon==4]---15",
+        "EQUIP[Eremes's Memory&&Ripper Cross]REFINE[weapon==4]---15"
       ],
       "ignore_size_penalty": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1",
+        "EQUIP[Eremes's Memory&&Agudo Filo&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1",
+        "EQUIP[Eremes's Memory&&Ripper Cross&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1"
       ],
       "range": [
         "EQUIP[Gertie's Memory]REFINE[weapon==4]---15"
@@ -304868,6 +304855,58 @@
       ]
     }
   },
+  "9400715": {
+    "id": 9400715,
+    "aegisName": "Rising_Circlet2",
+    "flavorText": "",
+    "name": "Rising Circlet [1]",
+    "unidName": "Headgear",
+    "resName": "Rising_Circlet",
+    "unidResName": "리본",
+    "description": "MaxHP + 500, MaxSP + 200.\r\nEvery 15 base levels, Atk + 5, Matk + 5. (Applies up to level 250)\r\nIf the user's base level is 100 or higher, Atk + 5%, Matk + 5%.\r\nIf the user's base level is 110 or higher, reduces fixed casting time by 0.5 seconds.\r\nIf the user's base level is 120 or higher, reduces variable casting time by 10%, increases attack speed (reduces delay after attack by 10%).\r\nClass: ^777777Headgear^000000 Defense: ^77777710^000000\r\nLocation: ^777777Upper^000000 Weight: ^7777770^000000\r\nArmor Level: ^7777771^000000\r\nRequired Level: ^777777100^000000\r\nJobs: ^777777All Jobs^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "attack": null,
+    "defense": 10,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "500"
+      ],
+      "sp": [
+        "200"
+      ],
+      "atk": [
+        "level:15(1-250)---5"
+      ],
+      "matk": [
+        "level:15(1-250)---5"
+      ],
+      "atkPercent": [
+        "level:100===5"
+      ],
+      "matkPercent": [
+        "level:100===5"
+      ],
+      "fct": [
+        "level:110===0.5"
+      ],
+      "vct": [
+        "level:120===10"
+      ],
+      "aspdPercent": [
+        "level:120===10"
+      ]
+    }
+  },
   "27427999": {
     "id": 27427999,
     "aegisName": null,
@@ -305177,9 +305216,6 @@
     ],
     "script": {
       "dex": [
-        "3"
-      ],
-      "hit": [
         "3"
       ]
     }
@@ -305700,63 +305736,5 @@
       "Swordman"
     ],
     "script": {}
-  },
-  "13076": {
-    "id": 13076,
-    "aegisName": "Raksasa_Dagger_1",
-    "name": "Raksasa Dagger [1]",
-    "unidName": "Dagger",
-    "resName": "나찰검",
-    "description": "เพียงแค่มีมีดเล่มนี้ก็สามารถควบคุมและจัดการกับ skill ต่างๆ ของนินจาได้ ซึ่งเป็นที่นิยมมากในหมู่นินจาระดับสูงๆ มันมีความสามารถสูงกว่า Asura\nINT + 3, MATK + 100.\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^777777120^000000\nน้ำหนัก : ^77777760^000000\nอาวุธ Lv : ^7777773^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Ninja Cls^000000",
-    "slots": 1,
-    "itemTypeId": 1,
-    "itemSubTypeId": 256,
-    "itemLevel": 3,
-    "attack": 120,
-    "defense": null,
-    "weight": 60,
-    "requiredLevel": 110,
-    "location": null,
-    "compositionPos": null,
-    "usableClass": [
-      "Ninja"
-    ],
-    "script": {
-      "int": [
-        "3"
-      ],
-      "matk": [
-        "100"
-      ]
-    }
-  },
-  "13078": {
-    "id": 13078,
-    "aegisName": "Mikatsuki_1",
-    "name": "Mikatsuki [1]",
-    "unidName": "Dagger",
-    "resName": "미카츠키",
-    "description": "มีดที่มีรูปร่างเหมือนจันทร์เสี้ยว เต็มไปด้วยพลังแห่งจันทร์เสี้ยว\nMATK + 120.\nลดการใช้ SP และ variable casting time 5% เมื่อใช้ skill\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^77777750^000000\nน้ำหนัก : ^77777760^000000\nอาวุธ Lv : ^7777774^000000\nLv ที่ต้องการ : ^777777100^000000\nอาชีพ : ^777777Ninja Cls^000000",
-    "slots": 1,
-    "itemTypeId": 1,
-    "itemSubTypeId": 256,
-    "itemLevel": 4,
-    "attack": 50,
-    "defense": null,
-    "weight": 60,
-    "requiredLevel": 100,
-    "location": null,
-    "compositionPos": null,
-    "usableClass": [
-      "Ninja"
-    ],
-    "script": {
-      "matk": [
-        "120"
-      ],
-      "vct": [
-        "5"
-      ]
-    }
   }
 }
