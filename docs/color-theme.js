@@ -9,6 +9,14 @@
   // ground = พื้นหลัง, card = กล่อง, border = เส้นขอบ, main = สีเน้น
   const THEMES = {
     default: { name: 'Default', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#81c784' },
+    candy: { name: 'Cotton Candy', ground: '#2a1f3d', card: '#372a50', border: '#5a4680', main: '#ff9ed8', light: '#ffc2e6', dark: '#f472c0' },
+    strawberry: { name: 'Berry', ground: '#341a28', card: '#452336', border: '#713a58', main: '#ff7aa2', light: '#ffaac4', dark: '#f0517f' },
+    peach: { name: 'Peach', ground: '#33221f', card: '#442e2a', border: '#6e4a41', main: '#ffb08a', light: '#ffcdb3', dark: '#f58f60' },
+    lemon: { name: 'Lemon Pop', ground: '#2b2a1c', card: '#3a3926', border: '#625f3c', main: '#fff07a', light: '#fff7b0', dark: '#f2dc3d' },
+    mint: { name: 'Mint Cream', ground: '#14302e', card: '#1d403d', border: '#316661', main: '#7ff5d0', light: '#b0fae3', dark: '#46e0b4' },
+    sky: { name: 'Baby Sky', ground: '#172a42', card: '#213957', border: '#365b87', main: '#8fd8ff', light: '#bce8ff', dark: '#5cc2f5' },
+    lavender: { name: 'Lilac', ground: '#26213f', card: '#332d54', border: '#544a87', main: '#c3a6ff', light: '#dbc9ff', dark: '#a983fa' },
+    bubble: { name: 'Bubblegum', ground: '#1f1d3a', card: '#2b2850', border: '#4a4585', main: '#ff6ee7', light: '#ff9ff0', dark: '#e845cf' },
     royal:   { name: 'Royal Gold',   ground: '#0e0c1d', card: '#1a1733', border: '#3b3566', main: '#f2c14e', light: '#f7d27e', dark: '#e0a92f' },
     ocean:   { name: 'Ocean Blue',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
     violet:  { name: 'Violet',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
