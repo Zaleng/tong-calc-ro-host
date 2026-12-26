@@ -20498,6 +20498,39 @@
       ],
       "m_element_neutral": [
         "10"
+      ],
+      "p_element_neutral": [
+        "10"
+      ],
+      "p_element_poison": [
+        "10"
+      ],
+      "p_element_holy": [
+        "10"
+      ],
+      "p_element_dark": [
+        "10"
+      ],
+      "p_element_ghost": [
+        "10"
+      ],
+      "p_element_undead": [
+        "10"
+      ],
+      "m_element_poison": [
+        "10"
+      ],
+      "m_element_holy": [
+        "10"
+      ],
+      "m_element_dark": [
+        "10"
+      ],
+      "m_element_ghost": [
+        "10"
+      ],
+      "m_element_undead": [
+        "10"
       ]
     }
   },
@@ -28107,6 +28140,12 @@
       ],
       "aspdPercent": [
         "3---2"
+      ],
+      "cd__Tetra Vortex": [
+        "8===10"
+      ],
+      "vct__Mystical Amplification": [
+        "11===50"
       ]
     }
   },
@@ -42815,8 +42854,7 @@
       "m_my_element_holy": [
         "3",
         "7===3",
-        "9===4",
-        "EQUIP[Adora Shadow Pendant&&Adora Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==2]---1"
+        "9===4"
       ],
       "m_pene_race_all": [
         "EQUIP[Arch Bishop Shadow Shield]40",
@@ -42827,6 +42865,9 @@
       ],
       "matk": [
         "1---1"
+      ],
+      "Adoramus": [
+        "EQUIP[Adora Shadow Pendant&&Adora Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==2]---1"
       ]
     }
   },
@@ -42992,8 +43033,7 @@
       "m_my_element_holy": [
         "3",
         "7===3",
-        "9===4",
-        "EQUIP[Magnus Shadow Pendant&&Magnus Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
+        "9===4"
       ],
       "m_pene_race_all": [
         "EQUIP[Arch Bishop Shadow Shield]40",
@@ -43004,6 +43044,9 @@
       ],
       "matk": [
         "1---1"
+      ],
+      "Magnus Exorcismus": [
+        "EQUIP[Magnus Shadow Pendant&&Magnus Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
       ]
     }
   },
@@ -46988,6 +47031,9 @@
       ],
       "matk": [
         "1---1"
+      ],
+      "Kunai Explosion": [
+        "EQUIP[Kunai Shadow Shield&&Kunai Shadow Armor]REFINE[shadowWeapon,shadowShield,shadowArmor==2]---1"
       ]
     }
   },
@@ -221713,19 +221759,13 @@
         "EQUIP[Eremes's Memory&&Twin Crown]REFINE[weapon,headUpper,boot==33]===10"
       ],
       "cd__Soul Destroyer": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]===0.1",
-        "EQUIP[Eremes's Memory&&Agudo Filo]===0.1",
-        "EQUIP[Eremes's Memory&&Ripper Cross]===0.1"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]===0.1"
       ],
       "cri": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]REFINE[weapon==4]---15",
-        "EQUIP[Eremes's Memory&&Agudo Filo]REFINE[weapon==4]---15",
-        "EQUIP[Eremes's Memory&&Ripper Cross]REFINE[weapon==4]---15"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]REFINE[weapon==4]---15"
       ],
       "ignore_size_penalty": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1",
-        "EQUIP[Eremes's Memory&&Agudo Filo&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1",
-        "EQUIP[Eremes's Memory&&Ripper Cross&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1"
       ],
       "range": [
         "EQUIP[Gertie's Memory]REFINE[weapon==4]---15"
@@ -305213,6 +305253,9 @@
     ],
     "script": {
       "dex": [
+        "3"
+      ],
+      "hit": [
         "3"
       ]
     }
