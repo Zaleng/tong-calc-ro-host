@@ -216554,10 +216554,10 @@
         "13===15"
       ],
       "p_size_all": [
-        "EQUIP[Exotic Temporal Manteau-LT]REFINE[armor,garment==22]===10"
+        "EQUIP[Exotic Temporal Manteau-LT]REFINE[armor,garment==22]===12"
       ],
       "m_size_all": [
-        "EQUIP[Exotic Temporal Manteau-LT]REFINE[armor,garment==22]===10"
+        "EQUIP[Exotic Temporal Manteau-LT]REFINE[armor,garment==22]===12"
       ],
       "p_class_all": [
         "EQUIP[Exotic Temporal Boots-LT]REFINE[armor,boot==22]===10"
@@ -216771,8 +216771,8 @@
         "2---20"
       ],
       "hp": [
-        "3--1200",
-        "GRADE[armor==D]2---2"
+        "3---1200",
+        "GRADE[armor==D]2---500"
       ],
       "acd": [
         "7===12"
@@ -217600,7 +217600,7 @@
     ],
     "script": {
       "matk": [
-        "2---120",
+        "120",
         "2---15",
         "10===25"
       ],
@@ -218112,7 +218112,7 @@
         "LEVEL[100-199]===100"
       ],
       "matk": [
-        "LEVEL[1-199]===200",
+        "LEVEL[1-99]===200",
         "LEVEL[100-199]===100"
       ],
       "pAtk": [
@@ -218135,7 +218135,7 @@
       ],
       "drop": [
         "LEVEL[200]===5",
-        "[me==A]===5"
+        "GRADE[me==A]===5"
       ],
       "exp": [
         "LEVEL[1-99]===50",
