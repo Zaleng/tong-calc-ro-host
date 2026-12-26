@@ -51,6 +51,18 @@ ${G}>p-selectbutton .p-selectbutton{display:flex}
 ${G}>p-selectbutton .p-button{flex:1}
 ${G} .p-dropdown{width:100%}
 ${G} .p-dropdown-label{width:auto;overflow:visible;text-overflow:clip;white-space:nowrap}`;
+  // จอมือถือ: เรียงช่องลงมาแทนการบีบในแถวเดียว (ใช้ทั้งแบบใหม่และเดิม)
+  style.textContent += `
+@media (max-width:640px){
+html .layout-main-container{padding-left:.4rem;padding-right:.4rem}
+html app-equipment>.grid>[class*="col-"]{width:100%!important}
+html app-equipment [class*="col-"]:has(>p-dropdown),html app-equipment [class*="col-"]:has(>p-cascadeselect){width:50%!important;margin-left:0!important}
+html app-equipment [class*="col-"]:has([inputid="baseItem"]){width:100%!important}
+html app-equipment [class*="col-"]:not(:has(>p-dropdown)):not(:has(>p-cascadeselect)):has(p-dropdown){width:100%!important;margin-left:0!important}
+html app-ro-calculator .battle_summary>.col-5,html app-ro-calculator .battle_summary>.col-7{width:100%!important}
+html app-ro-calculator .grid:has(>*>p-listbox)>*,html app-ro-calculator .grid:has(>p-listbox)>*{width:100%!important}
+html app-ro-calculator p-table{display:block;overflow-x:auto}
+}`;
   document.head.appendChild(style);
 
   function button(text, onClick) {
