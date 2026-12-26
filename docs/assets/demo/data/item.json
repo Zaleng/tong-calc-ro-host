@@ -33698,11 +33698,11 @@
       "acd": [
         "11===15"
       ],
-      "cd__Sprit Of Savage": [
-        "REFINE[8]LEARN_SKILL[Lunatic Carrot Beat==1]---4"
-      ],
       "aspdPercent": [
         "3---2"
+      ],
+      "cd__Spirit of Savage": [
+        "REFINE[8]LEARN_SKILL[Lunatic Carrot Beat==1]---4"
       ]
     }
   },
@@ -42378,15 +42378,15 @@
       "all"
     ],
     "script": {
-      "Sightless Mind": [
-        "20",
-        "1---5"
-      ],
       "p_size_all": [
         "EQUIP[Rogue Shadow Shoes]USED[Rogue]===3"
       ],
       "m_size_all": [
         "EQUIP[Rogue Shadow Shoes]USED[Rogue]===3"
+      ],
+      "Raid": [
+        "20",
+        "1---5"
       ]
     }
   },
@@ -52650,12 +52650,12 @@
       "Lunatic Carrot Beat": [
         "EQUIP[Savage Rabbit Shadow Shoes&&Savage Rabbit Shadow Pendant]REFINE[shadowEarring,shadowBoot,shadowPendant==1]---1"
       ],
-      "Sprit Of Savage": [
-        "EQUIP[Savage Rabbit Shadow Shoes&&Savage Rabbit Shadow Pendant]REFINE[shadowEarring,shadowBoot,shadowPendant==1]---1"
-      ],
       "p_pene_race_all": [
         "EQUIP[Doram Physical Shadow Armor]40",
         "EQUIP[Doram Physical Shadow Armor]REFINE[shadowEarring,shadowArmor==1]---1"
+      ],
+      "Spirit of Savage": [
+        "EQUIP[Savage Rabbit Shadow Shoes&&Savage Rabbit Shadow Pendant]REFINE[shadowEarring,shadowBoot,shadowPendant==1]---1"
       ]
     }
   },
@@ -52683,7 +52683,7 @@
       "Lunatic Carrot Beat": [
         "5"
       ],
-      "Sprit Of Savage": [
+      "Spirit of Savage": [
         "2---3"
       ]
     }
@@ -55337,9 +55337,6 @@
       "Picky Peck": [
         "EQUIP[Eden Group Advanced Shadow Armor&&Eden Group Advanced Shadow Shield&&Eden Group Advanced Shadow Shoes&&Eden Group Advanced Shadow Earring&&Eden Group Advanced Shadow Pendant]===15"
       ],
-      "Sprit Of Savage": [
-        "EQUIP[Eden Group Advanced Shadow Armor&&Eden Group Advanced Shadow Shield&&Eden Group Advanced Shadow Shoes&&Eden Group Advanced Shadow Earring&&Eden Group Advanced Shadow Pendant]===15"
-      ],
       "Silvervine Stem Spear": [
         "EQUIP[Eden Group Advanced Shadow Armor&&Eden Group Advanced Shadow Shield&&Eden Group Advanced Shadow Shoes&&Eden Group Advanced Shadow Earring&&Eden Group Advanced Shadow Pendant]===15"
       ],
@@ -55363,6 +55360,9 @@
       ],
       "m_pene_race_all": [
         "EQUIP[Eden Group Advanced Shadow Armor&&Eden Group Advanced Shadow Shield&&Eden Group Advanced Shadow Shoes&&Eden Group Advanced Shadow Earring&&Eden Group Advanced Shadow Pendant]===50"
+      ],
+      "Spirit of Savage": [
+        "EQUIP[Eden Group Advanced Shadow Armor&&Eden Group Advanced Shadow Shield&&Eden Group Advanced Shadow Shoes&&Eden Group Advanced Shadow Earring&&Eden Group Advanced Shadow Pendant]===15"
       ]
     }
   },
@@ -81125,11 +81125,11 @@
       "Lunatic Carrot Beat": [
         "EQUIP[Doram Stone (Upper)]20"
       ],
-      "cd__Sprit Of Savage": [
-        "EQUIP[Doram Stone (Middle)]1"
-      ],
       "cd__Catnip Meteor": [
         "EQUIP[Doram Stone (Lower)]1"
+      ],
+      "cd__Spirit of Savage": [
+        "EQUIP[Doram Stone (Middle)]1"
       ]
     }
   },
@@ -104687,7 +104687,7 @@
         "9===3",
         "11===7"
       ],
-      "Sightless Mind": [
+      "Raid": [
         "15",
         "9===3",
         "11===7"
@@ -109440,7 +109440,7 @@
         "9===15",
         "11===15"
       ],
-      "Sightless Mind": [
+      "Raid": [
         "15",
         "7===15",
         "9===15",
@@ -117744,6 +117744,12 @@
       ],
       "p_size_all": [
         "GRADE[weapon==C]===10"
+      ],
+      "Magazine for One": [
+        "5",
+        "GRADE[weapon==D]===3",
+        "GRADE[weapon==B]===4",
+        "GRADE[weapon==A]===6"
       ]
     }
   },
@@ -119656,13 +119662,13 @@
         "9===15",
         "11===15"
       ],
-      "Sightless Mind": [
+      "Abyss Dagger": [
+        "11===15"
+      ],
+      "Raid": [
         "15",
         "7===15",
         "9===15",
-        "11===15"
-      ],
-      "Abyss Dagger": [
         "11===15"
       ]
     }
@@ -120916,13 +120922,13 @@
     "location": null,
     "compositionPos": 65535,
     "script": {
-      "Sprit Of Savage": [
+      "Hogogong Strike": [
+        "11===15"
+      ],
+      "Spirit of Savage": [
         "15",
         "7===15",
         "9===15",
-        "11===15"
-      ],
-      "Hogogong Strike": [
         "11===15"
       ]
     }
@@ -122360,7 +122366,7 @@
     "location": null,
     "compositionPos": 65535,
     "script": {
-      "Warg Strike": [
+      "Wug Strike": [
         "20",
         "3---10",
         "9===20",
@@ -123054,7 +123060,7 @@
     "location": null,
     "compositionPos": 65535,
     "script": {
-      "Sprit Of Savage": [
+      "Spirit of Savage": [
         "20",
         "3---10",
         "9===20",
@@ -135496,6 +135502,12 @@
       "m_class_boss": [
         "GRADE[me==D]===2",
         "GRADE[me==C]===1"
+      ],
+      "sMatk": [
+        "1"
+      ],
+      "p_race_all": [
+        "11===3"
       ]
     }
   },
@@ -264725,12 +264737,12 @@
         "9===15",
         "13===25"
       ],
-      "Sightless Mind": [
-        "9===15",
-        "13===25"
-      ],
       "p_size_all": [
         "11===15"
+      ],
+      "Raid": [
+        "9===15",
+        "13===25"
       ]
     }
   },
@@ -274493,7 +274505,7 @@
         "SUM[level==105]===25",
         "SUM[level==115]===15"
       ],
-      "Sprit Of Savage": [
+      "Spirit of Savage": [
         "SUM[level==105]===25",
         "SUM[level==115]===15"
       ]
