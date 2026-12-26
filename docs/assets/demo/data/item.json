@@ -196963,7 +196963,9 @@
         "EQUIP[Glacier Shotgun]===3",
         "EQUIP[Glacier Gatling]===3",
         "EQUIP[Glacier Launcher]===3",
-        "EQUIP[Glacier Shotgun]===3"
+        "EQUIP[Glacier Shotgun]===3",
+        "EQUIP[Glacier Nature Axe]===3",
+        "EQUIP[Glacier Nature Knife]===3"
       ],
       "acd": [
         "EQUIP[Glacier Sword]===5",
@@ -196992,7 +196994,9 @@
         "EQUIP[Glacier Shotgun]===5",
         "EQUIP[Glacier Gatling]===5",
         "EQUIP[Glacier Launcher]===5",
-        "EQUIP[Glacier Shotgun]===5"
+        "EQUIP[Glacier Shotgun]===5",
+        "EQUIP[Glacier Nature Axe]===5",
+        "EQUIP[Glacier Nature Knife]===5"
       ],
       "atk": [
         "EQUIP[Glacier Sword]===100",
@@ -197021,7 +197025,9 @@
         "EQUIP[Glacier Shotgun]===100",
         "EQUIP[Glacier Gatling]===100",
         "EQUIP[Glacier Launcher]===100",
-        "EQUIP[Glacier Shotgun]===100"
+        "EQUIP[Glacier Shotgun]===100",
+        "EQUIP[Glacier Nature Axe]===100",
+        "EQUIP[Glacier Nature Knife]===100"
       ],
       "matk": [
         "EQUIP[Glacier Sword]===100",
@@ -197050,7 +197056,9 @@
         "EQUIP[Glacier Shotgun]===100",
         "EQUIP[Glacier Gatling]===100",
         "EQUIP[Glacier Launcher]===100",
-        "EQUIP[Glacier Shotgun]===100"
+        "EQUIP[Glacier Shotgun]===100",
+        "EQUIP[Glacier Nature Axe]===100",
+        "EQUIP[Glacier Nature Knife]===100"
       ]
     }
   },
@@ -197209,7 +197217,11 @@
         "EQUIP[Dim Glacier Shotgun]===5",
         "EQUIP[Dim Glacier Gatling Gun]===5",
         "EQUIP[Dim Glacier Grenade Launcher]===5",
-        "EQUIP[Dim Glacier Shotgun]===5"
+        "EQUIP[Dim Glacier Shotgun]===5",
+        "EQUIP[Glacier Nature Axe]===5",
+        "EQUIP[Glacier Nature Knife]===5",
+        "EQUIP[Dim Glacier Nature Axe]===5",
+        "EQUIP[Dim Glacier Nature Knife]===5"
       ],
       "acd": [
         "EQUIP[Glacier Sword]===10",
@@ -197265,7 +197277,11 @@
         "EQUIP[Dim Glacier Shotgun]===10",
         "EQUIP[Dim Glacier Gatling Gun]===10",
         "EQUIP[Dim Glacier Grenade Launcher]===10",
-        "EQUIP[Dim Glacier Shotgun]===10"
+        "EQUIP[Dim Glacier Shotgun]===10",
+        "EQUIP[Glacier Nature Axe]===10",
+        "EQUIP[Glacier Nature Knife]===10",
+        "EQUIP[Dim Glacier Nature Axe]===10",
+        "EQUIP[Dim Glacier Nature Knife]===10"
       ],
       "atk": [
         "EQUIP[Glacier Sword]===200",
@@ -197321,7 +197337,11 @@
         "EQUIP[Dim Glacier Shotgun]===200",
         "EQUIP[Dim Glacier Gatling Gun]===200",
         "EQUIP[Dim Glacier Grenade Launcher]===200",
-        "EQUIP[Dim Glacier Shotgun]===200"
+        "EQUIP[Dim Glacier Shotgun]===200",
+        "EQUIP[Glacier Nature Axe]===200",
+        "EQUIP[Glacier Nature Knife]===200",
+        "EQUIP[Dim Glacier Nature Axe]===200",
+        "EQUIP[Dim Glacier Nature Knife]===200"
       ],
       "matk": [
         "EQUIP[Glacier Sword]===200",
@@ -197377,7 +197397,11 @@
         "EQUIP[Dim Glacier Shotgun]===200",
         "EQUIP[Dim Glacier Gatling Gun]===200",
         "EQUIP[Dim Glacier Grenade Launcher]===200",
-        "EQUIP[Dim Glacier Shotgun]===200"
+        "EQUIP[Dim Glacier Shotgun]===200",
+        "EQUIP[Glacier Nature Axe]===200",
+        "EQUIP[Glacier Nature Knife]===200",
+        "EQUIP[Dim Glacier Nature Axe]===200",
+        "EQUIP[Dim Glacier Nature Knife]===200"
       ]
     }
   },
