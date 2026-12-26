@@ -8809,6 +8809,25 @@
       ]
     }
   },
+  "4217": {
+    "id": 4217,
+    "aegisName": "Enchanted_Peach_Tree_Card",
+    "name": "Enchanted Peach Tree Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะร่าย Level 1 Heal ใส่ตัวเองเมื่อโจมตีด้วย Physical Damage\nถ้าผู้ใช้มี Level 10 Heal จะร่าย Level 10 Heal แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {}
+  },
   "4218": {
     "id": 4218,
     "aegisName": "Succubus_Card",
@@ -8859,6 +8878,29 @@
       ],
       "def": [
         "2"
+      ]
+    }
+  },
+  "4223": {
+    "id": 4223,
+    "aegisName": "Stalactic_Golem_Card",
+    "name": "Stalactic Golem Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันการติด Stun 20% .DEF+1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "def": [
+        "1"
       ]
     }
   },
@@ -9680,6 +9722,32 @@
       ],
       "Dart Arrow": [
         "10"
+      ]
+    }
+  },
+  "4280": {
+    "id": 4280,
+    "aegisName": "Geographer_Card",
+    "name": "Geographer Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะร่าย Lv 2 Blessing ใส่ตัวเอง เมื่อได้รับการโจมตีทางกายภาพ\nถ้าผู้ใช้มี Blessing Lv.10 จะร่าย Blessing Lv.10 แทน\n^6A5ACDAcolyte Card Set^000000\n^3CB371Rideword Card^000000\n^3CB371Cookie Card^000000\n^3CB371Fur Seal Card^000000\n^3CB371Enchanted Peach Tree Card^000000\nVIT +10\nเวลาร่ายจะลดลง 10%\nลดการใช้ SP ลง 10%\n^00FF00เมื่อสวมใส่โดย Acolyte Class จะได้รับ^000000\nจะลดความเสียหายลดลง 30 %\nและได้ Exp มากขึ้น 5 % จาก Monster ประเภท Devil และ Undead\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "vit": [
+        "EQUIP[Rideword Card&&Cookie Card&&Fur Seal Card&&Enchanted Peach Tree Card]===10"
+      ],
+      "vct": [
+        "EQUIP[Rideword Card&&Cookie Card&&Fur Seal Card&&Enchanted Peach Tree Card]===10"
       ]
     }
   },
@@ -11551,6 +11619,29 @@
       ]
     }
   },
+  "4390": {
+    "id": 4390,
+    "aegisName": "Breeze_Card",
+    "name": "Breeze Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK +5 มีโอกาส 5%\nที่จะใช้สกิล Bleeding\nเมื่อทำการโจมตี\nทางกายภาพ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "5"
+      ]
+    }
+  },
   "4392": {
     "id": 4392,
     "aegisName": "Observation_Card",
@@ -11618,6 +11709,29 @@
     "compositionPos": 0,
     "cardPrefix": "Devine Cross",
     "script": {}
+  },
+  "4395": {
+    "id": 4395,
+    "aegisName": "Maero_of_Thanatos_Card",
+    "name": "Maero of Thanatos Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK +5 มีโอกาสร่ายสกิล\nDecrease AGI Lv.3\nเมื่อโจมตีทางกายภาพ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "5"
+      ]
+    }
   },
   "4396": {
     "id": 4396,
@@ -12036,6 +12150,29 @@
     "compositionPos": 32,
     "cardPrefix": "Resistant",
     "script": {}
+  },
+  "4414": {
+    "id": 4414,
+    "aegisName": "Seeker_Card",
+    "name": "Seeker Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "สามารถใช้ Stone Curse Lv.1 ได้ ป้องกัน Stone Curse 30% Mdef + 10.\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "mdef": [
+        "10"
+      ]
+    }
   },
   "4416": {
     "id": 4416,
@@ -12530,6 +12667,32 @@
       ],
       "Napalm Vulcan": [
         "20"
+      ]
+    }
+  },
+  "4440": {
+    "id": 4440,
+    "aegisName": "Necromancer_Card",
+    "name": "Necromancer Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ถ้าใส่กับ Staff INT +1 ไม่สนใจ Mdef 2%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "int": [
+        "WEAPON_TYPE[rod||twohandRod]===1"
+      ],
+      "m_pene_race_all": [
+        "WEAPON_TYPE[rod||twohandRod]===2"
       ]
     }
   },
@@ -88384,6 +88547,29 @@
     "script": {
       "m_my_element_earth": [
         "35"
+      ]
+    }
+  },
+  "300212": {
+    "id": 300212,
+    "aegisName": "Rakehand_Card",
+    "name": "Rakehand Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF + 50, ลด Damage ทางกายภาพ/เวทมนตร์ที่ได้รับจากศัตรูธาตุ Shadow 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "50"
       ]
     }
   },
