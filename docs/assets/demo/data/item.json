@@ -5022,6 +5022,81 @@
       ]
     }
   },
+  "4002": {
+    "id": 4002,
+    "aegisName": "Fabre_Card",
+    "name": "Fabre Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "VIT + 1\nMaxHP + 100\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "vit": [
+        "1"
+      ],
+      "hp": [
+        "100"
+      ]
+    }
+  },
+  "4003": {
+    "id": 4003,
+    "aegisName": "Pupa_Card",
+    "name": "Pupa Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MaxHP + 700\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "hp": [
+        "700"
+      ]
+    }
+  },
+  "4004": {
+    "id": 4004,
+    "aegisName": "Drops_Card",
+    "name": "Drops Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEX + 1\nHIT + 3\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "dex": [
+        "1"
+      ],
+      "hit": [
+        "3"
+      ]
+    }
+  },
   "4005": {
     "id": 4005,
     "aegisName": "Poring__Card",
@@ -5070,6 +5145,225 @@
       ]
     }
   },
+  "4009": {
+    "id": 4009,
+    "aegisName": "Chonchon_Card",
+    "name": "Chonchon Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI + 1\nFLEE + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "agi": [
+        "1"
+      ],
+      "flee": [
+        "2"
+      ]
+    }
+  },
+  "4010": {
+    "id": 4010,
+    "aegisName": "Willow_Card",
+    "name": "Willow Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MaxSP + 80\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "sp": [
+        "80"
+      ]
+    }
+  },
+  "4011": {
+    "id": 4011,
+    "aegisName": "Picky_Egg_Card",
+    "name": "Picky Egg Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "VIT + 1\nMaxHP + 100\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "vit": [
+        "1"
+      ],
+      "hp": [
+        "100"
+      ]
+    }
+  },
+  "4012": {
+    "id": 4012,
+    "aegisName": "Thiefbug_Egg_Card",
+    "name": "Thiefbug Egg Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MaxHP + 400\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "hp": [
+        "400"
+      ]
+    }
+  },
+  "4013": {
+    "id": 4013,
+    "aegisName": "Andre_Egg_Card",
+    "name": "Andre Egg Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MaxHP + 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "hpPercent": [
+        "5"
+      ]
+    }
+  },
+  "4014": {
+    "id": 4014,
+    "aegisName": "Roda_Frog_Card",
+    "name": "Roda Frog Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MaxHP + 400\nMaxSP + 50\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "hp": [
+        "400"
+      ],
+      "sp": [
+        "50"
+      ]
+    }
+  },
+  "4015": {
+    "id": 4015,
+    "aegisName": "Condor_Card",
+    "name": "Condor Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "FLEE + 10\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "10"
+      ]
+    }
+  },
+  "4016": {
+    "id": 4016,
+    "aegisName": "Thief_Bug_Card",
+    "name": "Thief Bug Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "4018": {
+    "id": 4018,
+    "aegisName": "Andre_Larva_Card",
+    "name": "Andre Larva Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "int + 1\nMaxSP + 10\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "int": [
+        "1"
+      ],
+      "sp": [
+        "10"
+      ]
+    }
+  },
   "4020": {
     "id": 4020,
     "aegisName": "Familiar_Card",
@@ -5093,6 +5387,52 @@
       ]
     }
   },
+  "4021": {
+    "id": 4021,
+    "aegisName": "Rocker_Card",
+    "name": "Rocker Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEX + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "4022": {
+    "id": 4022,
+    "aegisName": "Spore_Card",
+    "name": "Spore Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "VIT + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "vit": [
+        "2"
+      ]
+    }
+  },
   "4023": {
     "id": 4023,
     "aegisName": "Baby_Desertwolf_Card",
@@ -5112,6 +5452,104 @@
     "compositionPos": 16,
     "script": {
       "int": [
+        "1"
+      ]
+    }
+  },
+  "4026": {
+    "id": 4026,
+    "aegisName": "Female_Thiefbug_Card",
+    "name": "Female Thiefbug Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI + 1\nFLEE + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "agi": [
+        "1"
+      ],
+      "flee": [
+        "1"
+      ]
+    }
+  },
+  "4027": {
+    "id": 4027,
+    "aegisName": "Kukre_Card",
+    "name": "Kukre Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "agi": [
+        "2"
+      ]
+    }
+  },
+  "4028": {
+    "id": 4028,
+    "aegisName": "Tarou_Card",
+    "name": "Tarou Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "STR + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "str": [
+        "2"
+      ]
+    }
+  },
+  "4029": {
+    "id": 4029,
+    "aegisName": "Wolf_Card",
+    "name": "Wolf Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 15\nCritical + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "15"
+      ],
+      "cri": [
         "1"
       ]
     }
@@ -5160,6 +5598,29 @@
     "script": {
       "hpPercent": [
         "10"
+      ]
+    }
+  },
+  "4032": {
+    "id": 4032,
+    "aegisName": "Ambernite_Card",
+    "name": "Ambernite Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "def": [
+        "2"
       ]
     }
   },
@@ -5231,6 +5692,121 @@
     "cardPrefix": "Healthy",
     "script": {}
   },
+  "4039": {
+    "id": 4039,
+    "aegisName": "Stainer_Card",
+    "name": "Stainer Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันอาการ Silence 20%\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4041": {
+    "id": 4041,
+    "aegisName": "Coco_Card",
+    "name": "Coco Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันอาการ Sleep 20%\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4042": {
+    "id": 4042,
+    "aegisName": "Steel_Chonchon_Card",
+    "name": "Steel Chonchon Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF + 2\nลดพลังโจมตีจาก ธาตุ Wind 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "2"
+      ]
+    }
+  },
+  "4043": {
+    "id": 4043,
+    "aegisName": "Andre_Card",
+    "name": "Andre Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 20\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "20"
+      ]
+    }
+  },
+  "4046": {
+    "id": 4046,
+    "aegisName": "Martin_Card",
+    "name": "Martin Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันอาการ Darkness 20%\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
   "4047": {
     "id": 4047,
     "aegisName": "Ghostring_Card",
@@ -5274,6 +5850,29 @@
       ]
     }
   },
+  "4050": {
+    "id": 4050,
+    "aegisName": "Male_Thiefbug_Card",
+    "name": "Male Thiefbug Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "agi": [
+        "2"
+      ]
+    }
+  },
   "4051": {
     "id": 4051,
     "aegisName": "Yoyo_Card",
@@ -5297,6 +5896,52 @@
         "1"
       ],
       "perfectDodge": [
+        "5"
+      ]
+    }
+  },
+  "4052": {
+    "id": 4052,
+    "aegisName": "Elder_Willow_Card",
+    "name": "Elder Willow Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "int + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "int": [
+        "2"
+      ]
+    }
+  },
+  "4056": {
+    "id": 4056,
+    "aegisName": "Dustiness_Card",
+    "name": "Dustiness Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก ธาตุ Wind 30%\nFLEE + 5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
         "5"
       ]
     }
@@ -5347,6 +5992,29 @@
     "script": {
       "p_race_brute": [
         "20"
+      ]
+    }
+  },
+  "4061": {
+    "id": 4061,
+    "aegisName": "Cornutus_Card",
+    "name": "Cornutus Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ทำให้เกราะไม่มีการเสียหาย\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "1"
       ]
     }
   },
@@ -5589,6 +6257,29 @@
     ],
     "script": {}
   },
+  "4075": {
+    "id": 4075,
+    "aegisName": "Argos_Card",
+    "name": "Argos Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันการถูก Stone Curse 20%\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
   "4077": {
     "id": 4077,
     "aegisName": "Phen_Card",
@@ -5609,6 +6300,29 @@
     "script": {
       "vct": [
         "-25"
+      ]
+    }
+  },
+  "4078": {
+    "id": 4078,
+    "aegisName": "Savage_Card",
+    "name": "Savage Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "VIT + 3\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "vit": [
+        "3"
       ]
     }
   },
@@ -5657,6 +6371,29 @@
     "script": {
       "p_race_fish": [
         "20"
+      ]
+    }
+  },
+  "4081": {
+    "id": 4081,
+    "aegisName": "Hode_Card",
+    "name": "Hode Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก ธาตุ Earth 30%\nFLEE + 5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "5"
       ]
     }
   },
@@ -5784,6 +6521,55 @@
       ]
     }
   },
+  "4090": {
+    "id": 4090,
+    "aegisName": "Munak_Card",
+    "name": "Munak Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันการถูก Stone Curse 15%\nลดพลังโจมตีจาก ธาตุ Earth 5%\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4091": {
+    "id": 4091,
+    "aegisName": "Kobold_Card",
+    "name": "Kobold Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Critical + 4%\nSTR + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "cri": [
+        "4"
+      ],
+      "str": [
+        "1"
+      ]
+    }
+  },
   "4092": {
     "id": 4092,
     "aegisName": "Skel_Worker_Card",
@@ -5835,6 +6621,124 @@
       ]
     }
   },
+  "4097": {
+    "id": 4097,
+    "aegisName": "Matyr_Card",
+    "name": "Matyr Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MaxHP + 10%\nAGI + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "hpPercent": [
+        "10"
+      ],
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "4098": {
+    "id": 4098,
+    "aegisName": "Dokebi_Card",
+    "name": "Dokebi Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เปลี่ยนชุดเกราะให้เป็น ธาตุ Wind\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4099": {
+    "id": 4099,
+    "aegisName": "Pasana_Card",
+    "name": "Pasana Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เปลี่ยนชุดเกราะให้เป็น ธาตุ Fire\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4100": {
+    "id": 4100,
+    "aegisName": "Sohee_Card",
+    "name": "Sohee Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MaxSP + 15%\nเพิ่มความเร็วในการฟื้นค่า SP อีก 3%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "spPercent": [
+        "15"
+      ]
+    }
+  },
+  "4101": {
+    "id": 4101,
+    "aegisName": "Sandman_Card",
+    "name": "Sandman Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เปลี่ยนชุดเกราะให้เป็น ธาตุ Earth\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
   "4102": {
     "id": 4102,
     "aegisName": "Whisper_Card",
@@ -5854,6 +6758,29 @@
     "compositionPos": 4,
     "script": {
       "flee": [
+        "20"
+      ]
+    }
+  },
+  "4106": {
+    "id": 4106,
+    "aegisName": "Mummy_Card",
+    "name": "Mummy Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "HIT + 20\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "hit": [
         "20"
       ]
     }
@@ -5882,6 +6809,75 @@
       ],
       "spPercent": [
         "8"
+      ]
+    }
+  },
+  "4108": {
+    "id": 4108,
+    "aegisName": "Myst_Card",
+    "name": "Myst Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก ธาตุ Poison 30%\nFLEE + 5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "5"
+      ]
+    }
+  },
+  "4109": {
+    "id": 4109,
+    "aegisName": "Jakk_Card",
+    "name": "Jakk Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก ธาตุ Fire 30%\nFLEE + 5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "5"
+      ]
+    }
+  },
+  "4110": {
+    "id": 4110,
+    "aegisName": "Ghoul_Card",
+    "name": "Ghoul Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันการติดพิษ 20%\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "def": [
+        "1"
       ]
     }
   },
@@ -5930,6 +6926,75 @@
     "compositionPos": 769,
     "cardPrefix": "Fearless",
     "script": {}
+  },
+  "4113": {
+    "id": 4113,
+    "aegisName": "Marionette_Card",
+    "name": "Marionette Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก ธาตุ Spiritual 30%\nFLEE + 5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "5"
+      ]
+    }
+  },
+  "4114": {
+    "id": 4114,
+    "aegisName": "Argiope_Card",
+    "name": "Argiope Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เปลี่ยนชุดเกราะให้เป็น ธาตุ Poison\nDEF + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4116": {
+    "id": 4116,
+    "aegisName": "Isis_Card",
+    "name": "Isis Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก ธาตุ Dark 30%\nFLEE + 5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "5"
+      ]
+    }
   },
   "4118": {
     "id": 4118,
@@ -6001,6 +7066,29 @@
     "script": {
       "hit": [
         "100"
+      ]
+    }
+  },
+  "4122": {
+    "id": 4122,
+    "aegisName": "Deviruchi_Card",
+    "name": "Deviruchi Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันอาการ Darkness 100%\nSTR + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "str": [
+        "1"
       ]
     }
   },
@@ -6973,6 +8061,29 @@
       ]
     }
   },
+  "4203": {
+    "id": 4203,
+    "aegisName": "Mutant_Dragonoid_Card",
+    "name": "Mutant Dragonoid Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 15\nมีโอกาสที่จะร่าย Level 3 Fire Ball ใส่คู่ต่อสู้ เมื่อโจมตีด้วย Physical Damage\nถ้าผู้ใช้มี Skill Level 10 Fire Ball, จะร่าย Level 10 Fire Ball แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "15"
+      ]
+    }
+  },
   "4206": {
     "id": 4206,
     "aegisName": "Myst_Case_Card",
@@ -7134,6 +8245,32 @@
       ],
       "def": [
         "2"
+      ]
+    }
+  },
+  "4225": {
+    "id": 4225,
+    "aegisName": "Stone_Shooter_Card",
+    "name": "Stone Shooter Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Hit +10, ATK +10\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "hit": [
+        "10"
+      ],
+      "atk": [
+        "10"
       ]
     }
   },
@@ -7464,6 +8601,52 @@
       ]
     }
   },
+  "4260": {
+    "id": 4260,
+    "aegisName": "Wootan_Shooter_Card",
+    "name": "Wootan Shooter Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกัน Chaos 20 %\nDEF +1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4261": {
+    "id": 4261,
+    "aegisName": "Wootan_Fighter_Card",
+    "name": "Wootan Fighter Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกัน Bleeding 20 %\nDEF +1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
   "4263": {
     "id": 4263,
     "aegisName": "Incant_Samurai_Card",
@@ -7603,6 +8786,32 @@
       ],
       "flee": [
         "10"
+      ]
+    }
+  },
+  "4288": {
+    "id": 4288,
+    "aegisName": "Carat_Card",
+    "name": "Carat Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "INT + 2\nMax SP เพิ่มขึ้นเท่ากับ Job level* 3\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "int": [
+        "2"
+      ],
+      "sp": [
+        "SUM[jobLevel==1]---3"
       ]
     }
   },
@@ -8195,6 +9404,29 @@
     ],
     "script": {}
   },
+  "4342": {
+    "id": 4342,
+    "aegisName": "RSX-0806_Card",
+    "name": "RSX-0806 Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "VIT +3\nผู้สวมใส่ไม่สามารถ\nทำให้ถูกผลักกระเด็นได้\nทำให้เกราะ\nไม่มีวันเสียหาย\nแต่สามารถเสียหายได้\nจากการอัพเกรด\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "vit": [
+        "3"
+      ]
+    }
+  },
   "4352": {
     "id": 4352,
     "aegisName": "B_Ygnizem_Card",
@@ -8252,6 +9484,30 @@
       ],
       "chance__hpPercent": [
         "200"
+      ]
+    }
+  },
+  "4358": {
+    "id": 4358,
+    "aegisName": "Seyren_Windsor_Card",
+    "name": "Seyren Windsor Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "STR -6\nเพิ่มค่า STR\nตามระดับการอัพเกรดของหมวกที่สวมใส่\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "str": [
+        "-6",
+        "1---1"
       ]
     }
   },
@@ -8320,6 +9576,29 @@
     "compositionPos": 16,
     "cardPrefix": "Protection",
     "script": {}
+  },
+  "4364": {
+    "id": 4364,
+    "aegisName": "Margaretha_Sorin_Card",
+    "name": "Margaretha Sorin Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "INT +1.\nมีโอกาสร่ายสกิล\nLex Divina Lv.5\nเมื่อได้รับการ\nโจมตีทางเวทมนตร์\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
   },
   "4365": {
     "id": 4365,
@@ -8421,6 +9700,30 @@
       ],
       "hit": [
         "-30"
+      ]
+    }
+  },
+  "4370": {
+    "id": 4370,
+    "aegisName": "Dimik_Card",
+    "name": "Dimik Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "VIT -5.\nเพิ่มค่า VIT\nให้ตามการอัพเกรด\nชุดเกราะ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "vit": [
+        "-5",
+        "1---1"
       ]
     }
   },
@@ -8695,6 +9998,54 @@
     "cardPrefix": "Devine Cross",
     "script": {}
   },
+  "4396": {
+    "id": 4396,
+    "aegisName": "Odium_of_Thanatos_Card",
+    "name": "Odium of Thanatos Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI -5\nเพิ่มค่า AGI โดยขึ้นอยู่กับ\nการอัพเกรดของรองเท้า\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Footwear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "agi": [
+        "-5",
+        "1---1"
+      ]
+    }
+  },
+  "4397": {
+    "id": 4397,
+    "aegisName": "Despero_of_Thanatos_Card",
+    "name": "Despero of Thanatos Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "INT -6\nเพิ่มค่า INT โดยขึ้นอยู่กับ\nการอัพเกรดของโล่\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "int": [
+        "-6",
+        "1---1"
+      ]
+    }
+  },
   "4398": {
     "id": 4398,
     "aegisName": "Tha_Dolor_Card",
@@ -8746,6 +10097,32 @@
       ],
       "flee": [
         "-30"
+      ]
+    }
+  },
+  "4401": {
+    "id": 4401,
+    "aegisName": "Alicel_Card",
+    "name": "Alicel Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Flee +10, DEF -5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "flee": [
+        "10"
+      ],
+      "def": [
+        "-5"
       ]
     }
   },
@@ -9439,6 +10816,32 @@
       ]
     }
   },
+  "4450": {
+    "id": 4450,
+    "aegisName": "Banshee_Master_Card",
+    "name": "Banshee Master Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "INT + 1, MATK + 10\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "int": [
+        "1"
+      ],
+      "matk": [
+        "10"
+      ]
+    }
+  },
   "4451": {
     "id": 4451,
     "aegisName": "Ant_Buyanne_Card",
@@ -9460,6 +10863,55 @@
     "script": {
       "matk": [
         "100"
+      ]
+    }
+  },
+  "4452": {
+    "id": 4452,
+    "aegisName": "Centipede_Larva_Card",
+    "name": "Centipede Larva Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "INT + 1, MATK + 3\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "int": [
+        "1"
+      ],
+      "matk": [
+        "3"
+      ]
+    }
+  },
+  "4453": {
+    "id": 4453,
+    "aegisName": "Hilsrion_Card",
+    "name": "Hilsrion Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 25\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "25"
       ]
     }
   },
@@ -9520,6 +10972,55 @@
       ]
     }
   },
+  "4458": {
+    "id": 4458,
+    "aegisName": "Duneyrr_Card",
+    "name": "Duneyrr Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 10\nเมื่อโจมตีทางกายภาพ มีโอกาสที่ perfect dodge เพิ่มขึ้น 10 เป็นเวลา 4 วินาที\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "atk": [
+        "10"
+      ]
+    }
+  },
+  "4461": {
+    "id": 4461,
+    "aegisName": "Phylla_Card",
+    "name": "Phylla Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Dex + 1, Agi + 1\nเมื่อโจมตีทางกายภาพ มีโอกาสที่ Critical เพิ่มขึ้น 20 เป็นเวลา 4 วินาที\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "dex": [
+        "1"
+      ],
+      "agi": [
+        "1"
+      ]
+    }
+  },
   "4463": {
     "id": 4463,
     "aegisName": "Tendrilion_Card",
@@ -9569,6 +11070,29 @@
     "script": {
       "criDmg": [
         "20"
+      ]
+    }
+  },
+  "4468": {
+    "id": 4468,
+    "aegisName": "Dark_Pinguicula_Card",
+    "name": "Dark Pinguicula Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 10\nเมื่อกำจัดศัตรูได้ มีโอกาสที่จะได้รับไอเทม poisonous Herb ชนิดต่างๆ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "atk": [
+        "10"
       ]
     }
   },
@@ -9908,6 +11432,32 @@
       ]
     }
   },
+  "4505": {
+    "id": 4505,
+    "aegisName": "Scaraba_Card",
+    "name": "Scaraba Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MATK + 20, MSP - 1%.\nประเภท : ^777777Card^000000\nบริเวณที่สวมใส่ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "matk": [
+        "20"
+      ],
+      "spPercent": [
+        "-1"
+      ]
+    }
+  },
   "4506": {
     "id": 4506,
     "aegisName": "Dolomedes_Card",
@@ -10082,6 +11632,32 @@
     ],
     "script": {}
   },
+  "4516": {
+    "id": 4516,
+    "aegisName": "Comodo_Card",
+    "name": "Comodo Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF + 50, FLEE - 25.\nประเภท : ^777777Card^000000\nบริเวณที่สวมใส่ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "50"
+      ],
+      "flee": [
+        "-25"
+      ]
+    }
+  },
   "4519": {
     "id": 4519,
     "aegisName": "Butoijo_Card",
@@ -10103,6 +11679,29 @@
     "script": {
       "p_race_angel": [
         "20"
+      ]
+    }
+  },
+  "4520": {
+    "id": 4520,
+    "aegisName": "Leak_Card",
+    "name": "Leak Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "STR + 3.\nเมื่อได้รับการโจมตีทางเวทย์หรือทางกายภาพ มีโอกาสสูงที่จะทำให้ศัตรูติดสถานะ Confusion, Fear\nประเภท : ^777777Card^000000\nบริเวณที่สวมใส่ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "str": [
+        "3"
       ]
     }
   },
@@ -10152,6 +11751,81 @@
       "str": [
         "2",
         "USED[Swordman]3---1"
+      ]
+    }
+  },
+  "4525": {
+    "id": 4525,
+    "aegisName": "Kraken_Card",
+    "name": "Kraken Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "FLEE + 10\nสามารถใช้สกิล [Hiding] Lv 1, [Raid] Lv 1\n[Raid] มีโอกาสทำให้ศัตรูติดสภาวะ Bleeding\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "10"
+      ]
+    }
+  },
+  "4526": {
+    "id": 4526,
+    "aegisName": "Odd_Coelacanth_Card",
+    "name": "Odd Coelacanth Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MSP + 5%, MDEF + 50.\nประเภท : ^777777Card^000000\nใช้กับ : ^777777armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "spPercent": [
+        "5"
+      ],
+      "mdef": [
+        "50"
+      ]
+    }
+  },
+  "4527": {
+    "id": 4527,
+    "aegisName": "Black_Coelacanth_Card",
+    "name": "Black Coelacanth Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MHP + 10%, DEF + 100.\nประเภท : ^777777Card^000000\nใช้กับ : ^777777armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "hpPercent": [
+        "10"
+      ],
+      "def": [
+        "100"
       ]
     }
   },
@@ -10208,6 +11882,52 @@
       ],
       "spPercent": [
         "2----1"
+      ]
+    }
+  },
+  "4532": {
+    "id": 4532,
+    "aegisName": "Wild_Rider_Card",
+    "name": "Wild Rider Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI + 1,\nมีโอกาสร่าย Skill increase AGI Lv 1 ใส่ตัวเอง\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Footwear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "4534": {
+    "id": 4534,
+    "aegisName": "Giant_Octopus_Card",
+    "name": "Giant Octopus Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MHP + 12%.\nสามารถใช้ Skill waterball Lv 5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "hpPercent": [
+        "12"
       ]
     }
   },
@@ -10477,6 +12197,98 @@
       ]
     }
   },
+  "4569": {
+    "id": 4569,
+    "aegisName": "Chen_Card",
+    "name": "Chen Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "FLEE + 10.\nสามารถใช้งาน Vigor condensation Lv. 2 ได้\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "10"
+      ]
+    }
+  },
+  "4570": {
+    "id": 4570,
+    "aegisName": "Flamel_Card",
+    "name": "Flamel Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "FLEE + 10.\nเพิ่มผลการฟื้นฟูพลังจากไอเท็ม Red, Yellow และ White Slim Potion ขึ้น 200%.\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "10"
+      ]
+    }
+  },
+  "4571": {
+    "id": 4571,
+    "aegisName": "Gertie_Card",
+    "name": "Gertie Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "FLEE + 10.\nสามารถใช้งาน Close Confine Lv.1 ได้\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "10"
+      ]
+    }
+  },
+  "4572": {
+    "id": 4572,
+    "aegisName": "Randel_Card",
+    "name": "Randel Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "FLEE + 10.\nสามารถใช้งาน Auto Guard Lv.3 ได้\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "10"
+      ]
+    }
+  },
   "4574": {
     "id": 4574,
     "aegisName": "Daehyon_Card",
@@ -10682,6 +12494,29 @@
       ],
       "p_pene_race_plant": [
         "30"
+      ]
+    }
+  },
+  "4585": {
+    "id": 4585,
+    "aegisName": "Mangkukulam_Card",
+    "name": "Mangkukulam Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MSP + 10%.\nเสีย HP 666 หน่วยเมื่อฆ่าศัตรู\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "spPercent": [
+        "10"
       ]
     }
   },
@@ -11019,6 +12854,29 @@
         "20"
       ],
       "matkPercent": [
+        "20"
+      ]
+    }
+  },
+  "4603": {
+    "id": 4603,
+    "aegisName": "Corruption_Root_Card",
+    "name": "Corruption Root Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 20.\nเมื่อโจมตีทางกายภาพระยะใกล้, มีโอกาสสูงที่ศัตรูรอบตัวทั้งหมดภายในระยะ 5*5 ช่อง จะติดสถานะ Stone Curse, Sleep และ Curse\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
         "20"
       ]
     }
@@ -11365,6 +13223,29 @@
       ]
     }
   },
+  "4638": {
+    "id": 4638,
+    "aegisName": "Watcher_Card",
+    "name": "Watcher Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 30\nทุกๆครั้งที่ถูกโจมตีจากศัตรู ลด SP ทีละ 5\nประเภท : ^777777Card^000000\nติดตั้ง : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "atk": [
+        "30"
+      ]
+    }
+  },
   "4639": {
     "id": 4639,
     "aegisName": "Taffy_Card",
@@ -11384,6 +13265,29 @@
     "compositionPos": 136,
     "script": {
       "p_class_all": [
+        "1"
+      ]
+    }
+  },
+  "4640": {
+    "id": 4640,
+    "aegisName": "Frozen_Wolf_Card",
+    "name": "Frozen Wolf Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MATK +1%\nประเภท : ^777777Card^000000\nติดตั้ง : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "matkPercent": [
         "1"
       ]
     }
@@ -11746,6 +13650,32 @@
       ]
     }
   },
+  "4659": {
+    "id": 4659,
+    "aegisName": "Eggring_Card",
+    "name": "Eggring Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "LUK + 2\nMHP + 50\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "luk": [
+        "2"
+      ],
+      "hp": [
+        "50"
+      ]
+    }
+  },
   "4662": {
     "id": 4662,
     "aegisName": "Big_Eggring_Card",
@@ -11787,6 +13717,153 @@
       "criDmg": [
         "10",
         "SUM[luk==10]----2"
+      ]
+    }
+  },
+  "4663": {
+    "id": 4663,
+    "aegisName": "Leaf_Lunatic_Card",
+    "name": "Leaf Lunatic Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MSP + 5\nประเภท : ^777777Card^000000\nใส่กับ: ^777777Shoes^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "sp": [
+        "5"
+      ]
+    }
+  },
+  "4664": {
+    "id": 4664,
+    "aegisName": "Grass_Fabre_Card",
+    "name": "Grass Fabre Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "LUK + 1\nMHP + 100\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "luk": [
+        "1"
+      ],
+      "hp": [
+        "100"
+      ]
+    }
+  },
+  "4665": {
+    "id": 4665,
+    "aegisName": "Wild_Hornet_Card",
+    "name": "Wild Hornet Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 5\nประเภท : ^777777Card^000000\nใส่กับ :  ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000\nประเภท : ^777777Card^000000\nใส่กับ :  ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "5"
+      ]
+    }
+  },
+  "4666": {
+    "id": 4666,
+    "aegisName": "Sweet_Roda_Frog_Card",
+    "name": "Sweet Roda Frog Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MSP + 10\nMHP + 300\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "sp": [
+        "10"
+      ],
+      "hp": [
+        "300"
+      ]
+    }
+  },
+  "4667": {
+    "id": 4667,
+    "aegisName": "Hunter_Desert_Wolf_Card",
+    "name": "Hunter Desert Wolf Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MSP + 30\nประเภท : ^777777Card^000000\nใส่กับ: ^777777Shoes^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "sp": [
+        "30"
+      ]
+    }
+  },
+  "4668": {
+    "id": 4668,
+    "aegisName": "Trans_Spore_Card",
+    "name": "Trans Spore Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "VIT + 1\nINT + 1\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Helmet^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "vit": [
+        "1"
+      ],
+      "int": [
+        "1"
       ]
     }
   },
@@ -12615,6 +14692,29 @@
         "20",
         "WEAPON_LEVEL[4]===20",
         "10===20"
+      ]
+    }
+  },
+  "4697": {
+    "id": 4697,
+    "aegisName": "Charleston3_Card",
+    "name": "Charleston3 Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MSP -300.\nเมื่อโจมตีทางกายภาพ ระยะใกล้ และ ไกล มีโอกาสสูงที่จะทำลายเกราะของเป้าหมาย\nเมื่อสวมใส่กับ Kick Step Card, Madogear จะไม่ใช้งาน  Fuel\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "sp": [
+        "-300"
       ]
     }
   },
@@ -59734,6 +61834,29 @@
       ]
     }
   },
+  "27014": {
+    "id": 27014,
+    "aegisName": "Green_Cenere_Card",
+    "name": "Green Cenere Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MHP + 2%\nเมื่อได้รับความเสียหาย ทางเวทย์หรือกายภาพ, มีโอกาสเล็กน้อยที่จะฟื้นฟู HP ทีละ 1000 ทุกๆ 1 วินาที เป็นเวลา 5 วินาที\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Shoes^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "hpPercent": [
+        "2"
+      ]
+    }
+  },
   "27015": {
     "id": 27015,
     "aegisName": "Repair_Robot_Turbo_Card",
@@ -59827,6 +61950,29 @@
         "100"
       ],
       "vct__Fire Ball": [
+        "50"
+      ]
+    }
+  },
+  "27027": {
+    "id": 27027,
+    "aegisName": "Fire_Sandman_Card",
+    "name": "Fire Sandman Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF + 50.\nลดพลังโจมตีทางเวทย์และทางกายภาพที่ได้รับจากมอนสเตอร์ธาตุ Fire 10%\nประเภท : ^777777Card^000000\nสวมใส่ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
         "50"
       ]
     }
@@ -60000,6 +62146,29 @@
     "script": {
       "matk": [
         "25"
+      ]
+    }
+  },
+  "27088": {
+    "id": 27088,
+    "aegisName": "Furious_Hero_Card",
+    "name": "Furious Hero Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 2%\nเมื่อโจมตีทางกายภาพระยะใกล้ มีโอกาสที่จะอยู่ในสถานะ Endure เป็นเวลา 5 วินาที\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "atkPercent": [
+        "2"
       ]
     }
   },
@@ -62110,6 +64279,32 @@
       ]
     }
   },
+  "27291": {
+    "id": 27291,
+    "aegisName": "Ancient_Tri_Joint_Card",
+    "name": "Ancient Tri Joint Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 30, MHP - 1%\n^ffffff_^000000\n\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "30"
+      ],
+      "hpPercent": [
+        "-1"
+      ]
+    }
+  },
   "27292": {
     "id": 27292,
     "aegisName": "Ancient_Sta_Golem_Card",
@@ -62548,6 +64743,29 @@
     "script": {
       "m_race_brute": [
         "15"
+      ]
+    }
+  },
+  "27316": {
+    "id": 27316,
+    "aegisName": "Twin_Caput_Card",
+    "name": "Twin Caput Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF + 50 \nลด Damage ทางกายภาพ/ทางเวทที่ได้รับจากมอนสเตอร์ธาตุ Poison 10% \n^ffffff_^000000\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "def": [
+        "50"
       ]
     }
   },
@@ -76315,6 +78533,35 @@
       ]
     }
   },
+  "31016": {
+    "id": 31016,
+    "aegisName": "Decorated_Evil_Tree_Card",
+    "name": "Decorated Evil Tree Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MHP + 1000, MSP + 150, FLEE - 25.\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "hp": [
+        "1000"
+      ],
+      "sp": [
+        "150"
+      ],
+      "flee": [
+        "-25"
+      ]
+    }
+  },
   "31017": {
     "id": 31017,
     "aegisName": "XM_Cookie_Card",
@@ -76369,6 +78616,101 @@
     "script": {
       "hp": [
         "-1225"
+      ]
+    }
+  },
+  "31019": {
+    "id": 31019,
+    "aegisName": "Creepy_Demon_Card",
+    "name": "Creepy Demon Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MHP - 13%.\nเมื่อถูกโจมตีด้วยเวทมนตร์ มีโอกาสสูงที่จะทำให้ศัตรูติดสถานะ Curse\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "hpPercent": [
+        "-13"
+      ]
+    }
+  },
+  "31020": {
+    "id": 31020,
+    "aegisName": "Malicious_Baby_Ghost_Card",
+    "name": "Malicious Baby Ghost Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MHP - 13%.\nเมื่อถูกโจมตีกายภาพ มีโอกาสสูงที่จะทำให้ศัตรูติดสถานะ Curse\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "hpPercent": [
+        "-13"
+      ]
+    }
+  },
+  "31021": {
+    "id": 31021,
+    "aegisName": "Dancing_Marionette_Card",
+    "name": "Dancing Marionette Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ASPD +10%, ATK - 3%.\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "aspdPercent": [
+        "10"
+      ],
+      "atkPercent": [
+        "-3"
+      ]
+    }
+  },
+  "31022": {
+    "id": 31022,
+    "aegisName": "Abandoned_Teddy_Bear_Card",
+    "name": "Abandoned Teddy Bear Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MSP + 20%.\nเมื่อโจมตีกายภาพหรือเวทมนตร์ มีโอกาสเล็กน้อยที่จะทำให้ตนเองติดสถานะ Curse\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "spPercent": [
+        "20"
       ]
     }
   },
@@ -82100,6 +84442,29 @@
       "m_pene_race_all": [
         "4---2",
         "WEAPON_TYPE[rod||twohandRod]===10"
+      ]
+    }
+  },
+  "300172": {
+    "id": 300172,
+    "aegisName": "Brain_Sucker_Card",
+    "name": "Brain Sucker Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "MHP - 15%\nในการโจมตีปกติแต่ละครั้ง จะสูญเสีย SP 2\nมีโอกาสดูดซับ 20% ของ Damage ที่ทำต่อศัตรูมาเป็น HP ของตน\n\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "hpPercent": [
+        "-15"
       ]
     }
   },
