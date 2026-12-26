@@ -85,6 +85,8 @@
     const job = (async () => {
       const id = (src.match(/\/mobs\/png\/(\d+)\.png/) || [])[1];
       if (!id) return null;
+      const gif = `assets/demo/images/monsters/${id}.gif`; // มี gif ให้ใช้ก่อน
+      if (await exists(gif)) return gif;
       const local = `assets/demo/images/monsters/${id}.png`;
       if (await exists(local)) return local;
       const direct = await removeWhiteFrom(src);
