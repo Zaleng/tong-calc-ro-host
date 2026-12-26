@@ -62,6 +62,15 @@ html app-equipment [class*="col-"]:not(:has(>p-dropdown)):not(:has(>p-cascadesel
 html app-ro-calculator .battle_summary>.col-5,html app-ro-calculator .battle_summary>.col-7{width:100%!important}
 html app-ro-calculator .grid:has(>*>p-listbox)>*,html app-ro-calculator .grid:has(>p-listbox)>*{width:100%!important}
 html app-ro-calculator p-table{display:block;overflow-x:auto}
+html app-ro-calculator .grid>.col-4:has([inputid="character"]){flex:0 0 100%!important;width:100%!important}
+html app-ro-calculator .grid>.col-4:has([inputid="character"])~[class*="col-"]{flex:0 0 50%!important;width:50%!important}
+html app-equipment-shadow>div>div>.col-3{width:75%!important}
+html app-equipment-shadow>div>div>.refine-list{width:25%!important}
+html app-equipment-shadow>div>div>.col-8{width:100%!important}
+html app-equipment-shadow .col-8 [class*="col"]:has(>p-dropdown){flex:0 0 50%;width:50%!important;max-width:50%}
+html app-ro-calculator [class*="col"]:has(>.grid>.col-4 [inputid="character"]){width:100%!important}
+html app-ro-calculator .item_label_costume,html app-ro-calculator .item_label_pet{width:100%!important;margin-left:0!important}
+html app-ro-calculator .item_label_costume>[class*="col-"]{width:50%!important}
 }`;
   document.head.appendChild(style);
 
