@@ -295075,15 +295075,15 @@
       ]
     }
   },
-  "1000000": {
-    "id": 1000000,
+  "300993": {
+    "id": 300993,
     "aegisName": "Orrivane_Range_Card",
     "flavorText": null,
-    "name": "Orrivane Range Card (BETA)",
+    "name": "Orrivane Range Card",
     "unidName": "Card",
     "resName": "이름없는카드",
     "unidResName": "이름없는카드",
-    "description": "เพิ่ม Damage ทางกายภาพระยะไกล 10%.\nลด Global Cooldown 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Dragon Lance และ Orrivane Ring (Dragon Knight),\nลดระยะเวลาร่ายแบบแปรผันสกิล Dragonic Breath 100%,\nเพิ่ม Damage ทางกายภาพระยะไกล 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Mechanical Mace และ Orrivane Ring (Meister),\nเพิ่ม HIT Damage ทางกายภาพ 10%,\nเพิ่ม Damage ทางกายภาพระยะไกล 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Biologic Sword และ Orrivane Ring (Biolo),\nCritical Damage + 20%,\nเพิ่ม Damage ทางกายภาพระยะไกล 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Judgment Claw และ Orrivane Ring (Inquisitor),\nCritical Damage + 20%,\nเพิ่ม Damage ทางกายภาพระยะไกล 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Wind Bow หรือ Orrivane Wind Crossbow และ Orrivane Ring (Wind Hawk),\nCritical Damage + 20%,\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Abyss Crossbow และ Orrivane Ring (Abyss Chaser),\nCritical Damage + 20%,\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Night Gatling หรือ Orrivane Night Pistol และ Orrivane Ring (Night Watch),\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกเผ่า + 10%,\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Spirit Foxtail และ Orrivane Ring (Spirit Handler),\nลด Cooldown สกิล Lope 6 วินาที,\nเพิ่ม Damage ทางกายภาพระยะไกล 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Musical Harp หรือ Orrivane Musical Rope และ Orrivane Ring (Troubadour & Trouvere),\nเพิ่ม HIT Damage ทางกายภาพ 10%,\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%.\n\nประเภท : Card\nใช้กับ : Accessory (Right)\nน้ำหนัก : 1",
+    "description": "เพิ่ม Damage ทางกายภาพระยะไกล 10%\nลด Global Cooldown 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Dragon Lance และ Orrivane Ring (Dragon Knight),\nลดระยะเวลาร่ายแบบแปรผันสกิล Dragonic Breath 100%, เพิ่ม Damage ทางกายภาพระยะไกล 10%\n\nเมื่อสวมใส่ร่วมกันกับ Orrivane Mechanical Mace  และ Orrivane Ring (Meister),\nเพิ่ม HIT Damage ทางกายภาพ 10%, เพิ่ม Damage ทางกายภาพระยะไกล 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Biologic Sword  และ Orrivane Ring (Biolo),\nCritical Damage + 20%, เพิ่ม Damage ทางกายภาพระยะไกล 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Judgment Claw และ Orrivane Ring (Inquisitor),\nCritical Damage + 20%, เพิ่ม Damage ทางกายภาพระยะไกล 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Wind Bow หรือ Orrivane Wind Crossbow และ Orrivane Ring (Wind Hawk),\nCritical Damage + 20%, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Abyss Crossbow และ Orrivane Ring (Abyss Chaser),\nCritical Damage + 20%, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Night Gatling หรือ Orrivane Night Pistol และ Orrivane Ring (Night Watch),\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกเผ่า 10%, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Spirit Foxtail  และ Orrivane Ring (Spirit Handler),\nลด Cooldown สกิล Lope 6 วินาที, เพิ่ม Damage ทางกายภาพระยะไกล 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Musical Harp หรือ Orrivane Musical Rope และ Orrivane Ring (Troubadour & Trouvere),\nเพิ่ม HIT Damage ทางกายภาพ 10%, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory (Right)^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 6,
     "itemSubTypeId": 0,
@@ -295138,15 +295138,15 @@
       ]
     }
   },
-  "1000001": {
-    "id": 1000001,
+  "300991": {
+    "id": 300991,
     "aegisName": "Orrivane_Magical_Card",
     "flavorText": null,
-    "name": "Orrivane Magical Card (BETA)",
+    "name": "Orrivane Magical Card",
     "unidName": "Card",
     "resName": "이름없는카드",
     "unidResName": "이름없는카드",
-    "description": "MATK + 10%.\nลด Global Cooldown 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Imperial Sword และ Orrivane Ring (Imperial Guard),\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 10%,\nMATK + 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Arch Staff หรือ Orrivane Arch Wand และ Orrivane Ring (Arch Mage),\nสามารถใช้งานสกิล Earth Insignia Lv.3,\nMATK + 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Elemental Magic Book หรือ Orrivane Elemental Spell Book และ Orrivane Ring (Elemental Master),\nสามารถใช้งานสกิล Comet Lv.1,\nMATK + 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Saint Wand และ Orrivane Ring (Cardinal),\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 10%,\nMATK + 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Musical Violin หรือ Orrivane Musical Rope และ Orrivane Ring (Troubadour & Trouvere),\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 10%,\nMATK + 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Hyper Wand และ Orrivane Ring (Hyper Novice),\nสามารถใช้งานสกิล Fire Insignia Lv.3,\nMATK + 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Wheel Shuriken และ Orrivane Ring (Shinkiro & Shiranui),\nสามารถใช้งานสกิล Mystical Amplification Lv.10,\nเมื่อโจมตีทางเวทมนตร์มีโอกาส 3% ที่จะ S.MATK +20 SPL+ 100 เป็นระยะเวลา 10 วินาที.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Soul Wand หรือ Orrivane Soul Stick และ Orrivane Ring (Soul Ascetic),\nสามารถใช้งานสกิล Comet Lv.1,\nMATK + 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Spirit Foxtail Model และ Orrivane Ring (Spirit Handler),\nลด Cooldown สกิล Lope 1.5 วินาที,\nMATK + 10%.\n\nประเภท : Card\nใช้กับ : Accessory (Right)\nน้ำหนัก : 1",
+    "description": "MATK + 10%\nลด Global Cooldown 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Imperial Sword และ Orrivane Ring (Imperial Guard),\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 10%, MATK + 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Arch Staff หรือ Orrivane Arch Wand และ Orrivane Ring (Arch Mage),\nสามารถใช้งานสกิล Earth Insignia Lv.3 ได้, MATK + 10%\n\nเมื่อสวมใส่ร่วมกันกับ Orrivane Elemental Magic Book หรือ Orrivane Elemental Spell Book และ Orrivane Ring (Elemental Master),\nสามารถใช้งานสกิล Comet Lv.1 ได้, MATK + 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Saint Wand และ Orrivane Ring (Cardinal),\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 10%, MATK+ 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Musical Violin หรือ Orrivane Musical Ribbon และ Orrivane Ring (Troubadour & Trouvere),\nเพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 10%, MATK + 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Hyper Wand และ Orrivane Ring (Hyper Novice),\nสามารถใช้งานสกิล Fire Insignia Lv.3 ได้, MATK + 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Wheel Shuriken, และ Orrivane Ring (Shinkiro & Shiranui),\nสามารถใช้งานสกิล Mystical Amplification Lv.10 ได้, เมื่อโจมตีทางเวทมนตร์มีโอกาส 3% ที่จะ S.MATK + 20, SPL+ 100 เป็นเวลา 10 วินาที\n\nเมื่อสวมใส่ร่วมกับ  Orrivane Soul Wand หรือ Orrivane Soul Stick และ Orrivane Ring (Soul Ascetic),\nสามารถใช้งานสกิล Comet Lv.1 ได้, MATK + 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Spirit Foxtail Model และ Orrivane Ring (Spirit Handler),\nลด Cooldown สกิล Lope 1.5 วินาที, MATK + 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory (Right)^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 6,
     "itemSubTypeId": 0,
@@ -295168,7 +295168,7 @@
         "EQUIP[Orrivane Arch Staff||Orrivane Arch Wand&&Orrivane Ring (Arch Mage)]===10",
         "EQUIP[Orrivane Elemental Magic Book||Orrivane Elemental Spell Book&&Orrivane Ring (Elemental Master)]===10",
         "EQUIP[Orrivane Saint Wand&&Orrivane Ring (Cardinal)]===10",
-        "EQUIP[Orrivane Musical Violin||Orrivane Musical Rope&&Orrivane Ring (Troubadour & Trouvere)]===10",
+        "EQUIP[Orrivane Musical Violin||Orrivane Musical Ribbon&&Orrivane Ring (Troubadour & Trouvere)]===10",
         "EQUIP[Orrivane Hyper Wand&&Orrivane Ring (Hyper Novice)]===10",
         "EQUIP[Orrivane Soul Wand||Orrivane Soul Stick&&Orrivane Ring (Soul Ascetic)]===10",
         "EQUIP[Orrivane Spirit Foxtail Model&&Orrivane Ring (Spirit Handler)]===10"
@@ -295179,7 +295179,7 @@
       "m_element_all": [
         "EQUIP[Orrivane Imperial Sword&&Orrivane Ring (Imperial Guard)]===10",
         "EQUIP[Orrivane Saint Wand&&Orrivane Ring (Cardinal)]===10",
-        "EQUIP[Orrivane Musical Violin||Orrivane Musical Rope&&Orrivane Ring (Troubadour & Trouvere)]===10"
+        "EQUIP[Orrivane Musical Violin||Orrivane Musical Ribbon&&Orrivane Ring (Troubadour & Trouvere)]===10"
       ],
       "cd__Lope": [
         "EQUIP[Orrivane Spirit Foxtail Model&&Orrivane Ring (Spirit Handler)]===1.5"
@@ -295192,15 +295192,15 @@
       ]
     }
   },
-  "1000002": {
-    "id": 1000002,
+  "300992": {
+    "id": 300992,
     "aegisName": "Orrivane_Fighter_Card",
     "flavorText": null,
-    "name": "Orrivane Fighter Card (BETA)",
+    "name": "Orrivane Fighter Card",
     "unidName": "Card",
     "resName": "이름없는카드",
     "unidResName": "이름없는카드",
-    "description": "เพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\nลด Global Cooldown 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Dragon Sword และ Orrivane Ring (Dragon Knight),\nCritical Damage + 20%,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Imperial Spear และ Orrivane Ring (Imperial Guard),\nสามารถใช้งานสกิล Enchant Deadly Poison Lv.5,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Mechanical Axe และ Orrivane Ring (Meister),\nเพิ่ม HIT Damage ทางกายภาพ 10%,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Biologic Scepter และ Orrivane Ring (Biolo),\nเพิ่ม HIT Damage ทางกายภาพ 10%,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Saint Book และ Orrivane Ring (Cardinal),\nCritical Damage + 20%,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Judgment Knuckle และ Orrivane Ring (Inquisitor),\nMHP + 10%,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Shadow Katar หรือ Orrivane Shadow Cakram และ Orrivane Ring (Shadow Cross),\nCritical Damage + 20%,\nลดคูลดาวน์สกิล Savage Impact 0.25 วินาที.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Abyss Dagger และ Orrivane Ring (Abyss Chaser),\nสามารถใช้งานสกิล Enchant Deadly Poison Lv.5,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Hyper Sword และ Orrivane Ring (Hyper Novice),\nMaxHP + 20%,\nMaxHP + 5,000.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Emperor Star Book หรือ Orrivane Emperor Noon Book และ Orrivane Ring (Sky Emperor),\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท 15%,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nเมื่อสวมใส่ร่วมกับ Orrivane Huuma Shuriken และ Orrivane Ring (Shinkiro & Shiranui),\nCritical Damage + 20%,\nเพิ่ม Damage ทางกายภาพระยะใกล้ 10%.\n\nประเภท : Card\nใช้กับ : Accessory (Right)\nน้ำหนัก : 1",
+    "description": "เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\nลด Global Cooldown 10%\n\nเมื่อสวมใส่ร่วมกันกับ Orrivane Dragon Sword และ Orrivane Ring (Dragon Knight),\nCritical Damage + 20%, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Imperial Spear และ Orrivane Ring (Imperial Guard),\nสามารถใช้งานสกิล Enchant Deadly Poison Lv.5 ได้, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Mechanical Axe และ Orrivane Ring (Meister),\nเพิ่ม HIT Damage ทางกายภาพ 10%, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Biologic Scepter และ Orrivane Ring (Biolo),\nเพิ่ม HIT Damage ทางกายภาพ 10%, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Saint Book และ Orrivane Ring (Cardinal),\nCritical Damage + 20%, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Judgment Knuckle และ Orrivane Ring (Inquisitor),\nMHP + 10%, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกับ Orrivane Shadow Katar หรือ Orrivane Shadow Cakram และ Orrivane Ring (Shadow Cross),\nCritical Damage + 20%, ลด Cooldown สกิล Savage Impact 0.25 วินาที\n\nเมื่อสวมใส่ร่วมกับ Orrivane Abyss Dagger และ Orrivane Ring (Abyss Chaser),\nสามารถใช้งานสกิล Enchant Deadly Poison Lv.5 ได้, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกันกับ Orrivane Hyper Sword และ Orrivane Ring (Hyper Novice),\nMaxHP + 20%, MaxHP + 5,000\n\nเมื่อสวมใส่ร่วมกับ Orrivane Emperor Star Book หรือ Orrivane Emperor Noon Book และ Orrivane Ring (Sky Emperor),\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท 15%, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n\nเมื่อสวมใส่ร่วมกันกับ Orrivane Huuma Shuriken และ Orrivane Ring (Shinkiro & Shiranui),\nCritical Damage + 20%, เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory (Right)^000000\nน้ำหนัก : ^7777771^000000",
     "slots": 0,
     "itemTypeId": 6,
     "itemSubTypeId": 0,
