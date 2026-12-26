@@ -9,14 +9,14 @@
   // ground = พื้นหลัง, card = กล่อง, border = เส้นขอบ, main = สีเน้น
   const THEMES = {
     default: { name: 'Default', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#81c784' },
-    candy: { name: 'Cotton Candy', ground: '#2a1f3d', card: '#372a50', border: '#5a4680', main: '#ff9ed8', light: '#ffc2e6', dark: '#f472c0' },
-    strawberry: { name: 'Berry', ground: '#341a28', card: '#452336', border: '#713a58', main: '#ff7aa2', light: '#ffaac4', dark: '#f0517f' },
-    peach: { name: 'Peach', ground: '#33221f', card: '#442e2a', border: '#6e4a41', main: '#ffb08a', light: '#ffcdb3', dark: '#f58f60' },
-    lemon: { name: 'Lemon Pop', ground: '#2b2a1c', card: '#3a3926', border: '#625f3c', main: '#fff07a', light: '#fff7b0', dark: '#f2dc3d' },
-    mint: { name: 'Mint Cream', ground: '#14302e', card: '#1d403d', border: '#316661', main: '#7ff5d0', light: '#b0fae3', dark: '#46e0b4' },
-    sky: { name: 'Baby Sky', ground: '#172a42', card: '#213957', border: '#365b87', main: '#8fd8ff', light: '#bce8ff', dark: '#5cc2f5' },
-    lavender: { name: 'Lilac', ground: '#26213f', card: '#332d54', border: '#544a87', main: '#c3a6ff', light: '#dbc9ff', dark: '#a983fa' },
-    bubble: { name: 'Bubblegum', ground: '#1f1d3a', card: '#2b2850', border: '#4a4585', main: '#ff6ee7', light: '#ff9ff0', dark: '#e845cf' },
+    candy: { name: 'Unicorn', ground: '#251d42', card: '#31275a', border: '#5b4a96', main: '#ff9ed8', light: '#ffc2e6', dark: '#f472c0', mix: ['#ff9ed8', '#c3a6ff', '#8fd8ff', '#9ff5d0'], deco: 'star' },
+    strawberry: { name: 'Berry', ground: '#361b27', card: '#492433', border: '#7c3b55', main: '#ff7a93', light: '#ffa9ba', dark: '#f0506f', mix: ['#ff5c7a', '#ff9bb0', '#ffe3c2', '#9be08a'], deco: 'heart' },
+    peach: { name: 'Sunset', ground: '#2c1b35', card: '#3d2447', border: '#6e3f70', main: '#ffa45c', light: '#ffc491', dark: '#f5853a', mix: ['#ffe066', '#ff9f5a', '#ff6b9d', '#a06bff'], deco: 'dot' },
+    lemon: { name: 'Fruit Soda', ground: '#1d2b23', card: '#28392f', border: '#466b52', main: '#d8f34e', light: '#e8fa8f', dark: '#bedc28', mix: ['#fff05a', '#b6f04a', '#4fe0b0', '#ffa63d'], deco: 'ring' },
+    mint: { name: 'Aurora', ground: '#0e2233', card: '#153048', border: '#27567a', main: '#6ff5c8', light: '#a6fadc', dark: '#3cdcaa', mix: ['#6ff5c8', '#4fc3ff', '#8f7bff', '#d77bff'], deco: 'dot' },
+    sky: { name: 'Starry', ground: '#131a3f', card: '#1c2556', border: '#34448f', main: '#ffe27a', light: '#ffedad', dark: '#f2cc45', mix: ['#ffe27a', '#ff9ecb', '#9d8cff', '#5cc2f5'], deco: 'star' },
+    lavender: { name: 'Sakura', ground: '#2d2038', card: '#3d2b4b', border: '#69497e', main: '#ffb3d1', light: '#ffd0e3', dark: '#f58cb8', mix: ['#ffb3d1', '#ffe4ef', '#d9b8ff', '#ff8fbd'], deco: 'petal' },
+    bubble: { name: 'Arcade', ground: '#140f2e', card: '#1f1844', border: '#46348c', main: '#ff5fe0', light: '#ff9aec', dark: '#e52fc2', mix: ['#ff3fd2', '#ffe93d', '#2ff3ff', '#8b5bff'], deco: 'grid' },
     royal:   { name: 'Royal Gold',   ground: '#0e0c1d', card: '#1a1733', border: '#3b3566', main: '#f2c14e', light: '#f7d27e', dark: '#e0a92f' },
     ocean:   { name: 'Ocean Blue',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
     violet:  { name: 'Violet',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
@@ -48,6 +48,43 @@
       .replace(/url\((["']?)(\.\/)?(?!data:|https?:|\/)/g, `url($1${DIR}`);
   }
 
+  // ลวดลายพื้นหลังของธีมหลายสี
+  const SHAPES = {
+    star: (c) => `<path fill="${c}" d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/>`,
+    heart: (c) => `<path fill="${c}" d="M12 21C-6 9 6-2 12 7c6-9 18 2 0 14z"/>`,
+    dot: (c) => `<circle fill="${c}" cx="12" cy="12" r="5"/>`,
+    ring: (c) => `<circle fill="none" stroke="${c}" stroke-width="2.5" cx="12" cy="12" r="9"/>`,
+    petal: (c) => `<path fill="${c}" d="M12 2C20 8 19 18 13 22l-1-3-1 3C5 18 4 8 12 2z"/>`,
+    grid: (c) => `<path stroke="${c}" stroke-width="1" d="M0 12h24M12 0v24"/>`,
+  };
+
+  function decorate(t) {
+    if (!t.mix) return '';
+    const [a, b, c, d] = t.mix;
+    const rainbow = `linear-gradient(100deg,${a},${b},${c},${d},${a})`;
+    const tile = [[20, 30, 1, a], [130, 70, 0.6, b], [70, 140, 0.8, c], [165, 165, 0.5, d]]
+      .map(([x, y, k, col]) => `<g transform="translate(${x} ${y}) scale(${k})" opacity=".45">${SHAPES[t.deco](col)}</g>`).join('');
+    const pattern = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">${tile}</svg>`)}")`;
+    const root = 'app-ro-calculator>div';
+    const head = `${root}>div:first-child>div:first-child::before,${root}>div:last-child::before`;
+    const slot = `${root}>div:first-child>[class*="item_label_"]`;
+    return `
+html body{background:${pattern},radial-gradient(900px 500px at 0% 0%,${a}40,transparent),radial-gradient(900px 600px at 100% 20%,${c}38,transparent),radial-gradient(800px 500px at 50% 100%,${b}30,transparent),${t.ground} !important;background-attachment:fixed !important}
+html .layout-wrapper,html .layout-main-container,html .layout-main{background:transparent !important}
+html .layout-topbar{border-bottom:3px solid transparent !important;border-image:${rainbow} 1 !important}
+html.ui-new ${head.split(',').join(',html.ui-new ')},html .p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link{background:${rainbow} !important;background-size:300% 100% !important;color:#1d1230 !important;animation:fx-flow 12s linear infinite}
+html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link *{color:#1d1230 !important}
+html.ui-new ${slot}{border-left-color:transparent !important;background:linear-gradient(180deg,var(--c),${d}) left/6px 100% no-repeat border-box,linear-gradient(100deg,${a}14,transparent 55%),var(--surface-card) !important}
+html.ui-new ${slot}:nth-child(4n+1){--c:${a} !important}
+html.ui-new ${slot}:nth-child(4n+2){--c:${b} !important}
+html.ui-new ${slot}:nth-child(4n+3){--c:${c} !important}
+html.ui-new ${slot}:nth-child(4n){--c:${d} !important}
+html ::-webkit-scrollbar-thumb{background:linear-gradient(${a},${b},${c}) !important}
+@keyframes fx-flow{to{background-position:300% 0}}
+@media (prefers-reduced-motion:reduce){html *{animation:none !important}}
+`;
+  }
+
   async function apply(id) {
     if (!THEMES[id]) id = 'default';
     wanted = id;
@@ -69,7 +106,7 @@
       style.id = 'color-theme-css';
       document.getElementById('theme-css').insertAdjacentElement('afterend', style);
     }
-    style.textContent = recolor(baseCss, THEMES[id]);
+    style.textContent = recolor(baseCss, THEMES[id]) + decorate(THEMES[id]);
   }
 
   function mark() {
@@ -93,6 +130,9 @@
       b.dataset.colorTheme = id;
       b.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;min-height:68px;background:none;border:0;border-radius:6px;padding:4px 0;cursor:pointer;color:inherit;font:inherit;font-size:12px;line-height:1.25;text-align:center;outline-offset:2px';
       b.innerHTML = `<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" style="flex:none"><circle cx="16" cy="16" r="15" fill="${t.card}"/><path d="M26.6 5.4A15 15 0 0 0 5.4 26.6Z" fill="${t.main}"/><circle cx="16" cy="16" r="15" fill="none" stroke="${t.border}" stroke-width="2"/></svg><span>${t.name}</span>`;
+      if (t.mix) { // วงกลมหลายสี
+        b.querySelector('svg').outerHTML = `<span aria-hidden="true" style="width:32px;height:32px;flex:none;border-radius:50%;background:conic-gradient(${t.mix.concat(t.mix[0]).join(',')})"></span>`;
+      }
       b.onclick = () => apply(id);
       box.lastChild.appendChild(b);
     }
