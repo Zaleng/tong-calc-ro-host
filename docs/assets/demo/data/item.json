@@ -5116,6 +5116,29 @@
       ]
     }
   },
+  "4030": {
+    "id": 4030,
+    "aegisName": "Mandragora_Card",
+    "name": "Mandragora Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีศัตรู ธาตุ Wind แรงขึ้น 20%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_element_wind": [
+        "20"
+      ]
+    }
+  },
   "4031": {
     "id": 4031,
     "aegisName": "Pecopeco_Card",
@@ -5227,6 +5250,29 @@
     "compositionPos": 16,
     "cardPrefix": "Ghost",
     "script": {}
+  },
+  "4049": {
+    "id": 4049,
+    "aegisName": "Vadon_Card",
+    "name": "Vadon Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีศัตรู ธาตุ Fire แรงขึ้น 20%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_element_fire": [
+        "20"
+      ]
+    }
   },
   "4051": {
     "id": 4051,
@@ -5445,6 +5491,29 @@
     "script": {
       "def": [
         "1"
+      ]
+    }
+  },
+  "4068": {
+    "id": 4068,
+    "aegisName": "Scorpion_Card",
+    "name": "Scorpion Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Monster Race Veggie แรงขึ้น 20%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_race_plant": [
+        "20"
       ]
     }
   },
@@ -5766,6 +5835,29 @@
       ]
     }
   },
+  "4102": {
+    "id": 4102,
+    "aegisName": "Whisper_Card",
+    "name": "Whisper Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Flee + 20\nเพิ่มความเสียหาย 50% เมื่อถูกโจมตีด้วย ธาตุ Spiritual\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "20"
+      ]
+    }
+  },
   "4107": {
     "id": 4107,
     "aegisName": "Verit_Card",
@@ -5933,6 +6025,38 @@
     "script": {
       "hpPercent": [
         "-25"
+      ]
+    }
+  },
+  "4125": {
+    "id": 4125,
+    "aegisName": "Deviace_Card",
+    "name": "Deviace Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Monster Race Demi-Human,Veggie,Brute,Insect แรงขึ้น 7%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_race_demihuman": [
+        "7"
+      ],
+      "p_race_plant": [
+        "7"
+      ],
+      "p_race_brute": [
+        "7"
+      ],
+      "p_race_insect": [
+        "7"
       ]
     }
   },
@@ -6322,6 +6446,103 @@
     "cardPrefix": "of Kirin",
     "script": {}
   },
+  "4153": {
+    "id": 4153,
+    "aegisName": "Crab_Card",
+    "name": "Crab Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Aster แรงขึ้น 30%\nATK +5\nโจมตี Monsters ธาตุ Water แรงขึ้น 30%\nถ้าใช้ Card Crab, Shell Fish และ Aster ร่วมกัน\nจะเพิ่มโอกาส 30% ที่จะได้รับ 'Raw Fish' เมื่อกำจัด Monster ประเภท Fish\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "5"
+      ],
+      "p_element_water": [
+        "30"
+      ]
+    }
+  },
+  "4155": {
+    "id": 4155,
+    "aegisName": "Goblin_Leader_Card",
+    "name": "Goblin Leader Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Goblins แรงขึ้น 30%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {}
+  },
+  "4156": {
+    "id": 4156,
+    "aegisName": "Goblin_Steamrider_Card",
+    "name": "Goblin Steamrider Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 10% เมื่อโจมตี Critical\nCritical +7 เมื่อโจมตี Monster Sharpless\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "10"
+      ],
+      "cri_race_formless": [
+        "7"
+      ]
+    }
+  },
+  "4157": {
+    "id": 4157,
+    "aegisName": "Goblin_Archer_Card",
+    "name": "Goblin Archer Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 10% เมื่อโจมตี Critical\nCritical +7 เมื่อโจมตี Monster Undead\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "10"
+      ],
+      "cri_race_undead": [
+        "7"
+      ]
+    }
+  },
   "4160": {
     "id": 4160,
     "aegisName": "Antique_Firelock_Card",
@@ -6493,6 +6714,284 @@
       ]
     }
   },
+  "4177": {
+    "id": 4177,
+    "aegisName": "Dryad_Card",
+    "name": "Dryad Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ทำให้มีโอกาสได้รับ Item 'Green Live' เมื่อสามารถกำจัด Monster ประเภท Plant ได้\nเพิ่มพลังป้องกัน 10% จากการโจมตี Earth ธาตุ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
+  "4178": {
+    "id": 4178,
+    "aegisName": "Dragon_Tail_Card",
+    "name": "Dragon Tail Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "AGI +1, Flee Rate +10\nเพิ่มพลังโจมตีให้แก่ Double Strafe และ Arrow Shower อีก 5 %\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "agi": [
+        "1"
+      ],
+      "flee": [
+        "10"
+      ],
+      "Double Strafe": [
+        "5"
+      ],
+      "Arrow Shower": [
+        "5"
+      ]
+    }
+  },
+  "4184": {
+    "id": 4184,
+    "aegisName": "Lava_Golem_Card",
+    "name": "Lava Golem Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Golem แรงขึ้น 30%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {}
+  },
+  "4186": {
+    "id": 4186,
+    "aegisName": "Raggler_Card",
+    "name": "Raggler Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "STR + 1, VIT + 1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "str": [
+        "1"
+      ],
+      "vit": [
+        "1"
+      ]
+    }
+  },
+  "4188": {
+    "id": 4188,
+    "aegisName": "Leib_Olmai_Card",
+    "name": "Leib Olmai Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ทำให้มีโอกาสได้รับ Item 'Red Blood' เมื่อสามารถกำจัด Monster ประเภท Brute ได้\nเพิ่มพลังป้องกัน 10% จากการโจมตี Fire ธาตุ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
+  "4191": {
+    "id": 4191,
+    "aegisName": "Loli_Ruri_Card",
+    "name": "Loli Ruri Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะร่าย Lv 3 Heal ใส่ตัวเอง เมื่อได้รับการโจมตีทางกายภาพ\n^99FF66Wizard Card Set^000000\n^00FF00Parasite Card^000000\n^00FF00Miyabi Doll Card^000000\n^00FF00Evil Nymph^000000\n^00FF00Harpy Card^000000\n^00FF00Bloody Butterfly Card^000000\n+500 HP, +5 MDEF, +5 DEF\nเพิ่มพลังโจมตี 10% ให้กับ Fire, Cold และ Lightning Bolt\n^00FF00เมื่อสวมใส่โดย Mage Class จะได้รับ^000000\n+3% MATK\nลด Spell Casting Time ลง 15%\nประเภท : ^777777Card^000000\nSlot : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "hp": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]===500"
+      ],
+      "mdef": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]===5"
+      ],
+      "def": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]===5"
+      ],
+      "Fire Bolt": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]===10"
+      ],
+      "Cold Bolt": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]===10"
+      ],
+      "Lightening Bolt": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]===10"
+      ],
+      "matkPercent": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]USED[Mage]===3"
+      ],
+      "vct": [
+        "EQUIP[Loli Ruri Card&&Parasite Card&&Miyabi Doll Card&&Evil Nymph Card&&Harpy Card&&Blood Butterfly Card]===15"
+      ]
+    }
+  },
+  "4192": {
+    "id": 4192,
+    "aegisName": "Rotar_Zairo_Card",
+    "name": "Rotar Zairo Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 10% เมื่อโจมตี Critical\nCritical +7 เมื่อโจมตี Monster Fish\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "10"
+      ],
+      "cri_race_fish": [
+        "7"
+      ]
+    }
+  },
+  "4195": {
+    "id": 4195,
+    "aegisName": "Leaf_Cat_Card",
+    "name": "Leaf Cat Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ทำให้มีโอกาสได้รับ Item 'Crystal Blue' เมื่อสามารถกำจัด Monster ประเภท Fish หรือ Shellfish ได้\nเพิ่มพลังป้องกัน 10% จากการโจมตี Water ธาตุ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
+  "4199": {
+    "id": 4199,
+    "aegisName": "Merman_Card",
+    "name": "Merman Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่ม HP/SP Recovery 10%\nถ้าใช่ร่วมกับ Card Cruiser, Anolian, Alligator และ Dragon Tail\nเพิ่มพลังโจมตี 20% ให้ Long Range Physical\nAGI + 5, DEX + 3\nSeeking Attack (โจมตีไม่มีวันพลาดเป้าหมาย) +20%\nถ้าตัวละคร Archer Class ใช้ Card ชุดนี้ทั้งหมด\nจะได้รับ Exp มากขึ้น 5% จาก monster ประเภท Brute\nและมีโอกาส ร่าย 'Coma' ใส่ monsters เมื่อโจมตีด้วย Physical Attack\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "range": [
+        "EQUIP[Merman Card&&Cruiser Card&&Anolian Card&&Alligator Card&&Dragon Tail Card]===20"
+      ],
+      "agi": [
+        "EQUIP[Merman Card&&Cruiser Card&&Anolian Card&&Alligator Card&&Dragon Tail Card]===5"
+      ],
+      "dex": [
+        "EQUIP[Merman Card&&Cruiser Card&&Anolian Card&&Alligator Card&&Dragon Tail Card]===3"
+      ],
+      "perfectHit": [
+        "EQUIP[Merman Card&&Cruiser Card&&Anolian Card&&Alligator Card&&Dragon Tail Card]===20"
+      ]
+    }
+  },
+  "4202": {
+    "id": 4202,
+    "aegisName": "Cat_Official_Card",
+    "name": "Cat Official Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Ghost ธาตุ แรงขึ้น 20%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_element_ghost": [
+        "20"
+      ]
+    }
+  },
+  "4206": {
+    "id": 4206,
+    "aegisName": "Myst_Case_Card",
+    "name": "Myst Case Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ทำให้มีโอกาสได้รับ Item 'Gift Box' เมื่อสามารถกำจัด Monster ได้\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
   "4207": {
     "id": 4207,
     "aegisName": "Mysteltainn_Card",
@@ -6514,6 +7013,32 @@
     "script": {
       "def": [
         "1"
+      ]
+    }
+  },
+  "4208": {
+    "id": 4208,
+    "aegisName": "Miyabi_Doll_Card",
+    "name": "Miyabi Doll Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Max SP +10%\nFrost Diver พลังโจมตีแรงขึ้น 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "spPercent": [
+        "10"
+      ],
+      "Frost Diver": [
+        "5"
       ]
     }
   },
@@ -6540,6 +7065,25 @@
       ]
     }
   },
+  "4212": {
+    "id": 4212,
+    "aegisName": "Bongun_Card",
+    "name": "Bongun Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะร่าย Level 1 Bash ใส่คู่ต่อสู้ เมื่อโจมตีด้วย Physical Damage\nSkill นี้จะผลัก ศัตรูออกไป 5 Cell\nโดน Munak โจมตีแรงขึ้น 100%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {}
+  },
   "4214": {
     "id": 4214,
     "aegisName": "Bloody_Murderer_Card",
@@ -6564,6 +7108,32 @@
       ],
       "cri_race_insect": [
         "7"
+      ]
+    }
+  },
+  "4220": {
+    "id": 4220,
+    "aegisName": "Solider_Card",
+    "name": "Solider Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF + 2, MDEF + 2\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "mdef": [
+        "2"
+      ],
+      "def": [
+        "2"
       ]
     }
   },
@@ -6612,6 +7182,48 @@
     "canGrade": false,
     "script": {}
   },
+  "4233": {
+    "id": 4233,
+    "aegisName": "Baby_Leopard_Card",
+    "name": "Baby Leopard Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "LUK +3\nุถ้าถูกใช้โดย Merchant Class Armor จะไม่เสียหาย\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "luk": [
+        "3"
+      ]
+    }
+  },
+  "4234": {
+    "id": 4234,
+    "aegisName": "Anolian_Card",
+    "name": "Anolian Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะใช้ Level 1 Improve Concentration คู่ต่อสู้ เมื่อได้รับ Physical Damage\nถ้าผู้ใช้มี Level 10 Improve Concentration จะร่าย Level Level 10 Improve Concentration แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {}
+  },
   "4241": {
     "id": 4241,
     "aegisName": "Archangeling_Card",
@@ -6635,6 +7247,61 @@
     "script": {
       "hp": [
         "300"
+      ]
+    }
+  },
+  "4246": {
+    "id": 4246,
+    "aegisName": "Assulter_Card",
+    "name": "Assulter Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 10% เมื่อโจมตี Critical\nCritical +7 เมื่อโจมตี Monster Demi Human\nถ้าใช้ร่วมกับ Card Permeter, Solider, Freezer และ Heater\nจะมีโอกาสที่จะร่าย Level 1 Weapon Perfection ใส่คู่ต่อสู้ เมื่อโจมตีด้วย Physical Damage\nเพิ่ม HP Recovery 50%\nทำให้มีโอกาสได้รับ Item 'Red Potion' เมื่อสามารถกำจัด Monster ได้\nMax HP + 20%, STR + 10\nถ้าตัวละคร Swordmana Class ใช้ Card ชุดนี้ทั้งหมด\nRed, Yellow และ White Potions จะฟื้น Hp มากขึ้น 50%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "10"
+      ],
+      "cri_race_demihuman": [
+        "7"
+      ],
+      "hpPercent": [
+        "EQUIP[Assulter Card&&Permeter Card&&Solider Card&&Freezer Card&&Heater Card]===20"
+      ],
+      "str": [
+        "EQUIP[Assulter Card&&Permeter Card&&Solider Card&&Freezer Card&&Heater Card]===10"
+      ]
+    }
+  },
+  "4247": {
+    "id": 4247,
+    "aegisName": "Aster_Card",
+    "name": "Aster Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Shell Fishes แรงขึ้น 30%\nATK +5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "5"
       ]
     }
   },
@@ -6662,6 +7329,44 @@
       ]
     }
   },
+  "4251": {
+    "id": 4251,
+    "aegisName": "Elder_Card",
+    "name": "Elder Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Guardians แรงขึ้น 40% ในช่วงเวลา Guild war\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {}
+  },
+  "4252": {
+    "id": 4252,
+    "aegisName": "Alligator_Card",
+    "name": "Alligator Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก Long Ranged Physical Attack ลง 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {}
+  },
   "4254": {
     "id": 4254,
     "aegisName": "Tirfing_Card",
@@ -6685,6 +7390,25 @@
         "1"
       ]
     }
+  },
+  "4255": {
+    "id": 4255,
+    "aegisName": "Orc_Lady_Card",
+    "name": "Orc Lady Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Orc แรงขึ้น 25% ยกเว้น Orc Lord และ Orc Hero\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {}
   },
   "4257": {
     "id": 4257,
@@ -6764,6 +7488,25 @@
       ]
     }
   },
+  "4271": {
+    "id": 4271,
+    "aegisName": "Giant_Hornet_Card",
+    "name": "Giant Hornet Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ทำให้มีโอกาสได้รับ Item 'Wind of Verdure' เมื่อสามารถกำจัด Monster ประเภท Insect ได้\nเพิ่มพลังป้องกัน 10% จากการโจมตี Wind ธาตุ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
   "4272": {
     "id": 4272,
     "aegisName": "Dancing_Dragon_Card",
@@ -6787,6 +7530,52 @@
       ],
       "cri": [
         "3"
+      ]
+    }
+  },
+  "4273": {
+    "id": 4273,
+    "aegisName": "Shell_Fish_Card",
+    "name": "Shell Fish Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Crab แรงขึ้น 30%\nATK +5\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "5"
+      ]
+    }
+  },
+  "4281": {
+    "id": 4281,
+    "aegisName": "Zipper_Bear_Card",
+    "name": "Zipper Bear Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK +30\nเสีย 1 SP ทุกครั้งที่โจมตี\nถ้าตัวละคร Merchant Class ใช้ Card นี้ Weapon จะไม่มีวันเสียหาย\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "30"
       ]
     }
   },
@@ -6838,6 +7627,103 @@
     "script": {
       "mdef": [
         "3"
+      ]
+    }
+  },
+  "4291": {
+    "id": 4291,
+    "aegisName": "Kobold_Leader_Card",
+    "name": "Kobold Leader Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตี Kobold แรงขึ้น 30 %\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {}
+  },
+  "4292": {
+    "id": 4292,
+    "aegisName": "Kobold_Archer_Card",
+    "name": "Kobold Archer Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 10% เมื่อโจมตี Critical\nCritical +7 เมื่อโจมตี Monster Plant\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "10"
+      ],
+      "cri_race_plant": [
+        "7"
+      ]
+    }
+  },
+  "4293": {
+    "id": 4293,
+    "aegisName": "Cookie_Card",
+    "name": "Cookie Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "LUK +2\nHoly Ligth โจมตีแรงขึ้น 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "luk": [
+        "2"
+      ],
+      "Holy Light": [
+        "10"
+      ]
+    }
+  },
+  "4297": {
+    "id": 4297,
+    "aegisName": "Cruiser_Card",
+    "name": "Cruiser Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 10% เมื่อโจมตี Critical\nCritical +7 เมื่อโจมตี Monster Brute\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "10"
+      ],
+      "cri_race_brute": [
+        "7"
       ]
     }
   },
@@ -6895,6 +7781,74 @@
       ]
     }
   },
+  "4309": {
+    "id": 4309,
+    "aegisName": "Parasite_Card",
+    "name": "Parasite Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "DEF +1\nเพิ่มพลังทนทานต่อการโจมตีธาตุ Neutral 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "4310": {
+    "id": 4310,
+    "aegisName": "Panzer_Goblin_Card",
+    "name": "Panzer Goblin Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 10% เมื่อโจมตี Critical\nCritical +7 เมื่อโจมตี Monster Devil\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "10"
+      ],
+      "cri_race_demon": [
+        "7"
+      ]
+    }
+  },
+  "4311": {
+    "id": 4311,
+    "aegisName": "Permeter_Card",
+    "name": "Permeter Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตี 15 % จากการโจมตี Dark ธาตุ\nลดพลังโจมตี 15 % จากการโจมตี Undead ธาตุ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
   "4314": {
     "id": 4314,
     "aegisName": "Penomena_Card",
@@ -6920,6 +7874,133 @@
     ],
     "script": {}
   },
+  "4317": {
+    "id": 4317,
+    "aegisName": "Mobster_Card",
+    "name": "Mobster Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "โจมตีแรงขึ้น 15% เมื่อโจมตี Critical\nถ้าใช้ โดย Thief Class , เพิ่ม Critical +4\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "criDmg": [
+        "15"
+      ],
+      "cri": [
+        "USED[Thief]===4"
+      ]
+    }
+  },
+  "4319": {
+    "id": 4319,
+    "aegisName": "Freezer_Card",
+    "name": "Freezer Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Max HP +300\nฺBash โจมตีแรงขึ้น 10% ถ้ารองเท้าตีตั้งแต่+9 ขึ้นไป\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Foot Gear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "hp": [
+        "300"
+      ],
+      "Bash": [
+        "9===10"
+      ]
+    }
+  },
+  "4321": {
+    "id": 4321,
+    "aegisName": "Hylozoist_Card",
+    "name": "Hylozoist Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะเปลี่ยน Monster เป็นชนิดอื่นเมื่อทำการโจมตี (คุณสมบัตินี้ถูกยกเลิก)\nถ้าใช้ร่วมกับ Raggler, Zipper Bear, Myst Case และ\nBaby Leopard Cards , จะได้รับ 2 Sp ทุกครั้งที่ทำการโจมตี\nMammonite โจมตีแรงขึ้น 10%\nLUK +10\nถ้าตัวละคร Merchant Class ใช้ Card ชุดนี้ทั้งหมด\nทำให้มีโอกาสได้รับ Item 'Old Purple Box' เมื่อสามารถกำจัด Monster ได้\nและมีโอกาส 20% ที่จะสะท้อนเวทมนตร์\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "luk": [
+        "EQUIP[Hylozoist Card&&Raggler Card&&Zipper Bear Card&&Myst Case Card&&Baby Leopard Card]===10"
+      ],
+      "Mammonite": [
+        "EQUIP[Hylozoist Card&&Raggler Card&&Zipper Bear Card&&Myst Case Card&&Baby Leopard Card]===10"
+      ]
+    }
+  },
+  "4325": {
+    "id": 4325,
+    "aegisName": "Harpy_Card",
+    "name": "Harpy Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มพลังทนทานต่อการโจมตีธาตุ Neutral 15%\nNapalm Beat โจมตีแรงขึ้น 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "Napalm Beat": [
+        "5"
+      ]
+    }
+  },
+  "4327": {
+    "id": 4327,
+    "aegisName": "Blood_Butterfly_Card",
+    "name": "Blood Butterfly Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "สามารถร่ายเวทย์ได้โดยไม่ถูกขัดขวาง\nร่ายเวทย์ช้าลง 30%\nFire wall โจมตีแรงขึ้น 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "vct": [
+        "-30"
+      ],
+      "Fire Wall": [
+        "5"
+      ]
+    }
+  },
   "4330": {
     "id": 4330,
     "aegisName": "Dark_Snake_Lord_Card",
@@ -6941,6 +8022,32 @@
     "script": {
       "int": [
         "3"
+      ]
+    }
+  },
+  "4331": {
+    "id": 4331,
+    "aegisName": "Heater_Card",
+    "name": "Heater Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Critical +3\nถ้าถูกใช้โดย Swordman Class Perfect Dodge +3\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "cri": [
+        "3"
+      ],
+      "perfectDodge": [
+        "USED[Swordman]===3"
       ]
     }
   },
@@ -7314,6 +8421,53 @@
       ],
       "hit": [
         "-30"
+      ]
+    }
+  },
+  "4371": {
+    "id": 4371,
+    "aegisName": "Archdam_Card",
+    "name": "Archdam Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK +10. เพิ่มระยะ\nเวลาการร่ายเวทย์ 20%\n^6A5ACDCrusader Card Set^000000\n^3CB371Archdam Card^000000\n^3CB371Permeter Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nเมื่อสวมใส่ครบ Crusader Card set\nINT +1, STR +1, DEF +2, SP Recovery +10%,\nเพิ่ม damage ของสกิล Shield Chain และ Sacrifice ขึ้น 10%\nลดเวลาการร่ายของสกิล Shield Chain และ Sacrifice ลง 10%\nถ้าสวมใส่โดย Crusader/Paladin : เปลี่ยนชุดเกราะเป็นธาตุศักดิ์สิทธิ์\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "atk": [
+        "10"
+      ],
+      "vct": [
+        "-20"
+      ],
+      "int": [
+        "EQUIP[Archdam Card&&Permeter Card&&Freezer Card&&Heater Card]===1"
+      ],
+      "str": [
+        "EQUIP[Archdam Card&&Permeter Card&&Freezer Card&&Heater Card]===1"
+      ],
+      "def": [
+        "EQUIP[Archdam Card&&Permeter Card&&Freezer Card&&Heater Card]===2"
+      ],
+      "Shield Chain": [
+        "EQUIP[Archdam Card&&Permeter Card&&Freezer Card&&Heater Card]===10"
+      ],
+      "Sacrifice": [
+        "EQUIP[Archdam Card&&Permeter Card&&Freezer Card&&Heater Card]===10"
+      ],
+      "vct__Shield Chain": [
+        "EQUIP[Archdam Card&&Permeter Card&&Freezer Card&&Heater Card]===10"
+      ],
+      "vct__Sacrifice": [
+        "EQUIP[Archdam Card&&Permeter Card&&Freezer Card&&Heater Card]===10"
       ]
     }
   },
@@ -7801,6 +8955,64 @@
       ]
     }
   },
+  "4422": {
+    "id": 4422,
+    "aegisName": "Roween_Card",
+    "name": "Roween Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "FLEE + 5, Perfect Dodge + 3.\nเพิ่มความรุนแรงในการโจมตีแก่มอนสเตอร์ธาตุน้ำ 10%, CRI +15 ถ้าโจมตีมอนสเตอร์ประเภทปลา\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "flee": [
+        "5"
+      ],
+      "perfectDodge": [
+        "3"
+      ],
+      "p_element_water": [
+        "10"
+      ],
+      "cri_race_fish": [
+        "15"
+      ]
+    }
+  },
+  "4423": {
+    "id": 4423,
+    "aegisName": "Galion_Card",
+    "name": "Galion Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "HIT + 5.\nเพิ่มความรุนแรงในการโจมตีแก่มอนสเตอร์ธาตุน้ำ 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "hit": [
+        "5"
+      ],
+      "p_element_water": [
+        "5"
+      ]
+    }
+  },
   "4426": {
     "id": 4426,
     "aegisName": "Byorgue_Card",
@@ -7918,6 +9130,38 @@
       ]
     }
   },
+  "4432": {
+    "id": 4432,
+    "aegisName": "Magmaring_Card",
+    "name": "Magmaring Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 5.\nเพิ่มความรุนแรงในการโจมตีมอนสเตอร์ธาตุดิน 10%\nCRI + 15 ถ้าโจมตีมอนสเตอร์ประเภทสัตว์และพืช\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "atk": [
+        "5"
+      ],
+      "p_element_earth": [
+        "10"
+      ],
+      "cri_race_brute": [
+        "15"
+      ],
+      "cri_race_plant": [
+        "15"
+      ]
+    }
+  },
   "4433": {
     "id": 4433,
     "aegisName": "Imp_Card",
@@ -7942,6 +9186,61 @@
       ],
       "Fire Bolt": [
         "25"
+      ]
+    }
+  },
+  "4435": {
+    "id": 4435,
+    "aegisName": "Zombie_Slaughter_Card",
+    "name": "Zombie Slaughter Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เมื่อกำจัดมอนสเตอร์ด้วยการโจมตีทางกายภาพระยะใกล้ HP +50\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์ประเภท Demi-Human 1%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shoes^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "p_race_demihuman": [
+        "1"
+      ],
+      "m_race_demihuman": [
+        "1"
+      ]
+    }
+  },
+  "4436": {
+    "id": 4436,
+    "aegisName": "Ragged_Zombie_Card",
+    "name": "Ragged Zombie Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "CRI + 5 ความรุนแรงเพิ่มขึ้น 1 % เมื่อโจมตีทางกายภาพและทางเวทมนตร์แก่มอนสเตอร์ประเภทกึ่งมนุษย์\nมีโอกาสเล็กน้อยที่จะทำให้ผู้ใช้ติดสถานะ Bleeding\nถ้าใช้กับ Zombie Slaughter Card ผลการติดสถานะ Bleeding จะถูกยกเลิก SP+2 เมื่อกำจัดมอนสเตอร์ได้\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "cri": [
+        "5"
+      ],
+      "p_race_demihuman": [
+        "1"
+      ],
+      "m_race_demihuman": [
+        "1"
       ]
     }
   },
@@ -7978,6 +9277,121 @@
       ]
     }
   },
+  "4442": {
+    "id": 4442,
+    "aegisName": "Tatacho_Card",
+    "name": "Tatacho Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก monsters ธาตุ neutral 20%\nเพิ่มพลังโจมตีกับ monsters ธาตุ neutral 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "p_element_neutral": [
+        "5"
+      ]
+    }
+  },
+  "4443": {
+    "id": 4443,
+    "aegisName": "Aqua_Elemental_Card",
+    "name": "Aqua Elemental Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก monsters ธาตุ water 20%\nเพิ่มพลังโจมตีกับ monsters ธาตุ water 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "p_element_water": [
+        "5"
+      ]
+    }
+  },
+  "4444": {
+    "id": 4444,
+    "aegisName": "Draco_Card",
+    "name": "Draco Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก monsters ธาตุ earth 20%\nเพิ่มพลังโจมตีกับ monsters ธาตุ earth 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "p_element_earth": [
+        "5"
+      ]
+    }
+  },
+  "4445": {
+    "id": 4445,
+    "aegisName": "Luciola_Vespa_Card",
+    "name": "Luciola Vespa Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก monsters ธาตุ wind 20%\nเพิ่มพลังโจมตีกับ monsters ธาตุ wind 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "p_element_wind": [
+        "5"
+      ]
+    }
+  },
+  "4447": {
+    "id": 4447,
+    "aegisName": "Centipede_Card",
+    "name": "Centipede Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก monsters ธาตุ poison 20%\nเพิ่มพลังโจมตีกับ monsters ธาตุ poison 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "p_element_poison": [
+        "5"
+      ]
+    }
+  },
   "4448": {
     "id": 4448,
     "aegisName": "Cornus_Card",
@@ -7998,6 +9412,29 @@
     "cardPrefix": "of Damned",
     "script": {
       "p_element_holy": [
+        "5"
+      ]
+    }
+  },
+  "4449": {
+    "id": 4449,
+    "aegisName": "Dark_Shadow_Card",
+    "name": "Dark Shadow Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีจาก monsters ธาตุ ghost 20%\nเพิ่มพลังโจมตีกับ monsters ธาตุ ghost 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "p_element_ghost": [
         "5"
       ]
     }
@@ -8375,6 +9812,49 @@
       ]
     }
   },
+  "4496": {
+    "id": 4496,
+    "aegisName": "Sealed_Drake_Card",
+    "name": "Sealed Drake Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มพลังโจมตีต่อ Monster ขนาดเล็ก, กลาง และใหญ่ 50%\nตีบวกตั้งแต่ระดับ 15 ขึ้นไป เพิ่มพลังโจมตีต่อ Monster ขนาดเล็ก, กลาง และใหญ่ 75%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_size_all": [
+        "50",
+        "15===25"
+      ]
+    }
+  },
+  "4497": {
+    "id": 4497,
+    "aegisName": "Sealed_Knight_of_Windstorm_Card",
+    "name": "Sealed Knight of Windstorm Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะร่าย Level 1 Storm Gust เมื่อโจมตีด้วย Physical Damage\nมีโอกาส 10% ที่จะทำให้ศัตรูติด Frozen status เมื่อทำการโจมตี\nหากอัพเกรดตั้งแต่ระดับ +15 ขึ้นไป มีโอกาสเพิ่มขึ้นเป็น 15% ที่จะทำให้ศัตรูติด Frozen status เมื่อทำการโจมตี\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {}
+  },
   "4503": {
     "id": 4503,
     "aegisName": "Sealed_Apocalips_H_Card",
@@ -8728,6 +10208,30 @@
       ],
       "spPercent": [
         "2----1"
+      ]
+    }
+  },
+  "4536": {
+    "id": 4536,
+    "aegisName": "Sealed_Atroce_Card",
+    "name": "Sealed Atroce Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 15\nเมื่อทำการโจมตีทางกายภาพ มีโอกาสที่จะเพิ่ม ASPD เป็นระยะเวลา 10 วินาที ตามอัตราที่กำหนด (ลด Delay หลังโจมตีลง 50%)\nเมื่ออัพเกรด +15 ขึ้นไป ATK + 25 เมื่อทำการโจมตีทางกายภาพ มีโอกาสที่จะเพิ่ม ASPD เป็นระยะเวลา 10 วินาที ตามอัตราที่กำหนด (ลด Delay หลังโจมตีลง 75%)\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "atk": [
+        "15",
+        "15===10"
       ]
     }
   },
@@ -9861,6 +11365,29 @@
       ]
     }
   },
+  "4639": {
+    "id": 4639,
+    "aegisName": "Taffy_Card",
+    "name": "Taffy Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท +1%\nประเภท : ^777777Card^000000\nติดตั้ง : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 136,
+    "script": {
+      "p_class_all": [
+        "1"
+      ]
+    }
+  },
   "4642": {
     "id": 4642,
     "aegisName": "IFN_Toad_Card",
@@ -10215,6 +11742,75 @@
       "matkPercent": [
         "5",
         "7===3",
+        "9===2"
+      ]
+    }
+  },
+  "4662": {
+    "id": 4662,
+    "aegisName": "Big_Eggring_Card",
+    "name": "Big Eggring Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ATK + 25, MATK + 25\nเพิ่มความเร็วในการโจมตี (ลดเวลาดีเลย์หลังการโจมตี 10%)\nMHP + 1000\nความเสียหายทางกายภาพระยะไกล + 5%\nCritical DMG + 10%\n\nATK - 5 ทุก ๆ 10 STR \nลดความเร็วในการโจมตีลดทุก ๆ 10 AGI  (ดีเลย์หลังการโจมตีเพิ่มขึ้น 2%)\nMHP - 200 ทุก ๆ 10 VIT \nMATK - 5 ทุก ๆ 10 INT \nความเสียหายทางกายภาพระยะไกล - 1% ทุก ๆ10 DEX \nCritical DMG - 2% ทุก ๆ 10 LUK \nออปชั่นไอเทมทั้งหมดจะไม่ลดลงต่ำกว่า 0\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "atk": [
+        "25",
+        "SUM[str==10]----5"
+      ],
+      "matk": [
+        "25",
+        "SUM[int==10]----5"
+      ],
+      "aspdPercent": [
+        "10",
+        "SUM[agi==10]----2"
+      ],
+      "hp": [
+        "1000",
+        "SUM[vit==10]----200"
+      ],
+      "range": [
+        "5",
+        "SUM[dex==10]----1"
+      ],
+      "criDmg": [
+        "10",
+        "SUM[luk==10]----2"
+      ]
+    }
+  },
+  "4669": {
+    "id": 4669,
+    "aegisName": "Jungle_Mandragora_Card",
+    "name": "Jungle Mandragora Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มความแรงในการโจมตีเวทย์แก่มอนสเตอร์ธาตุ Wind +3%\nเมื่อ Refine ระดับ 7 ขึ้นไป\nเพิ่มความแรงในการโจมตีเวทย์แก่มอนสเตอร์ธาตุ Wind +5%\nเมื่อ Refine ระดับ 9 ขึ้นไป\n[เพิ่มความแรงในการโจมตีเวทย์แก่มอนสเตอร์ธาตุ Wind +7%\nประเภท : ^777777Card^000000\nใส่กับ :  ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "m_element_wind": [
+        "3",
+        "7===2",
         "9===2"
       ]
     }
@@ -58138,6 +59734,74 @@
       ]
     }
   },
+  "27015": {
+    "id": 27015,
+    "aegisName": "Repair_Robot_Turbo_Card",
+    "name": "Repair Robot Turbo Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มปริมาณการฟื้นฟู HP, SP ขึ้น 25%\nเมื่อกำจัดมอนสเตอร์ด้วยการโจมตีทางกายภาพระยะใกล้ จะฟื้นฟูทีละ HP 30 หน่วย และ SP 3 หน่วย\nเมื่ออัพเกรดขั้น 7, ทุกครั้งที่กำจัดมอนสเตอร์ด้วยการโจมตีทางกายภาพระยะใกล้ จะฟื้นฟูเพิ่มขึ้นอีกทีละ HP +10, SP +1\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
+  "27016": {
+    "id": 27016,
+    "aegisName": "Exploration_Rover_Turbo_Card",
+    "name": "Exploration Rover Turbo Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "Critical + 30 เมื่อโจมตีมอนสเตอร์ประเภท Formless\nเมื่อสวมใส่กับ Repair Robot Turbo Card,\nเพิ่ม Critical Damage 10%\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "cri_race_formless": [
+        "30"
+      ],
+      "criDmg": [
+        "EQUIP[Repair Robot Turbo Card]===10"
+      ]
+    }
+  },
+  "27020": {
+    "id": 27020,
+    "aegisName": "T_W_O_Card",
+    "name": "T W O Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท + 10%.\nเมื่อโจมตีทางกายภาพระยะประชิด, จะลด MSP 40% ของศัตรูที่อยู่รอบบริเวณ 15 x 15 ช่องจากตัวเองเป็นศูนย์กลาง\nทุกการอัพเกรด 3 ระดับ จะเพิ่มโอกาสในการใช้งานคุณสมบัติดังกล่าวขึ้นเป็นอย่างมาก\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_class_all": [
+        "10"
+      ]
+    }
+  },
   "27026": {
     "id": 27026,
     "aegisName": "Fire_Condor_Card",
@@ -58190,6 +59854,29 @@
         "3",
         "7===5",
         "9===7"
+      ]
+    }
+  },
+  "27029": {
+    "id": 27029,
+    "aegisName": "Fire_Golem_Card",
+    "name": "Fire Golem Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตีทางเวทย์และทางกายภาพที่ได้รับจากมอนสเตอร์ธาตุ Fire 20%\nเพิ่มพลังโจมตีทางทางกายภาพที่ทำต่อมอนสเตอร์ธาตุ Fire 5%\nประเภท : ^777777Card^000000\nสวมใส่ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 32,
+    "script": {
+      "p_element_fire": [
+        "5"
       ]
     }
   },
@@ -59241,6 +60928,29 @@
       ]
     }
   },
+  "27166": {
+    "id": 27166,
+    "aegisName": "Faceworm_Egg_Card",
+    "name": "Faceworm Egg Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลด Damage เมื่อได้รับการโจมตีทางกายภาพและทางเวทจากศัตรูธาตุ Fire 2%\nเมื่ออัพเกรดถึงขึ้น 7 ลดความเสียหายเมื่อได้รับการโจมตีทางกายภาพและทางเวทจากศัตรูธาตุ Fire เพิ่มเติม 1%\nเมื่ออัพเกรดถึงขึ้น 9 ลดความเสียหายเมื่อได้รับการโจมตีทางกายภาพและทางเวทจากศัตรูธาตุ Fire เพิ่มเติม 2%\n^ffffff_^000000\nเมื่อสวมใส่ร่วมกับ Faceworm Larva Card,\nเพิ่ม ความเสียหายทางเวทมนตร์ เมื่อโจมตีศัตรูธาตุ Fire 10%\n^ffffff_^000000\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shoes^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "m_element_fire": [
+        "EQUIP[Faceworm Larva Card]===10"
+      ]
+    }
+  },
   "27167": {
     "id": 27167,
     "aegisName": "Faceworm_L_Card",
@@ -59390,6 +61100,86 @@
       ]
     }
   },
+  "27173": {
+    "id": 27173,
+    "aegisName": "Elite_Shotgun_Buffalo_Bandit_Card",
+    "name": "Elite Shotgun Buffalo Bandit Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่ม Damage สกิล Spread Shot 10%\nเมื่ออัพเกรดถึงขั้น 10 เพิ่ม Damage สกิล Spread Shot ขึ้น 20%\nเมื่ออัพเกรดถึงขั้น 14 เพิ่ม Damage สกิล Spread Shot ขึ้น 20%\nเมื่อใช้ร่วมกับ Shotgun Buffalo Bandit Card\nเพิ่ม Damage สกิล Spread Shot ขึ้น 50%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "Spread Shot": [
+        "10",
+        "10===20",
+        "14===20",
+        "EQUIP[Shotgun Buffalo Bandit Card]===50"
+      ]
+    }
+  },
+  "27174": {
+    "id": 27174,
+    "aegisName": "Elite_Revolver_Buffalo_Bandit_Card",
+    "name": "Elite Revolver Buffalo Bandit Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่ม Damage สกิล Trigger Happy Shot 10%\nเมื่ออัพเกรดถึงขั้น 10 เพิ่ม Damage สกิล Trigger Happy Shot ขึ้น 20%\nเมื่ออัพเกรดถึงขั้น 14 เพิ่ม Damage สกิล Trigger Happy Shot ขึ้น 20%\nเมื่อใช้ร่วมกับ Revolver Buffalo Bandit Card\nเพิ่ม Damage สกิล Trigger Happy Shot ขึ้น 50%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "Trigger Happy Shot": [
+        "10",
+        "10===20",
+        "14===20",
+        "EQUIP[Revolver Buffalo Bandit Card]===50"
+      ]
+    }
+  },
+  "27175": {
+    "id": 27175,
+    "aegisName": "Elite_Scimitar_Buffalo_Bandit_Card",
+    "name": "Elite Scimitar Buffalo Bandit Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มพลังโจมตีทางกายภาพ/ทางเวทมนตร์ต่อศัตรูขนาดเล็ก 10%\nเมื่อใช้ร่วมกับ Scimitar Buffalo Bandit Card\nเพิ่มพลังโจมตีทางกายภาพ/ทางเวทมนตร์ต่อศัตรูขนาดเล็ก 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "p_size_s": [
+        "10",
+        "EQUIP[Scimitar Buffalo Bandit Card]===10"
+      ],
+      "m_size_s": [
+        "10",
+        "EQUIP[Scimitar Buffalo Bandit Card]===10"
+      ]
+    }
+  },
   "27176": {
     "id": 27176,
     "aegisName": "Rr_Cramp_Card",
@@ -59472,6 +61262,33 @@
       "spPercent": [
         "-6",
         "10===3"
+      ]
+    }
+  },
+  "27181": {
+    "id": 27181,
+    "aegisName": "Airship_Raid_Card",
+    "name": "Airship Raid Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่ม Damage ทางกายภาพระยะไกล 1%\nทุก ๆ การอัพเกรด 2 ขั้น เพิ่ม Damage ทางกายภาพระยะไกล 1%, CRI +1\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "range": [
+        "1",
+        "2---1"
+      ],
+      "cri": [
+        "2---1"
       ]
     }
   },
@@ -61280,6 +63097,29 @@
       ]
     }
   },
+  "27342": {
+    "id": 27342,
+    "aegisName": "Chaotic_Stem_Worm_Card",
+    "name": "Chaotic Stem Worm Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "HIT +10\nเพิ่มความต้านทานต่อการโจมตีธาตุ Earth 20%\nเพิ่มความต้านทานต่อการโจมตีธาตุ Neutral 10%\n^ffffff_^000000\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {
+      "hit": [
+        "10"
+      ]
+    }
+  },
   "27343": {
     "id": 27343,
     "aegisName": "Chaos_Acolyte_Card",
@@ -61481,6 +63321,25 @@
         "20"
       ]
     }
+  },
+  "27358": {
+    "id": 27358,
+    "aegisName": "Prison_Breaker_Card",
+    "name": "Prison Breaker Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มความต้านทานต่อการโจมตีธาตุ Poison, Earth, Shadow, Undead 30%\nลดความต้านทานต่อการโจมตีธาตุ Holy, Ghost, Fire 100%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {}
   },
   "27359": {
     "id": 27359,
@@ -80319,6 +82178,33 @@
       ]
     }
   },
+  "300176": {
+    "id": 300176,
+    "aegisName": "Unidentified_Life_Form_Card",
+    "name": "Unidentified Life Form Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "หากใช้กับอาวุธประเภท Two-handed Sword หรือ Two-handed Axe เพิ่ม Damage ทางกายภาพระยะใกล้ 10%, ASPD + 1\nทุกๆ การอัพเกรด 2 ขั้น เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 1%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 0,
+    "script": {
+      "melee": [
+        "WEAPON_TYPE[twohandSword||twohandAxe]===10",
+        "WEAPON_TYPE[twohandSword||twohandAxe]2---1"
+      ],
+      "aspd": [
+        "WEAPON_TYPE[twohandSword||twohandAxe]===1"
+      ]
+    }
+  },
   "300177": {
     "id": 300177,
     "aegisName": "MD_Geffen_Archi_Card",
@@ -89499,6 +91385,35 @@
       ],
       "spPercent": [
         "-25"
+      ]
+    }
+  },
+  "300672": {
+    "id": 300672,
+    "aegisName": "Close_Alpha_Test_Card",
+    "name": "Close Alpha Test Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "การ์ดที่ได้รับจากกิจกรรม Close Alpha Test Card\n(ความสามารถในช่วงระยะเวลากิจกรรม 19 มิถุนายน 2568 - 17 กรกฏาคม 2568)\nทุก ๆ การอัพเกรด 1 ขั้น เพิ่ม Damage ทางกายระยะใกล้/ไกล 2%, \nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 2%\n\n(ความสามารถหลังสิ้นสุดระยะเวลากิจกรรม)\nเพิ่ม Damage ทางกายระยะใกล้/ไกล 2%\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 2%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "melee": [
+        "2"
+      ],
+      "range": [
+        "2"
+      ],
+      "m_my_element_all": [
+        "2"
       ]
     }
   },
