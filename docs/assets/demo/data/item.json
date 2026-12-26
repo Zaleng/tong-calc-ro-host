@@ -239954,6 +239954,15 @@
       "all"
     ],
     "script": {
+      "atkPercent": [
+        "7"
+      ],
+      "matkPercent": [
+        "7"
+      ],
+      "aspdPercent": [
+        "7"
+      ],
       "acd": [
         "EQUIP[Purple Dragon Plate&&Dragon Scale Hood&&Dragon Scale Boots]===5"
       ],
