@@ -201058,53 +201058,53 @@
         "EQUIP[Baphomet Depth'27]===10"
       ],
       "atk": [
-        "REFINE[garment==1]---10"
+        "EQUIP[Baphomet Depth'27]REFINE[garment==1]---10"
       ],
       "matk": [
-        "REFINE[garment==1]---10"
+        "EQUIP[Baphomet Depth'27]REFINE[garment==1]---10"
       ],
       "cri": [
-        "REFINE[garment==2]---5"
+        "EQUIP[Baphomet Depth'27]REFINE[garment==2]---5"
       ],
       "cRate": [
-        "REFINE[garment==2]---2"
+        "EQUIP[Baphomet Depth'27]REFINE[garment==2]---2"
       ],
       "matkPercent": [
-        "REFINE[garment==2]---2"
+        "EQUIP[Baphomet Depth'27]REFINE[garment==2]---2"
       ],
       "melee": [
-        "REFINE[garment==2]---2"
+        "EQUIP[Baphomet Depth'27]REFINE[garment==2]---2"
       ],
       "range": [
-        "REFINE[garment==2]---2"
+        "EQUIP[Baphomet Depth'27]REFINE[garment==2]---2"
       ],
       "pow": [
-        "GRADE[garment==A]===10"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===10"
       ],
       "sta": [
-        "GRADE[garment==A]===10"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===10"
       ],
       "wis": [
-        "GRADE[garment==A]===10"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===10"
       ],
       "spl": [
-        "GRADE[garment==A]===10"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===10"
       ],
       "con": [
-        "GRADE[garment==A]===10"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===10"
       ],
       "crt": [
-        "GRADE[garment==A]===10"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===10"
       ],
       "p_class_boss": [
-        "GRADE[garment==A]===25"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===25"
       ],
       "m_class_boss": [
-        "GRADE[garment==A]===25"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===25"
       ],
       "exp": [
         "10",
-        "GRADE[garment==A]===10"
+        "EQUIP[Baphomet Depth'27]GRADE[garment==A]===10"
       ],
       "drop": [
         "10"
