@@ -114465,27 +114465,6 @@
       ]
     }
   },
-  "310846": {
-    "id": 310846,
-    "aegisName": "Summer_Hot_Lv3",
-    "flavorText": null,
-    "name": "Summer Heat Lv.3 (Event)",
-    "unidName": null,
-    "resName": "열혈스크롤",
-    "unidResName": null,
-    "description": "เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 15%\n^ffffff_^000000\n^ff0000(ความสามารถของ Enchant Option จะถูกลบออกหลังจากกิจกรรมสิ้นสุดลง)^000000\n^ffffff_^000000",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 0,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {}
-  },
   "310849": {
     "id": 310849,
     "aegisName": "Summer_Cool_Lv3",
