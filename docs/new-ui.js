@@ -41,7 +41,16 @@ ${N}::-webkit-scrollbar-button{display:none}
 #ui-design button{margin-right:.5rem}
 `;
   const style = document.createElement('style');
-  style.textContent = css;
+  // ข้อความยาวในแถวบัฟ (เช่น Skill Version) ให้ขึ้นบรรทัดใหม่แบบเต็มความกว้าง ใช้ทั้งแบบใหม่และเดิม
+  const G = '.p-inputgroup:has(>.p-inputgroup-addon.text_group_ellips)';
+  style.textContent = css + `
+${G}{flex-wrap:wrap}
+${G}>.p-inputgroup-addon.text_group_ellips{flex:1 0 auto}
+${G}>:not(.p-inputgroup-addon){flex:1000 0 auto;width:auto}
+${G}>p-selectbutton .p-selectbutton{display:flex}
+${G}>p-selectbutton .p-button{flex:1}
+${G} .p-dropdown{width:100%}
+${G} .p-dropdown-label{width:auto;overflow:visible;text-overflow:clip;white-space:nowrap}`;
   document.head.appendChild(style);
 
   function button(text, onClick) {
