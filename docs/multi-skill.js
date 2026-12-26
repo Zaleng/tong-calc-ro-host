@@ -53,13 +53,13 @@
 
   function row(i) {
     const box = el('div', 'ms-row');
-    const label = el('label', 'ms-label', `Skill ${i + 2}`);
+    const group = el('div', 'p-inputgroup');
     const select = el('select', 'p-inputtext');
     select.append(new Option('-', ''), ...options.map((o) => new Option(o.label, o.value)));
     select.value = options.some((o) => o.value === state.skills[i]) ? state.skills[i] : '';
-    select.onchange = () => { state.skills[i] = select.value; recalc(); };
-    label.append(select);
-    box.append(label);
+    select.onchange = () => { state.skills[i] = select.value; select.blur(); recalc(); };
+    group.append(el('span', 'p-inputgroup-addon skill_hilight_label', `Skill ${i + 2}`), select);
+    box.append(group);
     const r = results[i];
     if (r && r.dmg) {
       const d = r.dmg;
@@ -82,33 +82,49 @@
   }
 
   function render() {
-    const tab = [...document.querySelectorAll('app-ro-calculator .p-accordion-tab')]
-      .find((t) => t.querySelector('.p-accordion-header')?.textContent.includes('Battle Summary'));
-    const content = tab && tab.querySelector('.p-accordion-content');
-    if (!content) return;
-    let root = content.querySelector('#multi-skill');
-    if (root && root.contains(document.activeElement) && document.activeElement.tagName === 'SELECT') return;
-    if (!root) {
-      root = el('div');
-      root.id = 'multi-skill';
-      content.append(root);
+    // แถว Skill แรกที่มองเห็นอยู่ (มี 2 แบบ ซ่อนอยู่ 1)
+    const first = [...document.querySelectorAll('app-ro-calculator .skill-selection')].find((n) => n.offsetParent);
+    if (!first) return;
+    const group = first.querySelector('.p-inputgroup');
+    const grid = first.parentElement;
+
+    let toggle = group.querySelector('#ms-toggle');
+    if (!toggle) {
+      document.getElementById('ms-toggle')?.remove();
+      toggle = el('button');
+      toggle.id = 'ms-toggle';
+      toggle.type = 'button';
+      toggle.onclick = () => { state.on = !state.on; recalc(); };
+      group.append(toggle);
     }
-    const toggle = el('button', 'p-button p-button-sm' + (state.on ? '' : ' p-button-outlined'), `Multi Skill: ${state.on ? 'ON' : 'OFF'}`);
-    toggle.type = 'button';
-    toggle.onclick = () => { state.on = !state.on; recalc(); };
-    root.replaceChildren(toggle, ...(state.on ? [0, 1, 2].map(row) : []));
+    toggle.className = 'p-button p-button-sm' + (state.on ? '' : ' p-button-outlined');
+    toggle.textContent = state.on ? '− Skill' : '+ Skill';
+    toggle.title = state.on ? 'ซ่อน Skill 2-4' : 'แสดง Skill 2-4';
+
+    let root = document.getElementById('multi-skill');
+    if (root && root.contains(document.activeElement)) return;
+    if (!root) {
+      root = el('div', 'col-12');
+      root.id = 'multi-skill';
+    }
+    const selections = grid.querySelectorAll(':scope > .skill-selection');
+    const last = selections[selections.length - 1];
+    if (last.nextElementSibling !== root) last.after(root);
+    root.hidden = !state.on;
+    root.replaceChildren(...(state.on ? [0, 1, 2].map(row) : []));
   }
 
   const style = document.createElement('style');
   style.textContent = `
-#multi-skill{margin-top:.75rem;border-top:1px solid var(--surface-border);padding-top:.75rem}
-.ms-row{margin-top:.6rem}
-.ms-label{display:flex;align-items:center;gap:.5rem;color:#fac146;white-space:nowrap}
-.ms-label select{flex:1;min-width:0;padding:.4rem}
-.ms-info{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin-top:.3rem}
+#ms-toggle{flex:none;width:auto;white-space:nowrap}
+#multi-skill{padding:0}
+.ms-row{margin-top:.25rem}
+#multi-skill .p-inputgroup-addon{color:#fac146;background:#121212;min-width:60px}
+.ms-row select{flex:1;min-width:0;padding:.4rem}
+.ms-info{display:flex;flex-wrap:wrap;gap:.15rem .75rem;margin:.25rem 0 .4rem;font-size:.9rem}
 .ms-info b{color:#ff9138}`;
   document.head.append(style);
 
   // แผง Battle Summary ถูกสร้างใหม่ได้เมื่อพับ/กาง
-  setInterval(() => { if (comp && !document.getElementById('multi-skill')) render(); }, 800);
+  setInterval(() => { if (comp && (!document.getElementById('multi-skill') || !document.getElementById('ms-toggle'))) render(); }, 800);
 })();
