@@ -4645,7 +4645,7 @@
       "Metalic Sound": [
         "150"
       ],
-      "vct": [
+      "vct__Metalic Sound": [
         "50"
       ]
     },
@@ -4981,9 +4981,6 @@
       "Mechanic"
     ],
     "script": {
-      "sp": [
-        "10"
-      ],
       "acd": [
         "10"
       ],
@@ -183492,10 +183489,10 @@
         "GRADE[headUpper==C]===3",
         "GRADE[headUpper==B]===2"
       ],
-      "pow": [
+      "spl": [
         "GRADE[headUpper==B]===2"
       ],
-      "spl": [
+      "con": [
         "GRADE[headUpper==B]===2"
       ]
     }
@@ -183589,10 +183586,10 @@
         "GRADE[headUpper==C]===3",
         "GRADE[headUpper==B]===2"
       ],
-      "pow": [
+      "spl": [
         "GRADE[headUpper==B]===2"
       ],
-      "spl": [
+      "con": [
         "GRADE[headUpper==B]===2"
       ]
     }
@@ -183685,10 +183682,10 @@
         "GRADE[headUpper==C]===3",
         "GRADE[headUpper==B]===2"
       ],
-      "pow": [
+      "spl": [
         "GRADE[headUpper==B]===2"
       ],
-      "spl": [
+      "con": [
         "GRADE[headUpper==B]===2"
       ]
     }
@@ -206033,6 +206030,9 @@
       ],
       "p_race_insect": [
         "EQUIP[Illusion Katar of Frozen Icicle]REFINE[armor,weapon==22]===10"
+      ],
+      "aspdPercent": [
+        "11===10"
       ]
     }
   },
@@ -213279,11 +213279,11 @@
       ],
       "chance__spl": [
         "11===50",
-        "GRADE[me==B]===50"
+        "GRADE[me==B]11===50"
       ],
       "chance__sMatk": [
         "11===10",
-        "GRADE[me==B]===10"
+        "GRADE[me==B]11===10"
       ]
     }
   },
@@ -214339,12 +214339,6 @@
         "15"
       ],
       "mres": [
-        "15"
-      ],
-      "monster_res": [
-        "15"
-      ],
-      "monster_mres": [
         "15"
       ],
       "aspd": [
@@ -218352,9 +218346,6 @@
       "atkPercent": [
         "7===7"
       ],
-      "matkPercent": [
-        "7===7"
-      ],
       "range": [
         "9===10"
       ],
@@ -218372,9 +218363,6 @@
         "GRADE[boot==D]===50"
       ],
       "p_size_all": [
-        "GRADE[boot==C]===10"
-      ],
-      "m_size_all": [
         "GRADE[boot==C]===10"
       ],
       "pAtk": [
@@ -218571,9 +218559,6 @@
       "melee": [
         "9===10"
       ],
-      "m_my_element_holy": [
-        "9===10"
-      ],
       "fct": [
         "11===0.5",
         "GRADE[boot==A]===0.5"
@@ -218595,6 +218580,9 @@
       ],
       "sMatk": [
         "GRADE[boot==B]===7"
+      ],
+      "m_my_element_all": [
+        "9===10"
       ]
     }
   },
@@ -237111,7 +237099,7 @@
       ],
       "acd": [
         "EQUIP[Avenger||Patent Avenger]REFINE[weapon==11]===15",
-        "EQUIP[Slate Sword||Patent Slate Sword]11===5"
+        "EQUIP[Slate Sword||Patent Slate Sword]REFINE[weapon==11]===5"
       ],
       "cd__Axe Tornado": [
         "EQUIP[Avenger||Patent Avenger]REFINE[weapon==11]===0.65"
@@ -237521,7 +237509,7 @@
       "vct__Arm Cannon": [
         "EQUIP[Record of Merchant]USED[Mechanic]50"
       ],
-      "p_race_all": [
+      "p_class_all": [
         "EQUIP[Record of Merchant&&Old Driver Band (Red)]REFINE[headUpper==3]---3",
         "EQUIP[Record of Merchant&&Old Driver Band (Yellow)]REFINE[headUpper==3]---3",
         "EQUIP[Record of Merchant&&Old Midas Whisper]REFINE[headUpper==3]---3"
@@ -237565,10 +237553,10 @@
         "dex:125===15"
       ],
       "Dragon Breath": [
-        "POS[accRight]50"
+        "POS[accRight]LEARN_SKILL[Dragon Breath - WATER==10]===50"
       ],
       "Dragon Breath - WATER": [
-        "POS[accLeft]50"
+        "POS[accLeft]LEARN_SKILL[Dragon Breath==10]===50"
       ]
     }
   },
@@ -248903,9 +248891,6 @@
       "atkPercent": [
         "15"
       ],
-      "p_race_all": [
-        "15"
-      ],
       "p_size_all": [
         "EQUIP[Orrivane Crown (Dragon Knight)]===15"
       ],
@@ -248924,6 +248909,9 @@
       ],
       "pAtk": [
         "EQUIP[Orrivane Crown (Dragon Knight)]GRADE[headUpper==C]===10"
+      ],
+      "p_class_all": [
+        "15"
       ]
     }
   },
@@ -248963,9 +248951,6 @@
       "hitDmg": [
         "10"
       ],
-      "p_race_all": [
-        "15"
-      ],
       "p_size_all": [
         "EQUIP[Orrivane Crown (Meister)]===15"
       ],
@@ -248984,6 +248969,9 @@
       ],
       "pAtk": [
         "EQUIP[Orrivane Crown (Meister)]GRADE[headUpper==C]===10"
+      ],
+      "p_class_all": [
+        "15"
       ]
     }
   },
@@ -249029,12 +249017,6 @@
       "fct": [
         "0.5"
       ],
-      "p_race_all": [
-        "15"
-      ],
-      "m_race_all": [
-        "15"
-      ],
       "p_size_all": [
         "EQUIP[Orrivane Crown (Imperial Guard)]===15"
       ],
@@ -249062,6 +249044,12 @@
       ],
       "sMatk": [
         "EQUIP[Orrivane Crown (Imperial Guard)]GRADE[headUpper==C]===10"
+      ],
+      "p_class_all": [
+        "15"
+      ],
+      "m_class_all": [
+        "15"
       ]
     }
   },
