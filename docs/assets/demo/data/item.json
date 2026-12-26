@@ -21749,11 +21749,11 @@
     "script": {
       "melee": [
         "level:35---1",
-        "level:175===5"
+        "LEVEL[175-999]level:35---1"
       ],
       "hit": [
         "level:35---2",
-        "level:175===10"
+        "LEVEL[175-999]level:35---2"
       ]
     }
   },
@@ -21848,8 +21848,8 @@
       "atk": [
         "60",
         "level:170===60",
-        "EQUIP[Orc Hero Card]50",
-        "EQUIP[Orc Hero Card]level:170===50"
+        "EQUIP[Orc Hero Card||Sealed Orc Hero Card]50",
+        "EQUIP[Orc Hero Card||Sealed Orc Hero Card]level:170===50"
       ]
     }
   },
@@ -21877,8 +21877,8 @@
       "atk": [
         "40",
         "level:170===40",
-        "EQUIP[Orc Hero Card]30",
-        "EQUIP[Orc Hero Card]level:170===30"
+        "EQUIP[Orc Hero Card||Sealed Orc Hero Card]30",
+        "EQUIP[Orc Hero Card||Sealed Orc Hero Card]level:170===30"
       ]
     }
   },
@@ -25981,7 +25981,7 @@
         "5"
       ],
       "aspdPercent": [
-        "EQUIP[Surfer Swinsuit]===10"
+        "EQUIP[Surfer Swimsuit&&Oxygen Tank]===10"
       ]
     }
   },
@@ -27086,9 +27086,6 @@
       "atk": [
         "EQUIP[Giant God Snake Skin]SUM[str==20]---5"
       ],
-      "acd": [
-        "EQUIP[Giant God Snake Skin]SUM[agi==20]---3"
-      ],
       "vct": [
         "EQUIP[Giant God Snake Skin]SUM[int==20]---4"
       ],
@@ -27097,6 +27094,9 @@
       ],
       "criDmg": [
         "EQUIP[Giant God Snake Skin]SUM[luk==20]---3"
+      ],
+      "aspdPercent": [
+        "EQUIP[Giant God Snake Skin]SUM[agi==20]---3"
       ]
     }
   },
@@ -27123,9 +27123,6 @@
     "script": {
       "acd": [
         "5"
-      ],
-      "spPercent": [
-        "-5"
       ]
     }
   },
@@ -28705,8 +28702,30 @@
         "EQUIP[Diabolus Ring]2000"
       ],
       "atk": [
-        "EQUIP[Diabolus Armor]REFINE[armor==1]---15",
-        "EQUIP[Diabolus Boots]REFINE[boot==1]---12"
+        "EQUIP[Diabolus Armor]REFINE[armor==1]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==2]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==3]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==4]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==5]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==6]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==7]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==8]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==9]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==10]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==11]===15",
+        "EQUIP[Diabolus Armor]REFINE[armor==12]===15",
+        "EQUIP[Diabolus Boots]REFINE[boot==1]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==2]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==3]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==4]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==5]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==6]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==7]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==8]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==9]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==10]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==11]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==12]===12"
       ],
       "mdef": [
         "EQUIP[Diabolus Robe]25"
@@ -28719,8 +28738,30 @@
         "EQUIP[Diabolus Robe]10"
       ],
       "matk": [
-        "EQUIP[Diabolus Robe]REFINE[armor==1]---15",
-        "EQUIP[Diabolus Boots]REFINE[boot==1]---12"
+        "EQUIP[Diabolus Robe]REFINE[armor==1]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==2]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==3]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==4]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==5]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==6]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==7]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==8]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==9]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==10]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==11]===15",
+        "EQUIP[Diabolus Robe]REFINE[armor==12]===15",
+        "EQUIP[Diabolus Boots]REFINE[boot==1]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==2]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==3]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==4]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==5]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==6]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==7]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==8]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==9]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==10]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==11]===12",
+        "EQUIP[Diabolus Boots]REFINE[boot==12]===12"
       ]
     }
   },
@@ -189248,11 +189289,11 @@
         "EQUIP[Dragonic Slayer-LT]GRADE[weapon==C]===0.1"
       ],
       "Sonic Wave": [
-        "EQUIP[Oriental Sword-LT]GRADE[weapon==C]===30",
+        "EQUIP[Oriental Sword-LT]GRADE[weapon==C]REFINE[weapon==3]---30",
         "EQUIP[Oriental Sword-LT]REFINE[weapon==3]---12"
       ],
       "Storm Blast": [
-        "EQUIP[Oriental Sword-LT]GRADE[weapon==C]===30",
+        "EQUIP[Oriental Sword-LT]GRADE[weapon==C]REFINE[weapon==3]---30",
         "EQUIP[Oriental Sword-LT]REFINE[weapon==3]---12"
       ],
       "hpPercent": [
@@ -189380,6 +189421,12 @@
       ],
       "exp": [
         "EQUIP[Dragon Warrior Cloak]REFINE[headUpper,garment==16]===10"
+      ],
+      "p_size_all": [
+        "EQUIP[Dragon Warrior Cloak]REFINE[headUpper,garment==20]===10"
+      ],
+      "m_size_all": [
+        "EQUIP[Dragon Warrior Cloak]REFINE[headUpper,garment==20]===10"
       ]
     }
   },
@@ -195786,7 +195833,7 @@
         "8"
       ],
       "m_my_element_all": [
-        "EQUIP[CD in Mouth K]===8"
+        "EQUIP[CD in Mouth K]===7"
       ]
     }
   },
@@ -200280,37 +200327,29 @@
     "script": {
       "hp": [
         "250",
-        "EQUIP[Eden Group Boots]level:1(1-200)---10",
-        "EQUIP[Eden Group Advanced Boots]level:1(1-200)---25",
-        "EQUIP[Eden Group Shoes]level:1(1-200)---10",
-        "EQUIP[Eden Group Advanced Shoes]level:1(1-200)---25"
+        "EQUIP[Eden Group Boots||Eden Group Shoes]level:1(1-100)---10",
+        "EQUIP[Eden Group Advanced Boots||Eden Group Advanced Shoes]level:1(1-200)---25"
       ],
       "sp": [
         "150",
-        "EQUIP[Eden Group Shoes]level:1(1-200)---2",
-        "EQUIP[Eden Group Boots]level:1(1-200)---2",
-        "EQUIP[Eden Group Advanced Shoes]level:1(1-200)---5",
-        "EQUIP[Eden Group Advanced Boots]level:1(1-200)---5"
+        "EQUIP[Eden Group Boots||Eden Group Shoes]level:1(1-100)---2",
+        "EQUIP[Eden Group Advanced Boots||Eden Group Advanced Shoes]level:1(1-200)---5"
       ],
       "aspdPercent": [
-        "EQUIP[Eden Group Boots]===10",
-        "EQUIP[Eden Group Shoes]===10",
-        "EQUIP[Eden Group Advanced Boots]===20",
-        "EQUIP[Eden Group Advanced Shoes]===20"
+        "EQUIP[Eden Group Boots||Eden Group Shoes]===10",
+        "EQUIP[Eden Group Advanced Boots||Eden Group Advanced Shoes]===20"
       ],
       "vct": [
-        "EQUIP[Eden Group Boots]===10",
-        "EQUIP[Eden Group Shoes]===10",
-        "EQUIP[Eden Group Advanced Boots]===20",
-        "EQUIP[Eden Group Advanced Shoes]===20"
+        "EQUIP[Eden Group Boots||Eden Group Shoes]===10",
+        "EQUIP[Eden Group Advanced Boots||Eden Group Advanced Shoes]===20"
       ],
       "atk": [
-        "EQUIP[Eden Group Boots]level:1(1-200)---1",
-        "EQUIP[Eden Group Advanced Boots]level:1(1-200)---1"
+        "EQUIP[Eden Group Boots||Eden Group Shoes]level:1(1-100)---1",
+        "EQUIP[Eden Group Advanced Boots||Eden Group Advanced Shoes]level:1(1-200)---1"
       ],
       "matk": [
-        "EQUIP[Eden Group Shoes]level:1(1-200)---1",
-        "EQUIP[Eden Group Advanced Shoes]level:1(1-200)---1"
+        "EQUIP[Eden Group Boots||Eden Group Shoes]level:1(1-100)---1",
+        "EQUIP[Eden Group Advanced Boots||Eden Group Advanced Shoes]level:1(1-200)---1"
       ],
       "exp": [
         "LEVEL[1-199]===10"
@@ -302672,10 +302711,10 @@
         "200"
       ],
       "atk": [
-        "level:15---5"
+        "level:15(1-250)---5"
       ],
       "matk": [
-        "level:15---5"
+        "level:15(1-250)---5"
       ],
       "atkPercent": [
         "level:100===5"
@@ -303064,5 +303103,464 @@
         "150"
       ]
     }
+  },
+  "5170": {
+    "id": 5170,
+    "aegisName": "Feather_Beret",
+    "name": "Feather Beret",
+    "unidName": "Feather Beret",
+    "resName": "깃털베레모",
+    "description": "หมวกแฟชั่น ทำด้วยวัสดุสีฟ้า ดูเรียบๆ\nลดความเสียหายจากกึ่งมนุษย์ 10% MDEF+ 1\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 60,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "1"
+      ]
+    }
+  },
+  "18755": {
+    "id": 18755,
+    "aegisName": "Feather_Beret_1",
+    "name": "Feather Beret [1]",
+    "unidName": "Feather Beret",
+    "resName": "깃털베레모",
+    "description": "หมวกเกรดพรีเมี่ยมที่ทำขึ้นมาอย่างเหมาะสมดีเยี่ยม ตกแต่งด้วยขนนกอย่างดีเติมเต็มท้องฟ้าสีฟ้าสดใส\nMDEF +1. ลดพลังโจมตีจาก Human ลง 10%\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777771^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 60,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "1"
+      ]
+    }
+  },
+  "15174": {
+    "id": 15174,
+    "aegisName": "Surfer_Swimsuit_1",
+    "name": "Surfer Swimsuit [1]",
+    "unidName": "Surfer Swimsuit",
+    "resName": "브라질수영복",
+    "description": "ชุดว่ายน้ำที่ทำขึ้นเพื่อนักโต้คลื่นที่เก่งที่สุด\nMaxHP + 5%, MaxSP + 5%\nทุก ๆ การอัพเกรด 3 ขั้น MaxHP + 1%, MaxSP + 1%.\nเมื่อสวมใส่ร่วมกับ Scuba Mask, Perfect Dodge + 10, ลดระยะเวลาร่ายแบบแปรผัน 10%\nประเภท : ^777777Armor^000000 พลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777740^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 40,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "5",
+        "3---1"
+      ],
+      "spPercent": [
+        "5",
+        "3---1"
+      ],
+      "perfectDodge": [
+        "EQUIP[Scuba Mask]===10"
+      ],
+      "vct": [
+        "EQUIP[Scuba Mask]===10"
+      ]
+    }
+  },
+  "20819": {
+    "id": 20819,
+    "aegisName": "Oxygen_Tank_1",
+    "name": "Oxygen Tank [1]",
+    "unidName": "Oxygen Tank",
+    "resName": "산소통",
+    "description": "ถังออกซิเจนที่ทำให้คุณเคลื่อนไหวใต้น้ำได้อย่างคล่องแคล่ว\nFLEE + 12\nทุก ๆ การอัพเกรด 1 ขั้น HIT + 1, FLEE + 1\nเมื่อสวมใส่ร่วมกับ Scuba Mask, ASPD + 1, ไม่ถูกขัดจังหวะการร่าย\nประเภท : ^777777Garment^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777740^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 50,
+    "requiredLevel": 40,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "12",
+        "1---1"
+      ],
+      "hit": [
+        "1---1"
+      ],
+      "aspd": [
+        "EQUIP[Scuba Mask]===1"
+      ]
+    }
+  },
+  "4492": {
+    "id": 4492,
+    "aegisName": "Sealed_Orc_Hero_Card",
+    "name": "Sealed Orc Hero Card",
+    "unidName": "Sealed Orc Hero Card",
+    "resName": "이름없는카드",
+    "description": "ป้องกันอาการ Stun 40% VIT+3\nหากอัพเกรดตั้งแต่ระดับ +15 ขึ้นไป ป้องกันอาการ Stun เพิ่มขึ้นเป็น 60%\nประเภท : ^777777Card ^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {
+      "vit": [
+        "3"
+      ]
+    },
+    "cardPrefix": "Neutral"
+  },
+  "2911": {
+    "id": 2911,
+    "aegisName": "Bangungot_Agimat_Tattoo",
+    "name": "Bangungot Agimat Tattoo",
+    "unidName": "Bangungot Agimat Tattoo",
+    "resName": "벙웅곳부적타투",
+    "description": "Agimat Tattoo ที่เป็นรูปผู้หญิงอ้วนอวบอิ่ม ผู้ที่ได้ครอบครองเป็นเจ้าของจะได้รับพลังอันมหาศาล\nทำการ Heal ผู้อื่นแรงขึ้น 4% ได้รับ Heal จากผู้อื่นแรงขึ้น 7%\nประเถท : ^777777Accessory^000000\nป้องกัน : ^7777770^000000 น้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "470067": {
+    "id": 470067,
+    "aegisName": "Eden_Group_Boots",
+    "name": "Eden Group Boots",
+    "unidName": "Eden Group Boots",
+    "resName": "미라쥬슈즈",
+    "description": "รองเท้าที่มอบให้เฉพาะสมาชิกของ Eden Group\nไม่สามารถอัพเกรดได้\nเพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 3%\nทุก ๆ 5 Base Lv, CRI + 1 (มีผลจนถึงเลเวล 100)\nหาก Base Lv.30 ขึ้นไป เพิ่ม Damage ทางกายภาพระยะใกล้/ไกลขึ้นอีก 3%\nหาก Base Lv.45 ขึ้นไป เพิ่ม Damage ทางกายภาพระยะใกล้/ไกลขึ้นอีก 4%\nหาก Base Lv.85 ขึ้นไป ลดระยะเวลาร่ายแบบคงที่ 0.3 วินาที\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^7777778^000000\nน้ำหนัก : ^7777770^000000\nเลเวลเกราะ : ^7777771^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 8,
+    "weight": 0,
+    "requiredLevel": 10,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "melee": [
+        "3",
+        "level:30===3",
+        "level:45===4"
+      ],
+      "range": [
+        "3",
+        "level:30===3",
+        "level:45===4"
+      ],
+      "cri": [
+        "level:5(1-100)---1"
+      ],
+      "fct": [
+        "level:85===0.3"
+      ]
+    }
+  },
+  "470068": {
+    "id": 470068,
+    "aegisName": "Eden_Group_Shoes",
+    "name": "Eden Group Shoes",
+    "unidName": "Eden Group Shoes",
+    "resName": "디바슈즈",
+    "description": "รองเท้าที่มอบให้เฉพาะสมาชิกของ Eden Group\nไม่สามารถอัพเกรดได้\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 3%\nทุก ๆ 5 Base Lv, MATK + 2. (มีผลจนถึงเลเวล 100)\nหาก Base Lv.30 ขึ้นไป เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 3%\nหาก Base Lv.45 ขึ้นไป เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 4%\nหาก Base Lv.85 ขึ้นไป ลดระยะเวลาร่ายแบบคงที่ 0.3 วินาที\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^7777774^000000\nน้ำหนัก : ^7777770^000000\nเลเวลเกราะ : ^7777771^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 0,
+    "requiredLevel": 10,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "m_my_element_all": [
+        "3",
+        "level:30===3",
+        "level:45===4"
+      ],
+      "matk": [
+        "level:5(1-100)---2"
+      ],
+      "fct": [
+        "level:85===0.3"
+      ]
+    }
+  },
+  "15348": {
+    "id": 15348,
+    "aegisName": "Illusion_Goibne_s_Armor_1",
+    "name": "Illusion Goibne's Armor [1]",
+    "unidName": "Illusion Goibne's Armor",
+    "resName": "Goibne_Armor_IL",
+    "description": "เกราะที่มีพลังพิเศษ เนื่องจาก Blacksmith Goibne ทำเบียร์อายุวัฒนะที่เขาดื่มหกลงไปในระหว่างที่กำลังตีขึ้น \nMHP +10%\nเมื่ออัพเกรดถึงขั้น 7 DEF + 50\nเมื่ออัพเกรดถึงขั้น 9 DEF เพิ่มอีก 100\n^ffffff_^000000\nประเภท : ^777777Armor^000000 พลังป้องกัน : ^777777158^000000\nน้ำหนัก : ^777777350^000000\nเลเวลที่ต้องการ : ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 158,
+    "weight": 350,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "10"
+      ],
+      "def": [
+        "7===50",
+        "9===100"
+      ]
+    }
+  },
+  "20923": {
+    "id": 20923,
+    "aegisName": "Illusion_Goibne_s_Spaulders_1",
+    "name": "Illusion Goibne's Spaulders [1]",
+    "unidName": "Illusion Goibne's Spaulders",
+    "resName": "Goibne_Shoulder_IL",
+    "description": "เกราะป้องกันชิ้นแรกที่ Goibne ทำขึ้น ว่ากันว่า มันเป็นเกราะไหล่ที่เขาหวงเป็นอย่างยิ่ง \nVIT + 1, MDEF + 2 \nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางกายภาพที่ทำต่อศัตรูธาตุ Water, Wind, Earth, Fire 5%\nเมื่ออัพเกรดถึงขั้น 9 เพิ่ม Damage ทางกายภาพที่ทำต่อศัตรูธาตุ Water, Wind, Earth, Fire อีก 10%\n^ffffff_^000000\nประเภท : ^777777Garment^000000 พลังป้องกัน : ^77777747^000000\nน้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 47,
+    "weight": 100,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "1"
+      ],
+      "mdef": [
+        "2"
+      ],
+      "p_element_water": [
+        "7===5",
+        "9===10"
+      ],
+      "p_element_wind": [
+        "7===5",
+        "9===10"
+      ],
+      "p_element_earth": [
+        "7===5",
+        "9===10"
+      ],
+      "p_element_fire": [
+        "7===5",
+        "9===10"
+      ]
+    }
+  },
+  "22192": {
+    "id": 22192,
+    "aegisName": "Illusion_Goibne_s_Greaves_1",
+    "name": "Illusion Goibne's Greaves [1]",
+    "unidName": "Illusion Goibne's Greaves",
+    "resName": "Goibne_Boots_IL",
+    "description": "รองเท้าที่ Goibne ทำขึ้นเพื่อเดิมพันกับ Dulb คู่แข่งของเขา \nMHP + 5%, MSP + 5% \nเมื่ออัพเกรดถึงขั้น 7 ลด Variable Cast Time 5%\nเมื่ออัพเกรดถึงขั้น 9 เพิ่ม Damage ทางกายภาพระยะไกล 10%\n^ffffff_^000000\n\nประเภท : ^777777Shoes^000000 พลังป้องกัน : ^77777742^000000\nน้ำหนัก : ^777777120^000000\nเลเวลที่ต้องการ : ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 42,
+    "weight": 120,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "vct": [
+        "7===5"
+      ],
+      "range": [
+        "9===10"
+      ]
+    }
+  },
+  "1527": {
+    "id": 1527,
+    "aegisName": "Quadrille",
+    "name": "Quadrille",
+    "unidName": "Quadrille",
+    "resName": "쿼드릴",
+    "description": "กระบองชุบเหล็กกล้า\nหนักแต่เหมาะมือ\nโจมตี ธาตุ Undead , ธาตุ Earth , Race Demi-Human แรงขึ้น 10%\nประเภท : ^777777Mace^000000 พลังโจมตี : ^777777165^000000\nน้ำหนัก : ^77777790^000000\nLv ของอาวุธ : ^7777774^000000\nLv ที่ต้องการ : ^77777740^000000\nอาชีพ : ^777777Acolyte Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 4,
+    "attack": 165,
+    "defense": null,
+    "weight": 90,
+    "requiredLevel": 40,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Acolyte"
+    ],
+    "script": {
+      "p_element_undead": [
+        "10"
+      ],
+      "p_element_earth": [
+        "10"
+      ],
+      "p_race_demihuman": [
+        "10"
+      ]
+    }
+  },
+  "16024": {
+    "id": 16024,
+    "aegisName": "Quadrille_2",
+    "name": "Quadrille [2]",
+    "unidName": "Quadrille",
+    "resName": "쿼드릴",
+    "description": "กระบองชุบเหล็กกล้า\nหนักแต่เหมาะมือ\nโจมตี ธาตุ Undead , ธาตุ Earth , Race Demi-Human แรงขึ้น 10%\nประเภท : ^777777Mace^000000 พลังโจมตี : ^777777165^000000\nน้ำหนัก : ^77777790^000000\nLv ของอาวุธ : ^7777774^000000\nLv ที่ต้องการ : ^77777740^000000\nอาชีพ : ^777777Acolyte Cls^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 4,
+    "attack": 165,
+    "defense": null,
+    "weight": 90,
+    "requiredLevel": 40,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Acolyte"
+    ],
+    "script": {
+      "p_element_undead": [
+        "10"
+      ],
+      "p_element_earth": [
+        "10"
+      ],
+      "p_race_demihuman": [
+        "10"
+      ]
+    }
+  },
+  "1168": {
+    "id": 1168,
+    "aegisName": "Zweihander",
+    "name": "Zweihander",
+    "unidName": "Zweihander",
+    "resName": "즈바이핸더",
+    "description": "ดาบถือสองมือขนาดยักษ์ หนักมาก\nไม่มีวันเสียหาย\nประเภท : ^777777Two-Handed Sword^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777220^000000\nLv ของอาวุธ : ^7777774^000000\nLv ที่ต้องการ : ^77777748^000000\nอาชีพ : ^777777Swordman Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 258,
+    "itemLevel": 4,
+    "attack": 200,
+    "defense": null,
+    "weight": 220,
+    "requiredLevel": 48,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {}
+  },
+  "1171": {
+    "id": 1171,
+    "aegisName": "Zweihander_2",
+    "name": "Zweihander [2]",
+    "unidName": "Zweihander",
+    "resName": "즈바이핸더",
+    "description": "ดาบถือสองมือขนาดยักษ์ หนักมาก\nไม่มีวันเสียหาย\nประเภท : ^777777Two-Handed Sword^000000\nพลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777220^000000\nLv ของอาวุธ : ^7777774^000000\nLv ที่ต้องการ : ^77777748^000000\nอาชีพ : ^777777Swordman Cls^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 258,
+    "itemLevel": 4,
+    "attack": 200,
+    "defense": null,
+    "weight": 220,
+    "requiredLevel": 48,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {}
   }
 }
