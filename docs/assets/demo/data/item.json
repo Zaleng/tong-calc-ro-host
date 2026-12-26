@@ -21205,7 +21205,7 @@
     "unidResName": "완력",
     "description": "สกัดจากปีศาจ Morocc มีสกิลบางส่วนของ Morocc อยู่\nSTR +4\nATK +12\nINT -4\n^ff0000 หมายเหตุ: นี่เป็น Enchant ไอเทมพิเศษ จึงไม่มีอยู่ใน Card's Slot^000000\nติดตั้ง: ^777777ทุก Slot ที่มี^000000\nน้ำหน้ก : ^7777771^000000",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 0,
     "itemLevel": null,
     "attack": null,
@@ -21236,7 +21236,7 @@
     "unidResName": "지력",
     "description": "สกัดจากปีศาจ Morocc มีสกิลบางส่วนของ Morocc อยู่\nINT +4\nMATK +12\nSTR -4\n^ff0000 หมายเหตุ: นี่เป็น Enchant ไอเทมพิเศษ จึงไม่มีอยู่ใน Card's Slot^000000\nติดตั้ง: ^777777ทุก Slot ที่มี^000000\nน้ำหน้ก : ^7777771^000000",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 0,
     "itemLevel": null,
     "attack": null,
@@ -21267,7 +21267,7 @@
     "unidResName": "신속",
     "description": "สกัดจากปีศาจ Morocc มีสกิลบางส่วนของ Morocc อยู่\nAGI +4\nอัตราหลบหลีก +8\nVIT -4\n^ff0000 หมายเหตุ: นี่เป็น Enchant ไอเทมพิเศษ จึงไม่มีอยู่ใน Card's Slot^000000\nติดตั้ง: ^777777ทุก Slot ที่มี^000000\nน้ำหน้ก : ^7777771^000000",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 0,
     "itemLevel": null,
     "attack": null,
@@ -21298,7 +21298,7 @@
     "unidResName": "체력",
     "description": "สกัดจากปีศาจ Morocc มีสกิลบางส่วนของ Morocc อยู่\nVIT +4\nDEF +12\nMDEF +8\nAGI -4\n^ff0000 หมายเหตุ: นี่เป็น Enchant ไอเทมพิเศษ จึงไม่มีอยู่ใน Card's Slot^000000\nติดตั้ง: ^777777ทุก Slot ที่มี^000000\nน้ำหน้ก : ^7777771^000000",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 0,
     "itemLevel": null,
     "attack": null,
@@ -21332,7 +21332,7 @@
     "unidResName": "집중",
     "description": "สกัดจากปีศาจ Morocc มีสกิลบางส่วนของ Morocc อยู่\nDEX +4\nอัตราความแม่นยำ +8\nLUK -4\n^ff0000 หมายเหตุ: นี่เป็น Enchant ไอเทมพิเศษ จึงไม่มีอยู่ใน Card's Slot^000000\nติดตั้ง: ^777777ทุก Slot ที่มี^000000\nน้ำหน้ก : ^7777771^000000",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 0,
     "itemLevel": null,
     "attack": null,
@@ -21363,7 +21363,7 @@
     "unidResName": "행운",
     "description": "สกัดจากปีศาจ Morocc มีสกิลบางส่วนของ Morocc อยู่\nLUK +4\nCritical +4\nDEX -4\n^ff0000 หมายเหตุ: นี่เป็น Enchant ไอเทมพิเศษ จึงไม่มีอยู่ใน Card's Slot^000000\nติดตั้ง: ^777777ทุก Slot ที่มี^000000\nน้ำหน้ก : ^7777771^000000",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 0,
     "itemLevel": null,
     "attack": null,
@@ -25633,6 +25633,39 @@
         "95"
       ],
       "m_element_neutral": [
+        "10"
+      ],
+      "p_element_neutral": [
+        "10"
+      ],
+      "p_element_poison": [
+        "10"
+      ],
+      "p_element_holy": [
+        "10"
+      ],
+      "p_element_dark": [
+        "10"
+      ],
+      "p_element_ghost": [
+        "10"
+      ],
+      "p_element_undead": [
+        "10"
+      ],
+      "m_element_poison": [
+        "10"
+      ],
+      "m_element_holy": [
+        "10"
+      ],
+      "m_element_dark": [
+        "10"
+      ],
+      "m_element_ghost": [
+        "10"
+      ],
+      "m_element_undead": [
         "10"
       ]
     }
@@ -33243,6 +33276,12 @@
       ],
       "aspdPercent": [
         "3---2"
+      ],
+      "cd__Tetra Vortex": [
+        "8===10"
+      ],
+      "vct__Mystical Amplification": [
+        "11===50"
       ]
     }
   },
@@ -47951,8 +47990,7 @@
       "m_my_element_holy": [
         "3",
         "7===3",
-        "9===4",
-        "EQUIP[Adora Shadow Pendant&&Adora Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==2]---1"
+        "9===4"
       ],
       "m_pene_race_all": [
         "EQUIP[Arch Bishop Shadow Shield]40",
@@ -47963,6 +48001,9 @@
       ],
       "matk": [
         "1---1"
+      ],
+      "Adoramus": [
+        "EQUIP[Adora Shadow Pendant&&Adora Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==2]---1"
       ]
     }
   },
@@ -48128,8 +48169,7 @@
       "m_my_element_holy": [
         "3",
         "7===3",
-        "9===4",
-        "EQUIP[Magnus Shadow Pendant&&Magnus Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
+        "9===4"
       ],
       "m_pene_race_all": [
         "EQUIP[Arch Bishop Shadow Shield]40",
@@ -48140,6 +48180,9 @@
       ],
       "matk": [
         "1---1"
+      ],
+      "Magnus Exorcismus": [
+        "EQUIP[Magnus Shadow Pendant&&Magnus Shadow Earring]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
       ]
     }
   },
@@ -52124,6 +52167,9 @@
       ],
       "matk": [
         "1---1"
+      ],
+      "Kunai Explosion": [
+        "EQUIP[Kunai Shadow Shield&&Kunai Shadow Armor]REFINE[shadowWeapon,shadowShield,shadowArmor==2]---1"
       ]
     }
   },
@@ -74470,7 +74516,7 @@
     "resName": "용의보주_홍",
     "description": "STR + 3, INT - 3.",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
@@ -74526,7 +74572,7 @@
     "resName": "용의보주_청",
     "description": "INT + 3, DEX - 3.",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
@@ -74582,7 +74628,7 @@
     "resName": "용의보주_녹",
     "description": "DEX + 3, VIT - 3.",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
@@ -74638,7 +74684,7 @@
     "resName": "용의보주_황",
     "description": "VIT + 3, AGI - 3.",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
@@ -74694,7 +74740,7 @@
     "resName": "푸른묘안석",
     "description": "AGI + 3, LUK - 3.",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
@@ -74750,7 +74796,7 @@
     "resName": "하얀묘안석",
     "description": "LUK + 3, STR - 3.",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
@@ -227448,19 +227494,13 @@
         "EQUIP[Eremes's Memory&&Twin Crown]REFINE[weapon,headUpper,boot==33]===10"
       ],
       "cd__Soul Destroyer": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]===0.1",
-        "EQUIP[Eremes's Memory&&Agudo Filo]===0.1",
-        "EQUIP[Eremes's Memory&&Ripper Cross]===0.1"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]===0.1"
       ],
       "cri": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]REFINE[weapon==4]---15",
-        "EQUIP[Eremes's Memory&&Agudo Filo]REFINE[weapon==4]---15",
-        "EQUIP[Eremes's Memory&&Ripper Cross]REFINE[weapon==4]---15"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher]REFINE[weapon==4]---15"
       ],
       "ignore_size_penalty": [
-        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1",
-        "EQUIP[Eremes's Memory&&Agudo Filo&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1",
-        "EQUIP[Eremes's Memory&&Ripper Cross&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1"
+        "EQUIP[Eremes's Memory&&Judgment Slasher&&Repent Slasher&&Twin Crown]REFINE[weapon,headUpper,boot==35]===1"
       ],
       "range": [
         "EQUIP[Gertie's Memory]REFINE[weapon==4]---15"
@@ -310886,7 +310926,7 @@
     "resName": "태양신의상징",
     "description": "ASPD + 1",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 71,
     "itemLevel": null,
     "attack": null,
@@ -310910,7 +310950,7 @@
     "resName": "태양신의상징",
     "description": "ASPD + 1",
     "slots": 0,
-    "itemTypeId": 6,
+    "itemTypeId": 11,
     "itemSubTypeId": 74,
     "itemLevel": null,
     "attack": null,
@@ -310948,6 +310988,9 @@
     ],
     "script": {
       "dex": [
+        "3"
+      ],
+      "hit": [
         "3"
       ]
     }
