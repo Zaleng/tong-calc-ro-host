@@ -135,12 +135,12 @@ html ::-webkit-scrollbar-thumb{background:linear-gradient(${a},${b},${c}) !impor
     if (!scale) return;
     const box = document.createElement('div');
     box.id = 'color-theme-box';
-    box.innerHTML = '<h5>Color Theme</h5><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;align-items:start;margin-bottom:1.5rem"></div>';
+    box.innerHTML = '<h5>Color Theme</h5><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:12px 8px;margin-bottom:1.5rem"></div>';
     for (const [id, t] of Object.entries(THEMES)) {
       const b = document.createElement('button');
       b.type = 'button';
       b.dataset.colorTheme = id;
-      b.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;min-height:68px;background:none;border:0;border-radius:6px;padding:4px 0;cursor:pointer;color:inherit;font:inherit;font-size:12px;line-height:1.25;text-align:center;outline-offset:2px';
+      b.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;min-width:0;min-height:68px;background:none;border:0;border-radius:6px;padding:4px 0;cursor:pointer;color:inherit;font:inherit;font-size:12px;line-height:1.25;text-align:center;outline-offset:2px';
       b.innerHTML = `<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" style="flex:none"><circle cx="16" cy="16" r="15" fill="${t.card}"/><path d="M26.6 5.4A15 15 0 0 0 5.4 26.6Z" fill="${t.main}"/><circle cx="16" cy="16" r="15" fill="none" stroke="${t.border}" stroke-width="2"/></svg><span>${t.name}</span>`;
       if (t.mix) { // วงกลมหลายสี
         b.querySelector('svg').outerHTML = `<span aria-hidden="true" style="width:32px;height:32px;flex:none;border-radius:50%;background:conic-gradient(${t.mix.concat(t.mix[0]).join(',')})"></span>`;
