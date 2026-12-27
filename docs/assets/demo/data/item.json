@@ -321513,5 +321513,618 @@
         "1---2"
       ]
     }
+  },
+  "2854": {
+    "id": 2854,
+    "aegisName": "Alchemy_Glove",
+    "name": "Alchemy Glove [1]",
+    "unidName": "Accessory",
+    "resName": "연금술의글러브",
+    "description": "ถุงมือสีขาวที่สร้างขึ้น เพื่อเวทย์สายไฟโดยเฉพาะ ส่งกลิ่นไหม้อยู่เสมอ\nINT + 1, MDEF + 2\nพลังโจมตีของธาตุไฟ เพิ่มขึ้น 10%\nมีโอกาสเล็กน้อยที่จะร่ายสกิล Lv.5 Fire Ball เมื่อโจมตีทางกายภาพหรือเวทย์มนตร์\nลดพลังต้านทานต่อเวทย์มนตร์ธาตุน้ำลง 20%\nลดพลังต้านทานต่อการโจมตีธาตุน้ำลง 30%\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^777777125^000000\nอาชีพ : ^7777773rd Job Class Only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 125,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ],
+      "mdef": [
+        "2"
+      ],
+      "m_my_element_fire": [
+        "10"
+      ]
+    }
+  },
+  "400000": {
+    "id": 400000,
+    "aegisName": "Whistle",
+    "name": "Whistle",
+    "unidName": "Ribbon",
+    "resName": "휘파람",
+    "description": "เมื่อสวมใส่แล้ว ราวกับว่าได้ยินเสียงผิวปากของ Pere และเสียงบรรเลงเปียโนของ Jitterbug\nATK +1%, MATK +1%\nเมื่อสวมใส่ร่วมกับ Pendant of Maelstrom,\nเพิ่ม Critical Damage 10% และลดระยะเวลาร่ายแบบแปรผัน 10%\nเมื่อสวมใส่ร่วมกับ Pendant of Chaos,\nเพิ่ม Critical Damage 10%\nเมื่อสวมใส่ร่วมกับ Pendant of Harmony, \nลดระยะเวลาร่ายแบบแปรผัน 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Lower^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพที่ใส่ได้ : ^777777Class 3^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 120,
+    "location": "Lower",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "atkPercent": [
+        "1"
+      ],
+      "matkPercent": [
+        "1"
+      ],
+      "criDmg": [
+        "EQUIP[Pendant of Maelstrom]===10",
+        "EQUIP[Pendant of Chaos]===10"
+      ],
+      "vct": [
+        "EQUIP[Pendant of Maelstrom]===10",
+        "EQUIP[Pendant of Harmony]===10"
+      ]
+    }
+  },
+  "28224": {
+    "id": 28224,
+    "aegisName": "Dustfire",
+    "name": "Dustfire [2]",
+    "unidName": "Shotgun",
+    "resName": "더스트파이어",
+    "description": "ปืนลูกซองที่ปลายกระบอกมีเปลวไฟพุ่งแรง\nเมื่อทำการโจมตีทางกายภาพ มีโอกาสเล็กน้อยที่จะทำให้ศัตรูติดสถานะ Blind\nเมื่อสวมใส่ร่วมกับ [Armor-Piercing Bullet] \nเพิ่มพลังโจมตีทางกายภาพระยะไกล 30%\n เมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ของสกิล [Shatter Storm] เพิ่มขึ้น 15%\n เมื่ออัพเกรดถึงขั้น 9 เพิ่ม Damage ของสกิล [Vanishing Buster] เพิ่มขึ้น 15%\nประเภท : ^777777Shotgun^000000 พลังโจมตี : ^777777300^000000\nน้ำหนัก : ^777777130^000000\nเลเวลอาวุธ : ^7777773^000000\nเลเวลอาวุธ : ^777777120^000000\nอาชีพที่ใส่ได้ : ^777777Gunslinger Branch^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 276,
+    "itemLevel": 3,
+    "attack": 300,
+    "defense": null,
+    "weight": 130,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Gunslinger"
+    ],
+    "script": {
+      "range": [
+        "EQUIP[Armor-Piercing Bullet]===30"
+      ],
+      "Shatter Storm": [
+        "7===15"
+      ],
+      "Vanishing Buster": [
+        "9===15"
+      ]
+    }
+  },
+  "18111": {
+    "id": 18111,
+    "aegisName": "Creeper_Bow",
+    "name": "Creeper Bow [2]",
+    "unidName": "Bow",
+    "resName": "크리퍼보우",
+    "description": "ธนูที่ทำจากก้านอันแข็งแรงของ Devildom โดยที่สามารถปล่อยใยแมงมุมเพื่อยึดจับคู่ต่อสู้ได้\nDEX + 1, เมื่อทำการโจมตีทางกายภาพ มีโอกาสเล็กน้อยที่จะร่าย Skill Fiber Lock Lv 1\nประเภท : ^777777Bow^000000 พลังโจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nอาวุธ Lv. : ^7777773^000000\nLv ที่ต้องการ : ^777777120^000000\nอาชีพ : ^7777773rd job Archer Cls^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 267,
+    "itemLevel": 3,
+    "attack": 150,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Ranger",
+      "Minstrel",
+      "Wanderer"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "13193": {
+    "id": 13193,
+    "aegisName": "R_THUNDER",
+    "name": "R THUNDER [1]",
+    "unidName": "Shotgun",
+    "resName": "롤링썬더",
+    "description": "ปืนลูกซองที่เป็นผลงานต่อจาก Rolling Stone ใช้โจมตีระยะไกล มีอุปกรณ์พิเศษติดตั้งมาให้โจมตีได้อย่างน่าตกตะลึง\nโจมตี Flasher\nเมื่อโจมตีมีโอกาสต่ำที่จะเปิดใช้ Thunder Storm Lv.5 กับศัตรู\nความแม่นยำ -10 ดีเลย์หลังการโจมตีเพิ่มขึ้น -10%\nประเภท : ^777777Shotgun^000000\nพลังโจมตี : ^777777280^000000\nน้ำหนัก : ^777777180^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 276,
+    "itemLevel": 3,
+    "attack": 280,
+    "defense": null,
+    "weight": 180,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "-10"
+      ]
+    }
+  },
+  "13062": {
+    "id": 13062,
+    "aegisName": "Ancient_Dagger",
+    "name": "Ancient Dagger",
+    "unidName": "Dagger",
+    "resName": "에인션트대거",
+    "description": "กริชที่ใช้เพื่อพิธีกรรมโบราณมีอำนาจที่ไม่รู้จักอยู่ภายใน\nMATK + 120, MSP + 100, การฟื้นฟู SP เพิ่มขึ้น 5%\nมีโอกาสเล็กน้อยที่จะร่าย Curse ใส่ตัวเองเมื่อโจมตีทางกายภาพ หรือ เวทย์มนตร์\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^777777107^000000\nน้ำหนัก : ^77777760^000000\nLv ของอาวุธ : ^7777774^000000\nLv ที่ต้องการ : ^777777120^000000\nอาชีพ : ^777777Swordman/Merchant/Thief/Archer/Mage Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 256,
+    "itemLevel": 4,
+    "attack": 107,
+    "defense": null,
+    "weight": 60,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant",
+      "Thief",
+      "Archer",
+      "Mage"
+    ],
+    "script": {
+      "matk": [
+        "120"
+      ],
+      "sp": [
+        "100"
+      ]
+    }
+  },
+  "18110": {
+    "id": 18110,
+    "aegisName": "Big_CrossBow",
+    "name": "Big CrossBow [2]",
+    "unidName": "Bow",
+    "resName": "대형크로스보우",
+    "description": "คันธนูที่ไวต่อการสัมผัส และ มันเหมาะสำหรับการระดมยิง\nเพิ่มพลังโจมตีให้กับ Skill Arrow Storm 5 เท่าของระดับการตีบวก และทำให้เสีย SP ในการใช้ Skill เพิ่มขึ้นด้วยเช่นกัน ถ้า AGI พื้นฐานเท่ากับ 120 จะได้รับ ASPD + 1\nประเภท : ^777777Bow^000000 พลังโจมตี : ^777777160^000000\nน้ำหนัก : ^77777790^000000\nอาวุธ Lv. : ^7777774^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Ranger^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 267,
+    "itemLevel": 4,
+    "attack": 160,
+    "defense": null,
+    "weight": 90,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Ranger"
+    ],
+    "script": {
+      "Arrow Storm": [
+        "1---5"
+      ],
+      "aspd": [
+        "agi:120===1"
+      ]
+    }
+  },
+  "13431": {
+    "id": 13431,
+    "aegisName": "Chrome_Metal_Sword",
+    "name": "Chrome Metal Sword",
+    "unidName": "Sword",
+    "resName": "크롬메탈소드",
+    "description": "ดาบเปร่งประกายไอเย็นออกมา ถูกสร้างโดย Bradium แร่ธาตุที่ถูกสร้างขึ้นจากโลกอื่น\nไม่ถูกทำลาย\nAGI + 1, MHP - 5%\nประเภท : ^777777Sword^000000 พลังโจมตี : ^777777180^000000\nน้ำหนัก : ^777777220^000000\nLv ของอาวุธ : ^7777773^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Swordman/Merchant Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 257,
+    "itemLevel": 3,
+    "attack": 180,
+    "defense": null,
+    "weight": 220,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ],
+      "hpPercent": [
+        "-5"
+      ]
+    }
+  },
+  "1196": {
+    "id": 1196,
+    "aegisName": "Two-Handed_Chrome_Metal_Sword",
+    "name": "Two-Handed Chrome Metal Sword",
+    "unidName": "Two-Handed Sword",
+    "resName": "크롬메탈투핸드소드",
+    "description": "ดาบสีฟ้าอ่อน เปร่งประกายไอเย็นออกมา ถูกสร้างโดย Bradium แร่ธาตุที่ถูกสร้างขึ้นจากโลกอื่น\nไม่ถูกทำลาย\nAGI + 3, MHP - 10%\nประเภท : ^777777Two-Handed Sword^000000 พลังโจมตี : ^777777280^000000\nน้ำหนัก : ^77777740^000000\nLv ของอาวุธ : ^7777773^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Swordman Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 258,
+    "itemLevel": 3,
+    "attack": 280,
+    "defense": null,
+    "weight": 40,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "agi": [
+        "3"
+      ],
+      "hpPercent": [
+        "-10"
+      ]
+    }
+  },
+  "13315": {
+    "id": 13315,
+    "aegisName": "Huuma_Thunderstorm",
+    "name": "Huuma Thunderstorm",
+    "unidName": "Huuma Shuriken",
+    "resName": "풍마_뇌우",
+    "description": "Shuriken คุณสมบัติเป็นธาตุลม บดบังการมองเห็นของศัตรูด้วยฝนและลม\nMATK + 50.\nมีโอกาสเล็กน้อยที่จะทำให้ศัตรูติดสถานะ Darkness และใช้ Skill Lightning Jolt Lv 1 อัตโนมัติ เมื่อทำการโจมตีระยะประชิด Lv ของ Skill ที่ออกอัตโนมัติจะเพิ่มขึ้นตามระดับการ Up Lv skill.\nประเภท : ^777777Huuma Shuriken^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777150^000000 ธาตุ : ^777777Wind^000000\nอาวุธ Lv : ^7777774^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Ninja Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 278,
+    "itemLevel": 4,
+    "attack": 200,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Ninja"
+    ],
+    "script": {
+      "matk": [
+        "50"
+      ]
+    },
+    "propertyAtk": "Wind"
+  },
+  "13313": {
+    "id": 13313,
+    "aegisName": "Huuma_Swirling_Petal",
+    "name": "Huuma Swirling Petal [2]",
+    "unidName": "Huuma Shuriken",
+    "resName": "풍마_난화",
+    "description": "Shuriken ที่ตั้งชื่อตามลักษณะ เหมือนกลีบดอกไม้ที่กำลังปลิ้ว ทำให้รู้สึกเหมือนมีกลีบดอกไม้ปลิ้วล้อมรอบตัวเมื่อใช้งาน\nMATK + 50.\nเพิ่มพลังโจมตีให้กับ Swirling Petal 20%.\nประเภท : ^777777Huuma Shuriken^000000 พลังโจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nอาวุธ Lv : ^7777773^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Ninja Cls^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 278,
+    "itemLevel": 3,
+    "attack": 150,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Ninja"
+    ],
+    "script": {
+      "matk": [
+        "50"
+      ],
+      "Swirling Petal": [
+        "20"
+      ]
+    }
+  },
+  "13070": {
+    "id": 13070,
+    "aegisName": "Scarletto_Nail",
+    "name": "Scarletto Nail",
+    "unidName": "Dagger",
+    "resName": "스칼렛토네일",
+    "description": "กริชสีแดงที่มีพลังแห่งเวทมนตร์แฝงอยู่ภายใน\nMATK + 80.\nมีโอกาสทำให้คู่ต่อสู้ติดสภานะ Curse เมื่อโจมตีทางกายภาพและโอกาสจะเพิ่มมากขึ้นตามระดับการอัพเกรด\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^777777160^000000\nน้ำหนัก : ^77777750^000000 ธาตุ : ^777777Fire^000000\nอาวุธ Lv. : ^7777774^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777High Novice, Swordman, Merchant, Assassin Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 256,
+    "itemLevel": 4,
+    "attack": 160,
+    "defense": null,
+    "weight": 50,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant",
+      "Assassin"
+    ],
+    "script": {
+      "matk": [
+        "80"
+      ]
+    },
+    "propertyAtk": "Fire"
+  },
+  "13069": {
+    "id": 13069,
+    "aegisName": "Aztoe_Nail",
+    "name": "Aztoe Nail",
+    "unidName": "Dagger",
+    "resName": "아즈토네일",
+    "description": "กริชสีฟ้าที่มีพลังแห่งเวทมนตร์แฝงอยู่ภายใน\nMATK + 80.\nมีโอกาสทำให้คู่ต่อสู้ติดสภานะ Freeze เมื่อโจมตีทางกายภาพและโอกาสจะเพิ่มมากขึ้นตามระดับการอัพเกรด\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^777777160^000000\nน้ำหนัก : ^77777750^000000 ธาตุ : ^777777Wind^000000\nอาวุธ Lv. : ^7777774^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777High Novice, Swordman, Merchant, Thief Cls^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 256,
+    "itemLevel": 4,
+    "attack": 160,
+    "defense": null,
+    "weight": 50,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant",
+      "Thief"
+    ],
+    "script": {
+      "matk": [
+        "80"
+      ]
+    },
+    "propertyAtk": "Wind"
+  },
+  "1985": {
+    "id": 1985,
+    "aegisName": "Rosebine",
+    "name": "Rosebine",
+    "unidName": "Rope",
+    "resName": "로제바인",
+    "description": "แส้ส่งกลิ่นหอมมีเสน่ห์มาจากลำต้นของกุหลาบ\nมีโอกาสเล็กน้อยที่จะร่ายสกิล Lv1. Voice of Siren เมื่อโจมตีทางกายภาพ\nINT + 2, AGI -2, MATK + 130\nประเภท : ^777777Whip^000000 พลังโจมตี : ^777777100^000000\nน้ำหนัก : ^777777100^000000\nLv ของอาวุธ : ^7777774^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Wanderer Only^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 270,
+    "itemLevel": 4,
+    "attack": 100,
+    "defense": null,
+    "weight": 100,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Wanderer"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "agi": [
+        "-2"
+      ],
+      "matk": [
+        "130"
+      ]
+    }
+  },
+  "13192": {
+    "id": 13192,
+    "aegisName": "DEATHFIRE",
+    "name": "DEATHFIRE [1]",
+    "unidName": "Shotgun",
+    "resName": "데스파이어",
+    "description": "ปืนลูกซองสั้นที่สร้างความเสียหายได้สูงสุดในทุกการยิง แต่มีความแม่นยำที่ไม่ดีเท่าไหร่\nการโจมตีแบบกระจาย\nHIT -50 ดาเมจในการต่อสู้ระยะไกล +5\nดีเลย์หลังการโจมตี -10%\nประเภท : ^777777Shotgun^000000\nพลังโจมตี : ^777777400^000000\nน้ำหนัก : ^777777200^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777108^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 276,
+    "itemLevel": 3,
+    "attack": 400,
+    "defense": null,
+    "weight": 200,
+    "requiredLevel": 108,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "-50"
+      ],
+      "range": [
+        "5"
+      ]
+    }
+  },
+  "2977": {
+    "id": 2977,
+    "aegisName": "Hurt_Mind",
+    "name": "Hurt Mind [1]",
+    "unidName": "Accessory",
+    "resName": "상처받은마음",
+    "description": "อัญมณีที่แตกร้าว บรรจุพลังเวทซึ่งเกิดจากความคั่งแค้น\nMSP +200, สามารถใช้ Skill Scream Lv.3\nเมื่อใช้งานร่วมกับ Kind Heart จะทำให้เกิดผลของ Heart of abandoned doll\nประเภท : ^777777Accessory^000000\nป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nLv : ^777777110^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "200"
+      ]
+    }
+  },
+  "2866": {
+    "id": 2866,
+    "aegisName": "Ring_Of_Archbishop",
+    "name": "Ring Of Archbishop",
+    "unidName": "Accessory",
+    "resName": "대주교의반지",
+    "description": "^ff0000ไอเทมไม่สามารถแลกเปลี่ยน^000000\nแหวนขนาดหนา ที่ประดับด้วยหินลึกลับ มีความเชื่อว่ามันมีไว้นึกถึงคำสอนของผู้นำของศาสนาหนึ่ง\nDEX + 2, เพิ่มผลของ healing skills ขึ้น 2%\nสามารถให้ผู้เล่นทำการ enchant items โดยมีผลเกี่ยวกับ healing skills\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Archbishop^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "ArchBishop"
+    ],
+    "script": {
+      "dex": [
+        "2"
+      ]
+    }
+  },
+  "2865": {
+    "id": 2865,
+    "aegisName": "Seal_Of_Cathedral",
+    "name": "Seal Of Cathedral",
+    "unidName": "Accessory",
+    "resName": "대성당의인장",
+    "description": "^ff0000ไอเทมไม่สามารถแลกเปลี่ยน^000000\nแหวนขนาดหนา ประดับด้วยหินสีม่วง มอบให้กับเหล่านักบุญฝึกหัด\nINT + 2, เพิ่มผลของ healing skills ขึ้น 2%\nสามารถให้ผู้เล่นทำการ enchant items โดยมีผลเกี่ยวกับ Coluseo Heal\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Archbishop^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "ArchBishop"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ]
+    }
+  },
+  "2864": {
+    "id": 2864,
+    "aegisName": "Light_Of_Cure",
+    "name": "Light Of Cure",
+    "unidName": "Accessory",
+    "resName": "치유의빛",
+    "description": "^ff0000ไอเทมไม่สามารถแลกเปลี่ยน^000000\nแหวนทองเก่าแก่ มีเรื่องเล่าไว้ว่า แหวนนี้สร้างขึ้นเพื่อรำลึกถีงนักบุญท่านหนึ่ง\nVIT + 2, เพิ่มผลของ healing skills ขึ้น 2%\nสามารถให้ผู้เล่นทำการ enchant items โดยมีผลเกี่ยวกับ Highness Heal\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777Archbishop^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "ArchBishop"
+    ],
+    "script": {
+      "vit": [
+        "2"
+      ]
+    }
+  },
+  "2853": {
+    "id": 2853,
+    "aegisName": "Telekinetic_Orb",
+    "name": "Telekinetic Orb",
+    "unidName": "Accessory",
+    "resName": "텔레키네틱오브",
+    "description": "ลูกแก้วเวทย์มนตร์ บรรจุด้วยของเหลวที่มีพลังปริศนา\nINT + 3, MDEF + 1, MSP + 30\nเพิ่มความเสียหายของสกิล Soul Expansion และ Psychic Wave ขึ้น 10%, SP ของการใช้สกิลเพิ่มขึ้น 50\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777772^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^777777110^000000\nอาชีพ : ^7777773rd Job Class Only^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 20,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "int": [
+        "3"
+      ],
+      "mdef": [
+        "1"
+      ],
+      "sp": [
+        "30"
+      ],
+      "Soul Expansion": [
+        "10"
+      ],
+      "Psychic Wave": [
+        "10"
+      ]
+    }
   }
 }
