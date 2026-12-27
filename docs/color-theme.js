@@ -97,7 +97,13 @@
     const wave = svg(1600, 900, '<path fill="#1b3f52" d="M1600 130C1350 150 1330 380 1080 420S820 640 560 690 300 830 190 900H1600Z"/>' +
       at(1260, 300, spark) + at(900, 560, spark) + at(1450, 620, spark) + at(380, 180, spark) + at(700, 90, spark));
 
-    const snowcap = svg(160, 18, '<path fill="#fff" d="M0 0H160V6C154 6 154 13 148 13S142 6 132 6 122 9 114 9 108 6 100 6 97 17 90 17 85 7 76 7 66 11 58 11 50 5 42 5 38 14 31 14 27 7 18 7 8 9 0 6Z"/>');
+    // ฉากหัวข้อ: ชั้นหิมะหยดย้อย + ต้นสน กวาง ตุ๊กตาหิมะ (สูง 46 เท่ากันทั้งสองรูป)
+    const ledge = svg(200, 46, '<path fill="#cdd9ee" d="M0 30Q25 26 50 29T100 28T150 30T200 30V37C194 37 193 46 188 46S183 37 172 37 166 42 160 42 154 36 140 36 135 45 128 45 122 37 108 37 101 40 96 40 90 36 76 36 72 46 65 46 59 37 46 37 40 42 34 42 28 36 16 36 12 44 7 44 3 37 0 37Z"/><path fill="#fff" d="M0 30Q25 26 50 29T100 28T150 30T200 30V34Q170 37 140 33T80 34T30 33T0 34Z"/>');
+    const fir = (x, k) => at(x, 31 - 30 * k, '<path fill="#2e8b57" d="M12 0L19 10H16L22 19H18L24 28H0L6 19H2L8 10H5Z"/><path fill="#fff" d="M12 0l5 7-3-1-2 2-2-2-3 1zM6 17l4 1 2-2 3 3 3-2 2 3-4-1-3 2-3-2-3 1z"/>', 0, k);
+    const deer = (x, flip) => `<g transform="translate(${x} 9) scale(${flip} 1)" fill="#b58a5a" stroke="#b58a5a" stroke-linecap="round"><ellipse cx="0" cy="12" rx="9" ry="4.5" stroke="none"/><path stroke-width="2" d="M-6 14V22M-2 15V22M4 15V22M7 14V22"/><path stroke-width="3.5" d="M7 10L11 3"/><ellipse cx="13" cy="2" rx="4" ry="2.6" stroke="none"/><path fill="none" stroke-width="1.2" d="M11 0Q8-5 10-8M10-4L7-6M13 0Q15-5 19-6M15-4V-8"/></g>`;
+    const snowman = (x) => at(x, 0, '<circle cy="24" r="7.5" fill="#fff"/><circle cy="13" r="5.5" fill="#fff"/><rect x="-4" y="3" width="8" height="6" fill="#222"/><rect x="-6" y="8" width="12" height="2" fill="#222"/><path stroke="#e4572e" stroke-width="2.5" d="M-5 18H5"/><path stroke="#8a5a32" stroke-width="1.5" d="M-7 22L-14 17M7 22L14 17"/><circle cx="-2" cy="12" r="1" fill="#222"/><circle cx="2" cy="12" r="1" fill="#222"/><path fill="#f2a23a" d="M0 14l6 1.5-6 1z"/>');
+    const scene = svg(290, 46, fir(4, 0.85) + fir(24, 0.65) + fir(42, 0.95) + deer(86, 1) + deer(122, -1) + snowman(146) + fir(166, 0.9) + fir(188, 0.7) + deer(230, -1) + fir(246, 0.95) + fir(266, 0.7));
+
     const bulb = (x, c) => at(x, 9, `<rect x="-2" y="-2" width="4" height="4" fill="#8a5a32"/><ellipse cy="6" rx="3.5" ry="5" fill="${c}"/>`);
     const lights = svg(160, 22, `<path d="M0 3Q20 11 40 7T80 7T120 7T160 3" fill="none" stroke="${D}" stroke-width="1.5"/>` + bulb(20, R) + bulb(60, O) + bulb(100, G) + bulb(140, C));
 
@@ -115,8 +121,8 @@
     return `
 @import url('https://fonts.googleapis.com/css2?family=Lobster+Two:wght@700&display=swap');
 html body{background:${wave} center bottom/cover,#122c3b !important;background-attachment:fixed !important}
-${heads}{background:${snowcap} left top/160px 18px repeat-x,linear-gradient(90deg,#c9431f,${R} 55%,#e9862f) !important;color:${C} !important;font-family:'Lobster Two',var(--font-family) !important;font-size:1.3rem !important;padding-top:1.2rem !important;text-shadow:0 2px 0 #0005;animation:none !important}
-html .p-accordion .p-accordion-header .p-accordion-header-link *,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link *{color:${C} !important}
+${heads}{background:${scene} right 6px bottom/290px 46px no-repeat,${ledge} left bottom/200px 46px repeat-x,linear-gradient(180deg,#141b45,#2b3b7d) !important;color:#fff !important;font-family:'Lobster Two',var(--font-family) !important;font-size:1.3rem !important;padding-top:.55rem !important;padding-bottom:2.1rem !important;text-shadow:0 2px 4px #000a;animation:none !important}
+html .p-accordion .p-accordion-header .p-accordion-header-link *,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link *{color:#fff !important}
 html.ui-new ${root}>div:first-child>div:first-child::before{content:'Character  ·  Merry Christmas' !important}
 html.ui-new ${root}>div:first-child>[class*="item_label_"]{background:repeating-linear-gradient(135deg,${R} 0 8px,${C} 8px 16px) left/6px 100% no-repeat border-box,var(--surface-card) !important}
 html .layout-topbar{background:${lights} left bottom/auto 15px repeat-x,#0f2431 !important;border:0 !important;border-image:none !important}
