@@ -29,6 +29,7 @@
     sage: { name: 'Sage', ground: '#2f3833', card: '#39433d', border: '#526058', main: '#a9d1ac', light: '#c8e2ca', dark: '#88ba8c' },
     dusk: { name: 'Dusk Blue', ground: '#2e3545', card: '#384054', border: '#505b75', main: '#a9bdf0', light: '#c8d5f6', dark: '#889fde' },
     mocha: { name: 'Mocha', ground: '#383033', card: '#443a3e', border: '#625459', main: '#e6b3a8', light: '#efd0c9', dark: '#d29587' },
+    xmas: { name: 'Christmas', ground: '#0c1f2b', card: '#12302f', border: '#2f6a5c', main: '#ff5a5f', light: '#ff9396', dark: '#e0383e', mix: ['#ff4d55', '#ffffff', '#2fbf71', '#ffd45e'], deco: 'snow' },
     royal:   { name: 'Royal Gold',   ground: '#0e0c1d', card: '#1a1733', border: '#3b3566', main: '#f2c14e', light: '#f7d27e', dark: '#e0a92f' },
     ocean:   { name: 'Ocean Blue',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
     violet:  { name: 'Violet',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
@@ -62,6 +63,7 @@
 
   // ลวดลายพื้นหลังของธีมหลายสี
   const SHAPES = {
+    snow: (c) => `<path stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 3l3 3 3-3M9 21l3-3 3 3"/>`,
     star: (c) => `<path fill="${c}" d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/>`,
     heart: (c) => `<path fill="${c}" d="M12 21C-6 9 6-2 12 7c6-9 18 2 0 14z"/>`,
     dot: (c) => `<circle fill="${c}" cx="12" cy="12" r="5"/>`,
@@ -69,6 +71,41 @@
     petal: (c) => `<path fill="${c}" d="M12 2C20 8 19 18 13 22l-1-3-1 3C5 18 4 8 12 2z"/>`,
     grid: (c) => `<path stroke="${c}" stroke-width="1" d="M0 12h24M12 0v24"/>`,
   };
+
+  // ของตกแต่งคริสต์มาส (วาดด้วย SVG ทั้งหมด)
+  const svg = (w, h, body) => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${body}</svg>`)}")`;
+
+  function christmas() {
+    // หิมะเกาะขอบบนหัวข้อ มีหยดย้อยลงมา
+    const cap = svg(160, 18, '<path fill="#fff" d="M0 0H160V6C154 6 154 13 148 13S142 6 132 6 122 9 114 9 108 6 100 6 97 17 90 17 85 7 76 7 66 11 58 11 50 5 42 5 38 14 31 14 27 7 18 7 8 9 0 6Z"/>');
+    const flakes = (w, h, list) => svg(w, h, list.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".55"/>`).join(''));
+    const near = flakes(320, 320, [[30, 40, 3], [140, 90, 2.5], [260, 30, 3.5], [80, 200, 2.5], [210, 240, 3], [300, 160, 2]]);
+    const far = flakes(200, 200, [[20, 30, 1.4], [90, 120, 1.2], [160, 60, 1.5], [50, 170, 1.1], [180, 180, 1.3]]);
+    const bulb = (x, c) => `<rect x="${x - 2.5}" y="7" width="5" height="4" fill="#555"/><ellipse cx="${x}" cy="16" rx="4.5" ry="6" fill="${c}"/>`;
+    const lights = svg(160, 24, '<path d="M0 3Q20 11 40 7T80 7T120 7T160 3" fill="none" stroke="#2f6a5c" stroke-width="1.5"/>' +
+      bulb(20, '#ff4d55') + bulb(60, '#ffd45e') + bulb(100, '#4fc3ff') + bulb(140, '#2fd67f'));
+    const tree = (x, k) => `<g transform="translate(${x} ${80 - 62 * k}) scale(${k})"><path fill="#1f7a4d" d="M20 0L34 20H27L38 36H30L40 52H0L10 36H2L13 20H6Z"/><path fill="#fff" d="M20 0l7 10-5-1-3 3-2-3-4 1z"/><rect x="17" y="52" width="6" height="8" fill="#6b4226"/><circle cx="14" cy="30" r="2.5" fill="#ff4d55"/><circle cx="25" cy="42" r="2.5" fill="#ffd45e"/></g>`;
+    const ground = svg(520, 80, tree(40, 0.9) + tree(92, 0.6) + tree(380, 0.75) +
+      '<path fill="#eef6ff" d="M0 66Q60 52 130 64T270 62T400 66T520 66V80H0Z"/>' +
+      '<g transform="translate(250 48)"><rect width="18" height="16" fill="#e0383e"/><rect x="7" width="4" height="16" fill="#ffd45e"/><path d="M9 0C2-8 0 1 9 0 16-8 20 1 9 0" fill="none" stroke="#ffd45e" stroke-width="2"/></g>');
+    const root = 'app-ro-calculator>div';
+    // หัวข้อทุกแบบ: กล่องใหญ่ หัวหมวด และหัว accordion
+    const heads = [`html.ui-new ${root}>div:first-child>div:first-child::before`, `html.ui-new ${root}>div:last-child::before`,
+      'html.ui-new app-ro-calculator div:has(>.item_label_costume)::before', 'html.ui-new app-ro-calculator div:has(>.item_label_costume)::after',
+      'html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before', 'html .p-accordion .p-accordion-header .p-accordion-header-link', 'html .p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link'].join(',');
+    return `
+${heads}{background:${cap} left top/160px 18px repeat-x,repeating-linear-gradient(135deg,#c9252d 0 22px,#b01e27 22px 44px) !important;color:#fff !important;padding-top:1.25rem !important;text-shadow:0 1px 3px #0008;animation:none !important}
+html .p-accordion .p-accordion-header .p-accordion-header-link *,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link *{color:#fff !important}
+html .layout-topbar{border-image:none !important;border-bottom:0 !important}
+html .layout-topbar{background:${lights} left bottom/auto 15px repeat-x,#102a2a !important;animation:xmas-blink 1.6s ease-in-out infinite alternate}
+html body::after{content:'';position:fixed;inset:0;z-index:2000;pointer-events:none;background:${near},${far};animation:xmas-snow 14s linear infinite}
+html body::before{content:'' !important;position:fixed !important;left:0;right:0;bottom:0;top:auto !important;height:44px !important;z-index:1 !important;pointer-events:none;background:${ground} left bottom/auto 44px repeat-x !important}
+html .layout-main-container{padding-bottom:56px}
+html .p-button:not(.p-button-outlined):not(.p-button-text){box-shadow:inset 0 3px 0 #fff9}
+@keyframes xmas-snow{to{background-position:0 640px,0 400px}}
+@keyframes xmas-blink{to{filter:brightness(1.6) saturate(1.4)}}
+`;
+  }
 
   function decorate(t) {
     if (!t.mix) return '';
@@ -118,7 +155,7 @@ html ::-webkit-scrollbar-thumb{background:linear-gradient(${a},${b},${c}) !impor
       style.id = 'color-theme-css';
       document.getElementById('theme-css').insertAdjacentElement('afterend', style);
     }
-    style.textContent = recolor(baseCss, THEMES[id]) + decorate(THEMES[id]);
+    style.textContent = recolor(baseCss, THEMES[id]) + decorate(THEMES[id]) + (id === 'xmas' ? christmas() : '');
   }
 
   function mark() {
