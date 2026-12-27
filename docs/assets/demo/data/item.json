@@ -317698,5 +317698,300 @@
         "3"
       ]
     }
+  },
+  "28420": {
+    "id": 28420,
+    "aegisName": "Middle_Rabbit_Charm",
+    "name": "Middle Rabbit Charm",
+    "unidName": "Accessory",
+    "resName": "봉제인형",
+    "description": "เครื่องรางรูปตุ๊กตากระต่ายแสนน่ารัก\nDEX + 2\nเมื่อสวมใส่ควบคู่กับ Fresh Grass Necklace, Luxury Doram Manteau, Luxury Doram Shoes, Luxury Doram Suit\nMHP +25%, MSP +6%, พลังโจมตีของสกิล Lunatic Carrot Beat +150%\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "dex": [
+        "2"
+      ],
+      "hpPercent": [
+        "EQUIP[Fresh Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===25"
+      ],
+      "spPercent": [
+        "EQUIP[Fresh Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===6"
+      ],
+      "Lunatic Carrot Beat": [
+        "EQUIP[Fresh Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===150"
+      ]
+    }
+  },
+  "28417": {
+    "id": 28417,
+    "aegisName": "Middle_Leaf_Charm",
+    "name": "Middle Leaf Charm",
+    "unidName": "Accessory",
+    "resName": "구약",
+    "description": "เครื่องรางรูปใบต้น Silvervine\nINT + 2\nเมื่อสวมใส่ควบคู่กับ Charm Grass Necklace, Luxury Doram Manteau, Luxury Doram Shoes, Luxury Doram Suit\nMHP +15%, MSP +15%, พลังโจมตีของสกิล Catnip Meteor +150%\n\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "hpPercent": [
+        "EQUIP[Charm Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===15"
+      ],
+      "spPercent": [
+        "EQUIP[Charm Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===15"
+      ],
+      "Catnip Meteor": [
+        "EQUIP[Charm Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===150"
+      ]
+    }
+  },
+  "28414": {
+    "id": 28414,
+    "aegisName": "Middle_Saurel_Charm",
+    "name": "Middle Saurel Charm",
+    "unidName": "Accessory",
+    "resName": "전갱이",
+    "description": "เครื่องรางที่ทำออกมาเหมือน Saurel จริง ๆ\nVIT + 2\nเมื่อสวมใส่ควบคู่กับ Pretty Grass Necklace, Luxury Doram Manteau, Luxury Doram Shoes, Luxury Doram Suit\nMHP +20%, MSP +10%, เพิ่มความแรงสกิล Heal +20%, สามารถใช้ Heal เลเวล 7\n\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "vit": [
+        "2"
+      ],
+      "hpPercent": [
+        "EQUIP[Pretty Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===20"
+      ],
+      "spPercent": [
+        "EQUIP[Pretty Grass Necklace&&Luxury Doram Manteau&&Luxury Doram Shoes&&Luxury Doram Suit]===10"
+      ]
+    }
+  },
+  "22084": {
+    "id": 22084,
+    "aegisName": "Luxury_Doram_Shoes",
+    "name": "Luxury Doram Shoes",
+    "unidName": "Shoes",
+    "resName": "도람슈즈",
+    "description": "รองเท้าพิเศษที่ออกแบบมาเพื่อให้พอดีกับเท้าเล็ก ๆ ของ Doram\nMHP + 300, MSP + 100\nความเร็วในการฟื้นฟู HP + 20% ความเร็วในการฟื้นฟู SP + 20% ทุก ๆ การอัพเกรด 3 ขั้น  \nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777730^000000\nน้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 30,
+    "weight": 60,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "hp": [
+        "300"
+      ],
+      "sp": [
+        "100"
+      ]
+    }
+  },
+  "20789": {
+    "id": 20789,
+    "aegisName": "Luxury_Doram_Manteau",
+    "name": "Luxury Doram Manteau",
+    "unidName": "Garment",
+    "resName": "도람망토",
+    "description": "เสื้อคลุมสุดหรูมีลวดลายที่เป็นที่นิยมของ Doram\nFLEE + 7 ต้านทานธาตุ Neutral 3%\nPerfect Dodge + 1, LUK + 1 ทุก ๆ การอัพเกรด 3 ขั้น  \nประเภท : ^777777Garment^000000 ป้องกัน : ^77777725^000000\nน้ำหนัก : ^77777740^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 25,
+    "weight": 40,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "flee": [
+        "7"
+      ],
+      "perfectDodge": [
+        "3---1"
+      ],
+      "luk": [
+        "3---1"
+      ]
+    }
+  },
+  "15129": {
+    "id": 15129,
+    "aegisName": "Luxury_Doram_Suit",
+    "name": "Luxury Doram Suit",
+    "unidName": "Armor",
+    "resName": "도람옷",
+    "description": "เสื้อผ้าสุดหรูใส่สบายสุดประณีตที่ Doram ชื่นชอบ\nMHP + 10%, MSP + 10%\nทุก ๆ ขั้นอัพเกรด 2 เพิ่มค่า DEX + 1, INT + 1\nเมื่อสวมใส่ควบคู่กับ Luxury Doram Suit, Luxury Doram Shoes, Luxury Doram Manteau\nMHP + 3000, ไม่ถูกขัดจังหวะขณะร่าย\nFixed Cast Time ลดลง 20% (Fixed Cast Time ลดลงเพิ่มเติมตามผลรวมขั้นอัพเกรด ของ Luxury Doram Suit, Luxury Doram Shoes, Luxury Doram Manteau)\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777100^000000\nน้ำหนัก : ^77777780^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 100,
+    "weight": 80,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "hpPercent": [
+        "10"
+      ],
+      "spPercent": [
+        "10"
+      ],
+      "dex": [
+        "2---1"
+      ],
+      "int": [
+        "2---1"
+      ],
+      "hp": [
+        "EQUIP[Luxury Doram Shoes&&Luxury Doram Manteau]===3000"
+      ],
+      "fctPercent": [
+        "EQUIP[Luxury Doram Shoes&&Luxury Doram Manteau]===20"
+      ]
+    }
+  },
+  "21007": {
+    "id": 21007,
+    "aegisName": "Heavy_Sword",
+    "name": "Heavy Sword",
+    "unidName": "Two Hands Sword",
+    "resName": "카츠발게르",
+    "description": "ดาบยาวที่มีรอยบิ่นเล็กๆ ดูเหมือนผ่านการใช้งานมา\nอย่างยาวนาน\nมีตัวอักษรสลักไว้\n\"-The sword of Richard.R.Grants- It would be remebered with many heros\"\nSTR + 20\nประเภท : ^777777Two Hands Sword^000000 พลังโจมตี : ^777777330^000000\nน้ำหนัก : ^777777250^000000\nอาวุธ Lv. : ^7777771^000000\nต้องการ Lv. : ^777777150^000000\nอาชีพ : ^777777Knight/Crusader Cls^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 258,
+    "itemLevel": 1,
+    "attack": 330,
+    "defense": null,
+    "weight": 250,
+    "requiredLevel": 150,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Knight",
+      "Crusader"
+    ],
+    "script": {
+      "str": [
+        "20"
+      ]
+    }
+  },
+  "2022": {
+    "id": 2022,
+    "aegisName": "Staff_Of_Geffen",
+    "name": "Staff Of Geffen",
+    "unidName": "Staff",
+    "resName": "위자드리스태프",
+    "description": "ดูเหมือนจะเป็นของเก่า เพระาเห็นผุ่นเกาะหนา แต่กลับรู้สึกถึงหลังเวทอันรุนแรงแผ่ออกมา มีอักษรโบราณสลักอยู่บนด้ามจับที่ทำด้วยไม้\n\"Big magician of Gefen Tower, Heine.F.Catherine\"\nINT + 20, MATK + 300\nประเภท : ^777777Two Hands Staff^000000\nพลังโจมตี : ^777777100^000000\nน้ำหนัก : ^777777100^000000\nอาวุธ Lv. : ^7777771^000000\nต้องการ Lv. : ^777777150^000000\nอาชีพ : ^777777High Wizard Cls^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 266,
+    "itemLevel": 1,
+    "attack": 100,
+    "defense": null,
+    "weight": 100,
+    "requiredLevel": 150,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "HighWizard"
+    ],
+    "script": {
+      "int": [
+        "20"
+      ],
+      "matk": [
+        "300"
+      ]
+    }
+  },
+  "15066": {
+    "id": 15066,
+    "aegisName": "Engraved_Armor",
+    "name": "Engraved Armor",
+    "unidName": "Armor",
+    "resName": "풀플레이트아머",
+    "description": "เกราะที่แต่งลวยลายด้วย\nเพอริดอท ดูใช้งานได้ดี ถ้าไม่มีฝุ่น\n\"Twilight Knightage, Walter.R.Stern\"\nMDEF + 25\nประเภท : ^777777Armor^000000 พลังป้องกัน : ^777777120^000000\nน้ำหนัก : ^777777300^000000\nต้องการ Lv. : ^777777150^000000\nอาชีพ : ^777777Swordman Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 120,
+    "weight": 300,
+    "requiredLevel": 150,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "mdef": [
+        "25"
+      ]
+    }
   }
 }
