@@ -367,10 +367,10 @@
     ],
     "script": {
       "hit": [
-        "10"
+        "LEARN_SKILL[Katar Mastery==10]===10"
       ],
       "Meteor Assault": [
-        "20"
+        "LEARN_SKILL[Katar Mastery==10]===20"
       ]
     }
   },
@@ -70125,7 +70125,7 @@
     ],
     "script": {
       "atk": [
-        "10"
+        "2---10"
       ],
       "criDmg": [
         "3---4"
@@ -218979,7 +218979,7 @@
       ],
       "matk": [
         "120",
-        "12---3"
+        "3---12"
       ],
       "m_my_element_fire": [
         "7===10",
@@ -219092,7 +219092,7 @@
       ],
       "atk": [
         "120",
-        "12---3"
+        "3---12"
       ],
       "melee": [
         "7===10",
@@ -264010,7 +264010,6 @@
         "SUM[level==105]===10"
       ],
       "melee": [
-        "LEARN_SKILL[Sword Mastery==1]---1",
         "SUM[level==110]===10"
       ],
       "p_size_all": [
@@ -264023,6 +264022,9 @@
       "Back Stab": [
         "SUM[level==105]===25",
         "SUM[level==115]===15"
+      ],
+      "range": [
+        "LEARN_SKILL[Sword Mastery==1]---2"
       ]
     }
   },
@@ -270268,7 +270270,6 @@
         "SUM[level==105]===10"
       ],
       "melee": [
-        "LEARN_SKILL[Peaceful Break==1]---1",
         "SUM[level==110]===10"
       ],
       "p_size_all": [
@@ -270281,6 +270282,9 @@
       "Solar Explosion": [
         "SUM[level==105]===25",
         "SUM[level==115]===15"
+      ],
+      "range": [
+        "LEARN_SKILL[Peaceful Break==1]---2"
       ]
     }
   },
@@ -270310,7 +270314,6 @@
         "SUM[level==105]===10"
       ],
       "melee": [
-        "LEARN_SKILL[Peaceful Break==1]---1",
         "SUM[level==110]===10"
       ],
       "p_size_all": [
@@ -270323,6 +270326,9 @@
       "Full Moon Kick": [
         "SUM[level==105]===25",
         "SUM[level==115]===15"
+      ],
+      "range": [
+        "LEARN_SKILL[Peaceful Break==1]---2"
       ]
     }
   },
@@ -279471,15 +279477,13 @@
       ],
       "atk": [
         "1---3",
-        "level:15---3",
-        "level:195===-3"
+        "level:15(1-180)---3"
       ],
       "p_size_all": [
         "9===10"
       ],
       "Tiger Cannon": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15---1",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:195===-1",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---1",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]20"
       ],
       "spPercent": [
@@ -279489,8 +279493,7 @@
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]15"
       ],
       "Knuckle Arrow": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---2",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:195===-2",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---2",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]35"
       ]
     }
@@ -281099,7 +281102,7 @@
         "2---4",
         "9===20",
         "GRADE[me==C]===15",
-        "GRADE[me==A]LEARN_SKILL[Third Flame Bomb==5]12===20"
+        "12===20"
       ],
       "hpPercent": [
         "7===7",
@@ -281260,11 +281263,11 @@
         "25"
       ],
       "atk": [
-        "12---3",
+        "3---12",
         "EQUIP[Dim Glacier Armor]REFINE[weapon==2]---10"
       ],
       "cri": [
-        "2---3",
+        "3---2",
         "9===12",
         "EQUIP[Glacier Armor]===5",
         "EQUIP[Dim Glacier Armor]===7",
@@ -281442,8 +281445,7 @@
       "matk": [
         "160",
         "1---2",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]20"
       ],
       "m_my_element_neutral": [
@@ -281454,8 +281456,7 @@
       ],
       "atk": [
         "1---2",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]20"
       ],
       "vct": [
@@ -281471,14 +281472,14 @@
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]10"
       ],
       "Reverberation": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15---1",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---1",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Improve Concentration]===20"
       ],
       "cd__Severe Rainstorm": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]2"
       ],
       "Severe Rainstorm": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---1",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---1",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Improve Concentration]===20"
       ]
     }
@@ -283259,8 +283260,7 @@
       "matk": [
         "160",
         "1---2",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]20"
       ],
       "m_my_element_neutral": [
@@ -283271,8 +283271,7 @@
       ],
       "atk": [
         "1---2",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]20"
       ],
       "vct": [
@@ -283288,14 +283287,14 @@
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]10"
       ],
       "Reverberation": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15---1",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---1",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Improve Concentration]===20"
       ],
       "cd__Severe Rainstorm": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]2"
       ],
       "Severe Rainstorm": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---1",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---1",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Improve Concentration]===20"
       ]
     }
@@ -289044,23 +289043,20 @@
       ],
       "atk": [
         "1---3",
-        "SUM[level==15]---3",
-        "SUM[level==195]===-3"
+        "level:15(1-180)---3"
       ],
       "aspd": [
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]2"
       ],
       "p_element_all": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]SUM[level==15]---1",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]SUM[level==195]===-1",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---1",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]ACTIVE_SKILL[Enchant Deadly Poison]===10"
       ],
       "acd": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]15"
       ],
       "Rolling Cutter": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]SUM[level==15]---1",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]SUM[level==195]===-1",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---1",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Enchant Deadly Poison]===20"
       ]
     }
@@ -290606,7 +290602,7 @@
       "Eternal Slash": [
         "15",
         "3---5",
-        "GRADE[me==A]12===15",
+        "12===15",
         "GRADE[me==B]===15"
       ],
       "atk": [
@@ -301481,8 +301477,7 @@
       ],
       "atk": [
         "1---3",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]20",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]20"
       ],
@@ -301494,16 +301489,14 @@
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]1"
       ],
       "Fire Rain": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---2",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:195===-2",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---2",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Rich's Coin]===35"
       ],
       "p_size_all": [
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]10"
       ],
       "Round Trip": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15---1",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:195===-1",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---1",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]ACTIVE_SKILL[Rich's Coin]===20"
       ]
     }
