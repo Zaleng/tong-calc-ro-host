@@ -1043,9 +1043,6 @@
       ],
       "Cold Bolt": [
         "1---3"
-      ],
-      "sp": [
-        "1---5"
       ]
     }
   },
@@ -3482,17 +3479,17 @@
       "m_race_angel": [
         "11===20"
       ],
-      "p_element_holy": [
-        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
-      ],
-      "p_element_undead": [
-        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
-      ],
       "chance__m_my_element_wind": [
         "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]===10"
       ],
       "chance__m_my_element_earth": [
         "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]===10"
+      ],
+      "m_element_holy": [
+        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
+      ],
+      "m_element_undead": [
+        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
       ]
     }
   },
@@ -63928,7 +63925,7 @@
         "EQUIP[Ancient Hero Boots]===15"
       ],
       "chance__int": [
-        "EQUIP[Ancient Hero Boots]===15"
+        "EQUIP[Ancient Hero Boots]===20"
       ]
     }
   },
@@ -64510,14 +64507,14 @@
       "m_race_angel": [
         "11===20"
       ],
-      "p_element_holy": [
-        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
-      ],
-      "p_element_undead": [
-        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
-      ],
       "chance__m_my_element_holy": [
         "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]===10"
+      ],
+      "m_element_holy": [
+        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
+      ],
+      "m_element_undead": [
+        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
       ]
     }
   },
@@ -72494,17 +72491,17 @@
       "m_race_angel": [
         "11===20"
       ],
-      "p_element_holy": [
-        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
-      ],
-      "p_element_undead": [
-        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
-      ],
       "chance__m_my_element_water": [
         "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]===10"
       ],
       "chance__m_my_element_wind": [
         "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]===10"
+      ],
+      "m_element_holy": [
+        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
+      ],
+      "m_element_undead": [
+        "EQUIP[King Schmidt's Suit&&King Schmidt's Manteau]REFINE[weapon,armor,garment==30]===20"
       ]
     }
   },
@@ -269266,8 +269263,7 @@
       "matk": [
         "165",
         "1---3",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]20",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]20"
       ],
@@ -269283,12 +269279,23 @@
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]10"
       ],
       "Psychic Wave": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15---1",
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:185===-1",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---1",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Foresight]===20"
       ],
       "aspd": [
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]2"
+      ],
+      "Fire Bolt": [
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15(1-180)---2",
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]ACTIVE_SKILL[Lucky Cast]===35"
+      ],
+      "Cold Bolt": [
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15(1-180)---2",
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]ACTIVE_SKILL[Lucky Cast]===35"
+      ],
+      "Lightening Bolt": [
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15(1-180)---2",
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]ACTIVE_SKILL[Lucky Cast]===35"
       ]
     }
   },
@@ -269319,8 +269326,7 @@
       ],
       "atk": [
         "1---3",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]20",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]20"
       ],
@@ -269331,16 +269337,14 @@
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]10"
       ],
       "Full Moon Kick": [
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15---1",
-        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:195===-1",
+        "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]level:15(1-180)---1",
         "EQUIP[Attacker Booster Plate&&Attacker Booster Manteau&&Attacker Booster Greaves&&Attacker Booster Ring]===20"
       ],
       "aspd": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]2"
       ],
       "Falling Stars": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---2",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:195===-2",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---2",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]===35"
       ]
     }
@@ -269405,9 +269409,6 @@
       "matk": [
         "220",
         "3---6"
-      ],
-      "sp": [
-        "5"
       ],
       "vct": [
         "3---3"
@@ -269671,8 +269672,7 @@
       ],
       "Earth Grave": [
         "2---3",
-        "9===25",
-        "11===2"
+        "9===25"
       ],
       "vct": [
         "7===10"
@@ -270212,8 +270212,7 @@
         "SUM[level==110]===15"
       ],
       "m_my_element_fire": [
-        "SUM[level==105]===10",
-        "SUM[level==110]===15"
+        "SUM[level==105]===10"
       ],
       "m_size_all": [
         "SUM[level==110]===15"
@@ -270237,6 +270236,9 @@
       "Heaven's Drive": [
         "SUM[level==105]===25",
         "SUM[level==115]===15"
+      ],
+      "m_my_element_neutral": [
+        "SUM[level==110]===15"
       ]
     }
   },
@@ -272441,13 +272443,13 @@
         "GRADE[me==B]===15"
       ],
       "chance__hitDmg": [
-        "12===15"
+        "GRADE[me==A]12===15"
       ],
       "chance__Dawn Break": [
-        "REFINE[12]1---4"
+        "GRADE[me==A]REFINE[12]1---4"
       ],
       "chance__Midnight Kick": [
-        "REFINE[12]1---4"
+        "GRADE[me==A]REFINE[12]1---4"
       ],
       "pAtk": [
         "GRADE[me==A]===15"
@@ -273227,7 +273229,7 @@
       "matk": [
         "170",
         "1---3",
-        "level:15---3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]20",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]20"
       ],
@@ -273243,14 +273245,14 @@
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]===10"
       ],
       "Eswhoo": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15---1",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---1",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Espa]===20"
       ],
       "vct": [
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]===10"
       ],
       "Curse Explosion": [
-        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15---1",
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15(1-180)---1",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]ACTIVE_SKILL[Evil Soul Curse]===20"
       ]
     }
@@ -273279,8 +273281,7 @@
       "matk": [
         "260",
         "1---2",
-        "SUM[level==15]---3",
-        "SUM[level==195]===-3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]===20"
       ],
       "atkPercent": [
@@ -273291,8 +273292,7 @@
       ],
       "atk": [
         "1---2",
-        "SUM[level==15]---3",
-        "SUM[level==195]===-3",
+        "level:15(1-180)---3",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]===20"
       ],
       "vct": [
@@ -273312,13 +273312,11 @@
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]===10"
       ],
       "Picky Peck": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]SUM[level==15]---2",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]SUM[level==195]===-2",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---2",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]===35"
       ],
       "Catnip Meteor": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==15]---2",
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==195]===-2",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---2",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]===35"
       ]
     }
@@ -273482,9 +273480,6 @@
         "330",
         "3---6"
       ],
-      "sp": [
-        "5"
-      ],
       "vct": [
         "3---3"
       ],
@@ -273565,6 +273560,14 @@
         "13===15"
       ],
       "Varetyr Spear": [
+        "9===25",
+        "13===15"
+      ],
+      "m_my_element_poison": [
+        "REFINE[7]LEARN_SKILL[Land Protector==1]---1",
+        "11===15"
+      ],
+      "Poison Burst": [
         "9===25",
         "13===15"
       ]
@@ -274383,9 +274386,6 @@
         "EQUIP[Illusion Saint Robe]===10",
         "EQUIP[Illusion Saint Robe]REFINE[weapon,armor==22]===10"
       ],
-      "m_size_all": [
-        "11===20"
-      ],
       "matkPercent": [
         "EQUIP[Illusion Saint Robe]REFINE[armor==7]7===10"
       ],
@@ -274397,6 +274397,9 @@
       ],
       "vct": [
         "EQUIP[Illusion Saint Robe]REFINE[weapon,armor==22]===15"
+      ],
+      "chance__m_size_all": [
+        "11===20"
       ]
     }
   },
