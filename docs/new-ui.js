@@ -62,6 +62,24 @@ html app-equipment [class*="col-"]:not(:has(>p-dropdown)):not(:has(>p-cascadesel
 html app-ro-calculator .battle_summary>.col-5,html app-ro-calculator .battle_summary>.col-7{width:100%!important}
 html app-ro-calculator .grid:has(>*>p-listbox)>*,html app-ro-calculator .grid:has(>p-listbox)>*{width:100%!important}
 html app-ro-calculator p-table{display:block;overflow-x:auto}
+html app-ro-calculator .p-dropdown-label,html app-ro-calculator .p-cascadeselect-label{font-size:.8rem;padding:.45rem .5rem}
+html app-ro-calculator .p-dropdown-clearable .p-dropdown-label{padding-right:1.8rem}
+html app-ro-calculator .item_label_shadow,html app-ro-calculator .item_label_costume,html app-ro-calculator .item_label_pet{background:var(--surface-card);border:1px solid var(--surface-border);border-left:5px solid var(--k,#8f86c9);border-radius:10px;padding:.4rem!important;margin:0 0 .6rem!important}
+html app-ro-calculator .item_label_shadow::before,html app-ro-calculator .item_label_costume::before,html app-ro-calculator .item_label_pet::before{display:block;flex:0 0 100%;width:100%;font-weight:700;font-size:.85rem;color:var(--k);margin-bottom:.3rem}
+html app-ro-calculator .item_label_pet{--k:#c3a6ff}html app-ro-calculator .item_label_pet::before{content:'Pet'}
+html app-ro-calculator .item_label_costume{--k:#f2c14e}
+html app-ro-calculator .item_label_costume:not(:has(p-dropdown)){display:none!important}
+html app-ro-calculator .item_label_costume:nth-child(2)::before{content:'Costume Upper'}
+html app-ro-calculator .item_label_costume:nth-child(3)::before{content:'Costume Middle'}
+html app-ro-calculator .item_label_costume:nth-child(4)::before{content:'Costume Lower'}
+html app-ro-calculator .item_label_costume:nth-child(5)::before{content:'Costume Garment'}
+html app-ro-calculator .item_label_costume:nth-child(6)::before{content:'Garment Stone'}
+html app-ro-calculator .item_label_shadow:nth-child(1){--k:#ff6b6b}html app-ro-calculator .item_label_shadow:nth-child(1)::before{content:'Shadow Weapon'}
+html app-ro-calculator .item_label_shadow:nth-child(2){--k:#69db8c}html app-ro-calculator .item_label_shadow:nth-child(2)::before{content:'Shadow Shield'}
+html app-ro-calculator .item_label_shadow:nth-child(3){--k:#5ec8ff}html app-ro-calculator .item_label_shadow:nth-child(3)::before{content:'Shadow Armor'}
+html app-ro-calculator .item_label_shadow:nth-child(4){--k:#ffa45c}html app-ro-calculator .item_label_shadow:nth-child(4)::before{content:'Shadow Shoes'}
+html app-ro-calculator .item_label_shadow:nth-child(5){--k:#ff9ed8}html app-ro-calculator .item_label_shadow:nth-child(5)::before{content:'Shadow Earring'}
+html app-ro-calculator .item_label_shadow:nth-child(6){--k:#b197fc}html app-ro-calculator .item_label_shadow:nth-child(6)::before{content:'Shadow Pendant'}
 html app-ro-calculator .grid>.col-4:has([inputid="character"]){flex:0 0 100%!important;width:100%!important}
 html app-ro-calculator .grid>.col-4:has([inputid="character"])~[class*="col-"]{flex:0 0 50%!important;width:50%!important}
 html app-equipment-shadow>div>div>.col-3{width:75%!important}
