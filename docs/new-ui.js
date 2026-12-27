@@ -93,7 +93,7 @@ html app-ro-calculator .item_label_costume>[class*="col-"]{width:50%!important}
   // จอ PC/iPad: แยกการ์ด Costume และ Shadow เป็นหมวด (เฉพาะดีไซน์ใหม่)
   style.textContent += `
 @media (min-width:641px){
-html.ui-new app-ro-calculator div:has(>.item_label_shadow),html.ui-new app-ro-calculator div:has(>.item_label_costume){display:grid!important;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:.6rem;align-content:start;margin-bottom:.8rem}
+html.ui-new app-ro-calculator div:has(>.item_label_shadow),html.ui-new app-ro-calculator div:has(>.item_label_costume){display:grid!important;grid-template-columns:minmax(0,1fr);gap:.6rem;align-content:start;margin-bottom:.8rem}
 html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before,html.ui-new app-ro-calculator div:has(>.item_label_costume)::before{grid-column:1/-1;font-weight:700;font-size:1.1rem;padding:.4rem .8rem;border-radius:8px;background:var(--surface-card);border-bottom:2px solid var(--primary-color)}
 html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before{content:'Shadow Equipment'}
 html.ui-new app-ro-calculator div:has(>.item_label_costume)::before{content:'Pet';order:-3}
@@ -104,7 +104,6 @@ html.ui-new app-ro-calculator .item_label_shadow,html.ui-new app-ro-calculator .
 html.ui-new app-ro-calculator .item_label_shadow::before,html.ui-new app-ro-calculator .item_label_costume::before,html.ui-new app-ro-calculator .item_label_pet::before{display:block;flex:0 0 100%;width:100%;font-weight:700;color:var(--k);margin-bottom:.35rem}
 html.ui-new app-ro-calculator .item_label_pet{--k:#c3a6ff}html.ui-new app-ro-calculator .item_label_pet::before{content:'Pet'}
 html.ui-new app-ro-calculator .item_label_costume{--k:#f2c14e}
-html.ui-new app-ro-calculator .item_label_costume>[class*="col-"]{width:50%!important}
 html.ui-new app-ro-calculator .item_label_costume .p-dropdown-label{font-size:.82rem;padding-left:.45rem;padding-right:.2rem}
 html.ui-new app-ro-calculator .item_label_costume:not(:has(p-dropdown)){display:none!important}
 html.ui-new app-ro-calculator .item_label_costume:nth-child(2)::before{content:'Costume Upper'}
@@ -118,10 +117,6 @@ html.ui-new app-ro-calculator .item_label_shadow:nth-child(3){--k:#5ec8ff}html.u
 html.ui-new app-ro-calculator .item_label_shadow:nth-child(4){--k:#ffa45c}html.ui-new app-ro-calculator .item_label_shadow:nth-child(4)::before{content:'Shadow Shoes'}
 html.ui-new app-ro-calculator .item_label_shadow:nth-child(5){--k:#ff9ed8}html.ui-new app-ro-calculator .item_label_shadow:nth-child(5)::before{content:'Shadow Earring'}
 html.ui-new app-ro-calculator .item_label_shadow:nth-child(6){--k:#b197fc}html.ui-new app-ro-calculator .item_label_shadow:nth-child(6)::before{content:'Shadow Pendant'}
-html.ui-new app-ro-calculator app-equipment-shadow>div>div>.col-3{width:75%!important}
-html.ui-new app-ro-calculator app-equipment-shadow>div>div>.refine-list{width:25%!important}
-html.ui-new app-ro-calculator app-equipment-shadow>div>div>.col-8{width:100%!important}
-html.ui-new app-ro-calculator app-equipment-shadow .col-8 [class*="col"]:has(>p-dropdown){flex:0 0 50%;width:50%!important;max-width:50%}
 }`;
   document.head.appendChild(style);
 
