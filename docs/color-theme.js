@@ -29,7 +29,7 @@
     sage: { name: 'Sage', ground: '#2f3833', card: '#39433d', border: '#526058', main: '#a9d1ac', light: '#c8e2ca', dark: '#88ba8c' },
     dusk: { name: 'Dusk Blue', ground: '#2e3545', card: '#384054', border: '#505b75', main: '#a9bdf0', light: '#c8d5f6', dark: '#889fde' },
     mocha: { name: 'Mocha', ground: '#383033', card: '#443a3e', border: '#625459', main: '#e6b3a8', light: '#efd0c9', dark: '#d29587' },
-    xmas: { name: 'Christmas', ground: '#0c1f2b', card: '#12302f', border: '#2f6a5c', main: '#ff5a5f', light: '#ff9396', dark: '#e0383e', mix: ['#ff4d55', '#ffffff', '#2fbf71', '#ffd45e'], deco: 'snow' },
+    xmas: { name: 'Christmas', ground: '#122c3b', card: '#17374a', border: '#2d5a6b', main: '#f2a23a', light: '#ffc36b', dark: '#e08a20', mix: ['#e4572e', '#f2a23a', '#5f9e6e', '#fff1d6'], deco: 'snow' },
     royal:   { name: 'Royal Gold',   ground: '#0e0c1d', card: '#1a1733', border: '#3b3566', main: '#f2c14e', light: '#f7d27e', dark: '#e0a92f' },
     ocean:   { name: 'Ocean Blue',   ground: '#0f1e2b', card: '#162a3b', border: '#28475f', main: '#4fc3f7', light: '#8ad8fa', dark: '#29b0ea' },
     violet:  { name: 'Violet',       ground: '#1b1828', card: '#252138', border: '#3f385c', main: '#b39ddb', light: '#cdbfe8', dark: '#9c80d0' },
@@ -76,34 +76,57 @@
   const svg = (w, h, body) => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${body}</svg>`)}")`;
 
   function christmas() {
-    // หิมะเกาะขอบบนหัวข้อ มีหยดย้อยลงมา
-    const cap = svg(160, 18, '<path fill="#fff" d="M0 0H160V6C154 6 154 13 148 13S142 6 132 6 122 9 114 9 108 6 100 6 97 17 90 17 85 7 76 7 66 11 58 11 50 5 42 5 38 14 31 14 27 7 18 7 8 9 0 6Z"/>');
-    const flakes = (w, h, list) => svg(w, h, list.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".55"/>`).join(''));
-    const near = flakes(320, 320, [[30, 40, 3], [140, 90, 2.5], [260, 30, 3.5], [80, 200, 2.5], [210, 240, 3], [300, 160, 2]]);
-    const far = flakes(200, 200, [[20, 30, 1.4], [90, 120, 1.2], [160, 60, 1.5], [50, 170, 1.1], [180, 180, 1.3]]);
-    const bulb = (x, c) => `<rect x="${x - 2.5}" y="7" width="5" height="4" fill="#555"/><ellipse cx="${x}" cy="16" rx="4.5" ry="6" fill="${c}"/>`;
-    const lights = svg(160, 24, '<path d="M0 3Q20 11 40 7T80 7T120 7T160 3" fill="none" stroke="#2f6a5c" stroke-width="1.5"/>' +
-      bulb(20, '#ff4d55') + bulb(60, '#ffd45e') + bulb(100, '#4fc3ff') + bulb(140, '#2fd67f'));
-    const tree = (x, k) => `<g transform="translate(${x} ${80 - 62 * k}) scale(${k})"><path fill="#1f7a4d" d="M20 0L34 20H27L38 36H30L40 52H0L10 36H2L13 20H6Z"/><path fill="#fff" d="M20 0l7 10-5-1-3 3-2-3-4 1z"/><rect x="17" y="52" width="6" height="8" fill="#6b4226"/><circle cx="14" cy="30" r="2.5" fill="#ff4d55"/><circle cx="25" cy="42" r="2.5" fill="#ffd45e"/></g>`;
-    const ground = svg(520, 80, tree(40, 0.9) + tree(92, 0.6) + tree(380, 0.75) +
-      '<path fill="#eef6ff" d="M0 66Q60 52 130 64T270 62T400 66T520 66V80H0Z"/>' +
-      '<g transform="translate(250 48)"><rect width="18" height="16" fill="#e0383e"/><rect x="7" width="4" height="16" fill="#ffd45e"/><path d="M9 0C2-8 0 1 9 0 16-8 20 1 9 0" fill="none" stroke="#ffd45e" stroke-width="2"/></g>');
+    const R = '#e4572e', O = '#f2a23a', G = '#5f9e6e', D = '#3f7a5c', C = '#fff1d6';
+    const at = (x, y, body, r = 0, k = 1) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})">${body}</g>`;
+    const leaf = `<path fill="${G}" d="M0 0C10-16 34-16 46 0C34 16 10 16 0 0Z"/><path stroke="${D}" stroke-width="2" d="M2 0H44"/>`;
+    const berry = (x, y) => `<circle cx="${x}" cy="${y}" r="7" fill="${R}"/><circle cx="${x - 2}" cy="${y - 2}" r="2" fill="${C}"/>`;
+    const holly = at(0, 0, leaf, -30) + at(0, 0, leaf, 200) + berry(-2, 4) + berry(10, 10) + berry(-10, 12);
+    const needles = Array.from({ length: 11 }, (_, i) => `<path stroke="${G}" stroke-width="3" stroke-linecap="round" d="M${i * 14} ${i * 7}l26-10M${i * 14} ${i * 7}l2 28"/>`).join('');
+    const pine = `<path stroke="#8a5a32" stroke-width="5" fill="none" d="M0 0L160 80"/>${needles}`;
+    const bauble = (col) => `<rect x="-6" y="-26" width="12" height="8" rx="2" fill="${O}"/><circle r="20" fill="${col}"/><path d="M-19-5Q0 6 19-5M-18 8Q0 18 18 8" stroke="${C}" stroke-width="3" fill="none"/>`;
+    const bell = `<path fill="${O}" d="M0-24C16-24 14 0 24 14H-24C-14 0-16-24 0-24Z"/><circle cy="20" r="6" fill="${O}"/><path d="M-15 2H15" stroke="${C}" stroke-width="3"/>`;
+    const man = `<g fill="#c8752f"><circle cy="-22" r="13"/><rect x="-10" y="-12" width="20" height="30" rx="8"/><path stroke="#c8752f" stroke-width="11" stroke-linecap="round" d="M-8-4L-24 4M8-4L24 4M-6 14L-14 32M6 14L14 32"/></g><g fill="${C}"><circle cx="-4" cy="-24" r="2"/><circle cx="4" cy="-24" r="2"/><circle cy="0" r="2.5"/><circle cy="8" r="2.5"/></g><path d="M-5-18Q0-14 5-18" stroke="${C}" stroke-width="2" fill="none"/>`;
+    const cane = `<path d="M0 34V-8a14 14 0 0 1 28 0" fill="none" stroke="${C}" stroke-width="10" stroke-linecap="round"/><path d="M0 34V-8a14 14 0 0 1 28 0" fill="none" stroke="${R}" stroke-width="10" stroke-dasharray="8 9"/>`;
+    const gift = (a, b) => `<rect x="-20" y="-12" width="40" height="32" rx="2" fill="${a}"/><rect x="-23" y="-18" width="46" height="9" rx="2" fill="${a}"/><rect x="-4" y="-18" width="8" height="38" fill="${b}"/><path d="M0-18C-18-34-18-14 0-18C18-34 18-14 0-18" fill="none" stroke="${b}" stroke-width="4"/>`;
+    const spark = `<path stroke="${C}" stroke-width="1.5" d="M-7 0H7M0-7V7"/>`;
+
+    const flakes = (w, h, list) => svg(w, h, list.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".6"/>`).join(''));
+    const near = flakes(340, 340, [[30, 40, 2.6], [150, 100, 2.2], [270, 30, 3], [80, 220, 2], [220, 260, 2.6], [310, 170, 1.8]]);
+    const far = flakes(220, 220, [[20, 30, 1.2], [95, 125, 1], [170, 60, 1.3], [50, 180, 1], [190, 190, 1.1]]);
+    // คลื่นโค้งด้านหลังแบบภาพประกอบ
+    const wave = svg(1600, 900, '<path fill="#1b3f52" d="M1600 130C1350 150 1330 380 1080 420S820 640 560 690 300 830 190 900H1600Z"/>' +
+      at(1260, 300, spark) + at(900, 560, spark) + at(1450, 620, spark) + at(380, 180, spark) + at(700, 90, spark));
+
+    const snowcap = svg(160, 18, '<path fill="#fff" d="M0 0H160V6C154 6 154 13 148 13S142 6 132 6 122 9 114 9 108 6 100 6 97 17 90 17 85 7 76 7 66 11 58 11 50 5 42 5 38 14 31 14 27 7 18 7 8 9 0 6Z"/>');
+    const bulb = (x, c) => at(x, 9, `<rect x="-2" y="-2" width="4" height="4" fill="#8a5a32"/><ellipse cy="6" rx="3.5" ry="5" fill="${c}"/>`);
+    const lights = svg(160, 22, `<path d="M0 3Q20 11 40 7T80 7T120 7T160 3" fill="none" stroke="${D}" stroke-width="1.5"/>` + bulb(20, R) + bulb(60, O) + bulb(100, G) + bulb(140, C));
+
+    // มุมจอ
+    const corner = svg(190, 200, at(30, 170, pine, -68, 0.8) + at(60, 150, holly, 0, 1.3) + at(120, 175, man, 12));
+    const right = svg(220, 130, at(40, 85, gift(R, C), -10, 1.3) + at(110, 92, gift(G, O), 6) + at(165, 70, cane, 18) + at(190, 110, holly, 0, 0.7));
+    const branch = svg(190, 130, at(190, 0, pine, 152) + at(120, 30, holly, 40, 0.8));
+    const hang = svg(120, 150, `<path stroke="${C}" stroke-width="1" d="M30 0V70M85 0V100"/>` + at(30, 96, bauble(R)) + at(85, 124, bell));
+
     const root = 'app-ro-calculator>div';
-    // หัวข้อทุกแบบ: กล่องใหญ่ หัวหมวด และหัว accordion
     const heads = [`html.ui-new ${root}>div:first-child>div:first-child::before`, `html.ui-new ${root}>div:last-child::before`,
       'html.ui-new app-ro-calculator div:has(>.item_label_costume)::before', 'html.ui-new app-ro-calculator div:has(>.item_label_costume)::after',
-      'html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before', 'html .p-accordion .p-accordion-header .p-accordion-header-link', 'html .p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link'].join(',');
+      'html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before', 'html .p-accordion .p-accordion-header .p-accordion-header-link',
+      'html .p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link'].join(',');
     return `
-${heads}{background:${cap} left top/160px 18px repeat-x,repeating-linear-gradient(135deg,#c9252d 0 22px,#b01e27 22px 44px) !important;color:#fff !important;padding-top:1.25rem !important;text-shadow:0 1px 3px #0008;animation:none !important}
-html .p-accordion .p-accordion-header .p-accordion-header-link *,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link *{color:#fff !important}
-html .layout-topbar{border-image:none !important;border-bottom:0 !important}
-html .layout-topbar{background:${lights} left bottom/auto 15px repeat-x,#102a2a !important;animation:xmas-blink 1.6s ease-in-out infinite alternate}
-html body::after{content:'';position:fixed;inset:0;z-index:2000;pointer-events:none;background:${near},${far};animation:xmas-snow 14s linear infinite}
-html body::before{content:'' !important;position:fixed !important;left:0;right:0;bottom:0;top:auto !important;height:44px !important;z-index:1 !important;pointer-events:none;background:${ground} left bottom/auto 44px repeat-x !important}
-html .layout-main-container{padding-bottom:56px}
-html .p-button:not(.p-button-outlined):not(.p-button-text){box-shadow:inset 0 3px 0 #fff9}
-@keyframes xmas-snow{to{background-position:0 640px,0 400px}}
-@keyframes xmas-blink{to{filter:brightness(1.6) saturate(1.4)}}
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:wght@700&display=swap');
+html body{background:${wave} center bottom/cover,#122c3b !important;background-attachment:fixed !important}
+${heads}{background:${snowcap} left top/160px 18px repeat-x,linear-gradient(90deg,#c9431f,${R} 55%,#e9862f) !important;color:${C} !important;font-family:'Lobster Two',var(--font-family) !important;font-size:1.3rem !important;padding-top:1.2rem !important;text-shadow:0 2px 0 #0005;animation:none !important}
+html .p-accordion .p-accordion-header .p-accordion-header-link *,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link,html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link *{color:${C} !important}
+html.ui-new ${root}>div:first-child>div:first-child::before{content:'Character  ·  Merry Christmas' !important}
+html.ui-new ${root}>div:first-child>[class*="item_label_"]{background:repeating-linear-gradient(135deg,${R} 0 8px,${C} 8px 16px) left/6px 100% no-repeat border-box,var(--surface-card) !important}
+html .layout-topbar{background:${lights} left bottom/auto 15px repeat-x,#0f2431 !important;border:0 !important;border-image:none !important}
+html .p-button:not(.p-button-outlined):not(.p-button-text):not(.p-dropdown-trigger){border-radius:999px !important}
+html::before{content:'';position:fixed;inset:0;z-index:2;pointer-events:none;background:${corner} left bottom/150px no-repeat,${right} right bottom/175px no-repeat}
+html::after{content:'';position:fixed;inset:0;z-index:999;pointer-events:none;background:${branch} right 40px/140px no-repeat,${hang} right 0 top 110px/46px no-repeat}
+html body::after{content:'';position:fixed;inset:0;z-index:2000;pointer-events:none;background:${near},${far};animation:xmas-snow 16s linear infinite}
+html .layout-main-container{padding-bottom:110px}
+@media (max-width:640px){html::before{background-size:80px,100px}html::after{display:none}}
+@keyframes xmas-snow{to{background-position:0 680px,0 440px}}
 `;
   }
 
