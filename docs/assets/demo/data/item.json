@@ -315893,5 +315893,311 @@
         "9===10"
       ]
     }
+  },
+  "28380": {
+    "id": 28380,
+    "aegisName": "Fresh_Grass_Necklace",
+    "name": "Fresh Grass Necklace",
+    "unidName": "Accessory",
+    "resName": "도람목걸이",
+    "description": "สร้อยคอแสนสดชื่นที่สานจากดอกโคลเวอร์\nPerfect Dodge + 5 เวลาคูลดาวน์สกิล Scar of Tarou ลดลง 5 วินาที\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "perfectDodge": [
+        "5"
+      ],
+      "cd__Scar of Tarou": [
+        "5"
+      ]
+    }
+  },
+  "28381": {
+    "id": 28381,
+    "aegisName": "Pretty_Grass_Necklace",
+    "name": "Pretty Grass Necklace",
+    "unidName": "Accessory",
+    "resName": "도람목걸이",
+    "description": "สร้อยคอแสนน่ารักที่สานจากดอกโคลเวอร์\nปริมาณการ Heal + 5% เวลาคูลดาวน์สกิล Tuna Party ลดลง 7 วินาที\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777771^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 1,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "cd__Tuna Party": [
+        "7"
+      ]
+    }
+  },
+  "28382": {
+    "id": 28382,
+    "aegisName": "Charm_Grass_Necklace",
+    "name": "Charm Grass Necklace",
+    "unidName": "Accessory",
+    "resName": "도람목걸이",
+    "description": "สร้อยคอป่าที่สานจากดอกโคลเวอร์\nMDEF + 5 Variable Cast Time ของ Catnip Meteor ลดลง 1 วินาที\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "28421": {
+    "id": 28421,
+    "aegisName": "Higher_Rabbit_Charm",
+    "name": "Higher Rabbit Charm",
+    "unidName": "Accessory",
+    "resName": "봉제인형",
+    "description": "เครื่องรางรูปตุ๊กตากระต่ายแสนน่ารัก\nDEX + 3\nเมื่อสวมใส่ควบคู่กับ Fresh Grass Necklace, Elegant Dram Manteau, Elegant Doram Shoes, Elegant Doram Suit\nMHP +30%, MSP +9%, พลังโจมตีของสกิล Lunatic Carrot Beat +200%\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 175,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "dex": [
+        "3"
+      ],
+      "hpPercent": [
+        "EQUIP[Fresh Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===30"
+      ],
+      "spPercent": [
+        "EQUIP[Fresh Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===9"
+      ],
+      "Lunatic Carrot Beat": [
+        "EQUIP[Fresh Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===200"
+      ]
+    }
+  },
+  "28418": {
+    "id": 28418,
+    "aegisName": "Higher_Leaf_Charm",
+    "name": "Higher Leaf Charm",
+    "unidName": "Accessory",
+    "resName": "구약",
+    "description": "เครื่องรางรูปใบต้น Silvervine\nINT + 3\nเมื่อสวมใส่ควบคู่กับ Charm Grass Necklace, Elegant Dram Manteau, Elegant Doram Shoes, Elegant Doram Suit\nMHP +20%, MSP +20%, พลังโจมตีของสกิล Catnip Meteor +200%\n\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 175,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "int": [
+        "3"
+      ],
+      "hpPercent": [
+        "EQUIP[Charm Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===20"
+      ],
+      "spPercent": [
+        "EQUIP[Charm Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===20"
+      ],
+      "Catnip Meteor": [
+        "EQUIP[Charm Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===200"
+      ]
+    }
+  },
+  "28415": {
+    "id": 28415,
+    "aegisName": "Higher_Saurel_Charm",
+    "name": "Higher Saurel Charm",
+    "unidName": "Accessory",
+    "resName": "전갱이",
+    "description": "เครื่องรางที่ทำออกมาเหมือน Saurel จริง ๆ\nVIT + 3\nเมื่อสวมใส่ควบคู่กับ Pretty Grass Necklace, Elegant Dram Manteau, Elegant Doram Shoes, Elegant Doram Suit\nMHP +25%, MSP +15%, เพิ่มความแรงสกิล  +30%, สามารถใช้ Heal เลเวล 9\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 175,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "vit": [
+        "3"
+      ],
+      "hpPercent": [
+        "EQUIP[Pretty Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===25"
+      ],
+      "spPercent": [
+        "EQUIP[Pretty Grass Necklace&&Elegant Doram Manteau&&Elegant Doram Shoes&&Elegant Doram Suit]===15"
+      ]
+    }
+  },
+  "15156": {
+    "id": 15156,
+    "aegisName": "Elegant_Doram_Suit",
+    "name": "Elegant Doram Suit",
+    "unidName": "Armor",
+    "resName": "도람옷",
+    "description": "เสื้อผ้าใส่สบายแสนสง่างามสุดประณีตที่ Doram ชื่นชอบ\nMHP + 15%, MSP + 15%\nDEX + 1, INT + 1 เพิ่มขึ้นตามขั้นอัพเกรด\nลดปริมาณการเสีย SP 5% เมื่อ Refine ตั้งแต่ 9 ขึ้นไป\nเมื่อสวมใส่ควบคู่กับ Elegant Doram Suit, Elegant Doram Shoes, Elegant Doram Manteau \nMHP + 4000, ไม่ถูกขัดจังหวะขณะร่าย \nFixed Cast Time ลดลง 25% (Fixed Cast Time ลดลงเพิ่มเติมตามผลรวมขั้นอัพเกรด ของ Elegant Doram Suit, Elegant Doram Shoes, Elegant Doram Manteau) \nประเภท : ^777777Armor^000000 ป้องกัน : ^777777120^000000\nน้ำหนัก : ^77777790^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 120,
+    "weight": 90,
+    "requiredLevel": 175,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "hpPercent": [
+        "15"
+      ],
+      "spPercent": [
+        "15"
+      ],
+      "dex": [
+        "1"
+      ],
+      "int": [
+        "1"
+      ],
+      "hp": [
+        "EQUIP[Elegant Doram Shoes&&Elegant Doram Manteau]===4000"
+      ],
+      "fctPercent": [
+        "EQUIP[Elegant Doram Shoes&&Elegant Doram Manteau]===25"
+      ]
+    }
+  },
+  "20790": {
+    "id": 20790,
+    "aegisName": "Elegant_Doram_Manteau",
+    "name": "Elegant Doram Manteau",
+    "unidName": "Garment",
+    "resName": "도람망토",
+    "description": "เสื้อคลุมแสนสง่างามมีลวดลายที่เป็นที่นิยมของ Doram\nFLEE + 10 ต้านทานธาตุ Neutral 5%\nPerfect Dodge + 1, INT + 1, DEX + 1, LUK + 1ทุก ๆ การอัพเกรด 2 ขั้น \nประเภท : ^777777Garment^000000 ป้องกัน : ^77777730^000000\nน้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 30,
+    "weight": 50,
+    "requiredLevel": 175,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "flee": [
+        "10"
+      ],
+      "perfectDodge": [
+        "2---1"
+      ],
+      "int": [
+        "2---1"
+      ],
+      "dex": [
+        "2---1"
+      ],
+      "luk": [
+        "2---1"
+      ]
+    }
+  },
+  "22085": {
+    "id": 22085,
+    "aegisName": "Elegant_Doram_Shoes",
+    "name": "Elegant Doram Shoes",
+    "unidName": "Shoes",
+    "resName": "도람슈즈",
+    "description": "รองเท้าพิเศษที่ออกแบบมาเพื่อให้พอดีกับเท้าเล็ก ๆ ของ Doram\nMHP + 10%, MSP + 5%\nMHP + 100, MSP + 20 ทุก ๆ การอัพเกรด 2 ขั้น  \nหากขั้นอัพเกรด 9 ขึ้นไป\nSP ลดลง 5 เมื่อใช้สกิล [Lope]\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777735^000000\nน้ำหนัก : ^77777770^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 35,
+    "weight": 70,
+    "requiredLevel": 175,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Doram"
+    ],
+    "script": {
+      "hpPercent": [
+        "10"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "hp": [
+        "2---100"
+      ],
+      "sp": [
+        "2---20"
+      ]
+    }
   }
 }
