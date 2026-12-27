@@ -316477,5 +316477,331 @@
         "15===29"
       ]
     }
+  },
+  "480062": {
+    "id": 480062,
+    "aegisName": "Illusion_Engine_Wing_A-type_(Bound)",
+    "name": "Illusion Engine Wing A-type (Bound)",
+    "unidName": "Hood",
+    "resName": "Illusion_Engine_A",
+    "description": "เครื่องยนต์ต่อสู้ A-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMHP + 1000.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 5%\nเมื่อสวมใส่ร่วมกับ Illusion Leg A-type (Bound),\nCritical Damage + 10%\nเมื่อสวมใส่ร่วมกับ Illusion Leg B-type (Bound),\nลดระยะเวลาร่ายแบบแปรผัน 10%\n^ffffff_^000000\nประเภท: ^777777Garment^000000  พลังป้องกัน: ^77777750^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 50,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "1000",
+        "2---100"
+      ],
+      "aspdPercent": [
+        "7===5"
+      ],
+      "criDmg": [
+        "EQUIP[Illusion Leg A-type (Bound)]===10"
+      ],
+      "vct": [
+        "EQUIP[Illusion Leg B-type (Bound)]===10"
+      ]
+    }
+  },
+  "480063": {
+    "id": 480063,
+    "aegisName": "Illusion_Engine_Wing_B-type_(Bound)",
+    "name": "Illusion Engine Wing B-type (Bound)",
+    "unidName": "Hood",
+    "resName": "Illusion_Engine_B",
+    "description": "เครื่องยนต์ต่อสู้ B-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\nไม่สามารถอัพเกรดทั่วไปได้\nMHP + 1000.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 5%\nเมื่อสวมใส่ร่วมกับ Illusion Leg A-type (Bound),\nเพิ่ม Damage ทางกายภาพระยะไกล 5%\nเมื่อสวมใส่ร่วมกับ Illusion Leg B-type (Bound),\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ  10%\n^ffffff_^000000\nประเภท: ^777777Garment^000000  พลังป้องกัน: ^77777750^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 50,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "1000",
+        "2---100"
+      ],
+      "vct": [
+        "7===5"
+      ],
+      "range": [
+        "EQUIP[Illusion Leg A-type (Bound)]===5"
+      ],
+      "m_my_element_all": [
+        "EQUIP[Illusion Leg B-type (Bound)]===10"
+      ]
+    }
+  },
+  "470054": {
+    "id": 470054,
+    "aegisName": "Illusion_Leg_A-type_(Bound)",
+    "name": "Illusion Leg A-type (Bound)",
+    "unidName": "Sandal",
+    "resName": "Illusion_Leg_A",
+    "description": "บู๊ตต่อสู้ A-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 200.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางกายภาพระยะไกล 5%\nเมื่อสวมใส่ร่วมกับ Illusion Armor A-type (Bound),\nATK + 5%\nเมื่อสวมใส่ร่วมกับ Illusion Armor B-type (Bound),\nASPD + 5%\n^ffffff_^000000\nประเภท: ^777777Shoes^000000  พลังป้องกัน: ^77777720^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 20,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "200",
+        "2---20"
+      ],
+      "range": [
+        "7===5"
+      ],
+      "atkPercent": [
+        "EQUIP[Illusion Armor A-type (Bound)]===5"
+      ],
+      "aspdPercent": [
+        "EQUIP[Illusion Armor B-type (Bound)]===5"
+      ]
+    }
+  },
+  "470055": {
+    "id": 470055,
+    "aegisName": "Illusion_Leg_B-type_(Bound)",
+    "name": "Illusion Leg B-type (Bound)",
+    "unidName": "Sandal",
+    "resName": "Illusion_Leg_B",
+    "description": "บู๊ตต่อสู้ B-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 200.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 5%\nเมื่อสวมใส่ร่วมกับ Illusion Armor A-type (Bound),\nMSP + 5%.\nเมื่อสวมใส่ร่วมกับ Illusion Armor B-type (Bound),\nMATK + 5%\n^ffffff_^000000\nประเภท: ^777777Shoes^000000  พลังป้องกัน: ^77777720^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 20,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "200",
+        "2---20"
+      ],
+      "m_my_element_all": [
+        "7===5"
+      ],
+      "spPercent": [
+        "EQUIP[Illusion Armor A-type (Bound)]===5"
+      ],
+      "matkPercent": [
+        "EQUIP[Illusion Armor B-type (Bound)]===5"
+      ]
+    }
+  },
+  "450147": {
+    "id": 450147,
+    "aegisName": "Illusion_Armor_A-type_(Bound)",
+    "name": "Illusion Armor A-type (Bound)",
+    "unidName": "Wooden Mail",
+    "resName": "Illusion_Armor_A",
+    "description": "ชุดเกราะต่อสู้ A-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nATK + 100.\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 10%\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing A-type (Bound),\nATK + 50.\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing B-type (Bound),\nGlobal Cooldown - 10%\n^ffffff_^000000\nประเภท: ^777777Armor^000000  พลังป้องกัน: ^777777105^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 105,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "100",
+        "2---10",
+        "EQUIP[Illusion Engine Wing A-type (Bound)]===50"
+      ],
+      "aspdPercent": [
+        "7===10"
+      ],
+      "acd": [
+        "EQUIP[Illusion Engine Wing B-type (Bound)]===10"
+      ]
+    }
+  },
+  "450148": {
+    "id": 450148,
+    "aegisName": "Illusion_Armor_B-type_(Bound)",
+    "name": "Illusion Armor B-type (Bound)",
+    "unidName": "Wooden Mail",
+    "resName": "Illusion_Armor_B",
+    "description": "ชุดเกราะต่อสู้ B-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMATK + 100.\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 10%\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing A-type (Bound),\nASPD + 10%\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing B-type (Bound),\nMATK + 50.\n^ffffff_^000000\nประเภท: ^777777Armor^000000  พลังป้องกัน: ^777777105^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 105,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matk": [
+        "100",
+        "2---10",
+        "EQUIP[Illusion Engine Wing B-type (Bound)]===50"
+      ],
+      "vct": [
+        "7===10"
+      ],
+      "aspdPercent": [
+        "EQUIP[Illusion Engine Wing A-type (Bound)]===10"
+      ]
+    }
+  },
+  "490072": {
+    "id": 490072,
+    "aegisName": "Illusion_Booster_R_(Bound)",
+    "name": "Illusion Booster R (Bound)",
+    "unidName": "Ring",
+    "resName": "Illusion_B_R",
+    "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nATK + 5%.\n^ffffff_^000000\nประเภท: ^777777Accessory (Right)^000000 พลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ]
+    }
+  },
+  "490073": {
+    "id": 490073,
+    "aegisName": "Illusion_Booster_L_(Bound)",
+    "name": "Illusion Booster L (Bound)",
+    "unidName": "Ring",
+    "resName": "Illusion_B_L",
+    "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nATK + 5%.\n^ffffff_^000000\nประเภท: ^777777Accessory (Left)^000000 \nพลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ]
+    }
+  },
+  "490074": {
+    "id": 490074,
+    "aegisName": "Illusion_Battle_Chip_R_(Bound)",
+    "name": "Illusion Battle Chip R (Bound)",
+    "unidName": "Ring",
+    "resName": "Illusion_BC_R",
+    "description": "ชิปสำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nMATK + 5%.\n^ffffff_^000000\nประเภท: ^777777Accessory (Right)^000000 พลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "5"
+      ]
+    }
+  },
+  "490075": {
+    "id": 490075,
+    "aegisName": "Illusion_Battle_Chip_L_(Bound)",
+    "name": "Illusion Battle Chip L (Bound)",
+    "unidName": "Ring",
+    "resName": "Illusion_BC_L",
+    "description": "ชิปสำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nMATK + 5%\n^ffffff_^000000\nประเภท: ^777777Accessory (Left)^000000\nพลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "5"
+      ]
+    }
   }
 }
