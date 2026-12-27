@@ -106,6 +106,7 @@ html.ui-new app-ro-calculator .item_label_pet{--k:#c3a6ff}html.ui-new app-ro-cal
 html.ui-new app-ro-calculator .item_label_costume{--k:#f2c14e}
 html.ui-new app-ro-calculator .item_label_costume .p-dropdown-label{font-size:.82rem;padding-left:.45rem;padding-right:.2rem}
 html.ui-new app-ro-calculator .item_label_costume:not(:has(p-dropdown)){display:none!important}
+html.ui-new app-ro-calculator .item_label_costume:nth-child(3)>*,html.ui-new app-ro-calculator .item_label_costume:nth-child(4)>*{flex:0 0 25%!important;width:25%!important;max-width:25%!important}
 html.ui-new app-ro-calculator .item_label_costume:nth-child(2)::before{content:'Costume Upper'}
 html.ui-new app-ro-calculator .item_label_costume:nth-child(3)::before{content:'Costume Middle'}
 html.ui-new app-ro-calculator .item_label_costume:nth-child(4)::before{content:'Costume Lower'}
