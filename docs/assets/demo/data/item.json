@@ -321129,5 +321129,389 @@
         "15"
       ]
     }
+  },
+  "15090": {
+    "id": 15090,
+    "aegisName": "Armor_Of_Gray",
+    "name": "Armor Of Gray [1]",
+    "unidName": "Armour",
+    "resName": "흙빛의갑옷",
+    "description": "ชุดเกราะที่ทำขึ้นมาจากเหล่า Gray Shard ความทรงจำเก่าก่อนที่ถูกทิ้งของ Sakray ช่วยปกป้องท่านจากพลังศักดิ์สิทธิ์ และจากความหวาดกลัวแห่งความว่างเปล่า\nต้านทานธาตุศักดิ์สิทธิ์ 10%\nต้านทานธาตุศักดิ์สิทธิ์เพิ่มขึ้น 2 % ต่อการอัปเกรด 1 ขั้น\nMDEF + 10\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777790^000000\nน้ำหนัก : ^777777240^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพ: ^777777Swordsman, Archer, Merchant, and Thief Classes^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 90,
+    "weight": 240,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Archer",
+      "Merchant",
+      "Thief"
+    ],
+    "script": {
+      "mdef": [
+        "10"
+      ]
+    }
+  },
+  "15091": {
+    "id": 15091,
+    "aegisName": "Gray_Robe",
+    "name": "Gray Robe [1]",
+    "unidName": "Robe",
+    "resName": "흙빛의로브",
+    "description": "ชุดคลุมที่ทำจากเหล่า Gray Shard ความทรงจำเก่าก่อนที่ถูกทิ้งของ Sakray ช่วยปกป้องท่านจากพลังศักดิ์สิทธิ์ และจากความหวาดกลัวแห่งความว่างเปล่า\n\nต้านทานธาตุศักดิ์สิทธิ์ 10 %\nต้านทานธาตุศักดิ์สิทธิ์เพิ่มขึ้น 2 % ต่อการอัปเกรด 1 ขั้น\n\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777755^000000\nน้ำหนัก : ^777777130^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพ: ^777777Mage and Acolyte 3rd Classes^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 55,
+    "weight": 130,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Warlock",
+      "Sorcerer",
+      "ArchBishop",
+      "Sura"
+    ],
+    "script": {}
+  },
+  "20721": {
+    "id": 20721,
+    "aegisName": "Cloak_Of_Gray",
+    "name": "Cloak Of Gray [1]",
+    "unidName": "Manteau",
+    "resName": "흙빛의망토",
+    "description": "ผ้าคลุมที่ทำขึ้นมาจากเหล่า Gray Shard ความทรงจำเก่าก่อนที่ถูกทิ้งของ Sakray ช่วยปกป้องท่านจากพลังศักดิ์สิทธิ์ และจากความหวาดกลัวแห่งความว่างเปล่า\n\nต้านทานธาตุศักดิ์สิทธิ์ 5 %\nต้านทานธาตุศักดิ์สิทธิ์เพิ่มขึ้น 1 % ต่อการอัปเกรด 2 ขั้น\n\nเมื่อสวมใส่ Armor Of Gray, Gray Helmet และ Boots Of Gray พร้อมกัน จะทำให้การต้านทานธาตุเป็นกลางเพิ่มขึ้น 15% และเมื่อได้รับความเสียหายทางกายภาพระยะประชิด มีโอกาสเกิด Drain Life เลเวล 3\n\nเมื่อสวมใส่ Gray Robe, Gray Helmet และ Boots Of Gray พร้อมกัน จะทำให้การต้านทานธาตุเป็นกลางเพิ่มขึ้น 15%, MHP และ MSP เพิ่มขึ้น 25% และ MATK เพิ่มขึ้น 10%\n\nประเภท : ^777777Armor^000000\nป้องกัน : ^77777745^000000\nตำแหน่ง: ^777777Garment ^000000\nน้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพ: ^7777773rd Classes^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 45,
+    "weight": 60,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "hpPercent": [
+        "EQUIP[Gray Robe&&Gray Helmet&&Boots Of Gray]===25"
+      ],
+      "spPercent": [
+        "EQUIP[Gray Robe&&Gray Helmet&&Boots Of Gray]===25"
+      ],
+      "matkPercent": [
+        "EQUIP[Gray Robe&&Gray Helmet&&Boots Of Gray]===10"
+      ]
+    }
+  },
+  "22033": {
+    "id": 22033,
+    "aegisName": "Boots_Of_Gray",
+    "name": "Boots Of Gray [1]",
+    "unidName": "Shoes",
+    "resName": "흙빛의신발",
+    "description": "รองเท้าที่ทำขึ้นมาจากเหล่า Gray Shard ความทรงจำเก่าก่อนที่ถูกทิ้งของ Sakray ช่วยปกป้องท่านจากพลังศักดิ์สิทธิ์ และจากความหวาดกลัวแห่งความว่างเปล่า\n\nต้านทานธาตุศักดิ์สิทธิ์ 2%\nต้านทานธาตุศักดิ์สิทธิ์เพิ่มขึ้น 1 % ต่อการอัปเกรด 3 ขั้น\n\nประเภท : Armor\nป้องกัน : 25\nตำแหน่ง: Footwear\nน้ำหนัก : 40\nเลเวลที่ต้องการ : 120\nอาชีพ: 3rd Classes",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 25,
+    "weight": 40,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {}
+  },
+  "2187": {
+    "id": 2187,
+    "aegisName": "Shield_Of_Gray",
+    "name": "Shield Of Gray [1]",
+    "unidName": "Shield",
+    "resName": "흙빛의방패",
+    "description": "โล่ที่มีออร่าสีหม่นปกคลุม\nมีความสามารถในการต้านทานพลังศักดิ์สิทธิ์\n\nต้านทานธาตุศักดิ์สิทธิ์ 30 % / MDEF + 10\nต้านทานธาตุศักดิ์สิทธิ์เพิ่มขึ้น 1 % ต่อการอัปเกรด 1 ขั้น\nMDEF เพิ่มขึ้น 1 ต่อการอัปเกรด 3 ขั้น\n\nประเภท : Armor\nป้องกัน : 75\nตำแหน่ง: Shield\nน้ำหนัก : 200\nเลเวลที่ต้องการ : 120\nอาชีพ: Class 3 ทุกอาชีพ",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 514,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 75,
+    "weight": 200,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "mdef": [
+        "10",
+        "3---1"
+      ]
+    }
+  },
+  "18728": {
+    "id": 18728,
+    "aegisName": "Egir_Helm",
+    "name": "Egir Helm [1]",
+    "unidName": "Headgear",
+    "resName": "에길헬름",
+    "description": "เครื่องประดับศรีษะ\nแห่งเทพ Egir\nเทพเจ้าแห่งท้องทะเล\nMdef + 5\nหากสวมใส่คู่กับ Egir Set ได้ครบทุกชิ้นส่วน มันจะสามารถแสดงพลัง ที่แท้จริงแห่งท้องทะเล ออกมาได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777710^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^77777780^000000\nเลเวลที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 80,
+    "requiredLevel": 110,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "15061": {
+    "id": 15061,
+    "aegisName": "Egir_Armor",
+    "name": "Egir Armor [1]",
+    "unidName": "Armor",
+    "resName": "에길아머",
+    "description": "เสื้อเกราะแห่งเทพ Egir\nเทพเจ้าแห่งท้องทะเล เสื้อเกราะรูปทรงสวยงามดั่งเช่นนางเงือก\nAll stats + 1\nไม่มีวันถูกทำลาย\nเมื่อสวมใส่โดยสายอาชีพ Magician, Archer และ Acolyte เพิ่มค่าป้องกันสถานะ Silence ขึ้นอีก 50%\nเมื่อสวมใส่โดยสายอาชีพ Swordman, Merchant และ Thief เพิ่มค่าป้องกันสถานะ Stun ขึ้นอีก 50%\nประเภท : ^777777Armor^000000 พลังป้องกัน : ^77777755^000000\nน้ำหนัก : ^777777260^000000\nเลเวลที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 55,
+    "weight": 260,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "1"
+      ]
+    }
+  },
+  "20700": {
+    "id": 20700,
+    "aegisName": "Egir_Manteau",
+    "name": "Egir Manteau [1]",
+    "unidName": "Garment",
+    "resName": "에길망토",
+    "description": "ผ้าคลุมแห่งเทพ Egir\nเทพเจ้าแห่งท้องทะเล มันจะช่วยปกป้องผู้สวมใส่ ด้วยพรแห่งท้องทะเล\nไม่มีวันถูกทำลาย\nเมื่อสวมใส่โดยสายอาชีพ Magician, Archer และ Acolyte\nเพิ่มค่า Flee + 5\nเพิ่มค่า Flee + 2 ทุกๆ 1 การอัพเกรดไอเทม\nเมื่อสวมใส่โดยสายอาชีพ Swordman, Merchant และ Thief\nสะท้อนค่าความเสียหายทางกายภาพระยะใกล้ได้ 5%\nสะท้อนค่าความเสียหายทางกายภาพระยะใกล้ได้อีก + 2% ทุกๆ 1 การอัพเกรดไอเทม\nประเภท : ^777777Garment^000000 พลังป้องกัน : ^77777710^000000\nน้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 30,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "2495": {
+    "id": 2495,
+    "aegisName": "Egir_Shoes",
+    "name": "Egir Shoes [1]",
+    "unidName": "Footwear",
+    "resName": "에길슈즈",
+    "description": "รองเท้าแห่งเทพ Egir\nเทพเจ้าแห้งท้องทะเล มันดูเหมือนว่ามีพลัง อยู่ภายใน\nไม่มีวันถูกทำลาย\nเมื่อสวมใส่โดยสายอาชีพ Magician, Archer และ Acolyte เพิ่มค่า MHP ขึ้น 5 เท่าจากค่า Base Lv.\nเมื่อสวมใส่โดยสายอาชีพ Swordman, Merchant และ Thief เพิ่มค่า MSP ขึ้น 2 เท่าจากค่า Job Lv.\nประเภท : ^777777Footwear^000000 พลังป้องกัน : ^77777713^000000\nน้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777110^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 13,
+    "weight": 30,
+    "requiredLevel": 110,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "28745": {
+    "id": 28745,
+    "aegisName": "Illusion_Counter_Dagger",
+    "name": "Illusion Counter Dagger [2]",
+    "unidName": "Dagger",
+    "resName": "Counter_Dagger_IL",
+    "description": "มีดสั้นที่มีโอกาสโจมตีฝ่ายตรงข้ามอย่างรุนแรงภายในครั้งเดียว\nCRI + 90\nทุก ๆ การอัพเกรด 2 ขั้น, เพิ่ม Critical Damage 3%\nเมื่ออัพเกรดถึงขั้น 7, ATK + 5%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกขนาด 20%\nเมื่ออัพเกรดถึงขั้น 11, เพิ่ม Damage ทางกายภาพต่อศัตรูทุกธาตุ 20%\n^ffffff_^000000\nเมื่อสวมใส่ร่วมกับ Illusion Survivor's Manteau,\nASPD +10%\nเมื่อค่าอัพเกรดของ Illusion Counter Dagger และ Illusion Survivor's Manteau ตั้งแต่ 7 ขึ้นไป,\nเพิ่ม Critical Damage 15%\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป,\nASPD +15%\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 22 ขึ้นไป,\nสามารถใช้สกิล Double Attack Lv. 4 ได้\n^ffffff_^000000\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^777777170^000000\nน้ำหนัก : ^77777790^000000\nเลเวลของอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพที่ใส่ได้ : ^777777Mage Cls, Soul Linker Cls^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 256,
+    "itemLevel": 4,
+    "attack": 170,
+    "defense": null,
+    "weight": 90,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Mage",
+      "SoulLinker"
+    ],
+    "script": {
+      "cri": [
+        "90"
+      ],
+      "criDmg": [
+        "2---3",
+        "EQUIP[Illusion Survivor's Manteau]REFINE[weapon==7]REFINE[garment==7]15"
+      ],
+      "atkPercent": [
+        "7===5"
+      ],
+      "p_size_all": [
+        "9===20"
+      ],
+      "p_element_all": [
+        "11===20"
+      ],
+      "aspdPercent": [
+        "EQUIP[Illusion Survivor's Manteau]===10",
+        "EQUIP[Illusion Survivor's Manteau]REFINE[weapon,garment==18]===15"
+      ]
+    }
+  },
+  "16065": {
+    "id": 16065,
+    "aegisName": "Illusion_Iron_Driver",
+    "name": "Illusion Iron Driver [2]",
+    "unidName": "Mace",
+    "resName": "Iron_Driver_IL",
+    "description": "ค้อนที่ว่ากันว่าเคยถูกใช้ในการแข่งขันกีฬาบางอย่าง ที่ปลายมีเหล็กคาร์บอนทรงกลมอันแข็งแกร่งติดอยู่เพื่อช่วยเพิ่มขีดความสามารถในการสังหาร\nไม่สามารถทำลายได้\nทุก ๆ การอัพเกรด 1 ขั้น เพิ่ม Damage สกิล Duple Light 3%\nทุก ๆ การอัพเกรด 2 ขั้น ASPD + 1 \n^ffffff_^000000\nเมื่อสวมใส่ร่วมกับ Illusion Muffler\nเพิ่ม ASPD 10%\nเมื่อขั้นอัพเกรดของ Illusion Iron Driver และ Illusion Muffler ตั้งแต่ 7 ขึ้นไป เพิ่ม Damage สกิล Duple Light 25%\nเมื่อผลรวมขั้นอัพเกรดตั้งแต่ 18 ขึ้นไป CRI + 15\nเมื่อผลรวมขั้นอัพเกรดตั้งแต่ 22 ขึ้นไป เพิ่ม Critical Damage 20%\n^ffffff_^000000\nประเภท : ^777777Mace^000000 พลังโจมตี : ^777777210^000000\nน้ำหนัก : ^777777200^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพที่ใส่ได้ : ^777777Archbishop^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 4,
+    "attack": 210,
+    "defense": null,
+    "weight": 200,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "ArchBishop"
+    ],
+    "script": {
+      "Duple Light": [
+        "1---3",
+        "EQUIP[Illusion Muffler]REFINE[weapon==7]REFINE[garment==7]25"
+      ],
+      "aspd": [
+        "2---1"
+      ],
+      "aspdPercent": [
+        "EQUIP[Illusion Muffler]===10"
+      ],
+      "cri": [
+        "EQUIP[Illusion Muffler]REFINE[weapon,garment==18]===15"
+      ],
+      "criDmg": [
+        "EQUIP[Illusion Muffler]REFINE[weapon,garment==22]===20"
+      ]
+    }
+  },
+  "13469": {
+    "id": 13469,
+    "aegisName": "Illusion_Immaterial_Sword",
+    "name": "Illusion Immaterial Sword [2]",
+    "unidName": "Sword",
+    "resName": "Immaterial_Sword_IL",
+    "description": "ดาบที่ใบมีดไร้รูปร่าง\nมันจะทำลายศัตรูด้วยการโจมตีจิตใจของเป้าหมาย\nไม่สามารถทำลายได้\nเสีย 1 SP ทุกครั้งเมื่อทำการโจมตี\nมีโอกาส 8% ที่จะทำลาย SP 30% ของเป้าหมายเมื่อทำการโจมตี\nทุก ๆ การอัพเกรด 1 ขั้น เพิ่มโอกาสในการทำลาย SP ของเป้าหมายเมื่อทำการโจมตีขึ้น 2%\nเมื่ออัพเกรดถึงขั้น 12 จะทำลาย SP ของเป้าหมายเมื่อทำการโจมตีเพิ่มอีก 20%\n^ffffff_^000000\nเมื่อสวมใส่โดย Rogue จะได้รับความสามารถดังต่อไปนี้\nเมื่อสวมใส่ร่วมกับ Illusion Ancient Cape\nMATK + 100\nเมื่อขั้นอัพเกรดของ Illusion Immaterial Sword และ Illusion Ancient Cape ตั้งแต่ 7 ขึ้นไป MATK + 50\nเมื่อผลรวมขั้นอัพเกรดตั้งแต่ 18 ขึ้นไป,\nเมื่อทำการโจมตีทางกายภาพหรือทำการโจมตีแบบพิเศษ มีโอกาสร่ายสกิลประเภท Bolt\nเมื่อผลรวมขั้นอัพเกรดตั้งแต่ 22 ขึ้นไป หากทำการโจมตีทางกายภาพ มีโอกาสเพิ่ม Damage สกิล Storm Gust, Meteor Storm, Lord of Vermilion, Heaven's Drive 30% เป็นเวลา 10 วินาที\n^ffffff_^000000\nประเภท : ^777777Sword^000000 พลังโจมตี : ^777777180^000000\nน้ำหนัก : ^77777790^000000 ธาตุ : ^777777Ghost^000000 \nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพที่ใส่ได้ : ^777777Swordsman,Thief,Merchant^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 257,
+    "itemLevel": 4,
+    "attack": 180,
+    "defense": null,
+    "weight": 90,
+    "requiredLevel": 120,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Thief",
+      "Merchant"
+    ],
+    "script": {},
+    "propertyAtk": "Ghost"
+  },
+  "19223": {
+    "id": 19223,
+    "aegisName": "Illusion_Cap",
+    "name": "Illusion Cap [1]",
+    "unidName": "Cap",
+    "resName": "캡",
+    "description": "หมวกที่ออกแบบมาอย่างเรียบง่ายแต่ใช้ได้จริง\nATK + 1%. ทุก ๆ การอัพเกรด 1 ขั้น, เพิ่ม ATK +2\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777715^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^77777740^000000\nเลเวลที่ต้องการ : ^777777120^000000\nอาชีพที่ใส่ได้ : ^777777Swordsman Cls, Novice Cls, Thief Cls, Merchant Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 15,
+    "weight": 40,
+    "requiredLevel": 120,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Novice",
+      "Thief",
+      "Merchant"
+    ],
+    "script": {
+      "atkPercent": [
+        "1"
+      ],
+      "atk": [
+        "1---2"
+      ]
+    }
   }
 }
