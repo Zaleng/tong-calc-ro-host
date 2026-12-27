@@ -316199,5 +316199,283 @@
         "2---20"
       ]
     }
+  },
+  "480185": {
+    "id": 480185,
+    "aegisName": "Automatic_Engine_Wing_A-Type_(Bound)",
+    "name": "Automatic Engine Wing A-Type (Bound)",
+    "unidName": "Hood",
+    "resName": "Auto_Engine_A",
+    "description": "เครื่องยนต์ต่อสู้ A-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMHP + 1500.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 7%\nเมื่อสวมใส่ร่วมกับ Automatic Leg A-Type (Bound),\nCritical Damage + 15%\nเมื่อสวมใส่ร่วมกับ Automatic Leg B-Type (Bound),\nลดระยะเวลาร่ายแบบแปรผัน 15%\n^ffffff_^000000\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 70,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "1500",
+        "2---100"
+      ],
+      "aspdPercent": [
+        "7===7"
+      ],
+      "criDmg": [
+        "EQUIP[Automatic Leg A-Type (Bound)]===15"
+      ],
+      "vct": [
+        "EQUIP[Automatic Leg B-Type (Bound)]===15"
+      ]
+    }
+  },
+  "480186": {
+    "id": 480186,
+    "aegisName": "Automatic_Engine_Wing_B-Type_(Bound)",
+    "name": "Automatic Engine Wing B-Type (Bound)",
+    "unidName": "Hood",
+    "resName": "Auto_Engine_B",
+    "description": "เครื่องยนต์ต่อสู้ B-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMHP + 1500.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 7%\nเมื่อสวมใส่ร่วมกับ Automatic Leg A-Type (Bound),\nเพิ่ม Damage ทางกายภาพระยะไกล 7%\nเมื่อสวมใส่ร่วมกับ Automatic Leg B-Type (Bound),\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\n^ffffff_^000000\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 70,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "1500",
+        "2---100"
+      ],
+      "vct": [
+        "7===7"
+      ],
+      "range": [
+        "EQUIP[Automatic Leg A-Type (Bound)]===7"
+      ],
+      "m_my_element_all": [
+        "EQUIP[Automatic Leg B-Type (Bound)]===15"
+      ]
+    }
+  },
+  "470125": {
+    "id": 470125,
+    "aegisName": "Automatic_Leg_A-Type_(Bound)",
+    "name": "Automatic Leg A-Type (Bound)",
+    "unidName": "Sandal",
+    "resName": "Auto_Leg_A",
+    "description": "บู๊ตต่อสู้ A-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 250.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางกายภาพระยะไกล 7%\nเมื่อสวมใส่ร่วมกับ Automatic Armor A-Type (Bound),\nATK + 7%\nเมื่อสวมใส่ร่วมกับ Automatic Armor B-Type (Bound),\nASPD + 7%\n^ffffff_^000000\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 70,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "250",
+        "2---20"
+      ],
+      "range": [
+        "7===7"
+      ],
+      "atkPercent": [
+        "EQUIP[Automatic Armor A-Type (Bound)]===7"
+      ],
+      "aspdPercent": [
+        "EQUIP[Automatic Armor B-Type (Bound)]===7"
+      ]
+    }
+  },
+  "470126": {
+    "id": 470126,
+    "aegisName": "Automatic_Leg_B-Type_(Bound)",
+    "name": "Automatic Leg B-Type (Bound)",
+    "unidName": "Sandal",
+    "resName": "Auto_Leg_B",
+    "description": "บู๊ตต่อสู้ B-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 250.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 7%\nเมื่อสวมใส่ร่วมกับ Automatic Armor A-Type (Bound),\nMSP + 7%.\nเมื่อสวมใส่ร่วมกับ Automatic Armor B-Type (Bound),\nMATK + 7%\n^ffffff_^000000\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 70,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "250",
+        "2---20"
+      ],
+      "m_my_element_all": [
+        "7===7"
+      ],
+      "spPercent": [
+        "EQUIP[Automatic Armor A-Type (Bound)]===7"
+      ],
+      "matkPercent": [
+        "EQUIP[Automatic Armor B-Type (Bound)]===7"
+      ]
+    }
+  },
+  "450218": {
+    "id": 450218,
+    "aegisName": "Automatic_Armor_A-Type_(Bound)",
+    "name": "Automatic Armor A-Type (Bound)",
+    "unidName": "Wooden Mail",
+    "resName": "Auto_Armor_A",
+    "description": "ชุดเกราะต่อสู้ A-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nATK + 125.\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 15%\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing A-Type (Bound),\nATK + 50.\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing B-Type (Bound),\nลด Global Cooldown 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777135^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 135,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "125",
+        "2---10",
+        "EQUIP[Automatic Engine Wing A-Type (Bound)]===50"
+      ],
+      "aspdPercent": [
+        "7===15"
+      ],
+      "acd": [
+        "EQUIP[Automatic Engine Wing B-Type (Bound)]===10"
+      ]
+    }
+  },
+  "450219": {
+    "id": 450219,
+    "aegisName": "Automatic_Armor_B-Type_(Bound)",
+    "name": "Automatic Armor B-Type (Bound)",
+    "unidName": "Wooden Mail",
+    "resName": "Auto_Armor_B",
+    "description": "ชุดเกราะต่อสู้ B-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMATK + 125.\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 15%\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing A-Type (Bound),\nASPD + 10%\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing B-Type (Bound),\nMATK + 50.\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777135^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 135,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matk": [
+        "125",
+        "2---10",
+        "EQUIP[Automatic Engine Wing B-Type (Bound)]===50"
+      ],
+      "vct": [
+        "7===15"
+      ],
+      "aspdPercent": [
+        "EQUIP[Automatic Engine Wing A-Type (Bound)]===10"
+      ]
+    }
+  },
+  "28605": {
+    "id": 28605,
+    "aegisName": "Vicious_Mind_Book",
+    "name": "Vicious Mind Book",
+    "unidName": "Book",
+    "resName": "사념의북",
+    "description": "หนังสือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Book^000000 โจมตี : ^77777795^000000\nน้ำหนัก : ^77777795^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Priest / อาชีพ Sage / Taekwon Master^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 271,
+    "itemLevel": 4,
+    "attack": 95,
+    "defense": null,
+    "weight": 95,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Priest",
+      "Sage",
+      "StarGladiator"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ],
+      "matk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
   }
 }
