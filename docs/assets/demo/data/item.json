@@ -275305,10 +275305,7 @@
         "GRADE[weapon==B]===12"
       ],
       "Exorcism of Malicious Soul": [
-        "10",
-        "GRADE[weapon==D]===5",
-        "GRADE[weapon==C]===8",
-        "GRADE[weapon==B]===12"
+        "10"
       ],
       "Eswhoo": [
         "2---3",
@@ -275329,6 +275326,11 @@
       ],
       "spl": [
         "GRADE[weapon==B]===1"
+      ],
+      "Talisman of Five Elements": [
+        "GRADE[weapon==D]===5",
+        "GRADE[weapon==C]===8",
+        "GRADE[weapon==B]===12"
       ]
     }
   },
@@ -275679,8 +275681,7 @@
         "GRADE[weapon==D]===3"
       ],
       "Picky Peck": [
-        "7===40",
-        "11===50"
+        "7===40"
       ],
       "Silvervine Stem Spear": [
         "7===40"
@@ -275705,6 +275706,9 @@
       ],
       "range": [
         "GRADE[weapon==C]===15"
+      ],
+      "Lunatic Carrot Beat": [
+        "11===50"
       ]
     }
   },
@@ -277454,7 +277458,7 @@
         "SUM[level==210]===40"
       ],
       "Talisman of Red Phoenix": [
-        "5",
+        "10",
         "11===15",
         "GRADE[weapon==C]===10"
       ],
@@ -278359,7 +278363,7 @@
         "2---4",
         "7===15",
         "GRADE[me==C]===15",
-        "GRADE[me==A]12===15"
+        "12===15"
       ],
       "atk": [
         "2---20"
@@ -285066,8 +285070,7 @@
       "matk": [
         "160",
         "1---2",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]20"
       ],
       "m_my_element_holy": [
@@ -285079,7 +285082,7 @@
       ],
       "atk": [
         "1---2",
-        "level:15---3"
+        "level:15(1-180)---3"
       ],
       "p_size_all": [
         "9===10"
@@ -285091,8 +285094,7 @@
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]30"
       ],
       "Adoramus": [
-        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15---1",
-        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:195===-1",
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15(1-180)---1",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]ACTIVE_SKILL[Magnificat]===20"
       ],
       "aspd": [
@@ -285102,8 +285104,7 @@
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]10"
       ],
       "Duple Light": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15---2",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:195===-2",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---2",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Magnificat]===35"
       ]
     }
@@ -287555,20 +287556,20 @@
       "Acidified Zone Fire": [
         "10",
         "11===15",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "Acidified Zone Wind": [
         "10",
         "11===15",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "Acidified Zone Water": [
         "11===10",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "Acidified Zone Earth": [
         "11===10",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "atk": [
         "2---25"
@@ -287622,11 +287623,11 @@
       "Energy Cannonade": [
         "10",
         "11===15",
-        "GRADE[me==A]12===20"
+        "GRADE[me==A]===20"
       ],
       "Spark Blaster": [
         "11===10",
-        "GRADE[me==A]12===20"
+        "GRADE[me==A]===20"
       ],
       "atk": [
         "2---25"
@@ -292984,8 +292985,7 @@
       "matk": [
         "200",
         "1---3",
-        "level:15---3",
-        "level:195===-3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]20",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]20"
       ],
@@ -293009,16 +293009,14 @@
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]10"
       ],
       "Crimson Rock": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15---1",
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:195===-1",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---1",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Mystical Amplification]===20"
       ],
       "acd": [
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]10"
       ],
       "Soul Expansion": [
-        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15---1",
-        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:195===-1",
+        "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]level:15(1-180)---1",
         "EQUIP[Defunct Booster Robe&&Defunct Booster Muffler&&Defunct Booster Shoes&&Defunct Booster Earring]ACTIVE_SKILL[Mystical Amplification]===20"
       ]
     }
@@ -298960,7 +298958,7 @@
       "Crescive Bolt": [
         "15",
         "3---5",
-        "GRADE[me==A]12===15",
+        "12===15",
         "GRADE[me==B]===15"
       ],
       "atk": [
