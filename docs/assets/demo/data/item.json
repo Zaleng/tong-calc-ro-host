@@ -315181,7 +315181,7 @@
   "490235": {
     "id": 490235,
     "aegisName": "Aegirnion_Guardian_Sword",
-    "name": "Aegirnion Guardian Sword",
+    "name": "Aegirnion Guardian Sword [1]",
     "unidName": "Clip",
     "resName": "Crystal_Blade_Necklace",
     "description": "สร้อยของ Aegir เทพแห่งท้องทะเล มันเป็นสร้อยคอรูปดาบและใบมีดก็ดูเหมือนกับเวลามองไปยังท้องทะเลลึก\n\nATK + 5%, MATK + 5%.\nASPD + 5%\nลดระยะเวลาร่ายแบบแปรผัน 5%\n\nเมื่อสวมใส่ร่วมกับ Aegirnion Necklace,\nเพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 3%\n\nเมื่อสวมใส่ร่วมกับ Aegirnian Ring,\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 3% \n\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^77777720^000000\nน้ำหนัก : ^77777710^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315274,7 +315274,7 @@
   "480138": {
     "id": 480138,
     "aegisName": "Engraved_Survival_Manteau",
-    "name": "Engraved Survival Manteau",
+    "name": "Engraved Survival Manteau [1]",
     "unidName": "Manteau",
     "resName": "ST_Servival_Cloak",
     "description": "Manteau ที่ช่วยเพิ่มโอกาสในการเอาชีวิตรอดในทุกสถานการณ์\nถูกเสริมพลังด้วยการสลัก Varmundt Rune\n\nVIT + 10, CON + 3.\nMHP + 5%.\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^77777710^000000\nน้ำหนัก : ^77777755^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777210^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315307,7 +315307,7 @@
   "450168": {
     "id": 450168,
     "aegisName": "Vague_Star's_Armor",
-    "name": "Vague Star's Armor",
+    "name": "Vague Star's Armor [1]",
     "unidName": "Wooden Mail",
     "resName": "Vague_Star_Armor",
     "description": "เกราะที่แฝงด้วยพลังแห่งดวงดาวจาง ๆ\nATK + 125\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 15\nเมื่ออัพเกรดถึงขั้น 9 MHP + 7%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777175^000000\nน้ำหนัก : ^777777250^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777240^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315341,7 +315341,7 @@
   "450167": {
     "id": 450167,
     "aegisName": "Vague_Star's_Suit",
-    "name": "Vague Star's Suit",
+    "name": "Vague Star's Suit [1]",
     "unidName": "Tights",
     "resName": "Vague_Star_Suit",
     "description": "ชุดที่แฝงด้วยพลังแห่งดวงดาวจาง ๆ\nATK + 75, MATK + 75\nทุก ๆ การอัพเกรด 2 ขั้น ATK, MATK + 10\nเมื่ออัพเกรดถึงขั้น 9 ASPD + 7%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม Damage ทางกายภาพระยะไกล 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777135^000000\nน้ำหนัก : ^777777150^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777240^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315379,7 +315379,7 @@
   "450166": {
     "id": 450166,
     "aegisName": "Vague_Star's_Robe",
-    "name": "Vague Star's Robe",
+    "name": "Vague Star's Robe [1]",
     "unidName": "Cotton Shirt",
     "resName": "Vague_Star_Robe",
     "description": "ผ้าคลุมที่แฝงด้วยพลังแห่งดวงดาวจาง ๆ\nMATK + 125\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 15\nเมื่ออัพเกรดถึงขั้น 9 ลดระยะเวลาร่ายแบบแปรผัน 10%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777105^000000\nน้ำหนัก : ^77777750^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777240^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315413,7 +315413,7 @@
   "510049": {
     "id": 510049,
     "aegisName": "Corrode_Garden_Knife",
-    "name": "Corrode Garden Knife",
+    "name": "Corrode Garden Knife [2]",
     "unidName": "Knife",
     "resName": "Rotten_Garden_knife",
     "description": "มีดที่สนิมเกาะ ด้านที่คมอาจมีพิษร้ายแรง ดังนั้นจึงควรระวัง\n\nMATK + 190.\nเมื่อโจมตีทางกายภาพระยะใกล้ มีโอกาสที่จะเกิด Killing Cloud Lv.1\nเมื่อโจมตีทางกายภาพ มีโอกาสที่จะเพิ่ม Damage ทางเวทมนตร์ธาตุ Poison 15%\nเมื่ออัพเกรดถึงขั้น 7, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูขนาดเล็ก, ขนาดกลาง 20%\nเมื่ออัพเกรดถึงขั้น 11, เพิ่ม Damage ทางเวทมนตร์ธาตุ Poison 15%\n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] S.MATK + 2.\n[Grade C] SPL + 3, S.MATK + 1.\n[Grade B] เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\n^ffffff_^000000\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^777777117^000000\nน้ำหนัก : ^77777730^000000\nเลเวลอาวุธ : ^7777775^000000\nเลเวลที่ต้องการ : ^777777210^000000\nอาชีพที่ใส่ได้ : ^777777Shadow Chaser Class^000000",
@@ -315544,7 +315544,7 @@
   "490217": {
     "id": 490217,
     "aegisName": "Automatic_Battle_Chip_L_(Bound))",
-    "name": "Automatic Battle Chip L (Bound))",
+    "name": "Automatic Battle Chip L (Bound)) [1]",
     "unidName": "Ring",
     "resName": "Auto_BC_L",
     "description": "ชิปสำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nMATK + 5%, MSP + 5%.\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315574,7 +315574,7 @@
   "490216": {
     "id": 490216,
     "aegisName": "Automatic_Battle_Chip_R_(Bound)",
-    "name": "Automatic Battle Chip R (Bound)",
+    "name": "Automatic Battle Chip R (Bound) [1]",
     "unidName": "Ring",
     "resName": "Auto_BC_R",
     "description": "ชิปสำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nMATK + 5%, MHP + 5%.\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315604,7 +315604,7 @@
   "490215": {
     "id": 490215,
     "aegisName": "Automatic_Booster_L_(Bound)",
-    "name": "Automatic Booster L (Bound)",
+    "name": "Automatic Booster L (Bound) [1]",
     "unidName": "Ring",
     "resName": "Auto_B_L",
     "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nATK + 5%, MSP + 5%.\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315634,7 +315634,7 @@
   "490214": {
     "id": 490214,
     "aegisName": "Automatic_Booster_R_(Bound)",
-    "name": "Automatic Booster R (Bound)",
+    "name": "Automatic Booster R (Bound) [1]",
     "unidName": "Ring",
     "resName": "Auto_B_R",
     "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nATK + 5%, MHP + 5%.\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315664,7 +315664,7 @@
   "22141": {
     "id": 22141,
     "aegisName": "YSF01_Greaves",
-    "name": "YSF01 Greaves",
+    "name": "YSF01 Greaves [1]",
     "unidName": "Shoes",
     "resName": "YSF01_Greave",
     "description": "YSF01 Greaves ตัวทดลองของ Werner's Laboratory\nพลังเวทยมนตร์อันแข็งแกร่งที่ปั่นป่วนอยู่ภายในราวกับจะตัดขาดกับโลก \nพอใส่เข้าไปโดยไม่ทันระวัง จะรู้สึกเหมือนกับถูกเวทยมนตร์กลืนกินเข้าไป\n\nASPD เพิ่มขึ้น 8% เมื่อตีบวกเลเวล 8\nASPD +1 เมื่ออัพเกรดถึงขั้น 11\nCritical Damage เพิ่มขึ้น 10% เมื่อตีบวกเลเวล 13\n\nหากมี LUK พื้นฐาน มากกว่า 125 ขึ้นไป\nเพิ่ม Critical Damage  30%\n\nประเภท : ^777777Shoes^000000 พลังป้องกัน : ^77777725^000000\nน้ำหนัก : ^777777130^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315698,7 +315698,7 @@
   "20856": {
     "id": 20856,
     "aegisName": "YSF01_Manteau",
-    "name": "YSF01 Manteau",
+    "name": "YSF01 Manteau [1]",
     "unidName": "Garment",
     "resName": "YSF01_Manteau",
     "description": "YSF01 Manteau ตัวทดลองของ Werner's Laboratory\nพลังเวทยมนตร์อันแข็งแกร่งที่ปั่นป่วนอยู่ภายในราวกับจะตัดขาดกับโลก \nพอใส่เข้าไปโดยไม่ทันระวัง จะรู้สึกเหมือนกับถูกเวทยมนตร์กลืนกินเข้าไป\n\nATK + 20 เมื่อตีบวกเลเวล 8\nเมื่ออัพเกรดถึงขั้น 11 ลด Delay หลังใช้สกิล 3%\nเมื่ออัพเกรดถึงขั้น 13 ลด Delay หลังใช้สกิล 4%\n\nหากมี VIT พื้นฐาน 125 ขึ้นไป\nลด Delay หลังใช้สกิล 10 %\n\nประเภท : ^777777Garment^000000 พลังป้องกัน : ^77777732^000000\nน้ำหนัก : ^77777775^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315730,7 +315730,7 @@
   "15212": {
     "id": 15212,
     "aegisName": "YSF01_Plate",
-    "name": "YSF01 Plate",
+    "name": "YSF01 Plate [1]",
     "unidName": "Armor",
     "resName": "YSF01_Plate",
     "description": "YSF01 Plate ตัวทดลองของ Werner's Laboratory\nพลังเวทยมนตร์อันแข็งแกร่งที่ปั่นป่วนอยู่ภายในราวกับจะตัดขาดกับโลก \nพอใส่เข้าไปโดยไม่ทันระวัง จะรู้สึกเหมือนกับถูกเวทยมนตร์กลืนกินเข้าไป\n\nเมื่ออัพเกรดถึงขั้น 8 ATK + 5%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม ATK +2% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 13 เพิ่ม ATK +4% เพิ่มเติม\n\nเมื่อ STR พื้นฐานมีค่ามากกว่า 125 ขึ้นไป\nทุกๆ การอัพเกรด 1 ขั้น ATK + 1%\n\nเมื่อสวมใส่ร่วมกับ YSF01 Manteau\nทุกๆ การอัพเกรด 1 ขั้นของ Manteu ลด Delay หลังการใช้สกิลทีละ 1%\n\nเมื่อติดตั้งร่วมกับ YSF01 Greaves \nทุกๆ การอัพเกรด 1 ขั้นของ Greaves เพิ่ม ASPD 1%\n\nเมื่อค่าอัพเกรดรวมกันของ YSF01 Plate, YSF01 Manteau, YSF01 Greaves มากกว่า 39 ขึ้นไป\nเมื่อทำการโจมตีทางกายภาพ จะมีโอกาสที่จะถูกพลังของ YSF01 ครอบงำเป็นเวลา 5 วินาที\nเมื่อถูกครอบงำ จะเพิกเฉยต่อพลังป้องกันของทุกเผ่า (ยกเว้นผู้เล่น)\n\nประเภท : ^777777Armor^000000 พลังป้องกัน : ^77777778^000000\nน้ำหนัก : ^777777210^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315788,7 +315788,7 @@
   "18880": {
     "id": 18880,
     "aegisName": "Dark_Snake_Lord_Hat",
-    "name": "Dark Snake Lord Hat",
+    "name": "Dark Snake Lord Hat [1]",
     "unidName": "Cap",
     "resName": "고급흑사왕의모자",
     "description": "หมวกที่ Dark Snake Lord ใช้ พอใช้แล้วรู้สึกเหมือนได้เป็นพี่น้องกันกับ Dark Snake Lord อย่างไรไม่รู้\nAll State + 3.\nMHP + 5%, MSP + 5%.\nประเภท : ^777777Headgear^000000    พลังป้องกัน :^7777774^000000\nตำแหน่ง : ^777777Upper^000000    น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -315821,7 +315821,7 @@
   "26016": {
     "id": 26016,
     "aegisName": "Royal_Knight's_Lance",
-    "name": "Royal Knight's Lance",
+    "name": "Royal Knight's Lance [2]",
     "unidName": "Two-Handed Spear",
     "resName": "T_Lance_Of_Kingdom",
     "description": "หอกสีขาวที่ใช้โดยอัศวินผู้เลื่องชื่อ\nทุก ๆ การอัพเกรด 2 ขั้น, เพิ่ม Damage ทางกายภาพระยะไกล 3% \nเมื่ออัพเกรดถึงขั้น 7, ATK + 5%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางกายภาพแก่มอนสเตอร์ทุกเผ่าพันธุ์ 15%\n^ffffff_^000000\nประเภท : ^777777Two-Handed Spear^000000 พลังโจมตี : ^777777205^000000\nน้ำหนัก : ^777777100^000000\nเลเวลของอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^7777773rd Swordman Cls^000000",
@@ -315897,7 +315897,7 @@
   "28380": {
     "id": 28380,
     "aegisName": "Fresh_Grass_Necklace",
-    "name": "Fresh Grass Necklace",
+    "name": "Fresh Grass Necklace [1]",
     "unidName": "Accessory",
     "resName": "도람목걸이",
     "description": "สร้อยคอแสนสดชื่นที่สานจากดอกโคลเวอร์\nPerfect Dodge + 5 เวลาคูลดาวน์สกิล Scar of Tarou ลดลง 5 วินาที\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -315927,7 +315927,7 @@
   "28381": {
     "id": 28381,
     "aegisName": "Pretty_Grass_Necklace",
-    "name": "Pretty Grass Necklace",
+    "name": "Pretty Grass Necklace [1]",
     "unidName": "Accessory",
     "resName": "도람목걸이",
     "description": "สร้อยคอแสนน่ารักที่สานจากดอกโคลเวอร์\nปริมาณการ Heal + 5% เวลาคูลดาวน์สกิล Tuna Party ลดลง 7 วินาที\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777771^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -315954,7 +315954,7 @@
   "28382": {
     "id": 28382,
     "aegisName": "Charm_Grass_Necklace",
-    "name": "Charm Grass Necklace",
+    "name": "Charm Grass Necklace [1]",
     "unidName": "Accessory",
     "resName": "도람목걸이",
     "description": "สร้อยคอป่าที่สานจากดอกโคลเวอร์\nMDEF + 5 Variable Cast Time ของ Catnip Meteor ลดลง 1 วินาที\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -315981,7 +315981,7 @@
   "28421": {
     "id": 28421,
     "aegisName": "Higher_Rabbit_Charm",
-    "name": "Higher Rabbit Charm",
+    "name": "Higher Rabbit Charm [1]",
     "unidName": "Accessory",
     "resName": "봉제인형",
     "description": "เครื่องรางรูปตุ๊กตากระต่ายแสนน่ารัก\nDEX + 3\nเมื่อสวมใส่ควบคู่กับ Fresh Grass Necklace, Elegant Dram Manteau, Elegant Doram Shoes, Elegant Doram Suit\nMHP +30%, MSP +9%, พลังโจมตีของสกิล Lunatic Carrot Beat +200%\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -316017,7 +316017,7 @@
   "28418": {
     "id": 28418,
     "aegisName": "Higher_Leaf_Charm",
-    "name": "Higher Leaf Charm",
+    "name": "Higher Leaf Charm [1]",
     "unidName": "Accessory",
     "resName": "구약",
     "description": "เครื่องรางรูปใบต้น Silvervine\nINT + 3\nเมื่อสวมใส่ควบคู่กับ Charm Grass Necklace, Elegant Dram Manteau, Elegant Doram Shoes, Elegant Doram Suit\nMHP +20%, MSP +20%, พลังโจมตีของสกิล Catnip Meteor +200%\n\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -316053,7 +316053,7 @@
   "28415": {
     "id": 28415,
     "aegisName": "Higher_Saurel_Charm",
-    "name": "Higher Saurel Charm",
+    "name": "Higher Saurel Charm [1]",
     "unidName": "Accessory",
     "resName": "전갱이",
     "description": "เครื่องรางที่ทำออกมาเหมือน Saurel จริง ๆ\nVIT + 3\nเมื่อสวมใส่ควบคู่กับ Pretty Grass Necklace, Elegant Dram Manteau, Elegant Doram Shoes, Elegant Doram Suit\nMHP +25%, MSP +15%, เพิ่มความแรงสกิล  +30%, สามารถใช้ Heal เลเวล 9\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -316086,7 +316086,7 @@
   "15156": {
     "id": 15156,
     "aegisName": "Elegant_Doram_Suit",
-    "name": "Elegant Doram Suit",
+    "name": "Elegant Doram Suit [1]",
     "unidName": "Armor",
     "resName": "도람옷",
     "description": "เสื้อผ้าใส่สบายแสนสง่างามสุดประณีตที่ Doram ชื่นชอบ\nMHP + 15%, MSP + 15%\nDEX + 1, INT + 1 เพิ่มขึ้นตามขั้นอัพเกรด\nลดปริมาณการเสีย SP 5% เมื่อ Refine ตั้งแต่ 9 ขึ้นไป\nเมื่อสวมใส่ควบคู่กับ Elegant Doram Suit, Elegant Doram Shoes, Elegant Doram Manteau \nMHP + 4000, ไม่ถูกขัดจังหวะขณะร่าย \nFixed Cast Time ลดลง 25% (Fixed Cast Time ลดลงเพิ่มเติมตามผลรวมขั้นอัพเกรด ของ Elegant Doram Suit, Elegant Doram Shoes, Elegant Doram Manteau) \nประเภท : ^777777Armor^000000 ป้องกัน : ^777777120^000000\nน้ำหนัก : ^77777790^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -316128,7 +316128,7 @@
   "20790": {
     "id": 20790,
     "aegisName": "Elegant_Doram_Manteau",
-    "name": "Elegant Doram Manteau",
+    "name": "Elegant Doram Manteau [1]",
     "unidName": "Garment",
     "resName": "도람망토",
     "description": "เสื้อคลุมแสนสง่างามมีลวดลายที่เป็นที่นิยมของ Doram\nFLEE + 10 ต้านทานธาตุ Neutral 5%\nPerfect Dodge + 1, INT + 1, DEX + 1, LUK + 1ทุก ๆ การอัพเกรด 2 ขั้น \nประเภท : ^777777Garment^000000 ป้องกัน : ^77777730^000000\nน้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -316167,7 +316167,7 @@
   "22085": {
     "id": 22085,
     "aegisName": "Elegant_Doram_Shoes",
-    "name": "Elegant Doram Shoes",
+    "name": "Elegant Doram Shoes [1]",
     "unidName": "Shoes",
     "resName": "도람슈즈",
     "description": "รองเท้าพิเศษที่ออกแบบมาเพื่อให้พอดีกับเท้าเล็ก ๆ ของ Doram\nMHP + 10%, MSP + 5%\nMHP + 100, MSP + 20 ทุก ๆ การอัพเกรด 2 ขั้น  \nหากขั้นอัพเกรด 9 ขึ้นไป\nSP ลดลง 5 เมื่อใช้สกิล [Lope]\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777735^000000\nน้ำหนัก : ^77777770^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -316203,7 +316203,7 @@
   "480185": {
     "id": 480185,
     "aegisName": "Automatic_Engine_Wing_A-Type_(Bound)",
-    "name": "Automatic Engine Wing A-Type (Bound)",
+    "name": "Automatic Engine Wing A-Type (Bound) [1]",
     "unidName": "Hood",
     "resName": "Auto_Engine_A",
     "description": "เครื่องยนต์ต่อสู้ A-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMHP + 1500.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 7%\nเมื่อสวมใส่ร่วมกับ Automatic Leg A-Type (Bound),\nCritical Damage + 15%\nเมื่อสวมใส่ร่วมกับ Automatic Leg B-Type (Bound),\nลดระยะเวลาร่ายแบบแปรผัน 15%\n^ffffff_^000000\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316240,7 +316240,7 @@
   "480186": {
     "id": 480186,
     "aegisName": "Automatic_Engine_Wing_B-Type_(Bound)",
-    "name": "Automatic Engine Wing B-Type (Bound)",
+    "name": "Automatic Engine Wing B-Type (Bound) [1]",
     "unidName": "Hood",
     "resName": "Auto_Engine_B",
     "description": "เครื่องยนต์ต่อสู้ B-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMHP + 1500.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 7%\nเมื่อสวมใส่ร่วมกับ Automatic Leg A-Type (Bound),\nเพิ่ม Damage ทางกายภาพระยะไกล 7%\nเมื่อสวมใส่ร่วมกับ Automatic Leg B-Type (Bound),\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\n^ffffff_^000000\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316277,7 +316277,7 @@
   "470125": {
     "id": 470125,
     "aegisName": "Automatic_Leg_A-Type_(Bound)",
-    "name": "Automatic Leg A-Type (Bound)",
+    "name": "Automatic Leg A-Type (Bound) [1]",
     "unidName": "Sandal",
     "resName": "Auto_Leg_A",
     "description": "บู๊ตต่อสู้ A-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 250.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางกายภาพระยะไกล 7%\nเมื่อสวมใส่ร่วมกับ Automatic Armor A-Type (Bound),\nATK + 7%\nเมื่อสวมใส่ร่วมกับ Automatic Armor B-Type (Bound),\nASPD + 7%\n^ffffff_^000000\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316314,7 +316314,7 @@
   "470126": {
     "id": 470126,
     "aegisName": "Automatic_Leg_B-Type_(Bound)",
-    "name": "Automatic Leg B-Type (Bound)",
+    "name": "Automatic Leg B-Type (Bound) [1]",
     "unidName": "Sandal",
     "resName": "Auto_Leg_B",
     "description": "บู๊ตต่อสู้ B-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 250.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 7%\nเมื่อสวมใส่ร่วมกับ Automatic Armor A-Type (Bound),\nMSP + 7%.\nเมื่อสวมใส่ร่วมกับ Automatic Armor B-Type (Bound),\nMATK + 7%\n^ffffff_^000000\nประเภท : ^777777Shoes^000000  พลังป้องกัน : ^77777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316351,7 +316351,7 @@
   "450218": {
     "id": 450218,
     "aegisName": "Automatic_Armor_A-Type_(Bound)",
-    "name": "Automatic Armor A-Type (Bound)",
+    "name": "Automatic Armor A-Type (Bound) [1]",
     "unidName": "Wooden Mail",
     "resName": "Auto_Armor_A",
     "description": "ชุดเกราะต่อสู้ A-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nATK + 125.\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 15%\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing A-Type (Bound),\nATK + 50.\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing B-Type (Bound),\nลด Global Cooldown 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777135^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316386,7 +316386,7 @@
   "450219": {
     "id": 450219,
     "aegisName": "Automatic_Armor_B-Type_(Bound)",
-    "name": "Automatic Armor B-Type (Bound)",
+    "name": "Automatic Armor B-Type (Bound) [1]",
     "unidName": "Wooden Mail",
     "resName": "Auto_Armor_B",
     "description": "ชุดเกราะต่อสู้ B-Type ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMATK + 125.\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 15%\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing A-Type (Bound),\nASPD + 10%\nเมื่อสวมใส่ร่วมกับ Automatic Engine Wing B-Type (Bound),\nMATK + 50.\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777135^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316421,7 +316421,7 @@
   "28605": {
     "id": 28605,
     "aegisName": "Vicious_Mind_Book",
-    "name": "Vicious Mind Book",
+    "name": "Vicious Mind Book [1]",
     "unidName": "Book",
     "resName": "사념의북",
     "description": "หนังสือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Book^000000 โจมตี : ^77777795^000000\nน้ำหนัก : ^77777795^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Priest / อาชีพ Sage / Taekwon Master^000000",
@@ -316481,7 +316481,7 @@
   "480062": {
     "id": 480062,
     "aegisName": "Illusion_Engine_Wing_A-type_(Bound)",
-    "name": "Illusion Engine Wing A-type (Bound)",
+    "name": "Illusion Engine Wing A-type (Bound) [1]",
     "unidName": "Hood",
     "resName": "Illusion_Engine_A",
     "description": "เครื่องยนต์ต่อสู้ A-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMHP + 1000.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 5%\nเมื่อสวมใส่ร่วมกับ Illusion Leg A-type (Bound),\nCritical Damage + 10%\nเมื่อสวมใส่ร่วมกับ Illusion Leg B-type (Bound),\nลดระยะเวลาร่ายแบบแปรผัน 10%\n^ffffff_^000000\nประเภท: ^777777Garment^000000  พลังป้องกัน: ^77777750^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316518,7 +316518,7 @@
   "480063": {
     "id": 480063,
     "aegisName": "Illusion_Engine_Wing_B-type_(Bound)",
-    "name": "Illusion Engine Wing B-type (Bound)",
+    "name": "Illusion Engine Wing B-type (Bound) [1]",
     "unidName": "Hood",
     "resName": "Illusion_Engine_B",
     "description": "เครื่องยนต์ต่อสู้ B-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\nไม่สามารถอัพเกรดทั่วไปได้\nMHP + 1000.\nทุก ๆ การอัพเกรด 2 ขั้น MHP + 100\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 5%\nเมื่อสวมใส่ร่วมกับ Illusion Leg A-type (Bound),\nเพิ่ม Damage ทางกายภาพระยะไกล 5%\nเมื่อสวมใส่ร่วมกับ Illusion Leg B-type (Bound),\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ  10%\n^ffffff_^000000\nประเภท: ^777777Garment^000000  พลังป้องกัน: ^77777750^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316555,7 +316555,7 @@
   "470054": {
     "id": 470054,
     "aegisName": "Illusion_Leg_A-type_(Bound)",
-    "name": "Illusion Leg A-type (Bound)",
+    "name": "Illusion Leg A-type (Bound) [1]",
     "unidName": "Sandal",
     "resName": "Illusion_Leg_A",
     "description": "บู๊ตต่อสู้ A-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 200.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางกายภาพระยะไกล 5%\nเมื่อสวมใส่ร่วมกับ Illusion Armor A-type (Bound),\nATK + 5%\nเมื่อสวมใส่ร่วมกับ Illusion Armor B-type (Bound),\nASPD + 5%\n^ffffff_^000000\nประเภท: ^777777Shoes^000000  พลังป้องกัน: ^77777720^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316592,7 +316592,7 @@
   "470055": {
     "id": 470055,
     "aegisName": "Illusion_Leg_B-type_(Bound)",
-    "name": "Illusion Leg B-type (Bound)",
+    "name": "Illusion Leg B-type (Bound) [1]",
     "unidName": "Sandal",
     "resName": "Illusion_Leg_B",
     "description": "บู๊ตต่อสู้ B-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMSP + 200.\nทุก ๆ การอัพเกรด 2 ขั้น MSP + 20\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 5%\nเมื่อสวมใส่ร่วมกับ Illusion Armor A-type (Bound),\nMSP + 5%.\nเมื่อสวมใส่ร่วมกับ Illusion Armor B-type (Bound),\nMATK + 5%\n^ffffff_^000000\nประเภท: ^777777Shoes^000000  พลังป้องกัน: ^77777720^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316629,7 +316629,7 @@
   "450147": {
     "id": 450147,
     "aegisName": "Illusion_Armor_A-type_(Bound)",
-    "name": "Illusion Armor A-type (Bound)",
+    "name": "Illusion Armor A-type (Bound) [1]",
     "unidName": "Wooden Mail",
     "resName": "Illusion_Armor_A",
     "description": "ชุดเกราะต่อสู้ A-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nATK + 100.\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ASPD + 10%\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing A-type (Bound),\nATK + 50.\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing B-type (Bound),\nGlobal Cooldown - 10%\n^ffffff_^000000\nประเภท: ^777777Armor^000000  พลังป้องกัน: ^777777105^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316664,7 +316664,7 @@
   "450148": {
     "id": 450148,
     "aegisName": "Illusion_Armor_B-type_(Bound)",
-    "name": "Illusion Armor B-type (Bound)",
+    "name": "Illusion Armor B-type (Bound) [1]",
     "unidName": "Wooden Mail",
     "resName": "Illusion_Armor_B",
     "description": "ชุดเกราะต่อสู้ B-Type ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^000088ไม่สามารถอัพเกรดทั่วไปได้^000000\nMATK + 100.\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10.\nเมื่ออัพเกรดถึงขั้น 7 ลดระยะเวลาร่ายแบบแปรผัน 10%\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing A-type (Bound),\nASPD + 10%\nเมื่อสวมใส่ร่วมกับ Illusion Engine Wing B-type (Bound),\nMATK + 50.\n^ffffff_^000000\nประเภท: ^777777Armor^000000  พลังป้องกัน: ^777777105^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316699,7 +316699,7 @@
   "490072": {
     "id": 490072,
     "aegisName": "Illusion_Booster_R_(Bound)",
-    "name": "Illusion Booster R (Bound)",
+    "name": "Illusion Booster R (Bound) [1]",
     "unidName": "Ring",
     "resName": "Illusion_B_R",
     "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nATK + 5%.\n^ffffff_^000000\nประเภท: ^777777Accessory (Right)^000000 พลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316726,7 +316726,7 @@
   "490073": {
     "id": 490073,
     "aegisName": "Illusion_Booster_L_(Bound)",
-    "name": "Illusion Booster L (Bound)",
+    "name": "Illusion Booster L (Bound) [1]",
     "unidName": "Ring",
     "resName": "Illusion_B_L",
     "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nATK + 5%.\n^ffffff_^000000\nประเภท: ^777777Accessory (Left)^000000 \nพลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316753,7 +316753,7 @@
   "490074": {
     "id": 490074,
     "aegisName": "Illusion_Battle_Chip_R_(Bound)",
-    "name": "Illusion Battle Chip R (Bound)",
+    "name": "Illusion Battle Chip R (Bound) [1]",
     "unidName": "Ring",
     "resName": "Illusion_BC_R",
     "description": "ชิปสำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nMATK + 5%.\n^ffffff_^000000\nประเภท: ^777777Accessory (Right)^000000 พลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316780,7 +316780,7 @@
   "490075": {
     "id": 490075,
     "aegisName": "Illusion_Battle_Chip_L_(Bound)",
-    "name": "Illusion Battle Chip L (Bound)",
+    "name": "Illusion Battle Chip L (Bound) [1]",
     "unidName": "Ring",
     "resName": "Illusion_BC_L",
     "description": "ชิปสำหรับเสริมพลังต่อสู้ที่เกิดจากเทคโนโลยีของ Illusion\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n\nMATK + 5%\n^ffffff_^000000\nประเภท: ^777777Accessory (Left)^000000\nพลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^7777770^000000\nเลเวลที่ต้องการ: ^777777130^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
@@ -316807,7 +316807,7 @@
   "28107": {
     "id": 28107,
     "aegisName": "Vicious_Mind_Two-Handed_Axe",
-    "name": "Vicious Mind Two-Handed Axe",
+    "name": "Vicious Mind Two-Handed Axe [1]",
     "unidName": "Axe",
     "resName": "사념의투핸드액스",
     "description": "ขวานสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Two-Handed Axe^000000 โจมตี : ^777777250^000000\nน้ำหนัก : ^777777250^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman / อาชีพ Merchant ^000000",
@@ -316849,7 +316849,7 @@
   "28008": {
     "id": 28008,
     "aegisName": "Vicious_Mind_Katar",
-    "name": "Vicious Mind Katar",
+    "name": "Vicious Mind Katar [1]",
     "unidName": "Katar",
     "resName": "사념의카타르",
     "description": "กาตาร์ที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Katar^000000 โจมตี : ^777777180^000000\nน้ำหนัก : ^777777180^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Assassin^000000",
@@ -316890,7 +316890,7 @@
   "21016": {
     "id": 21016,
     "aegisName": "Vicious_Mind_Two-Handed_Sword",
-    "name": "Vicious Mind Two-Handed Sword",
+    "name": "Vicious Mind Two-Handed Sword [1]",
     "unidName": "Two-Handed Sword",
     "resName": "사념의투핸드소드",
     "description": "ดาบสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine)/2 (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Two-Handed Sword^000000 โจมตี : ^777777220^000000\nน้ำหนัก : ^777777220^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman^000000",
@@ -316947,7 +316947,7 @@
   "16041": {
     "id": 16041,
     "aegisName": "Vicious_Mind_Mace",
-    "name": "Vicious Mind Mace",
+    "name": "Vicious Mind Mace [1]",
     "unidName": "Mace",
     "resName": "사념의메이스",
     "description": "คทาที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Mace^000000 โจมตี : ^777777130^000000\nน้ำหนัก : ^777777130^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาขีพ Novice / อาชีพ Swordman / อาชีพ Acolyte / อาชีพ Merchant^000000",
@@ -316991,7 +316991,7 @@
   "13455": {
     "id": 13455,
     "aegisName": "Vicious_Mind_Sabre",
-    "name": "Vicious Mind Sabre",
+    "name": "Vicious Mind Sabre [1]",
     "unidName": "Sword",
     "resName": "사념의세이버",
     "description": "ดาบมือเดียวที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Sword^000000 โจมตี : ^777777135^000000\nน้ำหนัก : ^777777135^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Novice / อาชีพ Swordman / อาชีพ Merchant / อาชีพ Thief^000000",
@@ -317035,7 +317035,7 @@
   "13328": {
     "id": 13328,
     "aegisName": "Vicious_Mind_Huuma_Shuriken",
-    "name": "Vicious Mind Huuma Shuriken",
+    "name": "Vicious Mind Huuma Shuriken [1]",
     "unidName": "Huuma Wing Shuriken",
     "resName": "사념의풍마수리검",
     "description": "ดาวกระจายที่เต็มไปด้วยความคิดมุ่งร้าย\nMATK + 50\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine)/2 (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Huuma Shuriken^000000 โจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Ninja^000000",
@@ -317093,7 +317093,7 @@
   "13128": {
     "id": 13128,
     "aegisName": "Vicious_Mind_Revolver",
-    "name": "Vicious Mind Revolver",
+    "name": "Vicious Mind Revolver [1]",
     "unidName": "Revolver",
     "resName": "사념의리볼버",
     "description": "ปืนพกที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Gun^000000 โจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Gunslinger^000000",
@@ -317134,7 +317134,7 @@
   "2026": {
     "id": 2026,
     "aegisName": "Vicious_Mind_Staff",
-    "name": "Vicious Mind Staff",
+    "name": "Vicious Mind Staff [1]",
     "unidName": "Staff",
     "resName": "사념의스태프",
     "description": "ไม้เท้าสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nINT + 6, MATK + 200\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Two-Handed Staff^000000 โจมตี : ^777777100^000000\nน้ำหนัก : ^777777100^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Mage / Soul Linker^000000",
@@ -317180,7 +317180,7 @@
   "1800": {
     "id": 1800,
     "aegisName": "Vicious_Mind_Knuckle",
-    "name": "Vicious Mind Knuckle",
+    "name": "Vicious Mind Knuckle [1]",
     "unidName": "Claw",
     "resName": "사념의피스트",
     "description": "สนับมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Knuckle^000000 โจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Priest /อาชีพ Monk^000000",
@@ -317222,7 +317222,7 @@
   "1450": {
     "id": 1450,
     "aegisName": "Vicious_Mind_Lance",
-    "name": "Vicious Mind Lance",
+    "name": "Vicious Mind Lance [1]",
     "unidName": "Spear",
     "resName": "사념의랜스",
     "description": "หอกสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Two-Handed Spear^000000 โจมตี : ^777777225^000000\nน้ำหนัก : ^777777225^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman^000000",
@@ -317263,7 +317263,7 @@
   "1400": {
     "id": 1400,
     "aegisName": "Vicious_Mind_Spear",
-    "name": "Vicious Mind Spear",
+    "name": "Vicious Mind Spear [1]",
     "unidName": "Spear",
     "resName": "사념의스피어",
     "description": "หอกมือเดียวที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777One-Handed Spear^000000 โจมตี : ^777777140^000000\nน้ำหนัก : ^777777140^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman^000000",
@@ -317304,7 +317304,7 @@
   "22035": {
     "id": 22035,
     "aegisName": "Hero_Nepenthes_Boots",
-    "name": "Hero Nepenthes Boots",
+    "name": "Hero Nepenthes Boots [1]",
     "unidName": "Shoes",
     "resName": "용사네펜데스구두",
     "description": "รองเท้าที่ทำจากใบไม้ Nepenthes มีฤทธิ์ผ่อนคลายกล้ามเนื้อ\nลดเวลาในการร่ายแปรผันลง 10%\nเมื่ออัปเกรดถึง 8 จะลดลงเพิ่มอีก 5% หลังจากนั้นจะลดลงอีก 1% ทุกการอัปเกรดเลเวล)\nเมื่ออัปเกรดถึง 11 จะลดลงเพิ่มอีก 3% หลังจากนั้นจะลดลงอีก 3% ทุกครั้งที่อัปเกรดเลเวล (ทำได้จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777710^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
@@ -317337,7 +317337,7 @@
   "22036": {
     "id": 22036,
     "aegisName": "Heroic_Silver_Fox_Leather_Boots",
-    "name": "Heroic Silver Fox Leather Boots",
+    "name": "Heroic Silver Fox Leather Boots [1]",
     "unidName": "Shoes",
     "resName": "용사은빛여우부츠",
     "description": "Fox Fur ช่วยทำให้เดินอย่างปลอดภัย ส่วนที่เป็น Silver จะช่วยให้เดินได้เร็วขึ้น\nพลังโจมตีระยะไกล +5%\nเมื่ออัปเกรดถึง 8 จะเพิ่มพลังโจมตีระยะไกลอีก 1% ในทุกการอัปเกรดเลเวล (จะได้จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777715^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
@@ -317370,7 +317370,7 @@
   "22037": {
     "id": 22037,
     "aegisName": "Hero_Ungoliant_Boots",
-    "name": "Hero Ungoliant Boots",
+    "name": "Hero Ungoliant Boots [1]",
     "unidName": "Shoes",
     "resName": "용사운골리안트부츠",
     "description": "บูทที่ย้อมด้วยของเหลวจากตัว Ungoliant มีผลช่วยให้จิตใจปลอดโปร่ง และมีสมาธิ\nเมื่อใช้สกิล จะเสีย SP 5%\nหากอัปเกรดถึง 8 SP จะลดลงอีก 1% ในทุกการอัปเกรด (จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777710^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
@@ -317393,7 +317393,7 @@
   "15093": {
     "id": 15093,
     "aegisName": "Hero_Plate",
-    "name": "Hero Plate",
+    "name": "Hero Plate [1]",
     "unidName": "Armor",
     "resName": "용사의플레이트",
     "description": "MDEF +5\nMaxHP, MaxSP เพิ่ม 5%\nATK +10, MATK +10, HIT +10, FLEE +10\nพลังโจมตีของ Banishing Point เพิ่มขึ้น 10%\nพลังโจมตีของ Storm Blast เพิ่มขึ้น 10%\nเมื่อทำการโจมตีทางกายภาพ มีโอกาสต่ำที่จะเปิดใช้งานการฮีลอัตโนมัติ Lv 10 และ Stormgust Lv 10\nโอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777120^000000\nน้ำหน้ก : ^777777400^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Swordman คลาสสาม^000000",
@@ -317445,7 +317445,7 @@
   "15094": {
     "id": 15094,
     "aegisName": "Hero_Magic_Coat",
-    "name": "Hero Magic Coat",
+    "name": "Hero Magic Coat [1]",
     "unidName": "Clothes",
     "resName": "용사의매직코트",
     "description": "MaxHP, MaxSP เพิ่ม 5%\nMATK +10, FLEE +10\nเพิ่มพลังดาเมจของสกิล Crimson Rock และ Psychic Wave 10%\nหากอัปเกรดเลเวลเป็นเลขคี่ เวลาในการร่ายแปรผันจะเพิ่มขึ้น 20% และการร่ายจะไม่ถูกรบกวน\nหากอัปเกรดเลเวลเป็นเลขคู่ MDEF +1 และ เวลาในการร่ายแปรผันจะลดลง 1% ต่อทุกการอัพเกรดสองเลเวล\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777750^000000\nน้ำหน้ก : ^77777780^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Magician คลาสสาม^000000",
@@ -317488,7 +317488,7 @@
   "15095": {
     "id": 15095,
     "aegisName": "Hero_Judgement_Shawl",
-    "name": "Hero Judgement Shawl",
+    "name": "Hero Judgement Shawl [1]",
     "unidName": "Clothes",
     "resName": "용사의저지먼트숄",
     "description": "MaxHP, MaxSP +5%\nATK +10, MATK +10, HIT +10, FLEE +10\nเพิ่มการสร้างดาเมจของ Dragon Combo, Sky Blow, Earth Shaker และ Fallen Empire สกิล +10%\nเพิ่มการสร้างดาเมจของ Judex และ Adoramus สกิล +10%\nเมื่อทำการโจมตีทางเวทมนตร์ มีโอกาสใช้งานสกิล Lex Aeterna เลเวล 1 โดยอัตโนมัติ\nเมื่อทำการโจมตีทางกายภาพมีโอกาสเปิดใช้งานสกิล Kyrie Eleison เลเวล10 โดย อัตโนมัติ\nโอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777777^000000\nน้ำหน้ก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Acolyte คลาสสาม^000000",
@@ -317549,7 +317549,7 @@
   "15096": {
     "id": 15096,
     "aegisName": "Hero_Trade_Mail",
-    "name": "Hero Trade Mail",
+    "name": "Hero Trade Mail [1]",
     "unidName": "Armor",
     "resName": "용사의트레이드메일",
     "description": "MDEF +5\nMaxHP, MaxSP เพิ่ม 5%; ATK +10, MATK +10\nในกรณีของ Base STR 90 ขึ้นไป STR +1 ต่ออัปเกรด 2 เลเวล\nในกรณีของ INT 90 ขึ้นไป INT +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ VIT 90 ขึ้นไป VIT +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ AGI 90 ขึ้นไป AGI +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ DEX 90 ขึ้นไป DEX +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ LUK 90 ขึ้นไป LUK +1 ต่อการอัปเกรด 2 เลเวล\nในการโจมตีทางกายภาพระยะประชิด มีโอกาสที่จะทำให้เป้าหมายอยู่ในสถานะ Stun, Poison, Silence หรือ Curse\nAutocasting rate โอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777100^000000\nน้ำหน้ก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Merchant คลาสสาม^000000",
@@ -317661,7 +317661,7 @@
   "15098": {
     "id": 15098,
     "aegisName": "Hero_Target_Suit",
-    "name": "Hero Target Suit",
+    "name": "Hero Target Suit [1]",
     "unidName": "Clothes",
     "resName": "용사의타겟슈츠",
     "description": "MaxHP, MaxSP +5%\nAll Stats +1, ASPD +1; เพิ่มพลังดาเมจของการโจมตีกายภาพระยะไกล 3%\nเมื่อโจมตีทางกายภาพ มีโอกาสเปิดใช้งานสกิล Improve Concentration Lv 10\nเมื่อโจมตีทางกายภาพ มีโอกาสเปิดใช้งานสกิล Double Strafe Lv 10\nAutocasting rate โอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777760^000000\nน้ำหน้ก : ^77777720^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Archer คลาสสาม^000000",
@@ -317702,7 +317702,7 @@
   "28420": {
     "id": 28420,
     "aegisName": "Middle_Rabbit_Charm",
-    "name": "Middle Rabbit Charm",
+    "name": "Middle Rabbit Charm [1]",
     "unidName": "Accessory",
     "resName": "봉제인형",
     "description": "เครื่องรางรูปตุ๊กตากระต่ายแสนน่ารัก\nDEX + 2\nเมื่อสวมใส่ควบคู่กับ Fresh Grass Necklace, Luxury Doram Manteau, Luxury Doram Shoes, Luxury Doram Suit\nMHP +25%, MSP +6%, พลังโจมตีของสกิล Lunatic Carrot Beat +150%\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -317738,7 +317738,7 @@
   "28417": {
     "id": 28417,
     "aegisName": "Middle_Leaf_Charm",
-    "name": "Middle Leaf Charm",
+    "name": "Middle Leaf Charm [1]",
     "unidName": "Accessory",
     "resName": "구약",
     "description": "เครื่องรางรูปใบต้น Silvervine\nINT + 2\nเมื่อสวมใส่ควบคู่กับ Charm Grass Necklace, Luxury Doram Manteau, Luxury Doram Shoes, Luxury Doram Suit\nMHP +15%, MSP +15%, พลังโจมตีของสกิล Catnip Meteor +150%\n\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -317774,7 +317774,7 @@
   "28414": {
     "id": 28414,
     "aegisName": "Middle_Saurel_Charm",
-    "name": "Middle Saurel Charm",
+    "name": "Middle Saurel Charm [1]",
     "unidName": "Accessory",
     "resName": "전갱이",
     "description": "เครื่องรางที่ทำออกมาเหมือน Saurel จริง ๆ\nVIT + 2\nเมื่อสวมใส่ควบคู่กับ Pretty Grass Necklace, Luxury Doram Manteau, Luxury Doram Shoes, Luxury Doram Suit\nMHP +20%, MSP +10%, เพิ่มความแรงสกิล Heal +20%, สามารถใช้ Heal เลเวล 7\n\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -317807,7 +317807,7 @@
   "22084": {
     "id": 22084,
     "aegisName": "Luxury_Doram_Shoes",
-    "name": "Luxury Doram Shoes",
+    "name": "Luxury Doram Shoes [1]",
     "unidName": "Shoes",
     "resName": "도람슈즈",
     "description": "รองเท้าพิเศษที่ออกแบบมาเพื่อให้พอดีกับเท้าเล็ก ๆ ของ Doram\nMHP + 300, MSP + 100\nความเร็วในการฟื้นฟู HP + 20% ความเร็วในการฟื้นฟู SP + 20% ทุก ๆ การอัพเกรด 3 ขั้น  \nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777730^000000\nน้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -317837,7 +317837,7 @@
   "20789": {
     "id": 20789,
     "aegisName": "Luxury_Doram_Manteau",
-    "name": "Luxury Doram Manteau",
+    "name": "Luxury Doram Manteau [1]",
     "unidName": "Garment",
     "resName": "도람망토",
     "description": "เสื้อคลุมสุดหรูมีลวดลายที่เป็นที่นิยมของ Doram\nFLEE + 7 ต้านทานธาตุ Neutral 3%\nPerfect Dodge + 1, LUK + 1 ทุก ๆ การอัพเกรด 3 ขั้น  \nประเภท : ^777777Garment^000000 ป้องกัน : ^77777725^000000\nน้ำหนัก : ^77777740^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -317870,7 +317870,7 @@
   "15129": {
     "id": 15129,
     "aegisName": "Luxury_Doram_Suit",
-    "name": "Luxury Doram Suit",
+    "name": "Luxury Doram Suit [1]",
     "unidName": "Armor",
     "resName": "도람옷",
     "description": "เสื้อผ้าสุดหรูใส่สบายสุดประณีตที่ Doram ชื่นชอบ\nMHP + 10%, MSP + 10%\nทุก ๆ ขั้นอัพเกรด 2 เพิ่มค่า DEX + 1, INT + 1\nเมื่อสวมใส่ควบคู่กับ Luxury Doram Suit, Luxury Doram Shoes, Luxury Doram Manteau\nMHP + 3000, ไม่ถูกขัดจังหวะขณะร่าย\nFixed Cast Time ลดลง 20% (Fixed Cast Time ลดลงเพิ่มเติมตามผลรวมขั้นอัพเกรด ของ Luxury Doram Suit, Luxury Doram Shoes, Luxury Doram Manteau)\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777100^000000\nน้ำหนัก : ^77777780^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777Doram^000000",
@@ -317912,7 +317912,7 @@
   "21007": {
     "id": 21007,
     "aegisName": "Heavy_Sword",
-    "name": "Heavy Sword",
+    "name": "Heavy Sword [1]",
     "unidName": "Two Hands Sword",
     "resName": "카츠발게르",
     "description": "ดาบยาวที่มีรอยบิ่นเล็กๆ ดูเหมือนผ่านการใช้งานมา\nอย่างยาวนาน\nมีตัวอักษรสลักไว้\n\"-The sword of Richard.R.Grants- It would be remebered with many heros\"\nSTR + 20\nประเภท : ^777777Two Hands Sword^000000 พลังโจมตี : ^777777330^000000\nน้ำหนัก : ^777777250^000000\nอาวุธ Lv. : ^7777771^000000\nต้องการ Lv. : ^777777150^000000\nอาชีพ : ^777777Knight/Crusader Cls^000000",
@@ -317940,7 +317940,7 @@
   "2022": {
     "id": 2022,
     "aegisName": "Staff_Of_Geffen",
-    "name": "Staff Of Geffen",
+    "name": "Staff Of Geffen [1]",
     "unidName": "Staff",
     "resName": "위자드리스태프",
     "description": "ดูเหมือนจะเป็นของเก่า เพระาเห็นผุ่นเกาะหนา แต่กลับรู้สึกถึงหลังเวทอันรุนแรงแผ่ออกมา มีอักษรโบราณสลักอยู่บนด้ามจับที่ทำด้วยไม้\n\"Big magician of Gefen Tower, Heine.F.Catherine\"\nINT + 20, MATK + 300\nประเภท : ^777777Two Hands Staff^000000\nพลังโจมตี : ^777777100^000000\nน้ำหนัก : ^777777100^000000\nอาวุธ Lv. : ^7777771^000000\nต้องการ Lv. : ^777777150^000000\nอาชีพ : ^777777High Wizard Cls^000000",
@@ -317970,7 +317970,7 @@
   "15066": {
     "id": 15066,
     "aegisName": "Engraved_Armor",
-    "name": "Engraved Armor",
+    "name": "Engraved Armor [1]",
     "unidName": "Armor",
     "resName": "풀플레이트아머",
     "description": "เกราะที่แต่งลวยลายด้วย\nเพอริดอท ดูใช้งานได้ดี ถ้าไม่มีฝุ่น\n\"Twilight Knightage, Walter.R.Stern\"\nMDEF + 25\nประเภท : ^777777Armor^000000 พลังป้องกัน : ^777777120^000000\nน้ำหนัก : ^777777300^000000\nต้องการ Lv. : ^777777150^000000\nอาชีพ : ^777777Swordman Cls^000000",
@@ -317991,6 +317991,471 @@
     "script": {
       "mdef": [
         "25"
+      ]
+    }
+  },
+  "13199": {
+    "id": 13199,
+    "aegisName": "Tempest",
+    "name": "Tempest [1]",
+    "unidName": "Gatling Gun",
+    "resName": "템페스트",
+    "description": "เป็นปืนกลที่ยอดเยี่ยม ปล่อยกระสุนออกมาราวกับพายุอย่างทรงพลัง\nความแม่นยำ -25 CRIT +10% / พลังดาเมจจากการโจมตีระยะไกล +20%\nประเภท : ^777777Gatling Gun^000000\nพลังโจมตี : ^777777250^000000\nน้ำหนัก : ^777777250^000000\nเลเวลของอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 275,
+    "itemLevel": 4,
+    "attack": 250,
+    "defense": null,
+    "weight": 250,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "-25"
+      ],
+      "cri": [
+        "10"
+      ],
+      "range": [
+        "20"
+      ]
+    }
+  },
+  "13198": {
+    "id": 13198,
+    "aegisName": "Tempest",
+    "name": "Tempest",
+    "unidName": "Gatling Gun",
+    "resName": "템페스트",
+    "description": "เป็นปืนกลที่ยอดเยี่ยม ปล่อยกระสุนออกมาราวกับพายุอย่างทรงพลัง\nความแม่นยำ -25 CRIT +10% / พลังดาเมจจากการโจมตีระยะไกล +20%\nประเภท : ^777777Gatling Gun^000000\nพลังโจมตี : ^777777250^000000\nน้ำหนัก : ^777777250^000000\nเลเวลของอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 275,
+    "itemLevel": 4,
+    "attack": 250,
+    "defense": null,
+    "weight": 250,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "-25"
+      ],
+      "cri": [
+        "10"
+      ],
+      "range": [
+        "20"
+      ]
+    }
+  },
+  "13196": {
+    "id": 13196,
+    "aegisName": "Peace_Breaker",
+    "name": "Peace Breaker [1]",
+    "unidName": "Shotgun",
+    "resName": "피스브레이커",
+    "description": "ปืนลูกซองกึ่งอัตโนมัติ เพิ่มความปลอดภัย และลดการยิงแบบกระจัดกระจายเมื่อเทียบกับปืนลูกซองอื่น\nโจมตี Flasher\nความแม่นยำ -25 ความเร็วโจมตี +25%\nประเภท : ^777777Shotgun^000000\nพลังโจมตี : ^777777250^000000\nน้ำหนัก : ^777777140^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 276,
+    "itemLevel": 3,
+    "attack": 250,
+    "defense": null,
+    "weight": 140,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "-25"
+      ],
+      "aspdPercent": [
+        "25"
+      ]
+    }
+  },
+  "13194": {
+    "id": 13194,
+    "aegisName": "Peace_Breaker",
+    "name": "Peace Breaker",
+    "unidName": "Shotgun",
+    "resName": "피스브레이커",
+    "description": "ปืนลูกซองกึ่งอัตโนมัติ เพิ่มความปลอดภัย และลดการยิงแบบกระจัดกระจายเมื่อเทียบกับปืนลูกซองอื่น\nโจมตี Flasher\nความแม่นยำ -25 ความเร็วโจมตี +25%\nประเภท : ^777777Shotgun^000000\nพลังโจมตี : ^777777250^000000\nน้ำหนัก : ^777777140^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 276,
+    "itemLevel": 3,
+    "attack": 250,
+    "defense": null,
+    "weight": 140,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "-25"
+      ],
+      "aspdPercent": [
+        "25"
+      ]
+    }
+  },
+  "13195": {
+    "id": 13195,
+    "aegisName": "RAG203",
+    "name": "RAG203",
+    "unidName": "Rifle",
+    "resName": "RAG203",
+    "description": "ปืนไรเฟิลดัดแปลง เพิ่มความพิเศษให้กระสุนทุกลูก ทำให้เป้าหมายดาเมจมากขึ้นแต่ก็เพิ่มดีเลย์เมื่อจะยิงนัดต่อไป\nความแม่นยำ +10 Critical +15%\nเมื่อโจมตี มีโอกาสต่ำในการเปิดใช้ Decrease AGI Lv.1\nประเภท : ^777777Rifle^000000\nพลังโจมตี : ^777777260^000000\nน้ำหนัก : ^777777130^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 274,
+    "itemLevel": 3,
+    "attack": 260,
+    "defense": null,
+    "weight": 130,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "10"
+      ],
+      "cri": [
+        "15"
+      ]
+    }
+  },
+  "13190": {
+    "id": 13190,
+    "aegisName": "RAG203",
+    "name": "RAG203 [1]",
+    "unidName": "Rifle",
+    "resName": "RAG203",
+    "description": "ปืนไรเฟิลดัดแปลง เพิ่มความพิเศษให้กระสุนทุกลูก ทำให้เป้าหมายดาเมจมากขึ้นแต่ก็เพิ่มดีเลย์เมื่อจะยิงนัดต่อไป\nความแม่นยำ +10 Critical +15%\nเมื่อโจมตี มีโอกาสต่ำในการเปิดใช้ Decrease AGI Lv.1\nประเภท : ^777777Rifle^000000\nพลังโจมตี : ^777777260^000000\nน้ำหนัก : ^777777130^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 274,
+    "itemLevel": 3,
+    "attack": 260,
+    "defense": null,
+    "weight": 130,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "10"
+      ],
+      "cri": [
+        "15"
+      ]
+    }
+  },
+  "13124": {
+    "id": 13124,
+    "aegisName": "Altea_&_Ares",
+    "name": "Altea & Ares [1]",
+    "unidName": "Revolver",
+    "resName": "알테어_아레스",
+    "description": "ปืนพกสเปคสูง มีประสิทธิภาพเกินคาดเดา\nความแม่นยำ +5 After Cast Delay +10%\nพลังโจมตีระยะไกล +30%\nประเภท : ^777777Revolver^000000\nพลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777100^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 273,
+    "itemLevel": 3,
+    "attack": 200,
+    "defense": null,
+    "weight": 100,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "5"
+      ],
+      "acd": [
+        "-10"
+      ],
+      "range": [
+        "30"
+      ]
+    }
+  },
+  "13122": {
+    "id": 13122,
+    "aegisName": "Altea_&_Ares",
+    "name": "Altea & Ares",
+    "unidName": "Revolver",
+    "resName": "알테어_아레스",
+    "description": "ปืนพกสเปคสูง มีประสิทธิภาพเกินคาดเดา\nความแม่นยำ +5 After Cast Delay +10%\nพลังโจมตีระยะไกล +30%\nประเภท : ^777777Revolver^000000\nพลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777100^000000\nเลเวลของอาวุธ : ^7777773^000000\nเลเวลที่ต้องการ : ^777777140^000000\nอาชีพที่ใส่ได้ : ^777777เฉพาะ Rebellion เท่านั้น^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 273,
+    "itemLevel": 3,
+    "attack": 200,
+    "defense": null,
+    "weight": 100,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Rebellion"
+    ],
+    "script": {
+      "hit": [
+        "5"
+      ],
+      "acd": [
+        "-10"
+      ],
+      "range": [
+        "30"
+      ]
+    }
+  },
+  "1490": {
+    "id": 1490,
+    "aegisName": "Giant_Lance",
+    "name": "Giant Lance",
+    "unidName": "Spear",
+    "resName": "기간트랜스",
+    "description": "หอกขนาดเล็กของยักษ์ที่เป็นผู้พิทักษ์ในวัดโบราณ ไม่มีมนุษย์คนใดสัมผัสได้ถึงพลังที่แท้จริง\nASPD - 10, เมื่อถอดอุปกรณ์จะเสีย SP - 600\nเพิ่ม delay ของ skill Clashing Spiral 20 วินาทีเมื่อใช้งาน\nเมื่อมี STR พื้นฐานเท่ากับ 120 จะได้รับ ATK เพิ่ม 300\nประเภท : ^777777Two Handed Spear^000000 พลังโจมตี : ^77777720^000000\nน้ำหนัก : ^7777772000^000000\nอาวุธ Lv : ^7777774^000000\nLv ที่ต้องการ. : ^777777140^000000\nอาชีพ : ^777777Rune Knight^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 260,
+    "itemLevel": 4,
+    "attack": 20,
+    "defense": null,
+    "weight": 2000,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "RuneKnight"
+    ],
+    "script": {
+      "aspdPercent": [
+        "-10"
+      ],
+      "atk": [
+        "str:120===300"
+      ]
+    }
+  },
+  "2162": {
+    "id": 2162,
+    "aegisName": "Bible_Of_Promise2",
+    "name": "Bible Of Promise2 [1]",
+    "unidName": "Book",
+    "resName": "약속의성서2권",
+    "description": "คัมภีร์โบราณแห่งบทสวดอันศักดิ์สิทธิ์ที่ถูกส่งลงมายังโบสถ์\nMdef +5, สามารถใช้ Skill Odin's Power Lv 2 ได้ ซึ่งจะเพิ่มค่า Atk และ Matk โดยที่จะถูกลด def ลง 100 และ Mdef 20\nเพิ่มความสามารถให้กับ Skill Heal , Sanctuary และ Potion Pitcher แรงขึ้น 5%\nประเภท : ^777777Shield^000000 ป้องกัน : ^77777720^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^777777140^000000\nอาชีพ : ^777777Archbishop^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 514,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 20,
+    "weight": 50,
+    "requiredLevel": 140,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "ArchBishop"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "2190": {
+    "id": 2190,
+    "aegisName": "Ancient_Shield_Of_Aeon",
+    "name": "Ancient Shield Of Aeon [1]",
+    "unidName": "Guard",
+    "resName": "칼라삭",
+    "description": "โล่ที่ทำขึ้นเป็นเกียรติให้กับนักรบแห่ง Asgard ที่ล้มตายไป\nMHP + 500, MSP + 50\nป้องกันทุกธาตุ 10%\nถ้าอัพเกรดถึง 14 หรือมากกว่าจะสามารถใช้ Stone Curse Level 5 ได้\nประเภท : ^777777Shield^000000 พลังป้องกัน : ^7777775^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^777777130^000000\nอาชีพ : ^7777773rd Job Cls เท่านั้น^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 514,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 20,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "hp": [
+        "500"
+      ],
+      "sp": [
+        "50"
+      ]
+    }
+  },
+  "2894": {
+    "id": 2894,
+    "aegisName": "Glove_Of_Shura",
+    "name": "Glove Of Shura",
+    "unidName": "Glove Of Shura",
+    "resName": "수라의장갑",
+    "description": "Str +5, MaxSP +6%, MaxHP - 6%\nถ้ามี Str 120 จะเพิ่มพลังโจมตี 30\nประเภท : ^777777Accessory^000000\nป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777740^000000\nLv ที่ต้องการ : ^777777130^000000\nอาชีพ : ^777777Sura^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 40,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Sura"
+    ],
+    "script": {
+      "str": [
+        "5"
+      ],
+      "spPercent": [
+        "6"
+      ],
+      "hpPercent": [
+        "-6"
+      ],
+      "atk": [
+        "str:120===30"
+      ]
+    }
+  },
+  "2989": {
+    "id": 2989,
+    "aegisName": "Floral_Bracelet_Of_Igu",
+    "name": "Floral Bracelet Of Igu [1]",
+    "unidName": "Accessory",
+    "resName": "아이구의꽃장식팔찌",
+    "description": "IGU's flower bracelet\nเวลาร่ายแปรผันของสกิลทั้งหมดลดลง 25%\nประเภท : ^777777Accessory^000000\nป้องกัน : ^7777770^000000\nน้ำหน้ก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777130^000000\nติดตั้ง: ^777777Wanderer^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Wanderer"
+    ],
+    "script": {
+      "vct": [
+        "25"
+      ]
+    }
+  },
+  "2990": {
+    "id": 2990,
+    "aegisName": "Pendant_of_Harmony",
+    "name": "Pendant of Harmony",
+    "unidName": "Accessory",
+    "resName": "펜던트오브하모니",
+    "description": "Soul of Pendant\nMATK + 6%\nฟื้นฟู HP และ SP ตามธรรมชาติอย่างละ +50%\nต้านทานธาตุ Holy +5%\nAuto Spell Renovatio เลเวล 1 จะเปิดใช้งานเมื่อทำการโจมตีกายภาพ\nSanctuary เลเวล 3 จะเปิดใช้งานเมื่อโดนโจมตีกายภาพ\nSTR – 5\nเมื่อใส่คู่กับ Pendant of Chaos: All Stats +5 และ\nAuto Spell Maelstrom เลเวล 1 จะเปิดใช้งานเมื่อถูกโจมตีเวทย์\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหน้ก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777130^000000\nติดตั้ง: ^777777กลุ่มอาชีพคลาสสามเท่านั้น^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "matkPercent": [
+        "6"
+      ],
+      "str": [
+        "-5"
+      ],
+      "allStatus": [
+        "EQUIP[Pendant of Chaos]===5"
+      ]
+    }
+  },
+  "2991": {
+    "id": 2991,
+    "aegisName": "Pendant_of_Chaos",
+    "name": "Pendant of Chaos",
+    "unidName": "Accessory",
+    "resName": "펜던트오브카오스",
+    "description": "Pendant of Chaos\nเพิ่ม Damage ทางกายภาพต่อศัตรูทุกประเภท 6%\nความต้านทานธาตุ Shadow +5%\nเพิ่มความต้านทานต่อสถานะ Confuse\nเพิ่มโอกาสทำให้เป้าหมายเกิดสถานะสับสน เมื่อโจมตีทางกายภาพ\nเมื่อโดนโจมตีทางกายภาพ จะเพิ่มโอกาสทำให้ศัตรูในรัศมี 11x11 AoE เกิดสถานะสับสน\nINT -5\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหน้ก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777130^000000\nติดตั้ง: ^777777กลุ่มอาชีพคลาสสามเท่านั้น^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Only 3rd Cls"
+    ],
+    "script": {
+      "p_race_all": [
+        "6"
+      ],
+      "int": [
+        "-5"
       ]
     }
   }
