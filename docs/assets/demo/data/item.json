@@ -319458,5 +319458,1676 @@
         "500"
       ]
     }
+  },
+  "28481": {
+    "id": 28481,
+    "aegisName": "Recovery_Eden_Group_Ring_V",
+    "name": "Recovery Eden Group Ring V",
+    "unidName": "Accessory",
+    "resName": "낙원단반지2",
+    "description": "แหวนแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nเพิ่มปริมาณการรักษาของตนเอง +5%, สามารถใช้ Heal Lv. 1 ได้\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace V, Awakening Eden Group Boots V\nลดเวลาร่ายสกิล 8%, ลดสกิลดีเลย์ 8%, EXP ที่ได้รับ +2%, เพิ่มความเร็วเคลื่อนที่\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace V, Awakening Eden Group Uniform V\nMATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%, การร่ายสกิลจะไม่ถูกหยุด\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "EQUIP[Recovery Eden Group Necklece V&&Awakening Eden Group Boots V]===8"
+      ],
+      "acd": [
+        "EQUIP[Recovery Eden Group Necklece V&&Awakening Eden Group Boots V]===8"
+      ],
+      "matk": [
+        "EQUIP[Recovery Eden Group Necklece V&&Awakening Eden Group Uniform V]===50"
+      ]
+    }
+  },
+  "28482": {
+    "id": 28482,
+    "aegisName": "Recovery_Eden_Group_Necklece_V",
+    "name": "Recovery Eden Group Necklece V",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이2",
+    "description": "สร้อยคอแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nVIT +4, สามารถใช้ Teleport Lv. 1 ได้\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "4"
+      ]
+    }
+  },
+  "28471": {
+    "id": 28471,
+    "aegisName": "DEX_Eden_Group_Ring_V",
+    "name": "DEX Eden Group Ring V",
+    "unidName": "Accessory",
+    "resName": "낙원단반지2",
+    "description": "แหวนแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nพลังโจมตีทางกายภาพระยะไกล +4%, สามารถใช้ Heal Lv. 1 ได้\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace V, Awakening Eden Group Boots V\nเพิ่มความเร็วโจมตี 10%, HIT +10, EXP ที่ได้รับ +2%, เพิ่มความเร็วเคลื่อนที่\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace V, Awakening Eden Group Uniform V\nATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%, การร่ายสกิลไม่ถูกหยุด\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "range": [
+        "4"
+      ],
+      "aspdPercent": [
+        "EQUIP[DEX Eden Group Necklace V&&Awakening Eden Group Boots V]===10"
+      ],
+      "hit": [
+        "EQUIP[DEX Eden Group Necklace V&&Awakening Eden Group Boots V]===10"
+      ],
+      "atk": [
+        "EQUIP[DEX Eden Group Necklace V&&Awakening Eden Group Uniform V]===50"
+      ]
+    }
+  },
+  "28472": {
+    "id": 28472,
+    "aegisName": "DEX_Eden_Group_Necklace_V",
+    "name": "DEX Eden Group Necklace V",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이2",
+    "description": "สร้อยแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nDEX +4, สามารถใช้ Teleport Lv. 1 ได้\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "4"
+      ]
+    }
+  },
+  "28461": {
+    "id": 28461,
+    "aegisName": "Magical_Eden_Group_Ring_V",
+    "name": "Magical Eden Group Ring V",
+    "unidName": "Accessory",
+    "resName": "낙원단반지2",
+    "description": "แหวนแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nMATK +5%, สามารถใช้ Heal Lv. 1 ได้\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace V, Awakening Eden Group Boots V\nลดเวลาร่ายสกิล 8%, ลดสกิลดีเลย์ 8%, EXP ที่ได้รับ +2%, เพิ่มความเร็วเคลื่อนที่\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace V, Awakening Eden Group Uniform V\nMATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%, การร่ายสกิลไม่ถูกหยุด\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "5"
+      ],
+      "vct": [
+        "EQUIP[Magical Eden Group Necklace V&&Awakening Eden Group Boots V]===8"
+      ],
+      "acd": [
+        "EQUIP[Magical Eden Group Necklace V&&Awakening Eden Group Boots V]===8"
+      ],
+      "matk": [
+        "EQUIP[Magical Eden Group Necklace V&&Awakening Eden Group Uniform V]===50"
+      ]
+    }
+  },
+  "28462": {
+    "id": 28462,
+    "aegisName": "Magical_Eden_Group_Necklace_V",
+    "name": "Magical Eden Group Necklace V",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이2",
+    "description": "สร้อยคอที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nINT +4, สามารถใช้ Teleport Lv. 1 ได้\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "4"
+      ]
+    }
+  },
+  "28451": {
+    "id": 28451,
+    "aegisName": "ATK_Eden_Group_Ring_V",
+    "name": "ATK Eden Group Ring V",
+    "unidName": "Accessory",
+    "resName": "낙원단반지2",
+    "description": "แหวนแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nATK +5%, สามารถใช้ Heal Lv. 1 ได้\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace V, Awakening Eden Group Boots V\nเพิ่มความเร็วโจมตี 10%, HIT +10, EXP ที่ได้รับ +2%, เพิ่มความเร็วเคลื่อนที่\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace V, Awakening Eden Group Uniform V\nATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%, การร่ายสกิลไม่ถูกหยุด\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "aspdPercent": [
+        "EQUIP[ATK Eden Group Necklace V&&Awakening Eden Group Boots V]===10"
+      ],
+      "hit": [
+        "EQUIP[ATK Eden Group Necklace V&&Awakening Eden Group Boots V]===10"
+      ],
+      "atk": [
+        "EQUIP[ATK Eden Group Necklace V&&Awakening Eden Group Uniform V]===50"
+      ]
+    }
+  },
+  "28452": {
+    "id": 28452,
+    "aegisName": "ATK_Eden_Group_Necklace_V",
+    "name": "ATK Eden Group Necklace V",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이2",
+    "description": "สร้อยคอแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้สมบูรณ์แบบแห่ง Eden Group\nSTR +4. สามารถใช้ Teleport Lv. 1 ได้\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "4"
+      ]
+    }
+  },
+  "22126": {
+    "id": 22126,
+    "aegisName": "Awakening_Eden_Group_Boots_V",
+    "name": "Awakening Eden Group Boots V",
+    "unidName": "Shoes",
+    "resName": "낙원단부츠2",
+    "description": "รองเท้าที่มีเพียง Eden Group Member ผู้สมบูรณ์แบบเท่านั้นที่จะได้รับ เป็นรองเท้าที่เสริมความทนทานและดีไซน์เข้าไปทำให้เหมาะแก่การผจญภัยเป็นที่สุด\nALL Status +2, ความเร็วในการฟื้นฟู HP +40%, ความเร็วในการฟื้นฟู SP +20%, ปริมาณการใช้ SP ลดลง 5%\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777730^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 30,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "2"
+      ]
+    }
+  },
+  "20825": {
+    "id": 20825,
+    "aegisName": "Awakening_Eden_Group_Manteau_III",
+    "name": "Awakening Eden Group Manteau III",
+    "unidName": "Garment",
+    "resName": "낙원단망토2",
+    "description": "ผ้าคลุมที่มีเพียง Eden Group Member ผู้สมบูรณ์แบบเท่านั้นที่จะได้รับ มีความสมบูรณ์พร้อมทั้งด้านการใช้งานและดีไซน์สุดเก๋ไก๋\nป้องกันการโจมตีธาตุทั้งหมด +10%, Flee+12, MHP +1000, Perfect Dodge +2.\nเมื่ออัพเกรดตั้งแต่ 7 ขึ้นไป\nป้องกันธาตุ Neutral +5%\nเมื่ออัพเกรดตั้งแต่ 9 ขึ้นไป\nสามารถใช้ Greed Lv. 1 ได้\nประเภท : ^777777Garment^000000 ป้องกัน : ^77777730^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 30,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "12"
+      ],
+      "hp": [
+        "1000"
+      ],
+      "perfectDodge": [
+        "2"
+      ]
+    }
+  },
+  "19165": {
+    "id": 19165,
+    "aegisName": "Awakening_Eden_Group_Hat_II",
+    "name": "Awakening Eden Group Hat II [1]",
+    "unidName": "Hat",
+    "resName": "낙원단모자160",
+    "description": "หมวกที่มีเพียง Eden Group Member ผู้สมบูรณ์แบบเท่านั้นจะได้รับ แสดงลักษณะเฉพาะของ Eden Group Member ไว้ด้วยการผสมผสานทั้งดีไซน์และเทคนิกไว้ในหนึ่งเดียว\nเมื่อโจมตีกายภาพ มีโอกาสสูงในการเพิ่ม ATK +30 เป็นระยะเวลา 5 วินาที\nเมื่อโจมตีเวท มีโอกาสสูงในการเพิ่ม MATK +30 เป็นระยะเวลา 5 วินาที\nเมื่ออัพเกรดตั้งแต่ 7 ขึ้นไป\nATK +15, MATK +15.\nเมื่ออัพเกรดตั้งแต่ 9 ขึ้นไป\nALL Status +2.\nเมื่ออัพเกรดตั้งแต่ 12 ขึ้นไป\nฟื้นฟู HP 2% ทุก 10 วินาที, ฟื้นฟู SP 1% ทุก 10 วินาที\nประเภท : ^777777Helm^000000 ป้องกัน : ^77777710^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "7===15"
+      ],
+      "matk": [
+        "7===15"
+      ],
+      "allStatus": [
+        "9===2"
+      ],
+      "chance__atk": [
+        "30"
+      ],
+      "chance__matk": [
+        "30"
+      ]
+    }
+  },
+  "15185": {
+    "id": 15185,
+    "aegisName": "Awakening_Eden_Group_Uniform_V",
+    "name": "Awakening Eden Group Uniform V",
+    "unidName": "Armor",
+    "resName": "낙원단갑옷2",
+    "description": "เครื่องแบบที่มีเพียง Eden Group Member ผู้สมบูรณ์แบบเท่านั้นที่จะได้รับ จัดเตรียมไว้หลายขนาดและมีคุณสมบัติกันน้ำกันเปื้อนด้วย\nALL Status +2 MHP +1500, MSP +150, MDEF +15, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777100^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777160^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 100,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "2"
+      ],
+      "hp": [
+        "1500"
+      ],
+      "sp": [
+        "150"
+      ],
+      "mdef": [
+        "15"
+      ]
+    }
+  },
+  "28443": {
+    "id": 28443,
+    "aegisName": "ATK_Eden_Group_Ring_I",
+    "name": "ATK Eden Group Ring I",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nATK +2%.\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace I, Awakening Eden Group Boots I\nเพิ่มความเร็วโจมตี 4%, HIT +4,\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace I, Awakening Eden Group Uniform I\nATK +20, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +2%\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "2"
+      ],
+      "aspdPercent": [
+        "EQUIP[ATK Eden Group Necklace I&&Awakening Eden Group Boots I]===4"
+      ],
+      "hit": [
+        "EQUIP[ATK Eden Group Necklace I&&Awakening Eden Group Boots I]===4"
+      ],
+      "atk": [
+        "EQUIP[ATK Eden Group Necklace I&&Awakening Eden Group Uniform I]===20"
+      ]
+    }
+  },
+  "28444": {
+    "id": 28444,
+    "aegisName": "ATK_Eden_Group_Necklace_I",
+    "name": "ATK Eden Group Necklace I",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nSTR +1.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "28445": {
+    "id": 28445,
+    "aegisName": "ATK_Eden_Group_Ring_II",
+    "name": "ATK Eden Group Ring II",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nATK +3%.\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace II, Awakening Eden Group Boots II\nเพิ่มความเร็วโจมตี 8%, HIT +8.\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace II, Awakening Eden Group Uniform II\nATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "3"
+      ],
+      "aspdPercent": [
+        "EQUIP[ATK Eden Group Necklace II&&Awakening Eden Group Boots II]===8"
+      ],
+      "hit": [
+        "EQUIP[ATK Eden Group Necklace II&&Awakening Eden Group Boots II]===8"
+      ],
+      "atk": [
+        "EQUIP[ATK Eden Group Necklace II&&Awakening Eden Group Uniform II]===40"
+      ]
+    }
+  },
+  "28446": {
+    "id": 28446,
+    "aegisName": "ATK_Eden_Group_Necklace_II",
+    "name": "ATK Eden Group Necklace II",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nSTR +2.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ]
+    }
+  },
+  "28447": {
+    "id": 28447,
+    "aegisName": "ATK_Eden_Group_Ring_III",
+    "name": "ATK Eden Group Ring III",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนที่ Eden Group\nATK +4%.\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace III, Awakening Eden Group Boots III\nเพิ่มความเร็วโจมตี 8%, HIT +8, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace III, Awakening Eden Group Uniform III\nATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "4"
+      ],
+      "aspdPercent": [
+        "EQUIP[ATK Eden Group Necklace III&&Awakening Eden Group Boots III]===8"
+      ],
+      "hit": [
+        "EQUIP[ATK Eden Group Necklace III&&Awakening Eden Group Boots III]===8"
+      ],
+      "atk": [
+        "EQUIP[ATK Eden Group Necklace III&&Awakening Eden Group Uniform III]===40"
+      ]
+    }
+  },
+  "28448": {
+    "id": 28448,
+    "aegisName": "ATK_Eden_Group_Necklace_III",
+    "name": "ATK Eden Group Necklace III",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนที่ Eden Group\nSTR +3.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "3"
+      ]
+    }
+  },
+  "28449": {
+    "id": 28449,
+    "aegisName": "ATK_Eden_Group_Ring_IV",
+    "name": "ATK Eden Group Ring IV",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nATK +5%.\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace IV, Awakening Eden Group Boots IV\nเพิ่มความเร็วโจมตี 10%, HIT +10, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ ATK Eden Group Necklace IV, Awakening Eden Group Uniform IV\nATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "aspdPercent": [
+        "EQUIP[ATK Eden Group Necklace IV&&Awakening Eden Group Boots IV]===10"
+      ],
+      "hit": [
+        "EQUIP[ATK Eden Group Necklace IV&&Awakening Eden Group Boots IV]===10"
+      ],
+      "atk": [
+        "EQUIP[ATK Eden Group Necklace IV&&Awakening Eden Group Uniform IV]===50"
+      ]
+    }
+  },
+  "28450": {
+    "id": 28450,
+    "aegisName": "ATK_Eden_Group_Necklace_IV",
+    "name": "ATK Eden Group Necklace IV",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งพลังที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nSTR +4.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "4"
+      ]
+    }
+  },
+  "28453": {
+    "id": 28453,
+    "aegisName": "Magical_Eden_Group_Ring_I",
+    "name": "Magical Eden Group Ring I",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nMATK +2%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace I, Awakening Eden Group Boots I\nลดเวลาร่ายสกิล 3%, ลดสกิลดีเลย์ 3%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace I, Awakening Eden Group Uniform I\nMATK +20, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nป้องกัน : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "2"
+      ],
+      "vct": [
+        "EQUIP[Magical Eden Group Necklace I&&Awakening Eden Group Boots I]===3"
+      ],
+      "acd": [
+        "EQUIP[Magical Eden Group Necklace I&&Awakening Eden Group Boots I]===3"
+      ],
+      "matk": [
+        "EQUIP[Magical Eden Group Necklace I&&Awakening Eden Group Uniform I]===20"
+      ]
+    }
+  },
+  "28454": {
+    "id": 28454,
+    "aegisName": "Magical_Eden_Group_Necklace_I",
+    "name": "Magical Eden Group Necklace I",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nINT +1.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "28455": {
+    "id": 28455,
+    "aegisName": "Magical_Eden_Group_Ring_II",
+    "name": "Magical Eden Group Ring II",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nMATK +3%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace II, Awakening Eden Group Boots II\nลดเวลาร่ายสกิล 6%, ลดสกิลดีเลย์ 6%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace II, Awakening Eden Group Uniform II\nMATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "3"
+      ],
+      "vct": [
+        "EQUIP[Magical Eden Group Necklace II&&Awakening Eden Group Boots II]===6"
+      ],
+      "acd": [
+        "EQUIP[Magical Eden Group Necklace II&&Awakening Eden Group Boots II]===6"
+      ],
+      "matk": [
+        "EQUIP[Magical Eden Group Necklace II&&Awakening Eden Group Uniform II]===40"
+      ]
+    }
+  },
+  "28456": {
+    "id": 28456,
+    "aegisName": "Magical_Eden_Group_Necklace_II",
+    "name": "Magical Eden Group Necklace II",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nINT +2.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ]
+    }
+  },
+  "28457": {
+    "id": 28457,
+    "aegisName": "Magical_Eden_Group_Ring_III",
+    "name": "Magical Eden Group Ring III",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนที่ Eden Group\nMATK +4%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace III, Awakening Eden Group Boots III\nลดเวลาร่ายสกิล 6%, ลดสกิลดีเลย์6%, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace III, Awakening Eden Group Uniform III\nMATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "4"
+      ],
+      "vct": [
+        "EQUIP[Magical Eden Group Necklace III&&Awakening Eden Group Boots III]===6"
+      ],
+      "acd": [
+        "EQUIP[Magical Eden Group Necklace III&&Awakening Eden Group Boots III]===6"
+      ],
+      "matk": [
+        "EQUIP[Magical Eden Group Necklace III&&Awakening Eden Group Uniform III]===40"
+      ]
+    }
+  },
+  "28458": {
+    "id": 28458,
+    "aegisName": "Magical_Eden_Group_Necklace_III",
+    "name": "Magical Eden Group Necklace III",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนที่ Eden Group\nINT +3.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "3"
+      ]
+    }
+  },
+  "28459": {
+    "id": 28459,
+    "aegisName": "Magical_Eden_Group_Ring_IV",
+    "name": "Magical Eden Group Ring IV",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nMATK +5%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace IV, Awakening Eden Group Boots IV\nลดเวลาร่ายสกิล 8%, ลดสกิลดีเลย์ 8%, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ Magical Eden Group Necklace IV, Awakening Eden Group Uniform IV\nMATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "5"
+      ],
+      "vct": [
+        "EQUIP[Magical Eden Group Necklace IV&&Awakening Eden Group Boots IV]===8"
+      ],
+      "acd": [
+        "EQUIP[Magical Eden Group Necklace IV&&Awakening Eden Group Boots IV]===8"
+      ],
+      "matk": [
+        "EQUIP[Magical Eden Group Necklace IV&&Awakening Eden Group Uniform IV]===50"
+      ]
+    }
+  },
+  "28460": {
+    "id": 28460,
+    "aegisName": "Magical_Eden_Group_Necklace_IV",
+    "name": "Magical Eden Group Necklace IV",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งเวทมนตร์ที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nINT +4.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "4"
+      ]
+    }
+  },
+  "28463": {
+    "id": 28463,
+    "aegisName": "DEX_Eden_Group_Ring_I",
+    "name": "DEX Eden Group Ring I",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nพลังโจมตีทางกายภาพระยะไกล +1%.\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace I, Awakening Eden Group Boots I\nเพิ่มความเร็วโจมตี 4%, HIT +4.\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace I, Awakening Eden Group Uniform I\nATK +20, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "range": [
+        "1"
+      ],
+      "aspdPercent": [
+        "EQUIP[DEX Eden Group Necklace I&&Awakening Eden Group Boots I]===4"
+      ],
+      "hit": [
+        "EQUIP[DEX Eden Group Necklace I&&Awakening Eden Group Boots I]===4"
+      ],
+      "atk": [
+        "EQUIP[DEX Eden Group Necklace I&&Awakening Eden Group Uniform I]===20"
+      ]
+    }
+  },
+  "28464": {
+    "id": 28464,
+    "aegisName": "DEX_Eden_Group_Necklace_I",
+    "name": "DEX Eden Group Necklace I",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nDEX +1.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "28465": {
+    "id": 28465,
+    "aegisName": "DEX_Eden_Group_Ring_II",
+    "name": "DEX Eden Group Ring II",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nพลังโจมตีทางกายภาพระยะไกล +2%.\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace II, Awakening Eden Group Boots II\nเพิ่มความเร็วโจมตี 8%, HIT +8.\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace II, Awakening Eden Group Uniform II\nATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "range": [
+        "2"
+      ],
+      "aspdPercent": [
+        "EQUIP[DEX Eden Group Necklace II&&Awakening Eden Group Boots II]===8"
+      ],
+      "hit": [
+        "EQUIP[DEX Eden Group Necklace II&&Awakening Eden Group Boots II]===8"
+      ],
+      "atk": [
+        "EQUIP[DEX Eden Group Necklace II&&Awakening Eden Group Uniform II]===40"
+      ]
+    }
+  },
+  "28466": {
+    "id": 28466,
+    "aegisName": "DEX_Eden_Group_Necklace_II",
+    "name": "DEX Eden Group Necklace II",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nDEX +2.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "2"
+      ]
+    }
+  },
+  "28467": {
+    "id": 28467,
+    "aegisName": "DEX_Eden_Group_Ring_III",
+    "name": "DEX Eden Group Ring III",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนที่ Eden Group\nพลังโจมตีทางกายภาพระยะไกล +3%.\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace III, Awakening Eden Group Boots III\nเพิ่มความเร็วโจมตี 8%, HIT +8, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace III, Awakening Eden Group Uniform III\nATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "range": [
+        "3"
+      ],
+      "aspdPercent": [
+        "EQUIP[DEX Eden Group Necklace III&&Awakening Eden Group Boots III]===8"
+      ],
+      "hit": [
+        "EQUIP[DEX Eden Group Necklace III&&Awakening Eden Group Boots III]===8"
+      ],
+      "atk": [
+        "EQUIP[DEX Eden Group Necklace III&&Awakening Eden Group Uniform III]===40"
+      ]
+    }
+  },
+  "28468": {
+    "id": 28468,
+    "aegisName": "DEX_Eden_Group_Necklace_III",
+    "name": "DEX Eden Group Necklace III",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนที่ Eden Group\nDEX +3.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "3"
+      ]
+    }
+  },
+  "28469": {
+    "id": 28469,
+    "aegisName": "DEX_Eden_Group_Ring_IV",
+    "name": "DEX Eden Group Ring IV",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nพลังโจมตีทางกายภาพระยะไกล +4%\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace IV, Awakening Eden Group Boots IV\nเพิ่มความเร็วโจมตี 10%, HIT +10, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ DEX Eden Group Necklace IV, Awakening Eden Group Uniform IV\nATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "range": [
+        "4"
+      ],
+      "aspdPercent": [
+        "EQUIP[DEX Eden Group Necklace IV&&Awakening Eden Group Boots IV]===10"
+      ],
+      "hit": [
+        "EQUIP[DEX Eden Group Necklace IV&&Awakening Eden Group Boots IV]===10"
+      ],
+      "atk": [
+        "EQUIP[DEX Eden Group Necklace IV&&Awakening Eden Group Uniform IV]===50"
+      ]
+    }
+  },
+  "28470": {
+    "id": 28470,
+    "aegisName": "DEX_Eden_Group_Necklace_IV",
+    "name": "DEX Eden Group Necklace IV",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งไหวพริบที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nDEX +4.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "4"
+      ]
+    }
+  },
+  "28473": {
+    "id": 28473,
+    "aegisName": "Recovery_Eden_Group_Ring_I",
+    "name": "Recovery Eden Group Ring I",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nเพิ่มปริมาณการรักษาของตนเอง +2%.\n เมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace I , Awakening Eden Group Boots I\nลดเวลาร่ายสกิล -3%, ลดสกิลดีเลย์ -3%.\nเมื่อติดตั้ง Recovery Eden Group Necklace I, Awakening Eden Group Uniform I\nMATK +20, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "EQUIP[Recovery Eden Group Necklece I&&Awakening Eden Group Boots I]===3"
+      ],
+      "acd": [
+        "EQUIP[Recovery Eden Group Necklece I&&Awakening Eden Group Boots I]===3"
+      ],
+      "matk": [
+        "EQUIP[Recovery Eden Group Necklece I&&Awakening Eden Group Uniform I]===20"
+      ]
+    }
+  },
+  "28474": {
+    "id": 28474,
+    "aegisName": "Recovery_Eden_Group_Necklece_I",
+    "name": "Recovery Eden Group Necklece I",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้ซื่อสัตย์แห่ง Eden Group\nVIT +1.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "1"
+      ]
+    }
+  },
+  "28475": {
+    "id": 28475,
+    "aegisName": "Recovery_Eden_Group_Ring_II",
+    "name": "Recovery Eden Group Ring II",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nเพิ่มปริมาณการรักษาของตนเอง +3%.\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace II , Awakening Eden Group Boots II\nลดเวลาร่ายสกิล 6%, ลดสกิลดีเลย์ 6%.\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace II, Awakening Eden Group Uniform II\nMATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "EQUIP[Recovery Eden Group Necklece II&&Awakening Eden Group Boots II]===6"
+      ],
+      "acd": [
+        "EQUIP[Recovery Eden Group Necklece II&&Awakening Eden Group Boots II]===6"
+      ],
+      "matk": [
+        "EQUIP[Recovery Eden Group Necklece II&&Awakening Eden Group Uniform II]===40"
+      ]
+    }
+  },
+  "28476": {
+    "id": 28476,
+    "aegisName": "Recovery_Eden_Group_Necklece_II",
+    "name": "Recovery Eden Group Necklece II",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยที่มีฝีมือแห่ง Eden Group\nVIT +2.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "2"
+      ]
+    }
+  },
+  "28477": {
+    "id": 28477,
+    "aegisName": "Recovery_Eden_Group_Ring_III",
+    "name": "Recovery Eden Group Ring III",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนแห่ง Eden Group\nเพิ่มปริมาณการรักษาของตนเอง +4%.\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace III , Awakening Eden Group Boots I I I\nลดเวลาร่ายสกิล 6%, ลดสกิลดีเลย์ 6%, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace III, Awakening Eden Group Uniform III\nMATK +40, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +4%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "EQUIP[Recovery Eden Group Necklece III&&Awakening Eden Group Boots III]===6"
+      ],
+      "acd": [
+        "EQUIP[Recovery Eden Group Necklece III&&Awakening Eden Group Boots III]===6"
+      ],
+      "matk": [
+        "EQUIP[Recovery Eden Group Necklece III&&Awakening Eden Group Uniform III]===40"
+      ]
+    }
+  },
+  "28478": {
+    "id": 28478,
+    "aegisName": "Recovery_Eden_Group_Necklece_III",
+    "name": "Recovery Eden Group Necklece III",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้ได้รับการฝึกฝนแห่ง Eden Group\nVIT +3.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "3"
+      ]
+    }
+  },
+  "28479": {
+    "id": 28479,
+    "aegisName": "Recovery_Eden_Group_Ring_IV",
+    "name": "Recovery Eden Group Ring IV",
+    "unidName": "Accessory",
+    "resName": "낙원단반지",
+    "description": "แหวนแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nเพิ่มปริมาณการรักษาของตนเอง +5%.\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace IV , Awakening Eden Group Boots IV\nลดเวลาร่ายสกิล 8%, ลดสกิลดีเลย์ 8%, EXP ที่ได้รับ +2%.\nเมื่อติดตั้งร่วมกับ Recovery Eden Group Necklace IV, Awakening Eden Group Uniform IV\nMATK +50, ป้องกันการโจมตีธาตุทั้งหมด (ยกเว้น Neutral) +5%, EXP ที่ได้รับ +2%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "EQUIP[Recovery Eden Group Necklece IV&&Awakening Eden Group Boots IV]===8"
+      ],
+      "acd": [
+        "EQUIP[Recovery Eden Group Necklece IV&&Awakening Eden Group Boots IV]===8"
+      ],
+      "matk": [
+        "EQUIP[Recovery Eden Group Necklece IV&&Awakening Eden Group Uniform IV]===50"
+      ]
+    }
+  },
+  "28480": {
+    "id": 28480,
+    "aegisName": "Recovery_Eden_Group_Necklece_IV",
+    "name": "Recovery Eden Group Necklece IV",
+    "unidName": "Accessory",
+    "resName": "낙원단목걸이",
+    "description": "สร้อยคอแห่งการฟื้นฟูที่เตรียมไว้สำหรับนักผจญภัยผู้เชี่ยวชาญแห่ง Eden Group\nVIT +4.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "4"
+      ]
+    }
+  },
+  "22122": {
+    "id": 22122,
+    "aegisName": "Awakening_Eden_Group_Boots_I",
+    "name": "Awakening Eden Group Boots I",
+    "unidName": "Shoes",
+    "resName": "낙원단부츠",
+    "description": "รองเท้าที่มีเพียง Eden Group Member ผู้ซื่อสัตย์เท่านั้นที่จะได้รับ เป็นรองเท้าที่เสริมความทนทานและดีไซน์เข้าไปทำให้เหมาะแก่การผจญภัยเป็นที่สุด\nALL Status +1, ความเร็วในการฟื้นฟู HP +30%, ความเร็วในการฟื้นฟู SP +14%.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777722^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 22,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "1"
+      ]
+    }
+  },
+  "22123": {
+    "id": 22123,
+    "aegisName": "Awakening_Eden_Group_Boots_II",
+    "name": "Awakening Eden Group Boots II",
+    "unidName": "Shoes",
+    "resName": "낙원단부츠",
+    "description": "รองเท้าที่มีเพียง Eden Group Member ผู้มีฝีมือเท่านั้นที่จะได้รับ เป็นรองเท้าที่เสริมความทนทานและดีไซน์เข้าไปทำให้เหมาะแก่การผจญภัยเป็นที่สุด\nALL Status +1, ความเร็วในการฟื้นฟู HP +36%, ความเร็วในการฟื้นฟู SP +18%.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777725^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 25,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "1"
+      ]
+    }
+  },
+  "22124": {
+    "id": 22124,
+    "aegisName": "Awakening_Eden_Group_Boots_III",
+    "name": "Awakening Eden Group Boots III",
+    "unidName": "Shoes",
+    "resName": "낙원단부츠",
+    "description": "รองเท้าที่มีเพียง Eden Group Member ที่ได้รับการฝึกฝนเท่านั้นที่จะได้รับ เป็นรองเท้าที่เสริมความทนทานและดีไซน์เข้าไปทำให้เหมาะแก่การผจญภัยเป็นที่สุด\nALL Status +2, ความเร็วในการฟื้นฟู HP +36%, ความเร็วในการฟื้นฟู SP +18%.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777727^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 27,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "2"
+      ]
+    }
+  },
+  "22125": {
+    "id": 22125,
+    "aegisName": "Awakening_Eden_Group_Boots_IV",
+    "name": "Awakening Eden Group Boots IV",
+    "unidName": "Shoes",
+    "resName": "낙원단부츠",
+    "description": "รองเท้าที่มีเพียง Eden Group Member ผู้เชี่ยวชาญเท่านั้นที่จะได้รับ เป็นรองเท้าที่เสริมความทนทานและดีไซน์เข้าไปทำให้เหมาะแก่การผจญภัยเป็นที่สุด\nALL Status +2, ความเร็วในการฟื้นฟู HP +40%, ความเร็วในการฟื้นฟู SP +20%.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777730^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 30,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "2"
+      ]
+    }
+  },
+  "15181": {
+    "id": 15181,
+    "aegisName": "Awakening_Eden_Group_Uniform_I",
+    "name": "Awakening Eden Group Uniform I",
+    "unidName": "Armor",
+    "resName": "낙원단갑옷",
+    "description": "เครื่องแบบที่มีเพียง Eden Group Member ผู้ซื่อสัตย์เท่านั้นที่จะได้รับ จัดเตรียมไว้หลายขนาดและมีคุณสมบัติกันน้ำกันเปื้อนด้วย\nALL Status +1, MHP +700, MSP +100, MDEF +7.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777780^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\n?? : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 80,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "1"
+      ],
+      "hp": [
+        "700"
+      ],
+      "sp": [
+        "100"
+      ],
+      "mdef": [
+        "7"
+      ]
+    }
+  },
+  "15182": {
+    "id": 15182,
+    "aegisName": "Awakening_Eden_Group_Uniform_II",
+    "name": "Awakening Eden Group Uniform II",
+    "unidName": "Armor",
+    "resName": "낙원단갑옷",
+    "description": "เครื่องแบบที่มีเพียง Eden Group Member ผู้มีฝีมือเท่านั้นที่จะได้รับ จัดเตรียมไว้หลายขนาดและมีคุณสมบัติกันน้ำกันเปื้อนด้วย\nALL Status +1, MHP +1100, MSP +120, MDEF +11.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777785^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777115^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 85,
+    "weight": 0,
+    "requiredLevel": 115,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "1"
+      ],
+      "hp": [
+        "1100"
+      ],
+      "sp": [
+        "120"
+      ],
+      "mdef": [
+        "11"
+      ]
+    }
+  },
+  "15183": {
+    "id": 15183,
+    "aegisName": "Awakening_Eden_Group_Uniform_III",
+    "name": "Awakening Eden Group Uniform III",
+    "unidName": "Armor",
+    "resName": "낙원단갑옷",
+    "description": "เครื่องแบบที่มีเพียง Eden Group Member ผู้ได้รับการฝึกฝนเท่านั้นที่จะได้รับ จัดเตรียมไว้หลายขนาดและมีคุณสมบัติกันน้ำกันเปื้อนด้วย\nALL Status +2 MHP +1100, MSP +120, MDEF +11.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777790^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777130^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 90,
+    "weight": 0,
+    "requiredLevel": 130,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "2"
+      ],
+      "hp": [
+        "1100"
+      ],
+      "sp": [
+        "120"
+      ],
+      "mdef": [
+        "11"
+      ]
+    }
+  },
+  "15184": {
+    "id": 15184,
+    "aegisName": "Awakening_Eden_Group_Uniform_IV",
+    "name": "Awakening Eden Group Uniform IV",
+    "unidName": "Armor",
+    "resName": "낙원단갑옷",
+    "description": "เครื่องแบบที่มีเพียง Eden Group Member ผู้เชี่ยวชาญเท่านั้นที่จะได้รับ จัดเตรียมไว้หลายขนาดและมีคุณสมบัติกันน้ำกันเปื้อนด้วย\nALL Status +2 MHP +1500, MSP +150, MDEF +15.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777100^000000\nน้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777145^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 100,
+    "weight": 0,
+    "requiredLevel": 145,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "2"
+      ],
+      "hp": [
+        "1500"
+      ],
+      "sp": [
+        "150"
+      ],
+      "mdef": [
+        "15"
+      ]
+    }
+  },
+  "19164": {
+    "id": 19164,
+    "aegisName": "Awakening_Eden_Group_Hat_I",
+    "name": "Awakening Eden Group Hat I [1]",
+    "unidName": "Hat",
+    "resName": "낙원단모자100",
+    "description": "หมวกที่มีเพียง Eden Group Member ผู้ซื่อสัตย์เท่านั้นที่จะได้รับ แสดงลักษณะเฉพาะของ Eden Group Member ไว้ด้วยการผสมผสานทั้งดีไซน์และเทคนิกไว้ในหนึ่งเดียว\nเมื่อโจมตีกายภาพ มีโอกาสสูงในการเพิ่ม ATK +15 เป็นระยะเวลา 5 วินาที\nเมื่อโจมตีเวท มีโอกาสสูงในการเพิ่ม MATK +15 เป็นระยะเวลา 5 วินาที\nเมื่ออัพเกรดตั้งแต่ 7 ขึ้นไป\nATK +10, MATK +10.\nเมื่ออัพเกรดตั้งแต่ 9 ขึ้นไป\nALL Status +1.\nเมื่ออัพเกรดตั้งแต่ 12 ขึ้นไป\nฟื้นฟู SP 1% ทุก 10 วินาที\nประเภท : ^777777Helm^000000 ป้องกัน : ^77777710^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^7777770^000000\nLv.ที่ต้องการ : ^777777100^000000\nอาชีพที่ใช้ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 0,
+    "requiredLevel": 100,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "7===10"
+      ],
+      "matk": [
+        "7===10"
+      ],
+      "allStatus": [
+        "9===1"
+      ],
+      "chance__atk": [
+        "15"
+      ],
+      "chance__matk": [
+        "15"
+      ]
+    }
   }
 }
