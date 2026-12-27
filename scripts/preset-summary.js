@@ -85,7 +85,7 @@ async function main() {
   if (!files['x_totalSelectedJobMap.json'][0]) throw new Error('ไม่พบ preset ที่ใช้ได้ จึงไม่เขียนทับไฟล์เดิม');
   for (const [name, data] of Object.entries(files)) fs.writeFileSync(`${DIR}/${name}`, JSON.stringify(data));
   const [y, mo, day] = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Bangkok' }).split('-');
-  fs.writeFileSync(`${DIR}/x_summaryInfo.json`, JSON.stringify({ date: `${day}-${mo}-${Number(y) + 543}` }));
+  fs.writeFileSync(`${DIR}/x_summaryInfo.json`, JSON.stringify({ date: `${day}-${mo}-${y}` }));
   console.log(`presets: ${presets.length}, accounts: ${files['x_totalSelectedJobMap.json'][0]}`);
 }
 
