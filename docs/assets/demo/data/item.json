@@ -314299,5 +314299,1246 @@
         "-5"
       ]
     }
+  },
+  "580035": {
+    "id": 580035,
+    "aegisName": "Herosria_Rope",
+    "name": "Herosria Rope",
+    "unidName": "Rope",
+    "resName": "Hs_Dc_Rope",
+    "description": "Rope ของเหล่า Dancer ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nลด Damage ที่ได้รับจาก Player 10%, ลด Damage ทางกายภาพต่อ Player 5%\nลดระยะเวลาร่ายแบบแปรผัน 10%, เพิ่ม Delay หลังใช้สกิล 5%\n\nประเภท : ^777777Whip^000000 พลังโจมตี : ^777777110^000000\nน้ำหนัก : ^777777150^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Dancer Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 270,
+    "itemLevel": 5,
+    "attack": 110,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Dancer"
+    ],
+    "script": {
+      "vct": [
+        "10"
+      ],
+      "acd": [
+        "-5"
+      ]
+    }
+  },
+  "580036": {
+    "id": 580036,
+    "aegisName": "Herosria_Whip",
+    "name": "Herosria Whip",
+    "unidName": "Rope",
+    "resName": "Blut_Whip",
+    "description": "Whip ของเหล่า Dancer ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nMATK + 130.\nเพิ่ม Damage ทางเวทมนตร์ธาตุ Neutral 10%, ลด Damage ทางกายภาพระยะใกล้/ไกล 5%\nลด Delay หลังใช้สกิล 10%, เพิ่มระยะเวลาร่ายแบบแปรผัน 5%\n\nประเภท : ^777777Whip^000000 พลังโจมตี : ^777777100^000000\nน้ำหนัก : ^777777150^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Dancer Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 270,
+    "itemLevel": 5,
+    "attack": 100,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Dancer"
+    ],
+    "script": {
+      "matk": [
+        "130"
+      ],
+      "m_my_element_neutral": [
+        "10"
+      ],
+      "melee": [
+        "-5"
+      ],
+      "range": [
+        "-5"
+      ],
+      "acd": [
+        "10"
+      ],
+      "vct": [
+        "-5"
+      ]
+    }
+  },
+  "590050": {
+    "id": 590050,
+    "aegisName": "Herosria_Smith_Mace",
+    "name": "Herosria Smith Mace",
+    "unidName": "Mace",
+    "resName": "Hs_Bs_Mace",
+    "description": "Mace ของเหล่า Blacksmith ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nไม่สามารถทำลายได้\nเพิ่ม Damage ทางกายภาพระยะไกล 10%, ลด Damage ทางกายภาพระยะใกล้ 5%\nลดระยะเวลาร่ายแบบแปรผัน 10%, ลด Delay หลังใช้สกิล 5%\nประเภท : ^777777Mace^000000 พลังโจมตี : ^777777130^000000\nน้ำหนัก : ^777777150^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Blacksmith Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 5,
+    "attack": 130,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Blacksmith"
+    ],
+    "script": {
+      "range": [
+        "10"
+      ],
+      "melee": [
+        "-5"
+      ],
+      "vct": [
+        "10"
+      ],
+      "acd": [
+        "5"
+      ]
+    }
+  },
+  "590051": {
+    "id": 590051,
+    "aegisName": "Herosria_Alchemist_Mace",
+    "name": "Herosria Alchemist Mace",
+    "unidName": "Mace",
+    "resName": "체인",
+    "description": "Mace ของเหล่า Alchemist ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\nไม่สามารถทำลายได้\nเพิ่ม Damage ทางกายภาพระยะไกล 10%, ลด Damage ทางกายภาพระยะใกล้ 5%\nลดระยะเวลาร่ายแบบแปรผัน 10%, ASPD - 5%\nประเภท : ^777777Mace^000000 พลังโจมตี : ^777777130^000000\nน้ำหนัก : ^777777150^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Alchemist Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 5,
+    "attack": 130,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Alchemist"
+    ],
+    "script": {
+      "range": [
+        "10"
+      ],
+      "melee": [
+        "-5"
+      ],
+      "vct": [
+        "10"
+      ],
+      "aspdPercent": [
+        "-5"
+      ]
+    }
+  },
+  "590052": {
+    "id": 590052,
+    "aegisName": "Herosria_Monk_Mace",
+    "name": "Herosria Monk Mace",
+    "unidName": "Mace",
+    "resName": "그랜드크로스",
+    "description": "Mace ของเหล่า Monk ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nไม่สามารถทำลายได้\nลด Damage ที่ได้รับจาก Player 10%, ลด Damage ทางกายภาพระยะใกล้/ไกล 5%\nลดระยะเวลาร่ายแบบแปรผัน 10%, เพิ่ม Delay หลังใช้สกิล 5%\nประเภท : ^777777Mace ^000000 พลังโจมตี : ^777777110^000000\nน้ำหนัก : ^777777150^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Monk Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 5,
+    "attack": 110,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Monk"
+    ],
+    "script": {
+      "melee": [
+        "-5"
+      ],
+      "range": [
+        "-5"
+      ],
+      "vct": [
+        "10"
+      ],
+      "acd": [
+        "-5"
+      ]
+    }
+  },
+  "600032": {
+    "id": 600032,
+    "aegisName": "Herosria_Zweihander",
+    "name": "Herosria Zweihander",
+    "unidName": "Bastard Sword",
+    "resName": "Hs_Kn_Zweihander",
+    "description": "Two-handed Sword ของเหล่า Knight ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nCritical Damage + 15%, ลด Damage ทางกายภาพระยะใกล้ 7%\nASPD + 15%, MDEF - 80.\nประเภท : ^777777Two-handed Sword^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Knight Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 258,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Knight"
+    ],
+    "script": {
+      "criDmg": [
+        "15"
+      ],
+      "melee": [
+        "-7"
+      ],
+      "aspdPercent": [
+        "15"
+      ],
+      "mdef": [
+        "-80"
+      ]
+    }
+  },
+  "610043": {
+    "id": 610043,
+    "aegisName": "Herosria_Katar",
+    "name": "Herosria Katar",
+    "unidName": "Jur",
+    "resName": "RC_B_Katar",
+    "description": "Katar ของเหล่า Assassin ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nCritical Damage + 15%, ลด Damage ทางกายภาพระยะใกล้ 7%\nASPD + 15%, เพิ่ม Delay หลังใช้สกิล 7%\nประเภท : ^777777Katar^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Assassin Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 272,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Assassin"
+    ],
+    "script": {
+      "criDmg": [
+        "15"
+      ],
+      "melee": [
+        "-7"
+      ],
+      "aspdPercent": [
+        "15"
+      ],
+      "acd": [
+        "-7"
+      ]
+    }
+  },
+  "620021": {
+    "id": 620021,
+    "aegisName": "Herosria_Giant_Axe",
+    "name": "Herosria Giant Axe",
+    "unidName": "Axe",
+    "resName": "Hs_Bs_Giant_Axe",
+    "description": "Two-handed Axe ของเหล่า Blacksmith ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nไม่สามารถทำลายได้\nเพิ่ม Damage ทางกายภาพระยะใกล้ 15%, Critical Damage - 7%\nHIT + 50, ASPD - 7%\nประเภท : ^777777Two-handed Axe^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Blacksmith Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 262,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Blacksmith"
+    ],
+    "script": {
+      "melee": [
+        "15"
+      ],
+      "criDmg": [
+        "-7"
+      ],
+      "hit": [
+        "50"
+      ],
+      "aspdPercent": [
+        "-7"
+      ]
+    }
+  },
+  "630020": {
+    "id": 630020,
+    "aegisName": "Herosria_Lance",
+    "name": "Herosria Lance",
+    "unidName": "Lance",
+    "resName": "Hs_Kn_Lance",
+    "description": "Two-handed Spear ของเหล่า Knight ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, Critical Damage - 7%\nHIT + 50, เพิ่มระยะเวลาร่ายแบบแปรผัน 7%\nประเภท : ^777777Two-handed Spear ^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Knight Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 260,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Knight"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "criDmg": [
+        "-7"
+      ],
+      "hit": [
+        "50"
+      ],
+      "vct": [
+        "-7"
+      ]
+    }
+  },
+  "640038": {
+    "id": 640038,
+    "aegisName": "Herosria_Wizardry_Staff",
+    "name": "Herosria Wizardry Staff",
+    "unidName": "Rod",
+    "resName": "ES_B_Stick",
+    "description": "Two-handed Staff ของเหล่า Wizard ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nไม่สามารถทำลายได้\nMATK + 200.\nเพิ่ม Damage ทางเวทมนตร์ธาตุ Fire, Water 15%, ลด Damage ทางเวทมนตร์ธาตุ Earth, Wind 7%\nลด Delay หลังใช้สกิล 15%, เพิ่มระยะเวลาร่ายแบบแปรผัน 7%\nประเภท : ^777777Two-handed Staff^000000 พลังโจมตี : ^777777100^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Wizard Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 266,
+    "itemLevel": 5,
+    "attack": 100,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Wizard"
+    ],
+    "script": {
+      "matk": [
+        "200"
+      ],
+      "m_my_element_fire": [
+        "15"
+      ],
+      "m_my_element_water": [
+        "15"
+      ],
+      "m_my_element_earth": [
+        "-7"
+      ],
+      "m_my_element_wind": [
+        "-7"
+      ],
+      "acd": [
+        "15"
+      ],
+      "vct": [
+        "-7"
+      ]
+    }
+  },
+  "640039": {
+    "id": 640039,
+    "aegisName": "Herosria_Magical_Staff",
+    "name": "Herosria Magical Staff",
+    "unidName": "Rod",
+    "resName": "빛의수호지팡이",
+    "description": "Two-handed Staff ของเหล่า Wizard ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nไม่สามารถทำลายได้\nMATK + 200.\nเพิ่ม Damage ทางเวทมนตร์ธาตุ Earth, Wind 15%, ลด Damage ทางเวทมนตร์ธาตุ Fire, Water 7%\nลดระยะเวลาร่ายแบบแปรผัน 15%, เพิ่ม Delay หลังใช้สกิล 7%\nประเภท : ^777777Two-handed Staff ^000000 พลังโจมตี : ^777777100^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Wizard Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 266,
+    "itemLevel": 5,
+    "attack": 100,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Wizard"
+    ],
+    "script": {
+      "matk": [
+        "200"
+      ],
+      "m_my_element_earth": [
+        "15"
+      ],
+      "m_my_element_wind": [
+        "15"
+      ],
+      "m_my_element_fire": [
+        "-7"
+      ],
+      "m_my_element_water": [
+        "-7"
+      ],
+      "vct": [
+        "15"
+      ],
+      "acd": [
+        "-7"
+      ]
+    }
+  },
+  "650030": {
+    "id": 650030,
+    "aegisName": "Herosria_Huuma_Shuriken",
+    "name": "Herosria Huuma Shuriken",
+    "unidName": "Huuma Shuriken",
+    "resName": "Hs_Nj_Humma",
+    "description": "Huuma Shuriken ของเหล่า Ninja ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nไม่สามารถทำลายได้\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, ลด Damage ทางกายภาพระยะใกล้ 7%\nHIT + 50, ลด Delay หลังใช้สกิล 7%\nประเภท : ^777777Huuma Shuriken^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Ninja Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 278,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Ninja"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "melee": [
+        "-7"
+      ],
+      "hit": [
+        "50"
+      ],
+      "acd": [
+        "7"
+      ]
+    }
+  },
+  "700061": {
+    "id": 700061,
+    "aegisName": "Herosria_Rogue_Bow",
+    "name": "Herosria Rogue Bow",
+    "unidName": "Bow",
+    "resName": "Hs_Rg_Bow",
+    "description": "Bow ของเหล่า Rogue ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะไกล 10%, ลด Critical Damage 5%\nลดระยะเวลาร่ายแบบแปรผัน 15%, CRI - 7.\nประเภท : ^777777Bow ^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Rogue Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 267,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Rogue"
+    ],
+    "script": {
+      "range": [
+        "10"
+      ],
+      "criDmg": [
+        "-5"
+      ],
+      "vct": [
+        "15"
+      ],
+      "cri": [
+        "-7"
+      ]
+    }
+  },
+  "700062": {
+    "id": 700062,
+    "aegisName": "Herosria_Hunter_Bow",
+    "name": "Herosria Hunter Bow",
+    "unidName": "Bow",
+    "resName": "질풍의활",
+    "description": "Bow ของเหล่า Hunter ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Critical Damage 15%, ลด Damage ทางกายภาพระยะไกล 7%\nลดระยะเวลาร่ายแบบแปรผัน 15%, HIT - 25.\nประเภท : ^777777Bow ^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Hunter Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 267,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hunter"
+    ],
+    "script": {
+      "criDmg": [
+        "15"
+      ],
+      "range": [
+        "-7"
+      ],
+      "vct": [
+        "15"
+      ],
+      "hit": [
+        "-25"
+      ]
+    }
+  },
+  "700063": {
+    "id": 700063,
+    "aegisName": "Herosria_Cross_Bow",
+    "name": "Herosria Cross Bow",
+    "unidName": "Bow",
+    "resName": "리피팅크로스",
+    "description": "Bow ของเหล่า Hunter ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, ลด Critical Damage 7%\nASPD + 15%, CRI - 7.\nประเภท : ^777777Bow ^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Hunter Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 267,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hunter"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "criDmg": [
+        "-7"
+      ],
+      "aspdPercent": [
+        "15"
+      ],
+      "cri": [
+        "-7"
+      ]
+    }
+  },
+  "700064": {
+    "id": 700064,
+    "aegisName": "Herosria_Rhythm_Bow",
+    "name": "Herosria Rhythm Bow",
+    "unidName": "Bow",
+    "resName": "음유시인의활",
+    "description": "Bow ของเหล่า Bard และ Dancer ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, เพิ่ม Damage ที่ได้รับจาก Player 7%\nHIT + 50, เพิ่มระยะเวลาร่ายแบบแปรผัน 7%\nประเภท : ^777777Bow ^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Bard & Dancer Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 267,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Bard",
+      "Dancer"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "hit": [
+        "50"
+      ],
+      "vct": [
+        "-7"
+      ]
+    }
+  },
+  "800017": {
+    "id": 800017,
+    "aegisName": "Herosria_Revolver",
+    "name": "Herosria Revolver",
+    "unidName": "Sixth Shooter",
+    "resName": "식스슈터",
+    "description": "Revolver ของเหล่า Gunslinger ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, ลด Critical Damage 7%\nASPD + 15%, เพิ่มระยะเวลาร่ายแบบแปรผัน 7%\nประเภท : ^777777Revolver^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Gunslinger Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 273,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Gunslinger"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "criDmg": [
+        "-7"
+      ],
+      "aspdPercent": [
+        "15"
+      ],
+      "vct": [
+        "-7"
+      ]
+    }
+  },
+  "810016": {
+    "id": 810016,
+    "aegisName": "Herosria_Rifle",
+    "name": "Herosria Rifle",
+    "unidName": "Rifle",
+    "resName": "정글카빈",
+    "description": "Rifle ของเหล่า Gunslinger ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, ลด Critical Damage 7%\nHIT + 50, เพิ่ม Delay หลังใช้สกิล 7%\nประเภท : ^777777Rifle^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Gunslinger Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 274,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Gunslinger"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "criDmg": [
+        "-7"
+      ],
+      "hit": [
+        "50"
+      ],
+      "acd": [
+        "-7"
+      ]
+    }
+  },
+  "820012": {
+    "id": 820012,
+    "aegisName": "Herosria_Shotgun",
+    "name": "Herosria Shotgun",
+    "unidName": "Single Shotgun",
+    "resName": "데스파이어",
+    "description": "Shotgun ของเหล่า Gunslinger ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nการโจมตี Splash\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, ลดความต้านทานทางกายภาพระยะใกล้ 7%\nลดระยะเวลาร่ายแบบแปรผัน 15%, HIT - 25.\nประเภท : ^777777Shotgun^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Gunslinger Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 276,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Gunslinger"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "vct": [
+        "15"
+      ],
+      "hit": [
+        "-25"
+      ]
+    }
+  },
+  "830016": {
+    "id": 830016,
+    "aegisName": "Herosria_Gatling_Gun",
+    "name": "Herosria Gatling Gun",
+    "unidName": "Drifter",
+    "resName": "미니메이",
+    "description": "Gatling Gun ของเหล่า Gunslinger ที่ใช้ใน Herosria ได้\n\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, ลดความต้านทานทางกายภาพระยะใกล้ 7%\nASPD + 15%, HIT - 25.\nประเภท : ^777777Gunslinger^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Gunslinger Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 275,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Gunslinger"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "aspdPercent": [
+        "15"
+      ],
+      "hit": [
+        "-25"
+      ]
+    }
+  },
+  "840011": {
+    "id": 840011,
+    "aegisName": "Herosria_Launcher",
+    "name": "Herosria Launcher",
+    "unidName": "Grenade Launcher",
+    "resName": "엔드오브호라이즌",
+    "description": "Grenade Launcher ของเหล่า Gunslinger ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะไกล 15%, ลดความต้านทานทางกายภาพระยะใกล้ 7%\nATK + 7%, เพิ่มระยะเวลาร่ายแบบแปรผัน 7%\nประเภท : ^777777Grenade Launcher^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Gunslinger Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 277,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Gunslinger"
+    ],
+    "script": {
+      "range": [
+        "15"
+      ],
+      "atkPercent": [
+        "7"
+      ],
+      "vct": [
+        "-7"
+      ]
+    }
+  },
+  "21064": {
+    "id": 21064,
+    "aegisName": "Herosria_Two-handed_Sword",
+    "name": "Herosria Two-handed Sword",
+    "unidName": "Bastard Sword",
+    "resName": "슬레이어",
+    "description": "Two-handed Sword ของเหล่า Knight ที่สามารถใช้ได้แม้จะอยู่ใน Herosria\n\nเพิ่ม Damage ทางกายภาพระยะใกล้ 15%, ลด Damage ทางกายภาพระยะไกล 7%\nCRI + 15, ASPD - 7%\nประเภท : ^777777Two-handed Sword^000000 พลังโจมตี : ^777777200^000000\nน้ำหนัก : ^777777300^000000\nเลเวล Weapon : ^7777775^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Knight Classes^000000",
+    "slots": 0,
+    "itemTypeId": 1,
+    "itemSubTypeId": 258,
+    "itemLevel": 5,
+    "attack": 200,
+    "defense": null,
+    "weight": 300,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Knight"
+    ],
+    "script": {
+      "melee": [
+        "15"
+      ],
+      "range": [
+        "-7"
+      ],
+      "cri": [
+        "15"
+      ],
+      "aspdPercent": [
+        "-7"
+      ]
+    }
+  },
+  "4346": {
+    "id": 4346,
+    "aegisName": "Egnigem_Cenia_Card",
+    "name": "Egnigem Cenia Card",
+    "unidName": "Egnigem Cenia Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มค่า STR 1 หน่วย\nต่อค่า INT 18 หน่วย\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "str": [
+        "SUM[int==18]---1"
+      ]
+    }
+  },
+  "4369": {
+    "id": 4369,
+    "aegisName": "Venatu_Card",
+    "name": "Venatu Card",
+    "unidName": "Venatu Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มค่า LUK 1 หน่วย\nต่อค่า AGI 18 หน่วย\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "luk": [
+        "SUM[agi==18]---1"
+      ]
+    }
+  },
+  "4559": {
+    "id": 4559,
+    "aegisName": "Lord_Morroc_Card",
+    "name": "Lord Morroc Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ASPD +1\nMSP -10%\nประเภท : ^777777การ์ด^000000\nติดตั้ง: ^777777รองเท้า^000000\nน้ำหน้ก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 64,
+    "script": {
+      "aspd": [
+        "1"
+      ],
+      "spPercent": [
+        "-10"
+      ]
+    }
+  },
+  "4635": {
+    "id": 4635,
+    "aegisName": "Enchanted_Amdarais_Card",
+    "name": "Enchanted Amdarais Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลด FLEE ทีละ 2, เพิ่ม DEF ทีละ 10 ต่อระดับ Refine\nหากผู้สวมใส่มีเลเวล 100 ขึ้นไป จะเพิ่ม MHP 500\nประเภท : ^777777Card^000000\nติดตั้ง : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {
+      "flee": [
+        "1----2"
+      ],
+      "def": [
+        "1---10"
+      ],
+      "hp": [
+        "level:100===500"
+      ]
+    }
+  },
+  "490235": {
+    "id": 490235,
+    "aegisName": "Aegirnion_Guardian_Sword",
+    "name": "Aegirnion Guardian Sword",
+    "unidName": "Clip",
+    "resName": "Crystal_Blade_Necklace",
+    "description": "สร้อยของ Aegir เทพแห่งท้องทะเล มันเป็นสร้อยคอรูปดาบและใบมีดก็ดูเหมือนกับเวลามองไปยังท้องทะเลลึก\n\nATK + 5%, MATK + 5%.\nASPD + 5%\nลดระยะเวลาร่ายแบบแปรผัน 5%\n\nเมื่อสวมใส่ร่วมกับ Aegirnion Necklace,\nเพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 3%\n\nเมื่อสวมใส่ร่วมกับ Aegirnian Ring,\nเพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 3% \n\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^77777720^000000\nน้ำหนัก : ^77777710^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 20,
+    "weight": 10,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "matkPercent": [
+        "5"
+      ],
+      "aspdPercent": [
+        "5"
+      ],
+      "vct": [
+        "5"
+      ],
+      "melee": [
+        "EQUIP[Aegirnion Necklace]===3"
+      ],
+      "range": [
+        "EQUIP[Aegirnion Necklace]===3"
+      ],
+      "m_my_element_all": [
+        "EQUIP[Aegirnian Ring]===3"
+      ]
+    }
+  },
+  "490087": {
+    "id": 490087,
+    "aegisName": "Hourglass_Necklace",
+    "name": "Hourglass Necklace",
+    "unidName": "Necklace",
+    "resName": "4th_Q_Necklace",
+    "description": "สร้อยคอประดับนาฬิกาทรายที่มีพลังพิเศษ\nหากเวลาของนาฬิกาทรายหมดลงแล้ว พลังทั้งหมดก็จะหายไป\n\nPow, Spl, Sta, Wis, Crt, Con + 6,\nทุก ๆ Job Lv. 5 Pow, Spl, Sta, Wis, Crt, Con ลดลงทีละ - 1\nประเภท: ^777777Accessory^000000  พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้: ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "pow": [
+        "6",
+        "jobLevel:5----1"
+      ],
+      "spl": [
+        "6",
+        "jobLevel:5----1"
+      ],
+      "sta": [
+        "6",
+        "jobLevel:5----1"
+      ],
+      "wis": [
+        "6",
+        "jobLevel:5----1"
+      ],
+      "crt": [
+        "6",
+        "jobLevel:5----1"
+      ],
+      "con": [
+        "6",
+        "jobLevel:5----1"
+      ]
+    }
+  },
+  "480138": {
+    "id": 480138,
+    "aegisName": "Engraved_Survival_Manteau",
+    "name": "Engraved Survival Manteau",
+    "unidName": "Manteau",
+    "resName": "ST_Servival_Cloak",
+    "description": "Manteau ที่ช่วยเพิ่มโอกาสในการเอาชีวิตรอดในทุกสถานการณ์\nถูกเสริมพลังด้วยการสลัก Varmundt Rune\n\nVIT + 10, CON + 3.\nMHP + 5%.\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^77777710^000000\nน้ำหนัก : ^77777755^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777210^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 10,
+    "weight": 55,
+    "requiredLevel": 210,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "10"
+      ],
+      "con": [
+        "3"
+      ],
+      "hpPercent": [
+        "5"
+      ]
+    }
+  },
+  "450168": {
+    "id": 450168,
+    "aegisName": "Vague_Star's_Armor",
+    "name": "Vague Star's Armor",
+    "unidName": "Wooden Mail",
+    "resName": "Vague_Star_Armor",
+    "description": "เกราะที่แฝงด้วยพลังแห่งดวงดาวจาง ๆ\nATK + 125\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 15\nเมื่ออัพเกรดถึงขั้น 9 MHP + 7%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม Damage ทางกายภาพระยะใกล้ 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777175^000000\nน้ำหนัก : ^777777250^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777240^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 175,
+    "weight": 250,
+    "requiredLevel": 240,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "125",
+        "2---15"
+      ],
+      "hpPercent": [
+        "9===7"
+      ],
+      "melee": [
+        "11===10"
+      ]
+    }
+  },
+  "450167": {
+    "id": 450167,
+    "aegisName": "Vague_Star's_Suit",
+    "name": "Vague Star's Suit",
+    "unidName": "Tights",
+    "resName": "Vague_Star_Suit",
+    "description": "ชุดที่แฝงด้วยพลังแห่งดวงดาวจาง ๆ\nATK + 75, MATK + 75\nทุก ๆ การอัพเกรด 2 ขั้น ATK, MATK + 10\nเมื่ออัพเกรดถึงขั้น 9 ASPD + 7%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม Damage ทางกายภาพระยะไกล 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777135^000000\nน้ำหนัก : ^777777150^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777240^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 135,
+    "weight": 150,
+    "requiredLevel": 240,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "75",
+        "2---10"
+      ],
+      "matk": [
+        "75",
+        "2---10"
+      ],
+      "aspdPercent": [
+        "9===7"
+      ],
+      "range": [
+        "11===10"
+      ]
+    }
+  },
+  "450166": {
+    "id": 450166,
+    "aegisName": "Vague_Star's_Robe",
+    "name": "Vague Star's Robe",
+    "unidName": "Cotton Shirt",
+    "resName": "Vague_Star_Robe",
+    "description": "ผ้าคลุมที่แฝงด้วยพลังแห่งดวงดาวจาง ๆ\nMATK + 125\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 15\nเมื่ออัพเกรดถึงขั้น 9 ลดระยะเวลาร่ายแบบแปรผัน 10%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 10%\n^ffffff_^000000\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777105^000000\nน้ำหนัก : ^77777750^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777240^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": 2,
+    "attack": null,
+    "defense": 105,
+    "weight": 50,
+    "requiredLevel": 240,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matk": [
+        "125",
+        "2---15"
+      ],
+      "vct": [
+        "9===10"
+      ],
+      "m_my_element_all": [
+        "11===10"
+      ]
+    }
+  },
+  "510049": {
+    "id": 510049,
+    "aegisName": "Corrode_Garden_Knife",
+    "name": "Corrode Garden Knife",
+    "unidName": "Knife",
+    "resName": "Rotten_Garden_knife",
+    "description": "มีดที่สนิมเกาะ ด้านที่คมอาจมีพิษร้ายแรง ดังนั้นจึงควรระวัง\n\nMATK + 190.\nเมื่อโจมตีทางกายภาพระยะใกล้ มีโอกาสที่จะเกิด Killing Cloud Lv.1\nเมื่อโจมตีทางกายภาพ มีโอกาสที่จะเพิ่ม Damage ทางเวทมนตร์ธาตุ Poison 15%\nเมื่ออัพเกรดถึงขั้น 7, เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูขนาดเล็ก, ขนาดกลาง 20%\nเมื่ออัพเกรดถึงขั้น 11, เพิ่ม Damage ทางเวทมนตร์ธาตุ Poison 15%\n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] S.MATK + 2.\n[Grade C] SPL + 3, S.MATK + 1.\n[Grade B] เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\n^ffffff_^000000\nประเภท : ^777777Dagger^000000 พลังโจมตี : ^777777117^000000\nน้ำหนัก : ^77777730^000000\nเลเวลอาวุธ : ^7777775^000000\nเลเวลที่ต้องการ : ^777777210^000000\nอาชีพที่ใส่ได้ : ^777777Shadow Chaser Class^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 256,
+    "itemLevel": 5,
+    "attack": 117,
+    "defense": null,
+    "weight": 30,
+    "requiredLevel": 210,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": true,
+    "usableClass": [
+      "ShadowChaser"
+    ],
+    "script": {
+      "matk": [
+        "190"
+      ],
+      "chance__m_my_element_poison": [
+        "15"
+      ],
+      "m_my_element_all": [
+        "7===15",
+        "GRADE[weapon==B]===15"
+      ],
+      "m_size_s": [
+        "9===20"
+      ],
+      "m_size_m": [
+        "9===20"
+      ],
+      "m_my_element_poison": [
+        "11===15"
+      ],
+      "sMatk": [
+        "GRADE[weapon==D]===2",
+        "GRADE[weapon==C]===1"
+      ],
+      "spl": [
+        "GRADE[weapon==C]===3"
+      ]
+    }
+  },
+  "1270046": {
+    "id": 1270046,
+    "aegisName": "Exorcism_of_Malicious_Soul_Shadow_Shoes",
+    "name": "Exorcism of Malicious Soul Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "SV_Shoes_Shadow",
+    "description": "รองเท้าที่สามารถสวมทับกับรองเท้าคู่อื่นได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\nเพิ่ม Damage สกิล Exorcism of Malicious Soul 5%\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Exorcism of Malicious Soul ขึ้นอีก 1%\n \n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Exorcism of Malicious Soul": [
+        "5",
+        "3---1"
+      ],
+      "matk": [
+        "2---10"
+      ]
+    }
+  },
+  "1270045": {
+    "id": 1270045,
+    "aegisName": "Exorcism_of_Malicious_Soul_Shadow_Armor",
+    "name": "Exorcism of Malicious Soul Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "SV_Armor_Shadow",
+    "description": "เกราะที่สามารถสวมทับเกราะชิ้นอื่นเพื่อรับพลังป้องกันเพิ่มได้ สามารถใช้งานเดี่ยว ๆ ได้ แต่ผลลัพธ์จะน้อย\nเพิ่ม Damage สกิล Exorcism of Malicious Soul 5%\nทุก ๆ การอัพเกรด 2 ขั้น MATK + 10\nทุก ๆ การอัพเกรด 3 ขั้น เพิ่ม Damage สกิล Exorcism of Malicious Soul ขึ้นอีก 1%\n \nเมื่อสวมใส่ร่วมกับ Exorcism of Malicious Soul Shadow Shoes, MATK + 2%, S.MATK + 2, \nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 15 ขึ้นไป, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกขนาด 7%,\nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 18 ขึ้นไป, เพิกเฉยต่อพลังป้องกันทางเวทมนตร์ต่อศัตรูทุกเผ่า 50% (ยกเว้น Player)\n \nเมื่อสวมใส่ร่วมกับ Exorcism of Malicious Soul Shadow Shoes, Master Shadow Shield, เพิ่ม Damage ทางเวทมนตร์ต่อศัตรูทุกธาตุ 3%, S.MATK + 2, \nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 27 ขึ้นไป, เพิกเฉยต่อพลังต้านทานทางเวทมนตร์ของศัตรูทุกเผ่า 10% (ยกเว้น Player)\n \n^ffffff<NAVI>^4D4DFF[Shadow Spellbook]^000000<INFO>itemmall,41,63,0,100,0,0</INFO></NAVI>^000000 \nสามารถมอบ Random Option ด้วย Shadow Essence 2 ea ได้\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777200^000000\nอาชีพที่ใส่ได้ : ^777777Soul Ascetic^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 200,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "SoulAscetic"
+    ],
+    "script": {
+      "Exorcism of Malicious Soul": [
+        "5",
+        "3---1"
+      ],
+      "matk": [
+        "2---10"
+      ],
+      "matkPercent": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]===2"
+      ],
+      "sMatk": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]===2",
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]===2"
+      ],
+      "m_size_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]REFINE[shadowArmor,shadowBoot==15]===7"
+      ],
+      "m_pene_race_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes]REFINE[shadowArmor,shadowBoot==18]===50"
+      ],
+      "m_element_all": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]===3"
+      ],
+      "pene_mres": [
+        "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
+      ]
+    }
   }
 }
