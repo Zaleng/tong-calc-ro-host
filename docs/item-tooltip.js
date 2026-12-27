@@ -18,6 +18,7 @@
       pointer-events: none; white-space: pre-line;
     }
     #item-tip .it-name { font-weight: 600; margin-bottom: 4px; }
+    #item-tip .it-pet { display: block; margin: 6px auto; max-width: 160px; max-height: 160px; }
   `;
   document.head.appendChild(style);
 
@@ -68,7 +69,10 @@
   }
 
   function render(it) {
-    return `<div class="it-name">${esc(it.name)}</div>${roColor(it.description || '')}`;
+    // ไข่สัตว์เลี้ยง: แสดง gif ตัวที่ฟักแล้ว (ถ้ามีไฟล์)
+    const pet = it.itemSubTypeId === 518
+      ? `<img class="it-pet" src="assets/demo/images/pets/${it.id}.gif" alt="" onerror="this.remove()">` : '';
+    return `<div class="it-name">${esc(it.name)}</div>${pet}${roColor(it.description || '')}`;
   }
 
   // หา item จาก element ที่ชี้ (ไล่ขึ้นไปไม่เกิน 4 ชั้น)
@@ -121,6 +125,8 @@
     tip.innerHTML = render(it);
     tip.style.display = 'block';
     place(e);
+    const img = tip.querySelector('.it-pet');
+    if (img) img.onload = () => place(e); // จัดตำแหน่งใหม่เมื่อรูปโหลดเสร็จ
   }
   document.addEventListener('mouseover', show);
 
