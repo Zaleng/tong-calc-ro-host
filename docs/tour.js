@@ -5,6 +5,12 @@
   const header = (name) => () => [...document.querySelectorAll('app-ro-calculator .p-accordion-header')]
     .find((e) => e.offsetWidth && e.textContent.trim().startsWith(name))?.closest('.p-accordion-tab');
 
+  // หน้าของ Premi ในแต่ละขั้น (assets/premi/prm_N.png) ลำดับตรงกับ STEPS
+  const FACES = { 'ตัวละคร': 1, 'บันทึกและโหลด': 2, 'ของสวมใส่': 1, 'เปรียบเทียบไอเทม': 4, 'Pet': 3, 'Shadow Equipment': 2,
+    'Consumables': 1, 'Skills': 2, 'Battle Summary': 5, 'หลายสกิล': 4, 'ตั้งค่า': 3 };
+  const face = (n) => `assets/premi/prm_${n}.png`;
+  Object.values(FACES).forEach((n) => { new Image().src = face(n); });
+
   const STEPS = [
     ['ตัวละคร', 'เลือกอาชีพ เลเวล Job และค่าสถานะ ตัวเลขด้านล่างจะคำนวณให้ทันที', () => $('app-ro-calculator>div>div:first-child>div:first-child')],
     ['บันทึกและโหลด', 'ตั้งชื่อแล้วกด Save เพื่อเก็บชุดที่จัดไว้ กด Load เพื่อเรียกกลับมา', () => $('[inputid="character"]')?.closest('.col-4')],
@@ -37,6 +43,13 @@
 #tour .t-close{position:absolute;top:.5rem;right:.5rem;border:0;background:none;color:inherit;font-size:1.4rem;cursor:pointer;padding:.2rem .5rem}
 #tour .t-row{display:flex;gap:.5rem;align-items:center}
 #tour .t-row span{margin-right:auto;opacity:.7;font-size:.9rem}
+#tour .t-premi{position:absolute;right:calc(100% - 24px);height:280px;pointer-events:none;filter:drop-shadow(0 4px 10px #000a)}
+#tour .t-card.t-at-top .t-premi{top:0}
+#tour .t-card.t-at-bottom .t-premi{bottom:0}
+@media (max-width:860px){
+  #tour .t-premi,#tour .t-card.t-at-top .t-premi,#tour .t-card.t-at-bottom .t-premi{position:static;float:left;height:110px;margin:0 .6rem .4rem -.4rem;filter:none}
+  #tour .t-row{clear:both}
+}
 #ui-tour{margin:1rem 0}`;
   document.head.append(style);
 
@@ -82,6 +95,8 @@
       const low = top + height / 2 > innerHeight / 2;
       card.style.top = low ? '12px' : 'auto';
       card.style.bottom = low ? 'auto' : '12px';
+      card.classList.toggle('t-at-top', low);
+      card.classList.toggle('t-at-bottom', !low);
     }
 
     function show() {
@@ -97,7 +112,11 @@
       row.append(button(i < steps.length - 1 ? 'ถัดไป' : 'เสร็จสิ้น', false, () => {
         if (i < steps.length - 1) { i++; show(); } else end();
       }));
-      card.replaceChildren(close, el('h4', '', title), el('p', '', text), row);
+      const premi = el('img', 't-premi');
+      premi.src = face(FACES[title] || 1);
+      premi.alt = 'Premi';
+      premi.onerror = () => premi.remove();
+      card.replaceChildren(close, premi, el('h4', '', title), el('p', '', text), row);
       const target = find();
       if (target) target.scrollIntoView({ block: target.offsetHeight > innerHeight * 0.6 ? 'start' : 'center' });
       place();
