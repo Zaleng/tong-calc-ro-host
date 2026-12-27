@@ -63874,10 +63874,6 @@
         "20",
         "2---3"
       ],
-      "p_element_undead": [
-        "20",
-        "2---3"
-      ],
       "aspdPercent": [
         "EQUIP[Illusion Shoes]===8"
       ],
@@ -63887,6 +63883,10 @@
       ],
       "range": [
         "EQUIP[Illusion Shoes]REFINE[weapon,boot==18]===10"
+      ],
+      "p_race_undead": [
+        "20",
+        "2---3"
       ]
     }
   },
@@ -72832,7 +72832,7 @@
       "chance__str": [
         "EQUIP[Kiri no Tsuyu&&Ancient Hero Boots]===20"
       ],
-      "atkPercent": [
+      "chance__atkPercent": [
         "EQUIP[Kiri no Tsuyu&&Ancient Hero Boots]===10"
       ]
     }
@@ -263199,8 +263199,7 @@
       "matk": [
         "160",
         "1---2",
-        "SUM[level==15]---3",
-        "SUM[level==195]===-3",
+        "level:15(1-180)---3",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]===20"
       ],
       "m_my_element_water": [
@@ -263217,8 +263216,7 @@
       ],
       "atk": [
         "1---2",
-        "SUM[level==15]---3",
-        "SUM[level==195]===-3",
+        "level:15(1-180)---3",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]===20"
       ],
       "vct": [
@@ -263234,26 +263232,22 @@
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]===10"
       ],
       "Flaming Petals": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==15]---2",
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==195]===-2",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---2",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Ninja Aura]===35"
       ],
       "Freezing Spear": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==15]---2",
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==195]===-2",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---2",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Ninja Aura]===35"
       ],
       "Wind Blade": [
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==15]---2",
-        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]SUM[level==195]===-2",
+        "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]level:15(1-180)---2",
         "EQUIP[Elemental Booster Robe&&Elemental Booster Muffler&&Elemental Booster Shoes&&Elemental Booster Earring]ACTIVE_SKILL[Ninja Aura]===35"
       ],
       "cd__Cross Slash": [
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]===1"
       ],
       "Kunai Splash": [
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]SUM[level==15]---1",
-        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]SUM[level==195]===-1",
+        "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]level:15(1-180)---1",
         "EQUIP[Range Booster Suit&&Range Booster Manteau&&Range Booster Boots&&Range Booster Brooch]ACTIVE_SKILL[Ninja Aura]===20"
       ]
     }
@@ -265516,7 +265510,7 @@
         "EQUIP[Furious Shadow]POS[weapon]SUM[level==220]===5",
         "EQUIP[Furious Shadow]POS[weapon]REFINE[weapon,leftWeapon==17]===10",
         "EQUIP[Furious Shadow]POS[weapon]REFINE[weapon,leftWeapon==21]===10",
-        "EQUIP[Furious Boots&&Furious Shadow]POS[weapon]REFINE[weapon,boot==1]---1",
+        "EQUIP[Furious Boots&&Furious Shadow]POS[weapon]===15",
         "GRADE[me==C]===5",
         "GRADE[me==B]===10"
       ],
@@ -266363,20 +266357,20 @@
       "Flame Trap": [
         "10",
         "11===15",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "Deep Blind Trap": [
         "10",
         "11===15",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "Solid Trap": [
         "11===10",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "Swift Trap": [
         "11===10",
-        "GRADE[me==A]12===30"
+        "GRADE[me==A]===30"
       ],
       "atk": [
         "2---25"
@@ -267572,11 +267566,11 @@
         "10===10"
       ],
       "Primal Claw": [
-        "EQUIP[Wrath Boots]REFINE[weapon,boot==1]---1",
+        "EQUIP[Furious Boots]REFINE[weapon,boot==1]---1",
         "GRADE[weapon==B]===10"
       ],
       "Feral Claw": [
-        "EQUIP[Wrath Boots]REFINE[weapon,boot==1]---1",
+        "EQUIP[Furious Boots]REFINE[weapon,boot==1]---1",
         "GRADE[weapon==B]===10"
       ],
       "pAtk": [
@@ -288918,10 +288912,10 @@
         "EQUIP[Engraved Corrupted Poison Rune Cloth]===20"
       ],
       "atk": [
-        "12---3"
+        "3---12"
       ],
       "cri": [
-        "2---3",
+        "3---2",
         "9===12",
         "12===5",
         "EQUIP[Engraved Corrupted Poison Rune Cloth]REFINE[armor==12]===15",
