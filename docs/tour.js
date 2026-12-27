@@ -12,17 +12,17 @@
   Object.values(FACES).forEach((n) => { new Image().src = face(n); });
 
   const STEPS = [
-    ['ตัวละคร', 'เลือกอาชีพ เลเวล Job และค่าสถานะ ตัวเลขด้านล่างจะคำนวณให้ทันที', () => $('app-ro-calculator>div>div:first-child>div:first-child')],
-    ['บันทึกและโหลด', 'ตั้งชื่อแล้วกด Save เพื่อเก็บชุดที่จัดไว้ กด Load เพื่อเรียกกลับมา', () => $('[inputid="character"]')?.closest('.col-4')],
-    ['ของสวมใส่', 'เลือกไอเทม ตีบวก การ์ด enchant และ option (บนคอมเอาเมาส์ชี้เพื่อดูคำอธิบาย)', () => $('.item_label_weapon_main')],
-    ['เปรียบเทียบไอเทม', 'เปิดช่องที่อยากเปรียบเทียบ แล้วดูผลต่างของดาเมจ', () => $('app-ro-calculator p-multiselect')],
-    ['Pet', 'เลือกไข่สัตว์เลี้ยง (บนคอมชี้เพื่อดูคำอธิบาย)', () => $('.item_label_pet')],
-    ['Shadow Equipment', 'เลือกอุปกรณ์ Shadow แต่ละชิ้น', () => $('.item_label_shadow')],
-    ['Consumables', 'ยา อาหาร และบัฟเสริม กดหัวข้อเพื่อกางออก', header('Consumables')],
-    ['Skills', 'บัฟจากอาชีพอื่น สกิลติดตัว และเลือก Skill Version', header('Skills')],
-    ['Battle Summary', 'เลือกมอนสเตอร์และสกิล แล้วดูดาเมจกับ DPS', header('Battle Summary')],
-    ['หลายสกิล', 'กด + Skill เพื่อคำนวณ Skill 2-4 เพิ่ม', () => $('#ms-toggle')],
-    ['ตั้งค่า', 'เปลี่ยนดีไซน์ สีธีม ขนาดตัวอักษร และเปิดไกด์นี้อีกครั้ง', () => $('.layout-config-button')],
+    ['ตัวละคร', 'สวัสดีเนี้ยว~ หนูชื่อ Premi จะพาเที่ยวรอบเว็บเองค่ะ เริ่มจากเลือกอาชีพ เลเวล Job แล้วก็ค่าสถานะนะคะ ตัวเลขข้างล่างจะคิดให้ทันทีเลยเนี้ยว', () => $('app-ro-calculator>div>div:first-child>div:first-child')],
+    ['บันทึกและโหลด', 'จัดชุดเสร็จแล้ว ตั้งชื่อแล้วกด Save ไว้นะคะ อยากได้ชุดเดิมก็กด Load เรียกกลับมาได้เลยเนี้ยว~', () => $('[inputid="character"]')?.closest('.col-4')],
+    ['ของสวมใส่', 'ตรงนี้แต่งตัวกันค่ะ เลือกไอเทม ตีบวก ใส่การ์ด enchant แล้วก็ option ถ้าใช้คอม เอาเมาส์ชี้ดูคำอธิบายได้ด้วยนะคะเนี้ยว', () => $('.item_label_weapon_main')],
+    ['เปรียบเทียบไอเทม', 'เลือกไม่ถูกเหรอคะ? เปิดช่องที่อยากเทียบ แล้วดูเลยว่าดาเมจต่างกันเท่าไหร่เนี้ยว', () => $('app-ro-calculator p-multiselect')],
+    ['Pet', 'อย่าลืมพาเพื่อนตัวน้อยไปด้วยนะคะ เลือกไข่สัตว์เลี้ยงตรงนี้เลย ถ้าใช้คอมก็ชี้ดูคำอธิบายได้เนี้ยว~', () => $('.item_label_pet')],
+    ['Shadow Equipment', 'ชุด Shadow ก็สำคัญนะคะ เลือกใส่ทีละชิ้นได้ตรงนี้เนี้ยว', () => $('.item_label_shadow')],
+    ['Consumables', 'หิวหรือยังคะ? ยา อาหาร แล้วก็บัฟเสริมอยู่ตรงนี้ กดที่หัวข้อเพื่อกางออกได้เลยเนี้ยว~', header('Consumables')],
+    ['Skills', 'บัฟจากเพื่อนอาชีพอื่นกับสกิลติดตัวอยู่ตรงนี้ค่ะ เลือก Skill Version ได้ด้วยนะคะเนี้ยว', header('Skills')],
+    ['Battle Summary', 'ถึงเวลาเอาจริงแล้วค่ะ! เลือกมอนสเตอร์กับสกิล แล้วมาดูดาเมจกับ DPS กันเนี้ยว', header('Battle Summary')],
+    ['หลายสกิล', 'สกิลเดียวไม่พอเหรอคะ? กด + Skill จะคิด Skill 2-4 เพิ่มให้ได้เนี้ยว!', () => $('#ms-toggle')],
+    ['ตั้งค่า', 'สุดท้ายแล้วค่ะ เปลี่ยนดีไซน์ สีธีม ขนาดตัวอักษรได้ตรงนี้ อยากให้หนูพาเที่ยวอีกรอบก็กดจากตรงนี้นะคะ เนี้ยว~', () => $('.layout-config-button')],
   ];
 
   const el = (tag, cls, text) => {
@@ -43,12 +43,20 @@
 #tour .t-close{position:absolute;top:.5rem;right:.5rem;border:0;background:none;color:inherit;font-size:1.4rem;cursor:pointer;padding:.2rem .5rem}
 #tour .t-row{display:flex;gap:.5rem;align-items:center}
 #tour .t-row span{margin-right:auto;opacity:.7;font-size:.9rem}
-#tour .t-premi{position:absolute;right:calc(100% - 24px);height:280px;pointer-events:none;filter:drop-shadow(0 4px 10px #000a)}
+#tour .t-premi{position:absolute;right:calc(100% + 16px);height:280px;pointer-events:none;filter:drop-shadow(0 4px 10px #000a)}
+#tour .t-name{position:absolute;top:-.8rem;left:1rem;background:var(--primary-color);color:var(--primary-color-text,#fff);border-radius:999px;padding:.1rem .8rem;font-weight:700;font-size:.9rem}
+#tour .t-card{transform:translateX(calc(-50% + 126px));min-height:230px;display:flex;flex-direction:column;padding-top:1.3rem}
+#tour .t-card p{margin-bottom:auto;padding-bottom:.8rem}
+#tour .t-card::before{content:'';position:absolute;left:-9px;width:16px;height:16px;background:var(--surface-card);border-left:1px solid var(--primary-color);border-bottom:1px solid var(--primary-color);transform:rotate(45deg)}
+#tour .t-card.t-at-top::before{top:66px}
+#tour .t-card.t-at-bottom::before{top:28px}
 #tour .t-card.t-at-top .t-premi{top:0}
 #tour .t-card.t-at-bottom .t-premi{bottom:0}
 @media (max-width:860px){
-  #tour .t-premi,#tour .t-card.t-at-top .t-premi,#tour .t-card.t-at-bottom .t-premi{position:static;float:left;height:110px;margin:0 .6rem .4rem -.4rem;filter:none}
-  #tour .t-row{clear:both}
+  #tour .t-card{left:104px;right:8px;width:auto;transform:none;min-height:0;padding:1.3rem .8rem .8rem}
+  #tour .t-premi{height:112px;right:calc(100% + 8px)}
+  #tour .t-card::before,#tour .t-card.t-at-top::before,#tour .t-card.t-at-bottom::before{top:auto;bottom:48px}
+  #tour .t-card.t-at-top .t-premi{top:auto;bottom:0}
 }
 #ui-tour{margin:1rem 0}`;
   document.head.append(style);
@@ -116,7 +124,7 @@
       premi.src = face(FACES[title] || 1);
       premi.alt = 'Premi';
       premi.onerror = () => premi.remove();
-      card.replaceChildren(close, premi, el('h4', '', title), el('p', '', text), row);
+      card.replaceChildren(close, el('span', 't-name', 'Premi'), premi, el('h4', '', title), el('p', '', text), row);
       const target = find();
       if (target) target.scrollIntoView({ block: target.offsetHeight > innerHeight * 0.6 ? 'start' : 'center' });
       place();
