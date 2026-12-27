@@ -315540,5 +315540,358 @@
         "EQUIP[Exorcism of Malicious Soul Shadow Shoes&&Master Shadow Shield]REFINE[shadowArmor,shadowBoot,shadowShield==27]===10"
       ]
     }
+  },
+  "490217": {
+    "id": 490217,
+    "aegisName": "Automatic_Battle_Chip_L_(Bound))",
+    "name": "Automatic Battle Chip L (Bound))",
+    "unidName": "Ring",
+    "resName": "Auto_BC_L",
+    "description": "ชิปสำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nMATK + 5%, MSP + 5%.\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ]
+    }
+  },
+  "490216": {
+    "id": 490216,
+    "aegisName": "Automatic_Battle_Chip_R_(Bound)",
+    "name": "Automatic Battle Chip R (Bound)",
+    "unidName": "Ring",
+    "resName": "Auto_BC_R",
+    "description": "ชิปสำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nMATK + 5%, MHP + 5%.\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "5"
+      ],
+      "hpPercent": [
+        "5"
+      ]
+    }
+  },
+  "490215": {
+    "id": 490215,
+    "aegisName": "Automatic_Booster_L_(Bound)",
+    "name": "Automatic Booster L (Bound)",
+    "unidName": "Ring",
+    "resName": "Auto_B_L",
+    "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nATK + 5%, MSP + 5%.\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ]
+    }
+  },
+  "490214": {
+    "id": 490214,
+    "aegisName": "Automatic_Booster_R_(Bound)",
+    "name": "Automatic Booster R (Bound)",
+    "unidName": "Ring",
+    "resName": "Auto_B_R",
+    "description": "อะไหล่สำหรับเสริมพลังต่อสู้ที่ปรับปรุงโดยเทคโนโลยีของคฤหาสน์ Varmundt\nว่ากันว่าสามารถติดตั้งโมดูลต่าง ๆ เพื่อเพิ่มความสามารถได้\n^ffffff_^000000\nATK + 5%, MHP + 5%.\nประเภท : ^777777Accessory (Right)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777160^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "hpPercent": [
+        "5"
+      ]
+    }
+  },
+  "22141": {
+    "id": 22141,
+    "aegisName": "YSF01_Greaves",
+    "name": "YSF01 Greaves",
+    "unidName": "Shoes",
+    "resName": "YSF01_Greave",
+    "description": "YSF01 Greaves ตัวทดลองของ Werner's Laboratory\nพลังเวทยมนตร์อันแข็งแกร่งที่ปั่นป่วนอยู่ภายในราวกับจะตัดขาดกับโลก \nพอใส่เข้าไปโดยไม่ทันระวัง จะรู้สึกเหมือนกับถูกเวทยมนตร์กลืนกินเข้าไป\n\nASPD เพิ่มขึ้น 8% เมื่อตีบวกเลเวล 8\nASPD +1 เมื่ออัพเกรดถึงขั้น 11\nCritical Damage เพิ่มขึ้น 10% เมื่อตีบวกเลเวล 13\n\nหากมี LUK พื้นฐาน มากกว่า 125 ขึ้นไป\nเพิ่ม Critical Damage  30%\n\nประเภท : ^777777Shoes^000000 พลังป้องกัน : ^77777725^000000\nน้ำหนัก : ^777777130^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 25,
+    "weight": 130,
+    "requiredLevel": 170,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "8===8"
+      ],
+      "aspd": [
+        "11===1"
+      ],
+      "criDmg": [
+        "13===10",
+        "luk:125===30"
+      ]
+    }
+  },
+  "20856": {
+    "id": 20856,
+    "aegisName": "YSF01_Manteau",
+    "name": "YSF01 Manteau",
+    "unidName": "Garment",
+    "resName": "YSF01_Manteau",
+    "description": "YSF01 Manteau ตัวทดลองของ Werner's Laboratory\nพลังเวทยมนตร์อันแข็งแกร่งที่ปั่นป่วนอยู่ภายในราวกับจะตัดขาดกับโลก \nพอใส่เข้าไปโดยไม่ทันระวัง จะรู้สึกเหมือนกับถูกเวทยมนตร์กลืนกินเข้าไป\n\nATK + 20 เมื่อตีบวกเลเวล 8\nเมื่ออัพเกรดถึงขั้น 11 ลด Delay หลังใช้สกิล 3%\nเมื่ออัพเกรดถึงขั้น 13 ลด Delay หลังใช้สกิล 4%\n\nหากมี VIT พื้นฐาน 125 ขึ้นไป\nลด Delay หลังใช้สกิล 10 %\n\nประเภท : ^777777Garment^000000 พลังป้องกัน : ^77777732^000000\nน้ำหนัก : ^77777775^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 32,
+    "weight": 75,
+    "requiredLevel": 170,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "8===20"
+      ],
+      "acd": [
+        "11===3",
+        "13===4",
+        "vit:125===10"
+      ]
+    }
+  },
+  "15212": {
+    "id": 15212,
+    "aegisName": "YSF01_Plate",
+    "name": "YSF01 Plate",
+    "unidName": "Armor",
+    "resName": "YSF01_Plate",
+    "description": "YSF01 Plate ตัวทดลองของ Werner's Laboratory\nพลังเวทยมนตร์อันแข็งแกร่งที่ปั่นป่วนอยู่ภายในราวกับจะตัดขาดกับโลก \nพอใส่เข้าไปโดยไม่ทันระวัง จะรู้สึกเหมือนกับถูกเวทยมนตร์กลืนกินเข้าไป\n\nเมื่ออัพเกรดถึงขั้น 8 ATK + 5%\nเมื่ออัพเกรดถึงขั้น 11 เพิ่ม ATK +2% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 13 เพิ่ม ATK +4% เพิ่มเติม\n\nเมื่อ STR พื้นฐานมีค่ามากกว่า 125 ขึ้นไป\nทุกๆ การอัพเกรด 1 ขั้น ATK + 1%\n\nเมื่อสวมใส่ร่วมกับ YSF01 Manteau\nทุกๆ การอัพเกรด 1 ขั้นของ Manteu ลด Delay หลังการใช้สกิลทีละ 1%\n\nเมื่อติดตั้งร่วมกับ YSF01 Greaves \nทุกๆ การอัพเกรด 1 ขั้นของ Greaves เพิ่ม ASPD 1%\n\nเมื่อค่าอัพเกรดรวมกันของ YSF01 Plate, YSF01 Manteau, YSF01 Greaves มากกว่า 39 ขึ้นไป\nเมื่อทำการโจมตีทางกายภาพ จะมีโอกาสที่จะถูกพลังของ YSF01 ครอบงำเป็นเวลา 5 วินาที\nเมื่อถูกครอบงำ จะเพิกเฉยต่อพลังป้องกันของทุกเผ่า (ยกเว้นผู้เล่น)\n\nประเภท : ^777777Armor^000000 พลังป้องกัน : ^77777778^000000\nน้ำหนัก : ^777777210^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 78,
+    "weight": 210,
+    "requiredLevel": 170,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "8===5",
+        "11===2",
+        "13===4",
+        "str:125&&1===1",
+        "str:125&&2===1",
+        "str:125&&3===1",
+        "str:125&&4===1",
+        "str:125&&5===1",
+        "str:125&&6===1",
+        "str:125&&7===1",
+        "str:125&&8===1",
+        "str:125&&9===1",
+        "str:125&&10===1",
+        "str:125&&11===1",
+        "str:125&&12===1",
+        "str:125&&13===1",
+        "str:125&&14===1",
+        "str:125&&15===1",
+        "str:125&&16===1",
+        "str:125&&17===1",
+        "str:125&&18===1",
+        "str:125&&19===1",
+        "str:125&&20===1"
+      ],
+      "acd": [
+        "EQUIP[YSF01 Manteau]REFINE[garment==1]---1"
+      ],
+      "aspdPercent": [
+        "EQUIP[YSF01 Greaves]REFINE[boot==1]---1"
+      ],
+      "chance__p_pene_race_all": [
+        "EQUIP[YSF01 Manteau&&YSF01 Greaves]REFINE[armor,garment,boot==39]===100"
+      ]
+    }
+  },
+  "18880": {
+    "id": 18880,
+    "aegisName": "Dark_Snake_Lord_Hat",
+    "name": "Dark Snake Lord Hat",
+    "unidName": "Cap",
+    "resName": "고급흑사왕의모자",
+    "description": "หมวกที่ Dark Snake Lord ใช้ พอใช้แล้วรู้สึกเหมือนได้เป็นพี่น้องกันกับ Dark Snake Lord อย่างไรไม่รู้\nAll State + 3.\nMHP + 5%, MSP + 5%.\nประเภท : ^777777Headgear^000000    พลังป้องกัน :^7777774^000000\nตำแหน่ง : ^777777Upper^000000    น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 50,
+    "requiredLevel": 175,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "3"
+      ],
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ]
+    }
+  },
+  "26016": {
+    "id": 26016,
+    "aegisName": "Royal_Knight's_Lance",
+    "name": "Royal Knight's Lance",
+    "unidName": "Two-Handed Spear",
+    "resName": "T_Lance_Of_Kingdom",
+    "description": "หอกสีขาวที่ใช้โดยอัศวินผู้เลื่องชื่อ\nทุก ๆ การอัพเกรด 2 ขั้น, เพิ่ม Damage ทางกายภาพระยะไกล 3% \nเมื่ออัพเกรดถึงขั้น 7, ATK + 5%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ทางกายภาพแก่มอนสเตอร์ทุกเผ่าพันธุ์ 15%\n^ffffff_^000000\nประเภท : ^777777Two-Handed Spear^000000 พลังโจมตี : ^777777205^000000\nน้ำหนัก : ^777777100^000000\nเลเวลของอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777175^000000\nอาชีพที่ใส่ได้ : ^7777773rd Swordman Cls^000000",
+    "slots": 2,
+    "itemTypeId": 1,
+    "itemSubTypeId": 260,
+    "itemLevel": 4,
+    "attack": 205,
+    "defense": null,
+    "weight": 100,
+    "requiredLevel": 175,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "RuneKnight",
+      "RoyalGuard"
+    ],
+    "script": {
+      "range": [
+        "2---3"
+      ],
+      "atkPercent": [
+        "7===5"
+      ],
+      "p_race_all": [
+        "9===15"
+      ]
+    }
+  },
+  "480424": {
+    "id": 480424,
+    "aegisName": "Biolab_Cape",
+    "name": "Biolab Cape",
+    "unidName": "Biolab Cape",
+    "resName": "초보자용망토",
+    "description": "^ff0000ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nเพิ่มความต้านทานต่อการโจมตีธาตุ Neutral 10%\nATK/MATK +20\n\nทุก ๆ การอัพเกรด 2 ขั้น เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อมอนสเตอร์ใน EDDA Bio Laboratory 5%\nเมื่ออัพเกรดตั้งแต่ 7 ขึ้นไป ASPD +2\nเมื่ออัพเกรดตั้งแต่ 9 ขึ้นไป เพิ่ม Damage ทางกายภาพระยะใกล้/ระยะไกล 10%, MATK +10%\nเมื่ออัพเกรดตั้งแต่ 11 ขึ้นไป,\nเมื่อกำจัด Regenschirm Scientist หรือ Unknown Swordsman มีโอกาส 2% ที่จะได้รับ Somatology Experimental Fragment\nเมื่อกำจัด Rekenber Guard หรือ Rekenber High Guard มีโอกาส 1% ที่จะได้รับ Somatology Research Document\nประเภท : ^777777Garment^000000  พลังป้องกัน : ^77777755^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^777777170^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 515,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 55,
+    "weight": 0,
+    "requiredLevel": 170,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "20"
+      ],
+      "matk": [
+        "20"
+      ],
+      "aspd": [
+        "7===2"
+      ],
+      "melee": [
+        "9===10"
+      ],
+      "range": [
+        "9===10"
+      ],
+      "matkPercent": [
+        "9===10"
+      ]
+    }
   }
 }
