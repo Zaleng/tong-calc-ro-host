@@ -316803,5 +316803,900 @@
         "5"
       ]
     }
+  },
+  "28107": {
+    "id": 28107,
+    "aegisName": "Vicious_Mind_Two-Handed_Axe",
+    "name": "Vicious Mind Two-Handed Axe",
+    "unidName": "Axe",
+    "resName": "사념의투핸드액스",
+    "description": "ขวานสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Two-Handed Axe^000000 โจมตี : ^777777250^000000\nน้ำหนัก : ^777777250^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman / อาชีพ Merchant ^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 262,
+    "itemLevel": 4,
+    "attack": 250,
+    "defense": null,
+    "weight": 250,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "28008": {
+    "id": 28008,
+    "aegisName": "Vicious_Mind_Katar",
+    "name": "Vicious Mind Katar",
+    "unidName": "Katar",
+    "resName": "사념의카타르",
+    "description": "กาตาร์ที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Katar^000000 โจมตี : ^777777180^000000\nน้ำหนัก : ^777777180^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Assassin^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 272,
+    "itemLevel": 4,
+    "attack": 180,
+    "defense": null,
+    "weight": 180,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Assassin"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "21016": {
+    "id": 21016,
+    "aegisName": "Vicious_Mind_Two-Handed_Sword",
+    "name": "Vicious Mind Two-Handed Sword",
+    "unidName": "Two-Handed Sword",
+    "resName": "사념의투핸드소드",
+    "description": "ดาบสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine)/2 (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Two-Handed Sword^000000 โจมตี : ^777777220^000000\nน้ำหนัก : ^777777220^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 258,
+    "itemLevel": 4,
+    "attack": 220,
+    "defense": null,
+    "weight": 220,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ],
+      "matk": [
+        "2===2",
+        "3===2",
+        "4===4",
+        "5===4",
+        "6===6",
+        "7===6",
+        "8===8",
+        "9===8",
+        "10===10",
+        "11===10",
+        "12===12",
+        "13===12",
+        "14===14",
+        "15===14"
+      ]
+    }
+  },
+  "16041": {
+    "id": 16041,
+    "aegisName": "Vicious_Mind_Mace",
+    "name": "Vicious Mind Mace",
+    "unidName": "Mace",
+    "resName": "사념의메이스",
+    "description": "คทาที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Mace^000000 โจมตี : ^777777130^000000\nน้ำหนัก : ^777777130^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาขีพ Novice / อาชีพ Swordman / อาชีพ Acolyte / อาชีพ Merchant^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 263,
+    "itemLevel": 4,
+    "attack": 130,
+    "defense": null,
+    "weight": 130,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Novice",
+      "Swordman",
+      "Acolyte",
+      "Merchant"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "13455": {
+    "id": 13455,
+    "aegisName": "Vicious_Mind_Sabre",
+    "name": "Vicious Mind Sabre",
+    "unidName": "Sword",
+    "resName": "사념의세이버",
+    "description": "ดาบมือเดียวที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Sword^000000 โจมตี : ^777777135^000000\nน้ำหนัก : ^777777135^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Novice / อาชีพ Swordman / อาชีพ Merchant / อาชีพ Thief^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 257,
+    "itemLevel": 4,
+    "attack": 135,
+    "defense": null,
+    "weight": 135,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Novice",
+      "Swordman",
+      "Merchant",
+      "Thief"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "13328": {
+    "id": 13328,
+    "aegisName": "Vicious_Mind_Huuma_Shuriken",
+    "name": "Vicious Mind Huuma Shuriken",
+    "unidName": "Huuma Wing Shuriken",
+    "resName": "사념의풍마수리검",
+    "description": "ดาวกระจายที่เต็มไปด้วยความคิดมุ่งร้าย\nMATK + 50\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine)/2 (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Huuma Shuriken^000000 โจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Ninja^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 278,
+    "itemLevel": 4,
+    "attack": 150,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Ninja"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ],
+      "matk": [
+        "50",
+        "2===2",
+        "3===2",
+        "4===4",
+        "5===4",
+        "6===6",
+        "7===6",
+        "8===8",
+        "9===8",
+        "10===10",
+        "11===10",
+        "12===12",
+        "13===12",
+        "14===14",
+        "15===14"
+      ]
+    }
+  },
+  "13128": {
+    "id": 13128,
+    "aegisName": "Vicious_Mind_Revolver",
+    "name": "Vicious Mind Revolver",
+    "unidName": "Revolver",
+    "resName": "사념의리볼버",
+    "description": "ปืนพกที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Gun^000000 โจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Gunslinger^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 273,
+    "itemLevel": 4,
+    "attack": 150,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Gunslinger"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "2026": {
+    "id": 2026,
+    "aegisName": "Vicious_Mind_Staff",
+    "name": "Vicious Mind Staff",
+    "unidName": "Staff",
+    "resName": "사념의스태프",
+    "description": "ไม้เท้าสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nINT + 6, MATK + 200\nเพิ่ม MATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nทำลายไม่ได้\nประเภท : ^777777Two-Handed Staff^000000 โจมตี : ^777777100^000000\nน้ำหนัก : ^777777100^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Mage / Soul Linker^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 266,
+    "itemLevel": 4,
+    "attack": 100,
+    "defense": null,
+    "weight": 100,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Mage",
+      "SoulLinker"
+    ],
+    "script": {
+      "int": [
+        "6"
+      ],
+      "matk": [
+        "200",
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "1800": {
+    "id": 1800,
+    "aegisName": "Vicious_Mind_Knuckle",
+    "name": "Vicious Mind Knuckle",
+    "unidName": "Claw",
+    "resName": "사념의피스트",
+    "description": "สนับมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Knuckle^000000 โจมตี : ^777777150^000000\nน้ำหนัก : ^777777150^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Priest /อาชีพ Monk^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 268,
+    "itemLevel": 4,
+    "attack": 150,
+    "defense": null,
+    "weight": 150,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Priest",
+      "Monk"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "1450": {
+    "id": 1450,
+    "aegisName": "Vicious_Mind_Lance",
+    "name": "Vicious Mind Lance",
+    "unidName": "Spear",
+    "resName": "사념의랜스",
+    "description": "หอกสองมือที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777Two-Handed Spear^000000 โจมตี : ^777777225^000000\nน้ำหนัก : ^777777225^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 260,
+    "itemLevel": 4,
+    "attack": 225,
+    "defense": null,
+    "weight": 225,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "1400": {
+    "id": 1400,
+    "aegisName": "Vicious_Mind_Spear",
+    "name": "Vicious Mind Spear",
+    "unidName": "Spear",
+    "resName": "사념의스피어",
+    "description": "หอกมือเดียวที่เต็มไปด้วยความคิดมุ่งร้าย\nเพิ่ม ATK เท่ากับ (ระดับ Refine*ระดับ Refine) (สามารถ Refine ได้ถึง 15)\nประเภท : ^777777One-Handed Spear^000000 โจมตี : ^777777140^000000\nน้ำหนัก : ^777777140^000000\nเลเวลอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง : ^777777อาชีพ Swordman^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 259,
+    "itemLevel": 4,
+    "attack": 140,
+    "defense": null,
+    "weight": 140,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "atk": [
+        "1===1",
+        "2===3",
+        "3===5",
+        "4===7",
+        "5===9",
+        "6===11",
+        "7===13",
+        "8===15",
+        "9===17",
+        "10===19",
+        "11===21",
+        "12===23",
+        "13===25",
+        "14===27",
+        "15===29"
+      ]
+    }
+  },
+  "22035": {
+    "id": 22035,
+    "aegisName": "Hero_Nepenthes_Boots",
+    "name": "Hero Nepenthes Boots",
+    "unidName": "Shoes",
+    "resName": "용사네펜데스구두",
+    "description": "รองเท้าที่ทำจากใบไม้ Nepenthes มีฤทธิ์ผ่อนคลายกล้ามเนื้อ\nลดเวลาในการร่ายแปรผันลง 10%\nเมื่ออัปเกรดถึง 8 จะลดลงเพิ่มอีก 5% หลังจากนั้นจะลดลงอีก 1% ทุกการอัปเกรดเลเวล)\nเมื่ออัปเกรดถึง 11 จะลดลงเพิ่มอีก 3% หลังจากนั้นจะลดลงอีก 3% ทุกครั้งที่อัปเกรดเลเวล (ทำได้จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777710^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 30,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "10",
+        "8===5",
+        "9===1",
+        "10===1",
+        "11===3",
+        "12===3",
+        "13===3"
+      ]
+    }
+  },
+  "22036": {
+    "id": 22036,
+    "aegisName": "Heroic_Silver_Fox_Leather_Boots",
+    "name": "Heroic Silver Fox Leather Boots",
+    "unidName": "Shoes",
+    "resName": "용사은빛여우부츠",
+    "description": "Fox Fur ช่วยทำให้เดินอย่างปลอดภัย ส่วนที่เป็น Silver จะช่วยให้เดินได้เร็วขึ้น\nพลังโจมตีระยะไกล +5%\nเมื่ออัปเกรดถึง 8 จะเพิ่มพลังโจมตีระยะไกลอีก 1% ในทุกการอัปเกรดเลเวล (จะได้จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777715^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 15,
+    "weight": 30,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "range": [
+        "5",
+        "8===1",
+        "9===1",
+        "10===1",
+        "11===1",
+        "12===1",
+        "13===1"
+      ]
+    }
+  },
+  "22037": {
+    "id": 22037,
+    "aegisName": "Hero_Ungoliant_Boots",
+    "name": "Hero Ungoliant Boots",
+    "unidName": "Shoes",
+    "resName": "용사운골리안트부츠",
+    "description": "บูทที่ย้อมด้วยของเหลวจากตัว Ungoliant มีผลช่วยให้จิตใจปลอดโปร่ง และมีสมาธิ\nเมื่อใช้สกิล จะเสีย SP 5%\nหากอัปเกรดถึง 8 SP จะลดลงอีก 1% ในทุกการอัปเกรด (จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777710^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 30,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "15093": {
+    "id": 15093,
+    "aegisName": "Hero_Plate",
+    "name": "Hero Plate",
+    "unidName": "Armor",
+    "resName": "용사의플레이트",
+    "description": "MDEF +5\nMaxHP, MaxSP เพิ่ม 5%\nATK +10, MATK +10, HIT +10, FLEE +10\nพลังโจมตีของ Banishing Point เพิ่มขึ้น 10%\nพลังโจมตีของ Storm Blast เพิ่มขึ้น 10%\nเมื่อทำการโจมตีทางกายภาพ มีโอกาสต่ำที่จะเปิดใช้งานการฮีลอัตโนมัติ Lv 10 และ Stormgust Lv 10\nโอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777120^000000\nน้ำหน้ก : ^777777400^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Swordman คลาสสาม^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 120,
+    "weight": 400,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "RuneKnight",
+      "RoyalGuard"
+    ],
+    "script": {
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "atk": [
+        "10"
+      ],
+      "matk": [
+        "10"
+      ],
+      "mdef": [
+        "5"
+      ],
+      "hit": [
+        "10"
+      ],
+      "flee": [
+        "10"
+      ],
+      "Banishing Point": [
+        "10"
+      ],
+      "Storm Blast": [
+        "10"
+      ]
+    }
+  },
+  "15094": {
+    "id": 15094,
+    "aegisName": "Hero_Magic_Coat",
+    "name": "Hero Magic Coat",
+    "unidName": "Clothes",
+    "resName": "용사의매직코트",
+    "description": "MaxHP, MaxSP เพิ่ม 5%\nMATK +10, FLEE +10\nเพิ่มพลังดาเมจของสกิล Crimson Rock และ Psychic Wave 10%\nหากอัปเกรดเลเวลเป็นเลขคี่ เวลาในการร่ายแปรผันจะเพิ่มขึ้น 20% และการร่ายจะไม่ถูกรบกวน\nหากอัปเกรดเลเวลเป็นเลขคู่ MDEF +1 และ เวลาในการร่ายแปรผันจะลดลง 1% ต่อทุกการอัพเกรดสองเลเวล\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777750^000000\nน้ำหน้ก : ^77777780^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Magician คลาสสาม^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 50,
+    "weight": 80,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Warlock",
+      "Sorcerer"
+    ],
+    "script": {
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "matk": [
+        "10"
+      ],
+      "flee": [
+        "10"
+      ],
+      "Crimson Rock": [
+        "10"
+      ],
+      "Psychic Wave": [
+        "10"
+      ]
+    }
+  },
+  "15095": {
+    "id": 15095,
+    "aegisName": "Hero_Judgement_Shawl",
+    "name": "Hero Judgement Shawl",
+    "unidName": "Clothes",
+    "resName": "용사의저지먼트숄",
+    "description": "MaxHP, MaxSP +5%\nATK +10, MATK +10, HIT +10, FLEE +10\nเพิ่มการสร้างดาเมจของ Dragon Combo, Sky Blow, Earth Shaker และ Fallen Empire สกิล +10%\nเพิ่มการสร้างดาเมจของ Judex และ Adoramus สกิล +10%\nเมื่อทำการโจมตีทางเวทมนตร์ มีโอกาสใช้งานสกิล Lex Aeterna เลเวล 1 โดยอัตโนมัติ\nเมื่อทำการโจมตีทางกายภาพมีโอกาสเปิดใช้งานสกิล Kyrie Eleison เลเวล10 โดย อัตโนมัติ\nโอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777777^000000\nน้ำหน้ก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Acolyte คลาสสาม^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 77,
+    "weight": 50,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "ArchBishop",
+      "Sura"
+    ],
+    "script": {
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "atk": [
+        "10"
+      ],
+      "matk": [
+        "10"
+      ],
+      "hit": [
+        "10"
+      ],
+      "flee": [
+        "10"
+      ],
+      "Dragon Combo": [
+        "10"
+      ],
+      "Sky Blow": [
+        "10"
+      ],
+      "Earth Shaker": [
+        "10"
+      ],
+      "Fallen Empire": [
+        "10"
+      ],
+      "Judex": [
+        "10"
+      ],
+      "Adoramus": [
+        "10"
+      ]
+    }
+  },
+  "15096": {
+    "id": 15096,
+    "aegisName": "Hero_Trade_Mail",
+    "name": "Hero Trade Mail",
+    "unidName": "Armor",
+    "resName": "용사의트레이드메일",
+    "description": "MDEF +5\nMaxHP, MaxSP เพิ่ม 5%; ATK +10, MATK +10\nในกรณีของ Base STR 90 ขึ้นไป STR +1 ต่ออัปเกรด 2 เลเวล\nในกรณีของ INT 90 ขึ้นไป INT +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ VIT 90 ขึ้นไป VIT +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ AGI 90 ขึ้นไป AGI +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ DEX 90 ขึ้นไป DEX +1 ต่อการอัปเกรด 2 เลเวล\nในกรณีของ LUK 90 ขึ้นไป LUK +1 ต่อการอัปเกรด 2 เลเวล\nในการโจมตีทางกายภาพระยะประชิด มีโอกาสที่จะทำให้เป้าหมายอยู่ในสถานะ Stun, Poison, Silence หรือ Curse\nAutocasting rate โอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^777777100^000000\nน้ำหน้ก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Merchant คลาสสาม^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 100,
+    "weight": 50,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Mechanic",
+      "Genetic"
+    ],
+    "script": {
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "atk": [
+        "10"
+      ],
+      "matk": [
+        "10"
+      ],
+      "mdef": [
+        "5"
+      ],
+      "str": [
+        "str:90&&2===1",
+        "str:90&&4===1",
+        "str:90&&6===1",
+        "str:90&&8===1",
+        "str:90&&10===1",
+        "str:90&&12===1",
+        "str:90&&14===1",
+        "str:90&&16===1",
+        "str:90&&18===1",
+        "str:90&&20===1"
+      ],
+      "int": [
+        "int:90&&2===1",
+        "int:90&&4===1",
+        "int:90&&6===1",
+        "int:90&&8===1",
+        "int:90&&10===1",
+        "int:90&&12===1",
+        "int:90&&14===1",
+        "int:90&&16===1",
+        "int:90&&18===1",
+        "int:90&&20===1"
+      ],
+      "vit": [
+        "vit:90&&2===1",
+        "vit:90&&4===1",
+        "vit:90&&6===1",
+        "vit:90&&8===1",
+        "vit:90&&10===1",
+        "vit:90&&12===1",
+        "vit:90&&14===1",
+        "vit:90&&16===1",
+        "vit:90&&18===1",
+        "vit:90&&20===1"
+      ],
+      "agi": [
+        "agi:90&&2===1",
+        "agi:90&&4===1",
+        "agi:90&&6===1",
+        "agi:90&&8===1",
+        "agi:90&&10===1",
+        "agi:90&&12===1",
+        "agi:90&&14===1",
+        "agi:90&&16===1",
+        "agi:90&&18===1",
+        "agi:90&&20===1"
+      ],
+      "dex": [
+        "dex:90&&2===1",
+        "dex:90&&4===1",
+        "dex:90&&6===1",
+        "dex:90&&8===1",
+        "dex:90&&10===1",
+        "dex:90&&12===1",
+        "dex:90&&14===1",
+        "dex:90&&16===1",
+        "dex:90&&18===1",
+        "dex:90&&20===1"
+      ],
+      "luk": [
+        "luk:90&&2===1",
+        "luk:90&&4===1",
+        "luk:90&&6===1",
+        "luk:90&&8===1",
+        "luk:90&&10===1",
+        "luk:90&&12===1",
+        "luk:90&&14===1",
+        "luk:90&&16===1",
+        "luk:90&&18===1",
+        "luk:90&&20===1"
+      ]
+    }
+  },
+  "15098": {
+    "id": 15098,
+    "aegisName": "Hero_Target_Suit",
+    "name": "Hero Target Suit",
+    "unidName": "Clothes",
+    "resName": "용사의타겟슈츠",
+    "description": "MaxHP, MaxSP +5%\nAll Stats +1, ASPD +1; เพิ่มพลังดาเมจของการโจมตีกายภาพระยะไกล 3%\nเมื่อโจมตีทางกายภาพ มีโอกาสเปิดใช้งานสกิล Improve Concentration Lv 10\nเมื่อโจมตีทางกายภาพ มีโอกาสเปิดใช้งานสกิล Double Strafe Lv 10\nAutocasting rate โอกาสที่จะเปิดใช้งานความสามารถเพิ่มขึ้น ตามค่าอัปเกรดของอุปกรณ์\nประเภท : ^777777Armor^000000 ป้องกัน : ^77777760^000000\nน้ำหน้ก : ^77777720^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777อาชีพสาย Archer คลาสสาม^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 513,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 60,
+    "weight": 20,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Ranger",
+      "Minstrel",
+      "Wanderer"
+    ],
+    "script": {
+      "hpPercent": [
+        "5"
+      ],
+      "spPercent": [
+        "5"
+      ],
+      "allStatus": [
+        "1"
+      ],
+      "aspd": [
+        "1"
+      ],
+      "range": [
+        "3"
+      ]
+    }
   }
 }
