@@ -94,10 +94,10 @@ html app-ro-calculator .item_label_costume>[class*="col-"]{width:50%!important}
   style.textContent += `
 @media (min-width:641px){
 html.ui-new app-ro-calculator div:has(>.item_label_shadow),html.ui-new app-ro-calculator div:has(>.item_label_costume){display:grid!important;grid-template-columns:minmax(0,1fr);gap:.6rem;align-content:start;margin-bottom:.8rem}
-html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before,html.ui-new app-ro-calculator div:has(>.item_label_costume)::before{grid-column:1/-1;font-weight:700;font-size:1.1rem;padding:.4rem .8rem;border-radius:8px;background:var(--surface-card);border-bottom:2px solid var(--primary-color)}
+html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before,html.ui-new app-ro-calculator div:has(>.item_label_costume)::before{grid-column:1/-1;font-weight:700;font-size:1.1rem;padding:.4rem .8rem;border-radius:8px;background:var(--primary-color);color:var(--primary-color-text)}
 html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before{content:'Shadow Equipment'}
 html.ui-new app-ro-calculator div:has(>.item_label_costume)::before{content:'Pet';order:-3}
-html.ui-new app-ro-calculator div:has(>.item_label_costume)::after{content:'Costume';order:-1;grid-column:1/-1;font-weight:700;font-size:1.1rem;padding:.4rem .8rem;border-radius:8px;background:var(--surface-card);border-bottom:2px solid var(--primary-color)}
+html.ui-new app-ro-calculator div:has(>.item_label_costume)::after{content:'Costume';order:-1;grid-column:1/-1;font-weight:700;font-size:1.1rem;padding:.4rem .8rem;border-radius:8px;background:var(--primary-color);color:var(--primary-color-text)}
 html.ui-new app-ro-calculator div>.item_label_pet{grid-column:1/-1;order:-2;justify-self:start;width:50%!important}
 html.ui-new app-ro-calculator div>.item_label_pet::before{display:none}
 html.ui-new app-ro-calculator .item_label_shadow,html.ui-new app-ro-calculator .item_label_costume,html.ui-new app-ro-calculator .item_label_pet{width:auto!important;max-width:none!important;margin:0!important;padding:.5rem!important;align-content:flex-start;background:var(--surface-card);border:1px solid var(--surface-border);border-left:5px solid var(--k,#8f86c9);border-radius:10px}
