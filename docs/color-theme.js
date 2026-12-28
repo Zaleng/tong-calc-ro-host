@@ -104,19 +104,6 @@
     const snowman = (x) => at(x, 0, '<circle cy="24" r="7.5" fill="#fff"/><circle cy="13" r="5.5" fill="#fff"/><rect x="-4" y="3" width="8" height="6" fill="#222"/><rect x="-6" y="8" width="12" height="2" fill="#222"/><path stroke="#e4572e" stroke-width="2.5" d="M-5 18H5"/><path stroke="#8a5a32" stroke-width="1.5" d="M-7 22L-14 17M7 22L14 17"/><circle cx="-2" cy="12" r="1" fill="#222"/><circle cx="2" cy="12" r="1" fill="#222"/><path fill="#f2a23a" d="M0 14l6 1.5-6 1z"/>');
     const scene = svg(290, 46, fir(4, 0.85) + fir(24, 0.65) + fir(42, 0.95) + deer(86, 1) + deer(122, -1) + snowman(146) + fir(166, 0.9) + fir(188, 0.7) + deer(230, -1) + fir(246, 0.95) + fir(266, 0.7));
 
-    // ฉากเพิ่มเติม ให้แต่ละแถบต่างกัน
-    const dot = (x, y, r, c) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
-    const sleigh = svg(290, 46, dot(262, 13, 10, '#fff4c2') + dot(266, 10, 8, '#232d66') + deer(70, 1) + deer(108, 1) + deer(146, 1) +
-      '<path stroke="#ffd45e" fill="none" d="M80 20Q140 27 190 19"/><path fill="#e4572e" d="M180 14H214Q214 28 200 28H188Q180 26 180 14Z"/><path stroke="#ffd45e" stroke-width="2" fill="none" d="M178 32H212q8 0 6-7"/>' +
-      dot(202, 8, 5, '#f4c7a1') + '<path fill="#e4572e" d="M196 6L204-2 208 6Z"/><rect x="195" y="11" width="14" height="6" rx="3" fill="#e4572e"/><rect x="183" y="7" width="10" height="9" rx="2" fill="#5f9e6e"/>');
-    const house = (x, w, wall) => `<rect x="${x}" y="17" width="${w}" height="15" fill="${wall}"/><path fill="#fff" d="M${x - 4} 18L${x + w / 2} 4L${x + w + 4} 18Z"/><rect x="${x + 4}" y="21" width="6" height="6" fill="#ffd45e"/><rect x="${x + w - 10}" y="22" width="6" height="10" fill="#6b4226"/>`;
-    const village = svg(290, 46, fir(10, 0.8) + house(48, 30, '#b5452f') + house(94, 26, '#3f7a5c') + fir(130, 0.95) + house(168, 34, '#8a5a32') + house(218, 28, '#b5452f') + fir(258, 0.75));
-    const bigTree = (x) => at(x, 0, '<path fill="#2e8b57" d="M14 2L24 14H19L28 25H0L9 14H4Z"/><path fill="#ffd45e" d="M14-1l2 4 4 0-3 3 1 4-4-2-4 2 1-4-3-3 4 0z"/>' + dot(10, 14, 2, '#ff4d55') + dot(19, 21, 2, '#4fc3ff') + dot(8, 22, 2, '#ffd45e') + '<rect x="11" y="25" width="6" height="7" fill="#6b4226"/>');
-    const party = svg(290, 46, bigTree(100) + at(152, 24, gift(O, R), 0, 0.45) + at(176, 26, gift('#4fc3ff', C), 0, 0.35) + bigTree(194) + at(248, 24, gift(R, G), 0, 0.45));
-    const penguin = (x, k) => at(x, 31 - 24 * k, '<ellipse cx="9" cy="13" rx="9" ry="12" fill="#1b2233"/><ellipse cx="9" cy="16" rx="6" ry="8" fill="#fff"/>' + dot(6, 7, 1.5, '#fff') + dot(12, 7, 1.5, '#fff') + '<path fill="#f2a23a" d="M7 9h4l-2 3zM3 24h5v2H3zM10 24h5v2h-5z"/><path stroke="#e4572e" stroke-width="2.5" d="M2 13q7 3 14 0"/>', 0, k);
-    const penguins = svg(290, 46, fir(30, 0.7) + penguin(70, 1) + penguin(92, 0.7) + penguin(130, 0.9) + '<path fill="#cfe4ff" d="M160 31a26 20 0 0 1 52 0Z"/><path stroke="#8fb4dd" fill="none" d="M164 22h44M172 15h28M186 11v4M175 22v9M197 22v9"/><path fill="#1b2a55" d="M180 31v-6a6 6 0 0 1 12 0v6Z"/>' + penguin(222, 0.8) + fir(252, 0.95));
-    const sweets = svg(290, 46, at(62, 14, cane, -8, 0.5) + at(92, 18, man, 0, 0.42) + at(124, 14, cane, 10, 0.5) + at(154, 18, man, 8, 0.42) + at(186, 14, cane, -6, 0.5) + at(218, 18, man, -8, 0.42) + at(246, 14, cane, 8, 0.5));
-
     const bulb = (x, c) => at(x, 9, `<rect x="-2" y="-2" width="4" height="4" fill="#8a5a32"/><ellipse cy="6" rx="3.5" ry="5" fill="${c}"/>`);
     const lights = svg(160, 22, `<path d="M0 3Q20 11 40 7T80 7T120 7T160 3" fill="none" stroke="${D}" stroke-width="1.5"/>` + bulb(20, R) + bulb(60, O) + bulb(100, G) + bulb(140, C));
 
@@ -131,7 +118,6 @@
       'html.ui-new app-ro-calculator div:has(>.item_label_costume)::before', 'html.ui-new app-ro-calculator div:has(>.item_label_costume)::after',
       'html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before', 'html .p-accordion .p-accordion-header .p-accordion-header-link',
       'html .p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link'].join(',');
-    const banner = (sel, img) => `${sel}{background-image:${img},${ledge},linear-gradient(180deg,#141b45,#2b3b7d) !important}`;
     return `
 @import url('https://fonts.googleapis.com/css2?family=Lobster+Two:wght@700&display=swap');
 html body{background:${wave} center bottom/cover,#122c3b !important;background-attachment:fixed !important}
@@ -145,13 +131,6 @@ html::before{content:'';position:fixed;inset:0;z-index:2;pointer-events:none;bac
 html::after{content:'';position:fixed;inset:0;z-index:999;pointer-events:none;background:${branch} right 40px/140px no-repeat,${hang} right 0 top 110px/46px no-repeat}
 html body::after{content:'';position:fixed;inset:0;z-index:2000;pointer-events:none;background:${near},${far};animation:xmas-snow 16s linear infinite}
 html .layout-main-container{padding-bottom:110px}
-${[
-      [2, sleigh], [3, village], [4, party], [5, penguins], [6, sweets], [7, village], [8, sleigh],
-    ].map(([n, img]) => banner(`html .p-accordion>*:nth-of-type(${n}) .p-accordion-tab .p-accordion-header:not(.p-disabled) .p-accordion-header-link`, img)).join('\n')}
-${banner(`html.ui-new ${root}>div:last-child::before`, sleigh)}
-${banner('html.ui-new app-ro-calculator div:has(>.item_label_costume)::before', penguins)}
-${banner('html.ui-new app-ro-calculator div:has(>.item_label_costume)::after', party)}
-${banner('html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before', village)}
 @media (max-width:640px){html::before{background-size:80px,100px}html::after{display:none}}
 @keyframes xmas-snow{to{background-position:0 680px,0 440px}}
 `;
