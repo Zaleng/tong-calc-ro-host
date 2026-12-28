@@ -11,4 +11,9 @@ app-equipment>.grid>.col-9>.grid>.col-4,app-equipment>.grid>.col-9>.grid>.col-12
 app-equipment .p-dropdown-label,app-equipment .p-cascadeselect-label{padding-left:.5rem;padding-right:.25rem}
 app-equipment .p-dropdown-trigger,app-equipment .p-cascadeselect-trigger{width:2rem}
 app-equipment .p-dropdown-clear-icon,app-equipment .p-cascadeselect-clear-icon{right:2rem}
+app-equipment>.grid>.col-3>.grid{flex-direction:row!important;justify-content:flex-start}
+app-equipment>.grid>.col-3>.grid>.col-12+.col-6{flex:1 1 36%!important;width:36%!important;min-width:0}
+app-equipment>.grid>.col-3>.grid>.col-4{flex:1 1 26%!important;width:26%!important;min-width:0!important}
+app-equipment>.grid>.col-3>.grid>.item_label_element_converter{flex:1 1 38%!important;width:38%!important;min-width:0!important}
+app-equipment>.grid>.col-3>.grid>.item_label_element_converter~div{flex:0 0 100%;width:100%}
 }
