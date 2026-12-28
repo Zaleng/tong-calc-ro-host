@@ -330650,5 +330650,1169 @@
         "5"
       ]
     }
+  },
+  "5293": {
+    "id": 5293,
+    "aegisName": "Ramen_Hat",
+    "name": "Ramen Hat",
+    "unidName": "Hat",
+    "resName": "라면모자",
+    "description": "บะหมี่ที่ถูกออกแบบให้วางไว้บนหัว เมื่อยามหิวอาจช่วยได้\nระวังหก\nDEX + 4\nเมื่อถูกโจมตีมีโอกาสร่ายสกิล Decrease AGI Lv1 ใส่ศัตรู\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 50,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "4"
+      ]
+    }
+  },
+  "5289": {
+    "id": 5289,
+    "aegisName": "Vanilmirth_Hat",
+    "name": "Vanilmirth Hat",
+    "unidName": "Hat",
+    "resName": "바닐미르스모자",
+    "description": "รูปร่างเหมือน Vanilmirs เย็นและนุ่ม\nมีโอกาสร่าย Bolt ชนิดใดชนิดหนึ่งที่ Lv.1 เมื่อโจมตีแบบประชิด\nไม่สามารถอัพเกรดได้ และไม่แตกสลาย\nMDEF + 5\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^777777100^000000\nRequired Lv. : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 100,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "5287": {
+    "id": 5287,
+    "aegisName": "Vacation_Hat",
+    "name": "Vacation Hat [1]",
+    "unidName": "Hat",
+    "resName": "바캉스모자",
+    "description": "เหมาะสำหรับใส่วันหยุด เพื่อป้องกันรังสี UV\nVIT +1.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 20,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "1"
+      ]
+    }
+  },
+  "5285": {
+    "id": 5285,
+    "aegisName": "Vane_Hairpin",
+    "name": "Vane Hairpin [1]",
+    "unidName": "Accessory",
+    "resName": "풍차비녀",
+    "description": "กิ๊บติดผมที่ติดกังหันลมเอาไว้ ใช้ตรวจสอบทิศทางลมได้\nAGI + 2, ไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777730^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 30,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "2"
+      ]
+    }
+  },
+  "5284": {
+    "id": 5284,
+    "aegisName": "Water_Lily_Crown",
+    "name": "Water Lily Crown [1]",
+    "unidName": "Hat",
+    "resName": "수련왕관",
+    "description": "หมวกที่ใส่แล้วทำให้รู้สึกสงบและมีสมาธิ\nDEX +1, AGI + 1, MDefense + 3\nเพิ่มอัตราการฟื้น HP 5%\nเพิ่มอัตราการฟื้น SP3%\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777720^000000\nRequired Lv. : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ],
+      "agi": [
+        "1"
+      ],
+      "mdef": [
+        "3"
+      ]
+    }
+  },
+  "5212": {
+    "id": 5212,
+    "aegisName": "Satellite_Hairband",
+    "name": "Satellite Hairband [1]",
+    "unidName": "Hairband",
+    "resName": "새틀라이트헤어밴드",
+    "description": "มันดูเหมือนที่คาดผม\nเมื่อคุณสวมจะได้ยินเสียง ปี๊บ เหมือนกับได้ยินสัญญาณจากนอกโลก\nแต่จริงๆ แล้วมันเป็นแค่เสียงปลอมๆ ไม่ได้เป็นสัญญาณจริงจากนอกโลก และยังทำให้รู้สึกเหมือนมองได้ไกลขึ้น\nMHP+50, MSP+10\nสามารถใช้ LV.1 Ruwach ได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 100,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "50"
+      ],
+      "sp": [
+        "10"
+      ]
+    }
+  },
+  "5187": {
+    "id": 5187,
+    "aegisName": "Twin_Ribbon",
+    "name": "Twin Ribbon [1]",
+    "unidName": "Headgear",
+    "resName": "트윈리본",
+    "description": "โบสีแดงที่ประดับด้วยดอกไม้ ทำให้ผู้ใส่ดูน่ารักขึ้น\nMSP + 30, MDEF + 3\nลด damage 20% จากการโจมตีทางกายภาพ เป็นเวลา 2 วินาทีในโอกาสต่ำ เมื่อทำการโจมตีทางกายภาพ\nอีกทั้ง, ลด MDEF 20% เป็นเวลา 2 วินาที\nลด damage 20% จากการโจมตีทางเวทย์ เป็นเวลา 2 วินาทีในโอกาสต่ำ เมื่อทำการโจมตีทางเวทย์\nอีกทั้ง, ลด DEF 20% เป็นเวลา 2 วินาที\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 20,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "30"
+      ],
+      "mdef": [
+        "3"
+      ]
+    }
+  },
+  "5186": {
+    "id": 5186,
+    "aegisName": "Geographer_Band",
+    "name": "Geographer Band",
+    "unidName": "Headgear",
+    "resName": "장식용지오그래퍼",
+    "description": "หมวกที่ตกแต่งขึ้นมาจากต้น Geographer\nINT + 1\nมีโอกาสที่จะร่ายสกิล Heal เลเวล 1 เมื่อได้รับการโจมตีระยะประชิด\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 50,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "5184": {
+    "id": 5184,
+    "aegisName": "Captain_Hat",
+    "name": "Captain Hat",
+    "unidName": "Headgear",
+    "resName": "선장의모자",
+    "description": "เมื่อครั้งก่อนเคยเป็นของกัปตันชื่อดัง, แต่ปัจจุบันกลายเป็นสัญลักษณ์ของผู้นำและความกล้าหาญ\nลดความเสียหายจากการโจมตีด้วย ธาตุ Water 5%\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777778^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 8,
+    "weight": 50,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "5182": {
+    "id": 5182,
+    "aegisName": "Puppy_Hat",
+    "name": "Puppy Hat",
+    "unidName": "Headgear",
+    "resName": "강아지모자",
+    "description": "ลูกหมาสีน้ำตาลตัวเล็กน่ารักในท่านั่งอยู่บนหัว มันน่ารักมากจนคุณแทบจาเห่าออกมาเมื่อถอดมันออกไป\nAGI + 1\nมีโอกาสร่ายสกิล Gloria เลเวล 1 เมื่อโจมตี\nถ้าตัวละครมี Agi ตั้งแต่ 77 ขึ้นไป เพิ่มโอกาสร่ายขึ้นอีก 3%\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper ^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 50,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "5176": {
+    "id": 5176,
+    "aegisName": "Hahoe_Mask",
+    "name": "Hahoe Mask",
+    "unidName": "Mask",
+    "resName": "하회탈",
+    "description": "หน้ากากพื้นเมืองที่แสดงถึงหน้าตายิ้มแย้มแจ่มใส\nLUK +1 และ Perfect Dodge +2 เมื่อใส่โดย Taekwon Class\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Middle,Lower^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 10,
+    "requiredLevel": 30,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "luk": [
+        "USED[Taekwondo]1"
+      ],
+      "perfectDodge": [
+        "USED[Taekwondo]2"
+      ]
+    }
+  },
+  "5141": {
+    "id": 5141,
+    "aegisName": "Marionette_Doll",
+    "name": "Marionette Doll [1]",
+    "unidName": "Hat",
+    "resName": "마리오넷모자",
+    "description": "ตุ๊กตาที่ทำเลียนแบบ Marionette หลังจากที่กลายเป็นที่ชื่นชอบของทุกคน ทำรู้สึกเย็นหลังวูบ\nSTR +1\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777740^000000\nLevel Lv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 40,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "5138": {
+    "id": 5138,
+    "aegisName": "Magic_Eyes",
+    "name": "Magic Eyes",
+    "unidName": "Hat",
+    "resName": "매직아이즈",
+    "description": "หมวกที่ดูเหมือนดวงตาของจอมเวทมนตร์ดำ ลือกันว่ามันกระพริบได้\nลดเวลาในการร่ายเวทย์ 10% ใช้ SP เพิ่มขึ้น 20%\nMDEF + 5\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^7777773^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777Magician Cls/Soul Linker^000000F",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 3,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Mage",
+      "SoulLinker"
+    ],
+    "script": {
+      "vct": [
+        "10"
+      ],
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "5137": {
+    "id": 5137,
+    "aegisName": "Alice_Doll",
+    "name": "Alice Doll [1]",
+    "unidName": "Hat",
+    "resName": "엘리스모자",
+    "description": "ตุ๊กตาที่ทำเลียนแบบ Alice หลังจากที่กลายเป็นที่ชื่นชอบของทุกคน ลักษณะของมันเหมือนกำลังพูดว่า\nเข้มแข็งไว้นะค่ะ เจ้านาย!'\nเพิ่ม damages 10% ต่อ\nมอนสเตอร์ประเภทมนุษย์, มีโอกาสเล็กน้อยที่ผู้ใช้จะหลับเมื่อทำการโจมตี\nSTR +1.\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nLevel Lv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 50,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_demihuman": [
+        "10"
+      ],
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "5103": {
+    "id": 5103,
+    "aegisName": "Sunflower_Hairpin",
+    "name": "Sunflower Hairpin",
+    "unidName": "Hat",
+    "resName": "해바라기핀",
+    "description": "ปิ่นประดับผม\nที่มีดอกทานตะวัน\nAGI+2, Critical+5%\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777760^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 60,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "2"
+      ],
+      "cri": [
+        "5"
+      ]
+    }
+  },
+  "2285": {
+    "id": 2285,
+    "aegisName": "Apple_of_Archer",
+    "name": "Apple of Archer",
+    "unidName": "Headgear",
+    "resName": "명사수의사과",
+    "description": "เครื่องประดับในตำนาน หน้าตาเหมือนลูกแอปเปิ้ล ครั้งหนึ่งนักธนูในตำนานเคยยิงแอปเปิ้ลลูกนี้ด้วยลูกธนูดอกเดียวอย่างแม่นยำจากระยะไกล\nDEX + 3\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 20,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "3"
+      ]
+    }
+  },
+  "5539": {
+    "id": 5539,
+    "aegisName": "Jaguar_Hat",
+    "name": "Jaguar Hat [1]",
+    "unidName": "Hat",
+    "resName": "재규어모자",
+    "description": "หน้ากากเสือจากัวร์ที่ได้ชื่อว่าเป็นจ้าวแห่ง Amazon เชื่อกันว่าผู้สวมใส่จะได้รับพรจากธรรมชาติ\nMDEF + 2\nสามารถใช้สกิล Crazy Uproar ได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper, Middle, Low^000000 น้ำหนัก : ^77777740^000000\nเลเวลที่ต้องการ : ^77777725^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 40,
+    "requiredLevel": 25,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "410249": {
+    "id": 410249,
+    "aegisName": "Odin_Mask",
+    "name": "Odin Mask",
+    "unidName": "Smile",
+    "resName": "오딘마스크",
+    "description": "หน้ากากที่ Odin เคยสวมใส่ระหว่างการต่อสู้อันดุเดือดระหว่างเหล่าทวยเทพและมนุษย์\nขณะสวมใส่ จะได้รับพลังจาก Odin ทำให้ได้รับผลดังต่อไปนี้\nเพิ่มดาเมจที่ทำต่อมอนสเตอร์ Boss 3%\nเพิ่ม DEF เท่ากับ Base STR\nเมื่อโจมตีทางกายภาพ มีโอกาส 1% ที่จะฟื้นฟู HP 1% ของพลังโจมตี, โอกาสฟื้นฟูเพิ่มขึ้นเท่ากับ Base VIT\nเพิ่ม Flee เท่ากับ Base AGI\nเพิ่ม MDEF เท่ากับ Base INT\nเพิ่ม HIT เท่ากับ Base DEX\nเพิ่มความต้านทานสถานะที่ผิดปกติ (Poison, Curse, Silence, Confuse, Blind) โดยมีอัตราเท่ากับ Base LUK\n\n\n\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nตำแหน่ง : ^777777Middle^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 20,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_class_boss": [
+        "3"
+      ],
+      "def": [
+        "SUM[str==1]---1"
+      ],
+      "flee": [
+        "SUM[agi==1]---1"
+      ],
+      "mdef": [
+        "SUM[int==1]---1"
+      ],
+      "hit": [
+        "SUM[dex==1]---1"
+      ]
+    }
+  },
+  "19207": {
+    "id": 19207,
+    "aegisName": "Pecopeco_Hairband",
+    "name": "Pecopeco Hairband",
+    "unidName": "Hairband",
+    "resName": "페코페코머리띠",
+    "description": "อุปกรณ์ที่ทำให้รู้สึกเหมือนสวมใส่ปีกของ Pecopeco ทำให้เคลื่อนไหวได้รวดเร็วเหมือน Pecopeco\nเพิ่มความเร็วในการเคลื่อนที่\nความเร็วการโจมตีเพิ่มขึ้น (การดีเลย์หลังโจมตีลดลง 5% ) ระยะร่ายแบบแปรผันลดลง 5%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 0,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "5"
+      ],
+      "vct": [
+        "5"
+      ]
+    }
+  },
+  "18882": {
+    "id": 18882,
+    "aegisName": "Kannam_On_Head",
+    "name": "Kannam On Head",
+    "unidName": "Hat",
+    "resName": "칸남모자",
+    "description": "ขันน้ำที่ใช้วางบนศีรษะ ใช้สำหรับเล่นน้ำในเทศกาลสงกรานต์\nเมื่อถูกโจมตี มีโอกาสเล็กน้อย ในการร่าย skill DELUGE Lv.1 โดยอัตโนมัติ\nเมื่อทำการโจมตี มีโอกาสเล็กน้อย ในการร่าย skill WATERBALL\nโดยเลเวลของสกิล จะเพิ่มขึ้นทุกๆ 3 ระดับการอัพเกรด\nMDEF + 5\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper ^000000 น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "18771": {
+    "id": 18771,
+    "aegisName": "Improved_Opera_Phantom_Mask",
+    "name": "Improved Opera Phantom Mask",
+    "unidName": "Mask",
+    "resName": "오페라유령가면",
+    "description": "หน้ากากที่สวมใส่โดยตัวเอกนิยายโศกนาฏกรรมของเรื่อง ขณะใส่มันจะเห็นความเจ็บปวดของตัวละครนี้\nATK +5, MATK +5\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nตำแหน่ง : ^777777Middle^000000 น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "5"
+      ],
+      "matk": [
+        "5"
+      ]
+    }
+  },
+  "18713": {
+    "id": 18713,
+    "aegisName": "Monkey_On_Fur_Hat",
+    "name": "Monkey On Fur Hat [1]",
+    "unidName": "Hat",
+    "resName": "원숭이털모자",
+    "description": "หมวกที่ได้รับแรงบันดาลใจมาจากรูปร่างของลิง เป็นที่ชื่นชอบในหมู่ชายหญิง\nDEX + 1, AGI + 1, FLEE + 10.\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 30,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ],
+      "agi": [
+        "1"
+      ],
+      "flee": [
+        "10"
+      ]
+    }
+  },
+  "18706": {
+    "id": 18706,
+    "aegisName": "Can_Hat",
+    "name": "Can Hat",
+    "unidName": "Cap",
+    "resName": "캔모자",
+    "description": "หมวกรูปทรงกระป๋องดูแปลกประหลาด ถ้าใส่มันแล้วนั่งอยู่ตามข้างถนนก็อาจจะมีคนทำบุญให้\nLUK + 3.\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777740^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 40,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "luk": [
+        "3"
+      ]
+    }
+  },
+  "18695": {
+    "id": 18695,
+    "aegisName": "Phoenix_Crown",
+    "name": "Phoenix Crown [1]",
+    "unidName": "Hat",
+    "resName": "봉황관",
+    "description": "โดยปกติ ชนเผ่า Myo จะสวมใส่อุปกรณ์นี้อยู่แล้ว มันจะทำให้ผู้สวมใส่ ดูสง่างามขึ้น\nINT + 2\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Upper^000000 ตำแหน่ง : ^77777740^000000\nLv. ที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 40,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ]
+    }
+  },
+  "18694": {
+    "id": 18694,
+    "aegisName": "Red_Hood",
+    "name": "Red Hood [1]",
+    "unidName": "Hat",
+    "resName": "빨간두건",
+    "description": "หมวกที่เคยใช้ โดยตัวละครหลักจากนิทานชื่อดังเรื่องหนึ่ง\nCRI + 10\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "cri": [
+        "10"
+      ]
+    }
+  },
+  "18678": {
+    "id": 18678,
+    "aegisName": "Leek_In_Mouth",
+    "name": "Leek In Mouth",
+    "unidName": "Accessory",
+    "resName": "입에무는대파",
+    "description": "ต้นหอมที่สดใหม่ มันช่างดูร้อนแรง!\nลดค่าความเสียหายลง 2% จากการโจมตีของ small type monster\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Lower^000000 น้ำหนัก : ^77777720^000000\nLv. ที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Lower",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "18676": {
+    "id": 18676,
+    "aegisName": "Hexagon_Spectacles",
+    "name": "Hexagon Spectacles",
+    "unidName": "Glass",
+    "resName": "육각안경",
+    "description": "แว่นตาที่เน้นช่วยให้ผู้สวมใส่ รู้สึกคล่องแคล่วตัวเมื่อใช้งาน\nFlee + 2\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Middle^000000 น้ำหนัก : ^77777740^000000\nLv. ที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 40,
+    "requiredLevel": 20,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "2"
+      ]
+    }
+  },
+  "18675": {
+    "id": 18675,
+    "aegisName": "Green_Apple_Hat",
+    "name": "Green Apple Hat [1]",
+    "unidName": "Hat",
+    "resName": "청사과모자",
+    "description": "กลิ่นหอมและสดชื่นเฉพาะตัวของแอปเปิ้ลเขียว จะช่วยทำให้ผมนุ่มและมีกลิ่นหอมติดทนนาน\nDEX + 2, HIT + 5\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "2"
+      ],
+      "hit": [
+        "5"
+      ]
+    }
+  },
+  "18663": {
+    "id": 18663,
+    "aegisName": "Sunglasses_Baseball_Hat",
+    "name": "Sunglasses Baseball Hat",
+    "unidName": "Hat",
+    "resName": "선글라스야구모자",
+    "description": "แฟชั่นที่นำแว่นตากันแดด ติดไว้กับหมวกเบสบอล\nINT + 3\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777720^000000\nLv. ที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "3"
+      ]
+    }
+  },
+  "18661": {
+    "id": 18661,
+    "aegisName": "Trident_Helmet",
+    "name": "Trident Helmet [1]",
+    "unidName": "Headgear",
+    "resName": "기동형투구",
+    "description": "หมวกที่ทำให้ผู้สวมใส่ รู้สึกได้ถึงจิตวิญญาณแห่ง Japanese samurai\nSTR + 2\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777740^000000\nLv. ที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 40,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ]
+    }
+  },
+  "18656": {
+    "id": 18656,
+    "aegisName": "Witch's_Pumpkin_Hat",
+    "name": "Witch's Pumpkin Hat",
+    "unidName": "Witch's Pumpkin Hat",
+    "resName": "",
+    "description": "หมวกสีทึมที่แฝงพลังของแม่มดเอาไว้ เครื่องประดับรูปฟักทองสีส้มตัดกับสีของหมวกดูน่ารักเข้ากันดี\nSTR + 2, INT + 2.\nเพิ่มความเสียหายทางกายภาพและทางเวทเมื่อโจมตีมอนสเตอร์เผ่า Undead และ Demon 15%, MDEF + 10.\nเมื่อสวมใส่ร่วมกับหน้ากากจะได้รับเอฟเฟกต์พิเศษ!\nประเภท : Helm พลังป้องกัน : 10\nตำแหน่ง : Upper น้ำหนัก : 30\nเลเวลที่ต้องการ : 20\nอาชีพที่สวมใส่ได้ : ทุกอาชีพ",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 30,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ],
+      "int": [
+        "2"
+      ],
+      "mdef": [
+        "10"
+      ],
+      "p_race_undead": [
+        "15"
+      ],
+      "p_race_demon": [
+        "15"
+      ],
+      "m_race_undead": [
+        "15"
+      ],
+      "m_race_demon": [
+        "15"
+      ]
+    }
+  },
+  "18644": {
+    "id": 18644,
+    "aegisName": "Paperhand_Model",
+    "name": "Paperhand Model",
+    "unidName": "Mask",
+    "resName": "보손모형",
+    "description": "หมวกที่ดูเหมือนรูป 'กระดาษ' จากเกม เป่ายิ่งฉุบ\nLUK + 2\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Lower^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Lower",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "luk": [
+        "2"
+      ]
+    }
+  },
+  "18643": {
+    "id": 18643,
+    "aegisName": "Rockhand_Model",
+    "name": "Rockhand Model",
+    "unidName": "Mask",
+    "resName": "바위손모형",
+    "description": "หมวกที่ดูเหมือนรูป 'ค้อน' จากเกม เป่ายิ่งฉุบ\nSTR + 1\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Lower^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Lower",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "18642": {
+    "id": 18642,
+    "aegisName": "Hand_Scissorhand_Model",
+    "name": "Hand Scissorhand Model",
+    "unidName": "Mask",
+    "resName": "가위손모형",
+    "description": "หมวกที่มีรูปร่างเหมือนกรรไกร จาก เกม ฆ้อน-กรรไกร-กระดาษ\nAGI + 1.\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Lower^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Lower",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "18619": {
+    "id": 18619,
+    "aegisName": "Thief_Bandana",
+    "name": "Thief Bandana",
+    "unidName": "Cap",
+    "resName": "도적두건",
+    "description": "ผ้าโผกหัวชาวเกาะสมัยก่อน ถ้าสวมใส่มันจะช่วยทำให้คล่องตัวมากขึ้น\nเมื่อโจมตีทางกายภาพระยะใกล้ มีโอกาสร่ายสกิล Steal Lv.1เมื่อสวมใส่กับ Joker Card จะร่ายสกิล Steal Lv.5, AGI + 1, DEX + 1, INT - 1.\nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777771^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ],
+      "dex": [
+        "1"
+      ],
+      "int": [
+        "-1"
+      ]
+    }
+  },
+  "18614": {
+    "id": 18614,
+    "aegisName": "Grim_Reaper",
+    "name": "Grim Reaper [1]",
+    "unidName": "Cap",
+    "resName": "해골모자",
+    "description": "หน้ากากที่ใส่แล้วให้ความรู้สึกถึงความสง่าของสุภาพบุรุษ \nFLEE + 3.\nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777772^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 20,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "3"
+      ]
+    }
+  },
+  "18543": {
+    "id": 18543,
+    "aegisName": "Witch_Hat",
+    "name": "Witch Hat",
+    "unidName": "Headgear",
+    "resName": "마녀의모자",
+    "description": "หมวกที่มอบความมั่นใจให้แก่ผู้สวมใส่\nครั้งหนึ่งมันเคยถูกใช้ โดยนักเวทย์ผู้ยิ่งใหญ่\nMDEF + 5\nลดระยะเวลาการร่ายเวทย์ลง 5%\nหากอัพเกรดตั้งแต่ระดับ +7\nลดระยะเวลาการร่ายเวทย์ลง จากเดิมอีก 5%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777777^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 7,
+    "weight": 30,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ],
+      "vct": [
+        "5",
+        "7===5"
+      ]
+    }
+  },
+  "18534": {
+    "id": 18534,
+    "aegisName": "Fancy_Phantom_Mask",
+    "name": "Fancy Phantom Mask",
+    "unidName": "Ribbon",
+    "resName": "화려한팬텀마스크",
+    "description": "หน้ากาก Phantom ที่ไว้ใช้เป็นเครื่องประดับบนใบหน้า\nผู้ที่มีฝีมือสูงส่วมใหญ่ จะสวมใส่สิ่งนี้เพื่อปกปิดตัวตนที่แท้จริง\nSTR + 1\nเพิ่มพลังโจมตีทางกายภาพขึ้น 5%\nลด Skill Delay ลง 1%\nMAXHP + 100 ต่อ 1 อัพเกรด Lv.\nเพิ่มความแรงขึ้น 20% ให้กับสกิล [Mammonite]\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper-Middle^000000 น้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 100,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ],
+      "atkPercent": [
+        "5"
+      ],
+      "acd": [
+        "1"
+      ],
+      "hp": [
+        "1---100"
+      ],
+      "Mammonite": [
+        "20"
+      ]
+    }
+  },
+  "5946": {
+    "id": 5946,
+    "aegisName": "Drama_Clockwork",
+    "name": "Drama Clockwork [1]",
+    "unidName": "Cap",
+    "resName": "연극용태엽키",
+    "description": "ลานที่ถูกใช้เป็นเครื่องมือทางการแสดงมาเป็นเวลานาน\nMDEF + 5\nฟื้นฟู 5 SP เมื่อกำจัดมอนสเตอร์ไร้รูปร่างด้วยการโจมตีทางกายภาพระยะใกล้\nฟื้นฟู 100 HP เมื่อกำจัดมอนสเตอร์ไร้รูปร่างด้วยการโจมตีทางกายภาพระยะใกล้\nเมื่ออัพเกรดมากกว่าขั้น 5 ลดความเสียหายที่ได้รับจากมอนสเตอร์ไร้รูปร่าง 5%\nเมื่ออัพเกรดมากกว่าขั้น 7 ลดความเสียหายที่ได้รับจากมอนสเตอร์ไร้รูปร่างเพิ่มอีก 5%\nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777775^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 30,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "5944": {
+    "id": 5944,
+    "aegisName": "Bandit_Hood",
+    "name": "Bandit Hood [1]",
+    "unidName": "Cap",
+    "resName": "도적두건",
+    "description": "ผ้าคลุมแห่งความถูกต้องที่ขโมยเงินและของมีค่ามาจากคนรวยเพื่อนำมาแจกจ่ายให้กับคนยากจน \nMDEF + 5.\nเมื่อกำจัดมอนสเตอร์เผ่า Demi-Human ด้วยการโจมตีทางกายภาพระยะใกล้ SP +5 \nเมื่อกำจัดศัตรูด้วยการโจมตีทางกายภาพระยะใกล้ HP +100  \nเมื่ออัพเกรดขั้น 5 ขึ้นไป ลด Damage จากมอนสเตอร์เผ่า Demi-Human 5%  \nเมื่ออัพเกรดขั้น 7 ขึ้นไป ลด Damage จากมอนสเตอร์เผ่า Demi-Human เพิ่มเติม 5%  \nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777775^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777720^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 30,
+    "requiredLevel": 20,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
   }
 }
