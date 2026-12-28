@@ -102708,9 +102708,9 @@
         "10"
       ],
       "p_element_all": [
-        "EQUIP[Fiery Earth Rune Armor||Engraved Fiery Earth Rune Armor]===10",
+        "EQUIP[Flame Earth Rune Armor||Engraved Flame Earth Rune Armor]===10",
         "EQUIP[Icy Storm Rune Suit||Engraved Icy Storm Rune Suit]===10",
-        "EQUIP[Corrupted Poison Rune Cloth||Engraved Corrupted Poison Rune Cloth]===10"
+        "EQUIP[Corrupted Venom Rune Cloth||Engraved Corrupted Poison Rune Cloth]===10"
       ],
       "m_element_all": [
         "EQUIP[Soul Purifying Rune Robe||Engraved Soul Purifying Rune Robe]===10"
@@ -141109,7 +141109,7 @@
   "312325": {
     "id": 312325,
     "aegisName": "Flame_Earth_R_1",
-    "name": "Fiery Earth Rune 1Lv",
+    "name": "Flame Earth Rune 1Lv",
     "unidName": "Fiery Earth Rune 1Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10",
@@ -141133,7 +141133,7 @@
   "312326": {
     "id": 312326,
     "aegisName": "Flame_Earth_R_2",
-    "name": "Fiery Earth Rune 2Lv",
+    "name": "Flame Earth Rune 2Lv",
     "unidName": "Fiery Earth Rune 2Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2",
@@ -141163,7 +141163,7 @@
   "312327": {
     "id": 312327,
     "aegisName": "Flame_Earth_R_3",
-    "name": "Fiery Earth Rune 3Lv",
+    "name": "Flame Earth Rune 3Lv",
     "unidName": "Fiery Earth Rune 3Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6",
@@ -141196,7 +141196,7 @@
   "312328": {
     "id": 312328,
     "aegisName": "Flame_Earth_R_4",
-    "name": "Fiery Earth Rune 4Lv",
+    "name": "Flame Earth Rune 4Lv",
     "unidName": "Fiery Earth Rune 4Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6, เพิ่ม Damage ทางกายภาพระยะใกล้ 6%",
@@ -141232,7 +141232,7 @@
   "312329": {
     "id": 312329,
     "aegisName": "Flame_Earth_R_5",
-    "name": "Fiery Earth Rune 5Lv",
+    "name": "Flame Earth Rune 5Lv",
     "unidName": "Fiery Earth Rune 5Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6, เพิ่ม Damage ทางกายภาพระยะใกล้ 6%\nเมื่อ Armor มี Grade C, P.ATK + 9 เพิ่มเติม",
@@ -141269,7 +141269,7 @@
   "312330": {
     "id": 312330,
     "aegisName": "Flame_Earth_R_6",
-    "name": "Fiery Earth Rune 6Lv",
+    "name": "Flame Earth Rune 6Lv",
     "unidName": "Fiery Earth Rune 6Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6, เพิ่ม Damage ทางกายภาพระยะใกล้ 6%\nเมื่อ Armor มี Grade C, P.ATK + 9 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 10%",
@@ -141307,7 +141307,7 @@
   "312331": {
     "id": 312331,
     "aegisName": "Flame_Earth_R_7",
-    "name": "Fiery Earth Rune 7Lv",
+    "name": "Flame Earth Rune 7Lv",
     "unidName": "Fiery Earth Rune 7Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6, เพิ่ม Damage ทางกายภาพระยะใกล้ 6%\nเมื่อ Armor มี Grade C, P.ATK + 9 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 10%\nเมื่อ Armor มี Grade B, P.ATK + 12 เพิ่มเติม",
@@ -141346,7 +141346,7 @@
   "312332": {
     "id": 312332,
     "aegisName": "Flame_Earth_R_8",
-    "name": "Fiery Earth Rune 8Lv",
+    "name": "Flame Earth Rune 8Lv",
     "unidName": "Fiery Earth Rune 8Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6, เพิ่ม Damage ทางกายภาพระยะใกล้ 6%\nเมื่อ Armor มี Grade C, P.ATK + 9 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 10%\nเมื่อ Armor มี Grade B, P.ATK + 12 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 14%",
@@ -141386,7 +141386,7 @@
   "312333": {
     "id": 312333,
     "aegisName": "Flame_Earth_R_9",
-    "name": "Fiery Earth Rune 9Lv",
+    "name": "Flame Earth Rune 9Lv",
     "unidName": "Fiery Earth Rune 9Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6, เพิ่ม Damage ทางกายภาพระยะใกล้ 6%\nเมื่อ Armor มี Grade C, P.ATK + 9 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 10%\nเมื่อ Armor มี Grade B, P.ATK + 12 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 14%\nเมื่อ Armor มี Grade A P.ATK + 15 เพิ่มเติม",
@@ -141427,7 +141427,7 @@
   "312334": {
     "id": 312334,
     "aegisName": "Flame_Earth_R_10",
-    "name": "Fiery Earth Rune 10Lv",
+    "name": "Flame Earth Rune 10Lv",
     "unidName": "Fiery Earth Rune 10Lv",
     "resName": "Flame_Earth_R",
     "description": "ทุก ๆ Base STR 20, ATK + 10, POW + 2, CON + 2\nเมื่อ Armor มี Grade D, P.ATK + 6, เพิ่ม Damage ทางกายภาพระยะใกล้ 6%\nเมื่อ Armor มี Grade C, P.ATK + 9 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 10%\nเมื่อ Armor มี Grade B, P.ATK + 12 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 14%\nเมื่อ Armor มี Grade A P.ATK + 15 เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ขึ้นอีก 18%",
@@ -215926,7 +215926,7 @@
   "450274": {
     "id": 450274,
     "aegisName": "Flame_E_R_Armor",
-    "name": "Fiery Earth Rune Armor [1]",
+    "name": "Flame Earth Rune Armor [1]",
     "unidName": "Armor",
     "resName": "Flame_E_R_Armor",
     "description": "ชุดเกราะที่ถือกำเนิดจากการวิจัยพลังงาน Varmundt's Biosphere Depth\nสลักอักขระเวทแห่ง Flame Rune และ Earth Rune เพื่อเสริมพลังอันแข็งแกร่ง\n^ffffff_^000000\nCRI - 10\nATK + 100\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 15, DEF + 30\nเมื่ออัพเกรดถึงขั้น 7, ATK + 3%, P.ATK + 2, MDEF + 25\nเมื่ออัพเกรดถึงขั้น 9, P.ATK + 3, MDEF + 25 เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 11, Global Cooldown - 10%, เพิ่ม Damage ทางกายภาพระยะใกล้ 5%\n^ffffff_^000000\n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] ATK + 10, ATK + 5%\n[Grade C] ATK + 20, ATK + 8% เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ 3%\n[Grade B] ATK + 11%, เพิ่ม Damage ทางกายภาพระยะใกล้ 5% เพิ่มเติม, POW + 5\n[Grade A] ATK + 14%, เพิ่ม Damage ทางกายภาพระยะใกล้ 7% เพิ่มเติม, CON + 5\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777100^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777250^000000\nอาชีพที่ต้องการ : ^777777ทุกอาชีพ^000000",
@@ -216124,7 +216124,7 @@
   "450281": {
     "id": 450281,
     "aegisName": "Corrupt_P_R_Cloth",
-    "name": "Corrupted Poison Rune Cloth [1]",
+    "name": "Corrupted Venom Rune Cloth [1]",
     "unidName": "Robe",
     "resName": "Corrupt_P_R_Cloth",
     "description": "ชุดเกราะที่ถือกำเนิดจากการวิจัยพลังงาน Varmundt's Biosphere Depth\nสลักอักขระเวทแห่ง Corruption Rune และ Poison Rune เพื่อเสริมพลังอันแข็งแกร่ง\n^ffffff_^000000\nCRI + 5\nATK + 70\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 12, DEF + 30\nเมื่ออัพเกรดถึงขั้น 7, ATK + 3%, P.ATK + 2, MDEF + 25\nเมื่ออัพเกรดถึงขั้น 9, MDEF + 25 เพิ่มเติม, C.RATE + 3\nเมื่ออัพเกรดถึงขั้น 11, Global Cooldown - 10%, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 2%, Critical Damage + 5%\n^ffffff_^000000\n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] ATK + 10, ATK + 5%\n[Grade C] ATK + 20, ATK + 8% เพิ่มเติม, Critical Damage + 8%\n[Grade B] ATK + 11% เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกล 5%, POW + 5\n[Grade A] ATK + 14%, เพิ่ม Damage ทางกายภาพระยะใกล้/ไกลขึ้นอีก 7%, CRT + 5\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777100^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777250^000000\nอาชีพที่ต้องการ : ^777777ทุกอาชีพ^000000",
@@ -216201,7 +216201,7 @@
   "450282": {
     "id": 450282,
     "aegisName": "Flame_E_R_Armor2",
-    "name": "Engraved Fiery Earth Rune Armor [1]",
+    "name": "Engraved Flame Earth Rune Armor [1]",
     "unidName": "Armor",
     "resName": "Flame_E_R_Armor",
     "description": "ชุดเกราะที่ถือกำเนิดจากการวิจัยพลังงาน Varmundt's Biosphere Depth\nสลักอักขระเวทแห่ง Flame Rune และ Earth Rune เพื่อเสริมพลังอันแข็งแกร่ง\n^ffffff_^000000\nPOW + 3, CON + 3, CRI - 10\nATK + 140\nทุก ๆ การอัพเกรด 2 ขั้น ATK + 15, DEF + 30\nเมื่ออัพเกรดถึงขั้น 7, ATK + 5%, P.ATK + 2, MDEF + 25\nเมื่ออัพเกรดถึงขั้น 9, P.ATK + 5, MDEF + 25 เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 11, Global Cooldown - 10%, เพิ่ม Damage ทางกายภาพระยะใกล้ 15%\n^ffffff_^000000\n^CC3D3D[Option เพิ่มเติมตาม Grade]^000000\n[Grade D] ATK + 25, ATK + 5%\n[Grade C] ATK + 45, ATK + 8% เพิ่มเติม, เพิ่ม Damage ทางกายภาพระยะใกล้ 3%\n[Grade B] ATK + 13%, เพิ่ม Damage ทางกายภาพระยะใกล้ 5% เพิ่มเติม, POW + 10\n[Grade A] ATK + 16%, เพิ่ม Damage ทางกายภาพระยะใกล้ 7% เพิ่มเติม, CON + 10\nประเภท : ^777777Armor^000000  พลังป้องกัน : ^777777200^000000\nน้ำหนัก : ^7777770^000000\nเลเวล Armor : ^7777772^000000\nเลเวลที่ต้องการ : ^777777250^000000\nอาชีพที่ต้องการ : ^777777ทุกอาชีพ^000000",
@@ -259329,8 +259329,8 @@
     "script": {
       "atk": [
         "45",
-        "EQUIP[Fiery Earth Rune Armor]REFINE[armor==1]---5",
-        "EQUIP[Engraved Fiery Earth Rune Armor]REFINE[armor==1]---5",
+        "EQUIP[Flame Earth Rune Armor]REFINE[armor==1]---5",
+        "EQUIP[Engraved Flame Earth Rune Armor]REFINE[armor==1]---5",
         "EQUIP[Icy Storm Rune Suit]REFINE[armor==1]---5",
         "EQUIP[Engraved Icy Storm Rune Suit]REFINE[armor==1]---5"
       ],
@@ -259349,44 +259349,44 @@
         "5"
       ],
       "p_element_all": [
-        "EQUIP[Fiery Earth Rune Armor]===10",
-        "EQUIP[Engraved Fiery Earth Rune Armor]===15",
+        "EQUIP[Flame Earth Rune Armor]===10",
+        "EQUIP[Engraved Flame Earth Rune Armor]===15",
         "EQUIP[Icy Storm Rune Suit]===10",
         "EQUIP[Engraved Icy Storm Rune Suit]===15",
-        "EQUIP[Corrupted Poison Rune Cloth]===10",
+        "EQUIP[Corrupted Venom Rune Cloth]===10",
         "EQUIP[Engraved Corrupted Poison Rune Cloth]===15"
       ],
       "cri": [
-        "EQUIP[Fiery Earth Rune Armor]REFINE[armor==1]---1",
-        "EQUIP[Engraved Fiery Earth Rune Armor]REFINE[armor==1]---1",
+        "EQUIP[Flame Earth Rune Armor]REFINE[armor==1]---1",
+        "EQUIP[Engraved Flame Earth Rune Armor]REFINE[armor==1]---1",
         "EQUIP[Icy Storm Rune Suit]REFINE[armor==1]---1",
         "EQUIP[Engraved Icy Storm Rune Suit]REFINE[armor==1]---1",
-        "EQUIP[Corrupted Poison Rune Cloth]REFINE[armor==1]---2",
+        "EQUIP[Corrupted Venom Rune Cloth]REFINE[armor==1]---2",
         "EQUIP[Engraved Corrupted Poison Rune Cloth]REFINE[armor==1]---2"
       ],
       "p_size_all": [
-        "EQUIP[Fiery Earth Rune Armor]GRADE[armor==D]===10",
-        "EQUIP[Engraved Fiery Earth Rune Armor]GRADE[armor==D]===15",
+        "EQUIP[Flame Earth Rune Armor]GRADE[armor==D]===10",
+        "EQUIP[Engraved Flame Earth Rune Armor]GRADE[armor==D]===15",
         "EQUIP[Icy Storm Rune Suit]GRADE[armor==D]===10",
         "EQUIP[Engraved Icy Storm Rune Suit]GRADE[armor==D]===15",
-        "EQUIP[Corrupted Poison Rune Cloth]GRADE[armor==D]===10",
+        "EQUIP[Corrupted Venom Rune Cloth]GRADE[armor==D]===10",
         "EQUIP[Engraved Corrupted Poison Rune Cloth]GRADE[armor==D]===15"
       ],
       "p_class_all": [
-        "EQUIP[Fiery Earth Rune Armor]GRADE[armor==B]===10",
-        "EQUIP[Engraved Fiery Earth Rune Armor]GRADE[armor==B]===15",
+        "EQUIP[Flame Earth Rune Armor]GRADE[armor==B]===10",
+        "EQUIP[Engraved Flame Earth Rune Armor]GRADE[armor==B]===15",
         "EQUIP[Icy Storm Rune Suit]GRADE[armor==B]===10",
         "EQUIP[Engraved Icy Storm Rune Suit]GRADE[armor==B]===15",
-        "EQUIP[Corrupted Poison Rune Cloth]GRADE[armor==B]===10",
+        "EQUIP[Corrupted Venom Rune Cloth]GRADE[armor==B]===10",
         "EQUIP[Engraved Corrupted Poison Rune Cloth]GRADE[armor==B]===15"
       ],
       "pow": [
-        "EQUIP[Engraved Fiery Earth Rune Armor]REFINE[armor==1]---1",
+        "EQUIP[Engraved Flame Earth Rune Armor]REFINE[armor==1]---1",
         "EQUIP[Engraved Icy Storm Rune Suit]REFINE[armor==1]---1",
         "EQUIP[Engraved Corrupted Poison Rune Cloth]REFINE[armor==1]---1"
       ],
       "con": [
-        "EQUIP[Engraved Fiery Earth Rune Armor]REFINE[armor==1]---1",
+        "EQUIP[Engraved Flame Earth Rune Armor]REFINE[armor==1]---1",
         "EQUIP[Engraved Icy Storm Rune Suit]REFINE[armor==1]---1",
         "EQUIP[Engraved Soul Purifying Rune Robe]REFINE[armor==1]---1"
       ],
@@ -259406,7 +259406,7 @@
         "EQUIP[Engraved Soul Purifying Rune Robe]REFINE[armor==1]---1"
       ],
       "criDmg": [
-        "EQUIP[Corrupted Poison Rune Cloth]REFINE[armor==1]---3",
+        "EQUIP[Corrupted Venom Rune Cloth]REFINE[armor==1]---3",
         "EQUIP[Engraved Corrupted Poison Rune Cloth]REFINE[armor==1]---3"
       ],
       "crt": [
