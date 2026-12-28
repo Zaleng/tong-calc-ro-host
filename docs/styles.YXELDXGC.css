@@ -7,6 +7,8 @@ app-equipment p-dropdown,app-equipment p-cascadeselect{display:block;width:100%}
 app-equipment .p-dropdown,app-equipment .p-cascadeselect{display:flex;width:100%}
 app-equipment .p-dropdown-label,app-equipment .p-cascadeselect-label{flex:1 1 auto;width:1%;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 app-equipment .item_template{min-width:0;overflow:hidden}
-app-equipment>.grid>.col-9>.grid>.col-4,app-equipment>.grid>.col-9>.grid>.col-12>.grid>.col-4{flex:0 0 100%;width:100%}
-app-equipment>.grid>.col-9>.grid>.col-12>.grid>.col-3{flex:0 0 50%;width:50%}
+app-equipment>.grid>.col-9>.grid>.col-4,app-equipment>.grid>.col-9>.grid>.col-12>.grid>.col-4,app-equipment>.grid>.col-9>.grid>.col-12>.grid>.col-3{flex:1 1 50%;width:50%;max-width:100%;min-width:0}
+app-equipment .p-dropdown-label,app-equipment .p-cascadeselect-label{padding-left:.5rem;padding-right:.25rem}
+app-equipment .p-dropdown-trigger,app-equipment .p-cascadeselect-trigger{width:2rem}
+app-equipment .p-dropdown-clear-icon,app-equipment .p-cascadeselect-clear-icon{right:2rem}
 }
