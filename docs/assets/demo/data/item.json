@@ -36962,10 +36962,10 @@
         "10"
       ],
       "atk": [
-        "SUM[vit,agi==20]---10"
+        "REFINE[8]SUM[vit,agi==20]---10"
       ],
       "hit": [
-        "SUM[vit,agi==20]---2"
+        "REFINE[8]SUM[vit,agi==20]---2"
       ]
     }
   },
@@ -232443,11 +232443,13 @@
       ],
       "melee": [
         "11===10",
-        "13===15"
+        "13===15",
+        "EQUIP[Spirit of Knight Lv.7]REFINE[garment==12]===12"
       ],
       "range": [
         "11===10",
-        "13===15"
+        "13===15",
+        "EQUIP[Spirit of Knight Lv.7]REFINE[garment==12]===12"
       ],
       "p_element_neutral": [
         "12===12"
@@ -232501,15 +232503,18 @@
       ],
       "m_my_element_water": [
         "11===10",
-        "13===15"
+        "13===15",
+        "EQUIP[Spirit of Knight Lv.7]REFINE[garment==12]===15"
       ],
       "m_my_element_fire": [
         "11===10",
-        "13===15"
+        "13===15",
+        "EQUIP[Spirit of Knight Lv.7]REFINE[garment==12]===15"
       ],
       "m_my_element_ghost": [
         "11===10",
-        "13===15"
+        "13===15",
+        "EQUIP[Spirit of Knight Lv.7]REFINE[garment==12]===15"
       ],
       "m_element_neutral": [
         "12===12"
@@ -235508,6 +235513,9 @@
       ],
       "p_race_all": [
         "GRADE[me==A]===15"
+      ],
+      "sMatk": [
+        "GRADE[me==B]===7"
       ]
     }
   },
@@ -237284,11 +237292,13 @@
         "12===10"
       ],
       "atkPercent": [
-        "7===10",
         "GRADE[me==C]===10"
       ],
       "p_element_all": [
         "GRADE[me==A]===10"
+      ],
+      "aspdPercent": [
+        "7===10"
       ]
     }
   },
@@ -237713,7 +237723,6 @@
         "7===10"
       ],
       "acd": [
-        "7===10",
         "9===10"
       ],
       "sMatk": [
@@ -237752,6 +237761,9 @@
       ],
       "m_element_all": [
         "GRADE[me==A]===10"
+      ],
+      "aspdPercent": [
+        "7===10"
       ]
     }
   },
@@ -237791,7 +237803,6 @@
         "7===10"
       ],
       "acd": [
-        "7===10",
         "9===10"
       ],
       "sMatk": [
@@ -237830,6 +237841,9 @@
       ],
       "m_element_all": [
         "GRADE[me==A]===10"
+      ],
+      "aspdPercent": [
+        "7===10"
       ]
     }
   },
@@ -238458,20 +238472,25 @@
       ],
       "atk": [
         "str:90===10",
-        "level:10---8"
+        "level:10---8",
+        "SUM[str==90]1---5"
       ],
       "matk": [
         "int:90===20",
-        "level:10---8"
+        "level:10---8",
+        "SUM[int==90]1---6"
       ],
       "aspdPercent": [
-        "agi:90===3"
+        "agi:90===3",
+        "SUM[agi==90]1---1"
       ],
       "range": [
-        "dex:90===3"
+        "dex:90===3",
+        "SUM[dex==90]1---1"
       ],
       "criDmg": [
-        "luk:90===5"
+        "luk:90===5",
+        "SUM[luk==90]1---2"
       ],
       "matkPercent": [
         "10===10"
