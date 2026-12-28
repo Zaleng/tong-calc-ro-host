@@ -325012,7 +325012,7 @@
       "cri": [
         "USED[Sniper||Minstrel||Wanderer]REFINE[7]10"
       ],
-      "Sharp Shooting": [
+      "Focused Arrow Strike": [
         "USED[Sniper||Minstrel||Wanderer]1---2",
         "USED[Sniper||Minstrel||Wanderer]REFINE[7]10"
       ],
@@ -325020,7 +325020,7 @@
         "USED[Sniper||Minstrel||Wanderer]1---2",
         "USED[Sniper||Minstrel||Wanderer]REFINE[7]10"
       ],
-      "vct__Sharp Shooting": [
+      "vct__Focused Arrow Strike": [
         "USED[Sniper||Minstrel||Wanderer]REFINE[5]20"
       ],
       "vct__Arrow Vulcan": [
@@ -325304,6 +325304,1861 @@
         "3",
         "7===2",
         "9===2"
+      ]
+    }
+  },
+  "18580": {
+    "id": 18580,
+    "aegisName": "Yggdrasil_Crown",
+    "name": "Yggdrasil Crown",
+    "unidName": "Headgear",
+    "resName": "이그드라실왕관",
+    "description": "มงกุฏที่สวยงาม ถูกออกแบบและบรรจงสร้างมาจาก Yggdrasil\nVIT +2, INT +2\nเพิ่มผลของสกิล Heal เพิ่มขึ้น 10%, ได้รับผลของสกิลฟื้นฟู เพิ่มขึ้น 2%\nหากอัพเกรดตั้งแต่ระดับ +7 เป็นต้นไป เพิ่มความแรงของสกิล[Heal] เพิ่มขึ้นอีก 5%\nหากอัพเกรดตั้งแต่ระดับ +9 เป็นต้นไป เพิ่มความแรงของสกิล[Heal] เพิ่มขึ้นอีก 3%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 20,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "2"
+      ],
+      "int": [
+        "2"
+      ]
+    }
+  },
+  "18574": {
+    "id": 18574,
+    "aegisName": "Lord_of_Death",
+    "name": "Lord of Death [1]",
+    "unidName": "Hat",
+    "resName": "죽은자의투구",
+    "description": "หมวกที่ถูกสร้างขึ้นมาโดยยึดตามแบบ หมวกของ Lord of dead\nAll State + 1, MDEF + 5\nเพิ่มความรุนแรงในการโจมตีทางกายภาพแก่ boss monster ขึ้น 10%\nได้รับความเสียหายจากการโจมตีทางกายภาพของ normal monster ขึ้น 5%\nหากอัพเกรดตั้งแต่ +5 ขึ้นไป ทุกๆ การอัพเกรด เพิ่มความรุนแรงในการโจมตีทางกายภาพแก่ boss monster ขึ้น 1% ( คำนวณจากค่า Atk ของอาวุธ)\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777710^000000\nตำแหน่ง : ^777777Upper, Middle^000000 น้ำหนัก : ^777777100^000000\nLV ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 100,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "1"
+      ],
+      "mdef": [
+        "5"
+      ],
+      "p_class_boss": [
+        "10",
+        "5===1",
+        "6===1",
+        "7===1",
+        "8===1",
+        "9===1",
+        "10===1",
+        "11===1",
+        "12===1",
+        "13===1",
+        "14===1",
+        "15===1"
+      ]
+    }
+  },
+  "18519": {
+    "id": 18519,
+    "aegisName": "Evil_Wing_Ears",
+    "name": "Evil Wing Ears [1]",
+    "unidName": "Accessory",
+    "resName": "악마날개귀",
+    "description": "เครื่องประดับหูที่ทำจากปีกสีดำคู่หนึ่ง คุณจะรู้สึกได้ถึงพลังแห่งปีศาจอันงดงาม และดึงดูดออกมาจากมัน ผู้ที่สวมใส่มันจะได้พลังอันน่าพิศวงไว้ในครอบครอง\nSTR + 1\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Middle^000000 น้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "18504": {
+    "id": 18504,
+    "aegisName": "Anubis_Helm",
+    "name": "Anubis Helm",
+    "unidName": "Headgear",
+    "resName": "아누비스투구",
+    "description": "หมวกที่ให้ความรู้สึกถึงสัมผัสแห่งโลกหลังความตาย คุณจะรู้สึกราวกับว่ามีเสียงกระซิบของวิญญาณอยู่ข้างหูคุณ\nDef - 50%\nMdef - 50%\n(เฉพาะจากอุปกรณ์สวมใส่)\nมีโอกาสเล็กน้อยที่จะร่ายสกิล Wide Stone Curse\nในระยะ 11*11 cell area เมื่อได้รับการโจมตี\nทั้งจากทางกายภาพและเวทย์มนตร์\nไม่สามารอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper, Middle, Lower^000000 น้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 100,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "5664": {
+    "id": 5664,
+    "aegisName": "Filir's_Pinions",
+    "name": "Filir's Pinions",
+    "unidName": "Hat",
+    "resName": "필리르의날개",
+    "description": "Headgear น่ารักที่ทำเลียนแบบปีกของ Fillir Homunculus ที่แสนป็อปปูล่า  \nเพิ่ม ASPD  2%\nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777771^000000\nตำแหน่ง: ^777777Middle ^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "2"
+      ]
+    }
+  },
+  "5599": {
+    "id": 5599,
+    "aegisName": "Virgo_Diadem",
+    "name": "Virgo Diadem [1]",
+    "unidName": "Headgear",
+    "resName": "쌍녀궁보관",
+    "description": "มงกุฎที่ทำขึ้นเพื่อเป็นเครื่องบรรณาการจักรราศีที่ 6 Virgo the Virgin ตกแต่งมงกุฎด้วย Sapphire ซึ่งเป็นอัญมณีประจำราศี\nASPD +1%\nเพิ่มพลังป้องกันต่อธาตุดิน +5%\nหากอัพเกรดตั้งแต่ระดับ +7 เป็นต้นไป\nมีโอกาสเล็กน้อยที่จะร่ายสกิล Ki Explosion เมื่อทำการโจมตีทางกายภาพ\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nLv. ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "1"
+      ]
+    }
+  },
+  "5593": {
+    "id": 5593,
+    "aegisName": "Rabbit_Bonnet",
+    "name": "Rabbit Bonnet [1]",
+    "unidName": "Hat",
+    "resName": "토끼보닛",
+    "description": "Rabbit Doll Hood ที่ถูกสร้างขึ้นโดยนักสร้างตุ๊กตาผู้มีชื่อเสียง. ดูเหมือนจะมีพลังเวทย์มนตร์บรรจุอยู่ภายใน\nATK + 10, MATK + 10, ลดพลังโจมตีจาก monsters ประเภทกึ่งมนุษย์ลง 3%, ลดระยะเวลา delay ของ skill ลง 3%\nหากอัพเกรดตั้งแต่ระดับ +7 ขึ้นไป , ลดพลังโจมตีจากทุกธาตุลง 3%, ต้านทานต่อสถานะ Freezing ขึ้น 5%\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper-Middle^000000\nน้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 50,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "10"
+      ],
+      "matk": [
+        "10"
+      ],
+      "acd": [
+        "3"
+      ]
+    }
+  },
+  "5582": {
+    "id": 5582,
+    "aegisName": "Cancer_Crown",
+    "name": "Cancer Crown",
+    "unidName": "Headgear",
+    "resName": "거해궁왕관",
+    "description": "มงกุฎที่ทำขึ้นเพื่อเป็นเครื่องบรรณาการจักรราศีที่ 4 Cancer the Crab ตกแต่งมงกุฎด้วย Ruby ซึ่งเป็นอัญมณีประจำราศี\nSTR + 2, ลดความเสียหายจากธาตุน้ำ 5%\nถ้าตีบวก 7 หรือมากกว่าจะได้รับ DEF + 1, ATK + 15, FLEE + 10\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ],
+      "def": [
+        "7===1"
+      ],
+      "atk": [
+        "7===15"
+      ],
+      "flee": [
+        "7===10"
+      ]
+    }
+  },
+  "5581": {
+    "id": 5581,
+    "aegisName": "Cancer_Diadem",
+    "name": "Cancer Diadem",
+    "unidName": "Headgear",
+    "resName": "거해궁보관",
+    "description": "มงกุฎที่ทำขึ้นเพื่อเป็นเครื่องบรรณาการจักรราศีที่ 4 Cancer the Crab ตกแต่งมงกุฎด้วย Ruby ซึ่งเป็นอัญมณีประจำราศี\nINT + 2, ลดความเสียหายจากธาตุน้ำ 5%\nถ้าตีบวก 7 หรือมากกว่าจะได้รับ MDEF + 1, MATK + 2%, เพิ่มผลสกิล Heal & recovery items 3%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "mdef": [
+        "7===1"
+      ],
+      "matkPercent": [
+        "7===2"
+      ]
+    }
+  },
+  "5579": {
+    "id": 5579,
+    "aegisName": "Wanderer_Sakkat",
+    "name": "Wanderer Sakkat [1]",
+    "unidName": "Headgear",
+    "resName": "배회하는자의삿갓",
+    "description": "หมวกเรียบง่ายที่ทำจากไม้ไผ่ที่เคยใส่โดยซามูไรพเนจร ปลายขอบหมวกจะช่วยปกปิดดวงตา\nFlee + 3\nหากตีบวกถึง +7 จะได้รับ Flee +2, Agi +2\nหากตีบวกถึง +9 ได้รับ CRI +10 ความเร็วในการโจมตีเพิ่มขึ้น\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper, Middle ^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "3",
+        "7===2"
+      ],
+      "agi": [
+        "7===2"
+      ],
+      "cri": [
+        "9===10"
+      ]
+    }
+  },
+  "5550": {
+    "id": 5550,
+    "aegisName": "Taurus_Crown",
+    "name": "Taurus Crown",
+    "unidName": "Headgear",
+    "resName": "금우궁왕관",
+    "description": "มงกุฎที่เป็นเครื่องหมายของ Taurus ซึ่งเป็นสัญลักษณ์ที่ 2 ของจักรราศี มีมรกตสีเขียวประดับอยู่ด้านหน้า\nAGI + 2, Flee + 10\nเมื่อทำการโจมตีทางกายภาพ มีโอกาสเล็กน้อยที่จะทำให้ศัตรูเกิด Stun เพิ่มโอกาสติด Stun ตามค่าอัพเกรด\nถ้าอัพเกรดตั้งแต่ +7 ขึ้นไปจะได้รับ ATK + 15, ASPD + 5%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "2"
+      ],
+      "flee": [
+        "10"
+      ],
+      "atk": [
+        "7===15"
+      ],
+      "aspdPercent": [
+        "7===5"
+      ]
+    }
+  },
+  "5529": {
+    "id": 5529,
+    "aegisName": "Evil's_Bone_Hat",
+    "name": "Evil's Bone Hat [1]",
+    "unidName": "Headgear",
+    "resName": "마왕의뼈투구",
+    "description": "หมวกที่ทำขึ้นจากกระดูกของปีศาจที่ถูกฆ่าโดยผู้กล้า แต่ไม่สามารถตรวจสอบได้ว่าเป็นของจริงหรือไม่\nStr + 2 , Int + 2, MDEF + 2\nป้องกันการโจมตีไร้ธาตุ 5% สามารถใช้สกิล Frost Nova lv1 ได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777712^000000\nใช้สำหรับ : ^777777Upper, Middle ^000000 น้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 12,
+    "weight": 60,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ],
+      "int": [
+        "2"
+      ],
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "5515": {
+    "id": 5515,
+    "aegisName": "Pisces_Crown",
+    "name": "Pisces Crown",
+    "unidName": "Headgear",
+    "resName": "쌍어궁하늘의왕관",
+    "description": "มงกุฎที่เป็นเครื่องหมายของ Pisces ซึ่งเป็นสัญลักษณ์ที่ 12 ของจักรราศี\nมีหินอัญมณีสีเขียวน้ำเงินประดับอยู่\nINT + 2, MDEF + 5, เพิ่มพลังป้องกันต่อธาตุน้ำ 5%\nถ้าอัพเกรดตั้งแต่ +7 ขึ้นไปจะได้ DEF + 1, ATK + 2%.\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "mdef": [
+        "5"
+      ],
+      "def": [
+        "7===1"
+      ],
+      "atkPercent": [
+        "7===2"
+      ]
+    }
+  },
+  "5514": {
+    "id": 5514,
+    "aegisName": "Pisces_Diadem",
+    "name": "Pisces Diadem",
+    "unidName": "Headgear",
+    "resName": "쌍어궁하늘의보관",
+    "description": "มงกุฎที่เป็นเครื่องหมายของ Pisces ซึ่งเป็นสัญลักษณ์ที่ 12 ของจักรราศี\nมีหินอัญมณีสีเขียวน้ำเงินประดับอยู่\nINT + 2, MDEF + 5, เพิ่มพลังป้องกันต่อธาตุน้ำ 5%\nถ้าอัพเกรดตั้งแต่ +7 ขึ้นไปจะได้ MDEF + 1, MATK + 2%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "mdef": [
+        "5",
+        "7===1"
+      ],
+      "matkPercent": [
+        "7===2"
+      ]
+    }
+  },
+  "5513": {
+    "id": 5513,
+    "aegisName": "Aquarius_Crown",
+    "name": "Aquarius Crown",
+    "unidName": "Headgear",
+    "resName": "보병궁하늘의왕관",
+    "description": "มงกุฎที่เป็นเครื่องหมายของ Aquarius ซึ่งเป็นสัญลักษณ์ที่ 11 ของจักรราศี\nอัญมณีสีม่วงติดอยู่ด้านบน\nSTR + 2, FLEE + 10, เพิ่มพลังป้องกันต่อธาตุลม 5%\nถ้าอัพเกรดตั้งแต่ +7 ขึ้นไปจะได้ DEF + 1, ATK + 15\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ],
+      "flee": [
+        "10"
+      ],
+      "def": [
+        "7===1"
+      ],
+      "atk": [
+        "7===15"
+      ]
+    }
+  },
+  "5512": {
+    "id": 5512,
+    "aegisName": "Aquarius_Diadem",
+    "name": "Aquarius Diadem",
+    "unidName": "Headgear",
+    "resName": "보병궁하늘의보관",
+    "description": "มงกุฎที่เป็นเครื่องหมายของ Aquarius ซึ่งเป็นสัญลักษณ์ที่ 11 ของจักรราศี\nอัญมณีสีม่วงติดอยู่ด้านบน\nSTR + 2, FLEE + 10, เพิ่มพลังป้องกันต่อธาตุลม 5%\nถ้าอัพเกรดตั้งแต่ +7 ขึ้นไปจะได้ DEF + 1, ATK + 15\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 30,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ],
+      "flee": [
+        "10"
+      ],
+      "def": [
+        "7===1"
+      ],
+      "atk": [
+        "7===15"
+      ]
+    }
+  },
+  "5504": {
+    "id": 5504,
+    "aegisName": "Chinese_Wedding_Veil",
+    "name": "Chinese Wedding Veil",
+    "unidName": "Hat",
+    "resName": "5주년기념면사포",
+    "description": "ผ้าคลุมหน้างานแต่งงานแบบจีน\nมันยังใช้เป็นเครื่องหมายแสดงถึงความรักครบรอบปีที่หก\nMDEF + 10 ไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper,Middle,Lower^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 50,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "10"
+      ]
+    }
+  },
+  "5447": {
+    "id": 5447,
+    "aegisName": "Frog_Hat",
+    "name": "Frog Hat",
+    "unidName": "Hat",
+    "resName": "개구리모자",
+    "description": "หมวกที่เป็นตัวแทนของ Frog God แม้ว่าจะเป็นเทพเจ้าของกบ มันก็ดูเหมือนกบทั่วๆ ไป\nPhysical และ Magical Attack dagmage ต่อมอนสเตอร์ประเภทแมลงเพิ่มขึ้น 12%\nMDEF + 1\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 50,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_insect": [
+        "12"
+      ],
+      "m_race_insect": [
+        "12"
+      ],
+      "mdef": [
+        "1"
+      ]
+    }
+  },
+  "5443": {
+    "id": 5443,
+    "aegisName": "Statue_Of_Baby_Angel",
+    "name": "Statue Of Baby Angel [1]",
+    "unidName": "Hat",
+    "resName": "아기천사상",
+    "description": "รูปปั้นของเทวดายืนยิงกระต่าย น่าอายเล็กน้อยที่จะใส่มัน\nMDEF + 2\nมีโอกาสร่ายสกิล 'Recovery Lv.1' เมื่อได้รับการโจมตีแบบประชิด\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 60,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "5442": {
+    "id": 5442,
+    "aegisName": "Necktie",
+    "name": "Necktie [1]",
+    "unidName": "Hairband",
+    "resName": "넥타이",
+    "description": "ผ้าสำหรับรัดผม\nVIT + 1\nเมื่อใส่คู่กับ [Blush], Attack Speed และความเร็วในการร่ายเวทย์เพิ่มขึ้น 3%\nHit -5 ใช้ Sp เพิ่มขึ้น 5%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "1"
+      ],
+      "aspdPercent": [
+        "EQUIP[Blush]===3"
+      ],
+      "vct": [
+        "EQUIP[Blush]===3"
+      ],
+      "hit": [
+        "EQUIP[Blush]===-5"
+      ]
+    }
+  },
+  "5421": {
+    "id": 5421,
+    "aegisName": "Ears_of_Ifrit",
+    "name": "Ears of Ifrit",
+    "unidName": "Ribbon",
+    "resName": "이프리트의귀",
+    "description": "หมวกที่ทำเลียนแบบส่วนหูของ Ifrit จ้าวแห่งไฟ\nSTR + 1, Mdef + 3\nเพิ่มความแรงของสกิล Fire Bolt, Fire Pillar, Meteor Storm 2%\nเพิ่มความแรงของสกิล Bash, Pierce, Magnum Break 2%\nเพิ่มพลังป้องกันต่อการโจมตีแบบธาตุไฟ 5%\nลดพลังป้องกันต่อการโจมตีแบบธาตุน้ำ 5%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Middle^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 70,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ],
+      "mdef": [
+        "3"
+      ],
+      "Fire Bolt": [
+        "2"
+      ],
+      "Fire Pillar": [
+        "2"
+      ],
+      "Meteor Storm": [
+        "2"
+      ],
+      "Bash": [
+        "2"
+      ],
+      "Pierce": [
+        "2"
+      ],
+      "Magnum Break": [
+        "2"
+      ]
+    }
+  },
+  "5420": {
+    "id": 5420,
+    "aegisName": "Mask_of_Ifrit",
+    "name": "Mask of Ifrit",
+    "unidName": "Mask",
+    "resName": "이프리트가면",
+    "description": "หน้ากากของ Ifrit จ้าวแห่งไฟ ลือกันว่าสามารถควบคุมพลังแห่งไฟได้\nSTR + 1, INT + 1, Mdef + 5\nเพิ่มพลังป้องกันต่อการโจมตีแบบธาตุไฟ 10%\nลดพลังป้องกันต่อการโจมตีแบบธาตุน้ำ 10%\nสามารถใช้สกิล Sight Lv.1 ได้\nมีโอกาสร่ายสกิล Meteor Storm Lv.3 เมื่อได้รับการโจมตีแบบประชิด\nมีโอกาสร่ายสกิล Fire Bolt Lv.3 เมื่อทำการโจมตีแบบประชิด\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777778^000000\nใช้สำหรับ : ^777777Upper,Middle,Lower^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 8,
+    "weight": 0,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ],
+      "int": [
+        "1"
+      ],
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "5401": {
+    "id": 5401,
+    "aegisName": "Black_Glasses",
+    "name": "Black Glasses",
+    "unidName": "Glasses",
+    "resName": "검은뿔테안경",
+    "description": "แว่นตาดำที่อยู่ในแฟชั่นชุดล่าสุด, ทำไมไม่ลองสวมใส่มันดู?\nINT + 1, MDEF + 2\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Middle^000000 น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 20,
+    "requiredLevel": 70,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ],
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "5363": {
+    "id": 5363,
+    "aegisName": "Helm_Of_Abyss",
+    "name": "Helm Of Abyss [1]",
+    "unidName": "Headgear",
+    "resName": "심연의투구",
+    "description": "หมวกของ Knight of Abyss ทนรับการโจมตีหนักได้ดี แต่ทนรับการโจมตีเบาๆ ไม่ดี\nความเสียหายจากประเภทบอสลดลง 10%\nความเสียหายจากมอนสเตอร์ปกติเพิ่มขึ้น 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777779^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^777777100^000000\nRequired Level : ^77777770^000000\nอาชีพ : ^777777Swordman / Merchant / Thief Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 9,
+    "weight": 100,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant",
+      "Thief"
+    ],
+    "script": {}
+  },
+  "5358": {
+    "id": 5358,
+    "aegisName": "Pecopeco_Wing_Ears",
+    "name": "Pecopeco Wing Ears",
+    "unidName": "Ribbon",
+    "resName": "페코페코날개귀",
+    "description": "เครื่องประดับส่วนกลางที่ทำจากปีกของ Pecopeco\nAGI + 1, MDEF + 2\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Middle^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ],
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "5162": {
+    "id": 5162,
+    "aegisName": "Bone_Helm",
+    "name": "Bone Helm [1]",
+    "unidName": "Headgear",
+    "resName": "본헬름",
+    "description": "หมวกแข็งสร้างจากกระดูก ใส่ได้ยากเนื่องจากความหนักของมัน\nที่สร้าง^FFFFFF ^000000ความมั่นใจต่อความแข็งแกร่งของมัน ได้เมื่ออยู่ในสงครามที่รุนแรง\nเพิ่มความเสียหาย 15% เมื่อถูกโจมตีด้วย Shadow ธาตุ\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^77777715^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777Swordman และ Merchant Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 15,
+    "weight": 80,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant"
+    ],
+    "script": {}
+  },
+  "5121": {
+    "id": 5121,
+    "aegisName": "Zealotus_Mask",
+    "name": "Zealotus Mask",
+    "unidName": "Mask",
+    "resName": "지르타스가면",
+    "description": "หน้ากากที่เป็นเครื่องหมายของ Zealotus นายหญิงใหญ่แห่งคุกใต้ดินของ Glast Heim\nผู้สวมจะรู้สึกว่าตัวเองยิ่งใหญ่เหนือมนุษย์ทั่วไป\nเพิ่มพลังโจมตี 5 % กับ Monster Demi Human\nลดพลังโจมตี 5 % จาก Monster Demi Human\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper-Lower^000000 น้ำหนัก : ^77777740^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 40,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_demihuman": [
+        "5"
+      ]
+    }
+  },
+  "5074": {
+    "id": 5074,
+    "aegisName": "Angel_Wing_Ears",
+    "name": "Angel Wing Ears",
+    "unidName": "Accessory",
+    "resName": "천사날개귀",
+    "description": "เครื่องประดับหูที่จากปีกที่มีสีขาวเหมือนหิมะ ของนางฟ้า ผู้ที่สวมใส่มันจะได้พลังอันน่าพิศวงไว้ในครอบครอง\nSTR + 1\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Middle^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "5072": {
+    "id": 5072,
+    "aegisName": "Incubus_Horn",
+    "name": "Incubus Horn",
+    "unidName": "Headgear",
+    "resName": "인큐버스뿔",
+    "description": "เขาของ Inccubus ปีศาจที่รูปร่างเหมือนชายหนุ่ม ลองดูที่เขานี้ให้ดีสิ คุณจะรู้สึกถึงพลังที่แปลกประหลาดถูกกักอยู่ภายในนั้น\nAGI + 1\nMDEF + 10\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777777^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 7,
+    "weight": 80,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ],
+      "mdef": [
+        "10"
+      ]
+    }
+  },
+  "5068": {
+    "id": 5068,
+    "aegisName": "Evil_Wing_Ears",
+    "name": "Evil Wing Ears",
+    "unidName": "Accessory",
+    "resName": "악마날개귀",
+    "description": "เครื่องประดับหูที่ทำจากปีกสีดำคู่หนึ่ง คุณจะรู้สึกได้ถึงพลังแห่งปีศาจอันงดงาม และดึงดูดออกมาจากมัน ผู้ที่สวมใส่มันจะได้พลังอันน่าพิศวงไว้ในครอบครอง\nSTR + 1\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Middle^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "5066": {
+    "id": 5066,
+    "aegisName": "Succubus_Horn",
+    "name": "Succubus Horn",
+    "unidName": "Headgear",
+    "resName": "서큐버스뿔",
+    "description": "เขาของ Succubus ปีศาจที่รูปร่างเหมือนหญิงสาว ลองดูที่เขานี้ให้ดีสิ คุณจะรู้สึกถึงพลังที่แปลกประหลาดถูกกักอยู่ภายในนั้น\nINT + 1\nMDEF + 10\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777777^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 7,
+    "weight": 80,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ],
+      "mdef": [
+        "10"
+      ]
+    }
+  },
+  "5017": {
+    "id": 5017,
+    "aegisName": "Bone_Helm",
+    "name": "Bone Helm",
+    "unidName": "Headgear",
+    "resName": "본헬름",
+    "description": "หมวกแข็งสร้างจากกระดูก ใส่ได้ยากเนื่องจากความหนักของมัน แต่คุณสามารถมั่นใจความแข็งแกร่งของมันได้เมื่ออยู่ในสงครามที่รุนแรง\nเพิ่มความเสียหาย 15% เมื่อถูกโจมตีด้วย ธาตุ Dark\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777715^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777Swordman Cls/Merchant Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 15,
+    "weight": 80,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant"
+    ],
+    "script": {}
+  },
+  "19180": {
+    "id": 19180,
+    "aegisName": "Anubis_Headgear",
+    "name": "Anubis Headgear [1]",
+    "unidName": "Helm",
+    "resName": "아누비스투구",
+    "description": "นี่เป็นหมวกในพิธีเฉลิมฉลองซึ่งลักษณะรูปทรงเหมือน Anubis เทพเจ้าของโลกแห่งความตาย พูดกันว่ามันจะทำให้ผู้สวมใส่มีพลังเหนือผู้อื่น\nMDEF +5\nลด Damage ทางกายภาพที่ได้รับจากศัตรูประเภท Boss 10%\nเพิ่มความสามารถของ Heal และไอเท็มประเภทฟื้นฟู 10%\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000    พลังป้องกัน : ^7777778^000000\nตำแหน่ง : ^777777Upper/Middle^000000    น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777765^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 8,
+    "weight": 0,
+    "requiredLevel": 65,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "18773": {
+    "id": 18773,
+    "aegisName": "Advanced_Fin_Helm",
+    "name": "Advanced Fin Helm",
+    "unidName": "Headgear",
+    "resName": "핀헬름",
+    "description": "อุปกรณ์สวมใส่คล้ายครีบปลา โปรดระวังมันไม่ได้ทำให้คุณหายใจใต้น้ำได้\nMHP +300, และเพิ่ม MHP ตามเลเวลของผู้ใช้งาน\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nตำแหน่ง : ^777777Middle^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777765^000000\nอาชีพที่ใส่ได้ : ^777777Swordman Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 30,
+    "requiredLevel": 65,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "hp": [
+        "300"
+      ]
+    }
+  },
+  "5490": {
+    "id": 5490,
+    "aegisName": "Anubis_Headgear",
+    "name": "Anubis Headgear",
+    "unidName": "Headgear",
+    "resName": "아누비스투구",
+    "description": "นี่เป็นหมวกในพิธีเฉลิมฉลองซึ่งลักษณะรูปทรงเหมือน Anubis เทพเจ้าของโลกแห่งความตาย พูดกันว่ามันจะทำให้ผู้สวมใส่มีพลังเหนือผู้อื่น\nMDEF + 5\nลดความเสียหายจาก MVP 10%\nเพิ่มความสามารถในการฟื้นฟูพลังจากสกิลเพิ่มพลังและไอเทมเพิ่มพลัง 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777778^000000\nใช้สำหรับ : ^777777Upper, Middle^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777765^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 8,
+    "weight": 0,
+    "requiredLevel": 65,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "5"
+      ]
+    }
+  },
+  "5166": {
+    "id": 5166,
+    "aegisName": "Sphinx_Hat",
+    "name": "Sphinx Hat [1]",
+    "unidName": "Headgear",
+    "resName": "스핑크스모자",
+    "description": "เครื่องแบบตามประเพณีที่เคยถูกพบเห็นในประเทศโบราณที่อยู่ห่างไกล มันเป็นสัญลักษณ์ของดวงอาทิตย์\nไม่สามารถ Upgrade ได้\nSTR +2\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper,Lower^000000\nน้ำหนัก : ^777777300^000000\nLv ที่ต้องการ : ^77777765^000000\nอาชีพ : ^777777Swordman Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 300,
+    "requiredLevel": 65,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ]
+    }
+  },
+  "5124": {
+    "id": 5124,
+    "aegisName": "Fricca's_Circlet",
+    "name": "Fricca's Circlet",
+    "unidName": "Headgear",
+    "resName": "프리카서클릿",
+    "description": "Circlet ที่ได้รับพรจาก Freyja มารดาแห่ง Baldur\nMDEF +10, INT +2, Max SP +50\n^99FF66Frigg's Set^000000\n^00FF00Fricca's Circlet^000000\n^00FF00Valkyrja's Shield^000000\n^00FF00Odin's Blessing^000000\n+2 DEF, +5 MDEF\nการอัพเดรดทั้งหมดจาก Shield และ Circlet จะเพิ่ม MDEF\n^770000แทนที่^000000 จะเพิ่ม DEF\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777730^000000\nLv ที่ต้องการ : ^77777765^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 30,
+    "requiredLevel": 65,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "10",
+        "EQUIP[Valkyrja's Shield&&Odin's Blessing]===5"
+      ],
+      "int": [
+        "2"
+      ],
+      "sp": [
+        "50"
+      ],
+      "def": [
+        "EQUIP[Valkyrja's Shield&&Odin's Blessing]===2"
+      ]
+    }
+  },
+  "5123": {
+    "id": 5123,
+    "aegisName": "Ulle's_Cap",
+    "name": "Ulle's Cap [1]",
+    "unidName": "Headgear",
+    "resName": "울캡",
+    "description": "หมวกล่าสัตว์ขนแกะที่ใช้โดย Ulle เทพแห่งการล่าสัตว์\nเมื่อสวมไว้ผู้สวมจะรู้สึกเหมือนกาล่าสัตว์เป็นเรื่องง่ายๆ\nDEX +2, AGI +1\n^6A5ACDUlle's Armor Set^000000\n^3CB371Ulle's Cap^000000\n^3CB371Odin's Blessing^000000\nถ้าผู้ใช้มี Dex 70 หรือมากกว่า : Sp ที่ใช้จะลดลง 10%\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777765^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 50,
+    "requiredLevel": 65,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "2"
+      ],
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "5093": {
+    "id": 5093,
+    "aegisName": "Coif",
+    "name": "Coif [1]",
+    "unidName": "Headgear",
+    "resName": "수녀모자",
+    "description": "หมวกชนิดหนึ่งที่ถูกสวมโดยแม่ชีที่อยู่ในโบสถ์ มันถูกใช้เพื่อเก็บผมและซ่อนไว้ให้เรียบร้อยเพื่อแสดงถึงความมีระเบียบวินัยของตนเอง\nSP + 100\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper, Middle^000000 น้ำหนัก : ^77777730^000000\nLv ที่ต้องการ : ^77777765^000000\nอาชีพ : ^777777 Priest Cls/Assassin Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 30,
+    "requiredLevel": 65,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Acolyte",
+      "Assassin"
+    ],
+    "script": {
+      "sp": [
+        "100"
+      ]
+    }
+  },
+  "5053": {
+    "id": 5053,
+    "aegisName": "Sphinx_Hat",
+    "name": "Sphinx Hat",
+    "unidName": "Headgear",
+    "resName": "스핑크스모자",
+    "description": "เครื่องแบบตามประเพณีที่เคยถูกพบเห็นในประเทศโบราณที่อยู่ห่างไกล มันเป็นสัญลักษณ์ของดวงอาทิตย์\nSTR +2\nไม่สามารถ Upgrade ได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper/Lower^000000 น้ำหนัก : ^777777300^000000\nLv ที่ต้องการ : ^77777765^000000\nอาชีพ : ^777777Swordman Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 300,
+    "requiredLevel": 65,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ]
+    }
+  },
+  "5229": {
+    "id": 5229,
+    "aegisName": "Gray_Deviruchi_Cap",
+    "name": "Gray Deviruchi Cap",
+    "unidName": "Headgear",
+    "resName": "회색새끼악마모자",
+    "description": "หมวกที่ทำเลียนแบบรูปร่างของปีศาจ Deviruchi ตัวน้อย ทำให้รู้สึกดีไม่ว่าจะเป็นคนใส่หรือคนเห็น\nSTR +1, INT +1\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777764^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 80,
+    "requiredLevel": 64,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ],
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "5228": {
+    "id": 5228,
+    "aegisName": "White_Deviruchi_Cap",
+    "name": "White Deviruchi Cap",
+    "unidName": "Headgear",
+    "resName": "흰색새끼악마모자",
+    "description": "หมวกที่ทำเลียนแบบรูปร่างของปีศาจ Deviruchi ตัวน้อย ทำให้รู้สึกดีไม่ว่าจะเป็นคนใส่หรือคนเห็น\nSTR +1, INT +1\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777764^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 80,
+    "requiredLevel": 64,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ],
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "5227": {
+    "id": 5227,
+    "aegisName": "Red_Deviruchi_Cap",
+    "name": "Red Deviruchi Cap",
+    "unidName": "Headgear",
+    "resName": "빨강새끼악마모자",
+    "description": "หมวกที่ทำเลียนแบบรูปร่างของปีศาจ Deviruchi ตัวน้อย ทำให้รู้สึกดีไม่ว่าจะเป็นคนใส่หรือคนเห็น\nSTR +1, INT +1\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777764^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 80,
+    "requiredLevel": 64,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ],
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "5038": {
+    "id": 5038,
+    "aegisName": "Deviruchi_Hat",
+    "name": "Deviruchi Hat",
+    "unidName": "Headgear",
+    "resName": "새끼악마모자",
+    "description": "หมวกที่สร้างเลียนแบบ Deviruchi มันดูเท่ห์ น่ารัก และเป็นที่ชอบใจของผู้สวมใส่และพบเห็น\nSTR + 1 , INT + 1\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777764^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 80,
+    "requiredLevel": 64,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ],
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "5127": {
+    "id": 5127,
+    "aegisName": "Morrigane's_Helm",
+    "name": "Morrigane's Helm",
+    "unidName": "Headgear",
+    "resName": "모리아네헬름",
+    "description": "หมวก ของ Morrigane, เทพแห่งสงคราม\nLUK +2, ATK +3.\n^6A5ACDMorrigane's Set^000000\n^3CB371Morrigane's Helm^000000\n^3CB371Morrigane's Manteau^000000\n^3CB371Morrigane's Pendant^000000\n^3CB371Morrigane's Belt^000000\nSTR +2, LUK +9, ATK +18\nCritical Attack Rate +13\nPerfect Dodge +13\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777778^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777761^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 8,
+    "weight": 50,
+    "requiredLevel": 61,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "luk": [
+        "2",
+        "EQUIP[Morrigane's Manteau&&Morrigane's Pendant&&Morrigane's Belt]===9"
+      ],
+      "atk": [
+        "3",
+        "EQUIP[Morrigane's Manteau&&Morrigane's Pendant&&Morrigane's Belt]===18"
+      ],
+      "str": [
+        "EQUIP[Morrigane's Manteau&&Morrigane's Pendant&&Morrigane's Belt]===2"
+      ],
+      "cri": [
+        "EQUIP[Morrigane's Manteau&&Morrigane's Pendant&&Morrigane's Belt]===13"
+      ],
+      "perfectDodge": [
+        "EQUIP[Morrigane's Manteau&&Morrigane's Pendant&&Morrigane's Belt]===13"
+      ]
+    }
+  },
+  "430006": {
+    "id": 430006,
+    "aegisName": "Wanderer's_Sakkat",
+    "name": "Wanderer's Sakkat [1]",
+    "unidName": "Cap",
+    "resName": "배회하는자의삿갓",
+    "description": "หมวกสานสีเข้มที่เมื่อสวมใส่แล้วน่าจะปิดตาจนมองอะไรไม่เห็น \nทุก ๆ การอัพเกรด 2 ขั้น  AGI + 1, LUK + 1\nเมื่ออัพเกรดถึงขั้น 7 ขึ้นไป เพิ่ม ASPD 5%\nเมื่ออัพเกรดถึงขั้น 9 ขึ้นไป CRI + 5, เพิ่ม ASPD 5%\nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777772^000000\nตำแหน่ง : ^777777Upper Middle ^000000น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชัพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 50,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "2---1"
+      ],
+      "luk": [
+        "2---1"
+      ],
+      "aspdPercent": [
+        "7===5",
+        "9===5"
+      ],
+      "cri": [
+        "9===5"
+      ]
+    }
+  },
+  "400418": {
+    "id": 400418,
+    "aegisName": "Nymph_Green_Sapphire",
+    "name": "Nymph Green Sapphire [1]",
+    "unidName": "Helm",
+    "resName": "사자궁보관",
+    "description": "มงกุฏที่ประดับด้วยพลอยสีเขียวเม็ดใหญ่ ผู้สวมใส่จะมีพลังเวทมหาศาล!!\n\nทุก ๆ การอัพเกรด 1 ขั้น MATK +1, ลด Fix Casting Time 5%\n\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777760^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพที่ใส่ได้ : ^777777Hi-Magician Class^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 60,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "HighWizard"
+    ],
+    "script": {
+      "matk": [
+        "1---1"
+      ],
+      "fctPercent": [
+        "5"
+      ]
+    }
+  },
+  "18906": {
+    "id": 18906,
+    "aegisName": "Holy_Rosario",
+    "name": "Holy Rosario",
+    "unidName": "Accessory",
+    "resName": "성스러운로사리오",
+    "description": "Rosary ที่ได้รับการชำระบาปสีทอง\nเพิ่มการฟื้นฟู HP ของสกิล Heal, Sanctuary, Potion Pitcher, High Heal, Coluseo Heal 3%\nเมื่อใส่ร่วมกับ Phen Card เพิ่มการฟื้นฟูของสกิลดังกล่าวอีก  2% Variable Cast Time ลดลง 15%\nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Lower ^000000น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 30,
+    "requiredLevel": 60,
+    "location": "Lower",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "EQUIP[Phen Card]===15"
+      ]
+    }
+  },
+  "18901": {
+    "id": 18901,
+    "aegisName": "Seppl_Hat",
+    "name": "Seppl Hat [1]",
+    "unidName": "Headgear",
+    "resName": "독일축제모자",
+    "description": "หมวกเยอรมันแบบดั้งเดิมที่สวมใส่ในเทศกาลพื้นบ้าน\nVIT +3 ฟื้นฟู HP 10%\nหากสวมใส่กับ Weisswurst เพิ่มการฟื้นฟู SP 10%\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777775^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 50,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "3"
+      ]
+    }
+  },
+  "18900": {
+    "id": 18900,
+    "aegisName": "Weisswurst",
+    "name": "Weisswurst",
+    "unidName": "Accessory",
+    "resName": "뮌헨소시지",
+    "description": "ไส้กรอกแบบดั้งเดิมรสชาติอร่อยเหมือนกินกับซอสมัสตาร์ดหวานๆ\nMax HP +50.\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777771^000000\nตำแหน่ง : ^777777Lower^000000 น้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 60,
+    "location": "Lower",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "50"
+      ]
+    }
+  },
+  "18898": {
+    "id": 18898,
+    "aegisName": "Yggdrasil_Herald_Crown",
+    "name": "Yggdrasil Herald Crown [1]",
+    "unidName": "Headgear",
+    "resName": "이그드라실왕관",
+    "description": "มงกุฎที่ทำจาก Trunk of Yggdrasil ที่มีพลังแห่งธรรมชาติ\nAll Stat + 5, MHP + 100, MSP + 50\nถ้าอัพเกรดถึง 8 หรือมากกว่า เพิ่ม MHP 1% และลดระยะเวลาร่ายลง 1% ทุกๆ ระดับการอัพเกรด (ที่ระดับ 8 ได้ 1%)\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777776^000000\nใช้สำหรับ : ^777777Upper ^000000 น้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 20,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "5"
+      ],
+      "hp": [
+        "100"
+      ],
+      "sp": [
+        "50"
+      ],
+      "hpPercent": [
+        "8===1",
+        "9===1",
+        "10===1",
+        "11===1",
+        "12===1",
+        "13===1",
+        "14===1",
+        "15===1"
+      ],
+      "vct": [
+        "8===1",
+        "9===1",
+        "10===1",
+        "11===1",
+        "12===1",
+        "13===1",
+        "14===1",
+        "15===1"
+      ]
+    }
+  },
+  "18667": {
+    "id": 18667,
+    "aegisName": "Cat_Lace_Hairband",
+    "name": "Cat Lace Hairband",
+    "unidName": "Hairband",
+    "resName": "고양이레이스머리띠",
+    "description": "ที่คาดผมตกแต่งด้วยลูกไม้กับลูกแมว 2 ตัว\nDEX + 3.\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777772^000000\nต่ำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 50,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "3"
+      ]
+    }
+  },
+  "18514": {
+    "id": 18514,
+    "aegisName": "Eden_Group_Hat_II",
+    "name": "Eden Group Hat II [1]",
+    "unidName": "Hat",
+    "resName": "낙원단모자2",
+    "description": "หมวกที่มีให้เฉพาะสมาชิกของทีม Eden Group\nมันออกแบบมาให้เข้ากันกับเสื้อ Eden Group แบบต่างๆ\nมีโอกาสเพิ่ม 10 Atk หรือ 10 Matk เป็นเวลา 5 วินาที เมื่อทำการโจมตีทางกายภาพหรือเวทย์มนตร์\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nLocation : ^777777Upper ^000000 น้ำหนัก : ^7777770^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 0,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "chance__atk": [
+        "10"
+      ],
+      "chance__matk": [
+        "10"
+      ]
+    }
+  },
+  "18510": {
+    "id": 18510,
+    "aegisName": "Bloody_Angel_Wings",
+    "name": "Bloody Angel Wings",
+    "unidName": "Hairband",
+    "resName": "블러디천사의머리띠",
+    "description": "ที่คาดผมมีเลือดนางฟ้าที่ให้แก่สมาชิกกิลด์ที่ประสบความสำเร็จในการป้องกันการรุกรานของ Monster\nลดความเสียหายที่ได้รับจาก ศัตรูเผ่า Demi-human ลง 10%\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 0,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "5875": {
+    "id": 5875,
+    "aegisName": "Diadem_Of_Bruenhild",
+    "name": "Diadem Of Bruenhild [1]",
+    "unidName": "Headgear",
+    "resName": "브륀힐트의왕관",
+    "description": "มงกุฎนี้ครั้งนึงเคยถูกสวมใส่โดยวีรสตรีที่ห้าวหาญที่มีพลังเหนือธรรมชาติ คุณจะรู้สึกได้ถึงพลังแห่งเวทมนตร์ที่ไหลเวียนอยู่ในเส้นเลือดของคุณ\nเพิ่มความต้านทานต่อการโจมตีแบบปกติ 5%\nเพิ่มความต้านทานต่อ Monster ประเภทมังกร 5%\nมีโอกาสใช้ Skill Endure Level 8 เมื่อได้รับการโจมตีทางกายภาพ\nAll stats + +5 เสีย 300 HP ทุกๆ 4 วินาที\nไม่ถูกทำลาย\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777776^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^77777760^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777Job changed Magician/Acolyte Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 60,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Mage",
+      "Acolyte"
+    ],
+    "script": {
+      "allStatus": [
+        "5"
+      ]
+    }
+  },
+  "5874": {
+    "id": 5874,
+    "aegisName": "Circlet_Of_Kriemhild",
+    "name": "Circlet Of Kriemhild [1]",
+    "unidName": "Headgear",
+    "resName": "크림힐트의왕관",
+    "description": "มงกุฎนกอินทรีย์สีทองที่เป็นสัญญาลักษณ์แห่งการป้องกันผู้สวมใส่จากปีศาจ ครั้งหนึ่งถูกสวมใส่โดยนักรบผู้กล้าหาญ มันทำให้ผู้ที่สวมใส่รู้สึกแข็งแรงและมั่นใจ\nเพิ่มความต้านทานต่อการโจมตีแบบปกติ 5%\nเพิ่มความต้านทานต่อ Monster ประเภทมังกร 5%\nมีโอกาสใช้ Skill Kyrie Eleison Level 9 เมื่อได้รับการโจมตีทางกายภาพ\nAll stats + 5 เสีย 400 HP ทุกๆ 4 วินาที\nไม่ถูกทำลาย\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777776^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^77777760^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777Job changed Archer/Thief Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 6,
+    "weight": 60,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Archer",
+      "Thief"
+    ],
+    "script": {
+      "allStatus": [
+        "5"
+      ]
+    }
+  },
+  "5873": {
+    "id": 5873,
+    "aegisName": "Headgear_Of_Siegfried",
+    "name": "Headgear Of Siegfried [1]",
+    "unidName": "Headgear",
+    "resName": "지크프리트의투구",
+    "description": "ครั้งนึงเคยถูกสวมใส่โดยทาสผู้รับใช้มังกรในตำนาน ทำจากปีกและเกร็ดของมังกร เมื่อสวมใส่จะทำให้รู้สึกถึงพลังและความกล้าหาญ\nเพิ่มความต้านทานต่อการโจมตีแบบปกติ 5%\nเพิ่มความต้านทานต่อ Monster ประเภทมังกร 5%\nมีโอกาสใช้ Skill Assumptio Level 5 เมื่อได้รับการโจมตีทางกายภาพ\nAll stats + 5 เสีย 600 HP ทุกๆ 4 วินาที\nไม่ถูกทำลาย\nประเภท : ^777777Headgear^000000 ป้องกัน : ^7777777^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^77777760^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777Job changed Swordman/Merchant Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 7,
+    "weight": 60,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant"
+    ],
+    "script": {
+      "allStatus": [
+        "5"
+      ]
+    }
+  },
+  "5609": {
+    "id": 5609,
+    "aegisName": "Chung_Hairpin",
+    "name": "Chung Hairpin [1]",
+    "unidName": "Headgear",
+    "resName": "청나라머리장식",
+    "description": "ถ้าคุณใส่หมวกนี้ไว้ มันทำให้คุณรู้สึกเหมือนได้กลายเป็นชนชั้นสูงตระกูล Chung\nLUK + 3, Mdef +4, Def+5\nมีโอกาสเล็กน้อยที่จะใช้สกิล Mammonite Lv5 เมื่อได้รับการโจมตีแบบประชิด\n(ถ้าไม่มีเงินจะไม่สามารถใช้สกิลได้)\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 50,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "luk": [
+        "3"
+      ],
+      "mdef": [
+        "4"
+      ],
+      "def": [
+        "5"
+      ]
+    }
+  },
+  "5526": {
+    "id": 5526,
+    "aegisName": "Lady_Tanee_Doll_Hat",
+    "name": "Lady Tanee Doll Hat",
+    "unidName": "Cap",
+    "resName": "타니아가씨인형",
+    "description": "ตุ๊กตาที่มีรูปร่างเหมือนกับ Lady Tanee\nAGI + 2, FLEE + 3\nลดความเสียหายจากการโจมตีธาตุลม 5%\nมีโอกาสสุ่มได้ Banana เมื่อผู้ใส่กำจัดมอนสเตอร์\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper ^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 30,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "2"
+      ],
+      "flee": [
+        "3"
+      ]
+    }
+  },
+  "5509": {
+    "id": 5509,
+    "aegisName": "Sting_Hat",
+    "name": "Sting Hat",
+    "unidName": "Cap",
+    "resName": "스팅모자",
+    "description": "หมวกรูปมอนสเตอร์ \"Sting\" ดูเหมือนจะไม่ได้คิดถึงความรู้สึกของคนใส่ตอนที่ทำหมวกนี้\nSTR + 2, VIT + 1, MDEF + 3\nมีโอกาสใช้สกิล Earth Spike Lv 1 เมื่อได้รับการโจมตีทางกายภาพ\nลดความเสียหายจากมอนสเตอร์ธาตุดิน 5%\nได้รับความเสียหายจากมอนสเตอร์ธาตุไฟเพิ่มขึ้น 5%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777710^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^777777100^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 100,
+    "requiredLevel": 60,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ],
+      "vit": [
+        "1"
+      ],
+      "mdef": [
+        "3"
       ]
     }
   }
