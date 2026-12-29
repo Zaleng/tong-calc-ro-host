@@ -43,6 +43,29 @@
     carbongreen: { name: 'Carbon Green', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#3fb950', light: '#56d364', dark: '#2ea043' },
   };
 
+  // สี Default แบบเข้ม (หัวข้อและปุ่มเข้มลง ตัวอักษรสีอ่อน)
+  const HEADS = ['app-ro-calculator>div>div:first-child>div:first-child::before', 'app-ro-calculator>div>div:last-child::before',
+    'app-ro-calculator div:has(>.item_label_costume)::before', 'app-ro-calculator div:has(>.item_label_costume)::after',
+    'app-ro-calculator div:has(>.item_label_shadow)::before'].map((x) => `html.ui-new ${x}`).join(',');
+  const btn = (c, bg) => `html .p-button.p-button-${c}:not(.p-button-outlined):not(.p-button-text){background:${bg} !important;border-color:${bg} !important;color:#e8e6e3 !important}`;
+  const DEFAULT_CSS = `${HEADS}{background:linear-gradient(90deg,#3c6e45,transparent 85%) !important;color:#d0cdc7 !important}
+html .p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link{background:#3c6e45 !important;border-color:#3c6e45 !important;color:#e8e6e3 !important}
+html .p-accordion .p-accordion-header.p-highlight .p-accordion-header-link *{color:#e8e6e3 !important}
+${btn('info', '#22567b')}${btn('success', '#346046')}${btn('warning', '#70592e')}
+html app-ro-calculator .p-splitbutton .p-button{background:#443268 !important;border-color:#443268 !important}
+html app-ro-calculator .p-button-secondary.p-button-icon-only{background:#2f678c !important;border-color:#2f678c !important}
+html .layout-config-button{background:#3c6e45 !important;color:#e8e6e3 !important}`;
+
+  function addStyle() {
+    let style = document.getElementById('color-theme-css');
+    if (!style) {
+      style = document.createElement('style');
+      style.id = 'color-theme-css';
+      document.getElementById('theme-css').insertAdjacentElement('afterend', style);
+    }
+    return style;
+  }
+
   let baseCss = null;
   let wanted = 'default';
 
@@ -178,7 +201,7 @@ html ::-webkit-scrollbar-thumb{background:linear-gradient(${a},${b},${c}) !impor
     if (persist) try { localStorage.setItem(KEY, id); } catch (e) {}
     mark();
     if (id === 'default') {
-      document.getElementById('color-theme-css')?.remove();
+      addStyle().textContent = DEFAULT_CSS;
       return;
     }
     if (!baseCss) {
@@ -187,13 +210,7 @@ html ::-webkit-scrollbar-thumb{background:linear-gradient(${a},${b},${c}) !impor
       baseCss = await res.text();
     }
     if (wanted !== id) return; // มีการกดสีอื่นระหว่างรอโหลด
-    let style = document.getElementById('color-theme-css');
-    if (!style) {
-      style = document.createElement('style');
-      style.id = 'color-theme-css';
-      document.getElementById('theme-css').insertAdjacentElement('afterend', style);
-    }
-    style.textContent = recolor(baseCss, THEMES[id]) + decorate(THEMES[id]) + (id === 'xmas' ? christmas() : '');
+    addStyle().textContent = recolor(baseCss, THEMES[id]) + decorate(THEMES[id]) + (id === 'xmas' ? christmas() : '');
   }
 
   function mark() {
