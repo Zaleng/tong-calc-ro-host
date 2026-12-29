@@ -349396,5 +349396,2830 @@
       "all"
     ],
     "script": {}
+  },
+  "24114": {
+    "id": 24114,
+    "aegisName": "Greed_Shadow_Armor",
+    "name": "Greed Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "สามารถใช้ [Greed] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 100 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 10 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24115": {
+    "id": 24115,
+    "aegisName": "Greed_Shadow_Shoes",
+    "name": "Greed Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "สามารถใช้ [Greed] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 100 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 10 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24116": {
+    "id": 24116,
+    "aegisName": "Greed_Shadow_Shield",
+    "name": "Greed Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "สามารถใช้ [Greed] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 100 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 10 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24117": {
+    "id": 24117,
+    "aegisName": "Greed_Shadow_Weapon",
+    "name": "Greed Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "สามารถใช้ [Greed] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 100 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 10 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24118": {
+    "id": 24118,
+    "aegisName": "Greed_Shadow_Earring",
+    "name": "Greed Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "สามารถใช้ [Greed] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 100 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 10 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24119": {
+    "id": 24119,
+    "aegisName": "Greed_Shadow_Pendant",
+    "name": "Greed Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สามารถใช้ [Greed] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 100 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 10 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24120": {
+    "id": 24120,
+    "aegisName": "Heal_Shadow_Armor",
+    "name": "Heal Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "สามารถใช้ [Heal] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 50 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 5 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24121": {
+    "id": 24121,
+    "aegisName": "Heal_Shadow_Shoes",
+    "name": "Heal Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "สามารถใช้ [Heal] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 50 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 5 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24122": {
+    "id": 24122,
+    "aegisName": "Heal_Shadow_Shield",
+    "name": "Heal Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "สามารถใช้ [Heal] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 50 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 5 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24123": {
+    "id": 24123,
+    "aegisName": "Heal_Shadow_Weapon",
+    "name": "Heal Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "สามารถใช้ [Heal] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 50 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 5 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24124": {
+    "id": 24124,
+    "aegisName": "Heal_Shadow_Earring",
+    "name": "Heal Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "สามารถใช้ [Heal] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 50 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 5 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24125": {
+    "id": 24125,
+    "aegisName": "Heal_Shadow_Pendant",
+    "name": "Heal Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สามารถใช้ [Heal] Lv.1 ได้\nใช้ SP เพิ่มขึ้น 50 เมื่อใช้สกิลนี้ จำนวน SP ที่ใช้จะลดลง 5 ทุกๆการอัพเกรด\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวล. : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24112": {
+    "id": 24112,
+    "aegisName": "Spellflow_Shadow_Armor",
+    "name": "Spellflow Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ลด SP ที่ใช้ในการร่ายสกิล 1%\nเมื่อ +7 ลด SP ที่ใช้ในการร่ายสกิลอีก 1%\nเมื่อ +9 ลด SP ที่ใช้ในการร่ายสกิลอีก 1%\n[Set] Spellflow Shield, Armor, Shadow Shoes\nสามารถร่ายเวทย์โดยไม่ถูกขัดขวาง\nเพิ่ม SP ที่ใช้ในการร่ายสกิล 40%\nลด SP ที่ใช้ในการร่ายสกิลตามผลรวมค่าตีบวกของทั้งเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24111": {
+    "id": 24111,
+    "aegisName": "Spellflow_Shadow_Shoes",
+    "name": "Spellflow Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "ลด SP ที่ใช้ในการร่ายสกิล 1%\nเมื่อ +7 ขึ้นไป เพิ่มการฟื้นฟู SP 5%\n[Set] Spellflow Shield, Armor, Shadow Shoes\nสามารถร่ายเวทย์โดยไม่ถูกขัดขวาง\nเพิ่ม SP ที่ใช้ในการร่ายสกิล 40%\nลด SP ที่ใช้ในการร่ายสกิลตามผลรวมค่าตีบวกของทั้งเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24083": {
+    "id": 24083,
+    "aegisName": "Malicious_Shadow_Shield",
+    "name": "Malicious Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "HP regeneration+5%\nเมื่อ +7 ขึ้นไป HP regeneration+5%\n[SET] Malicious Shield, Armor, Shoes\nเมื่อโจมตีทางกายภาพมีโอกาส 4% ที่ได้จะได้รับ HP 2% จากความเสียหายที่ทำได้\nเพิ่ม HP ที่ได้รับ 1% ทุกๆ +5 ของผลบวกรวมไอเทมในเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24074": {
+    "id": 24074,
+    "aegisName": "Small_Shadow_Armor",
+    "name": "Small Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ชุดเกราะที่เพิ่มพลังป้องกันเมื่อสวมใส่เพิ่มบนเกราะอีกที สามารถใส่แบบชิ้นเดียวได้ แต่ความสามารถในการป้องกันจะลดลงไปอีก\nลด Damage ที่ได้รับจากมอนสเตอร์ขนาดเล็ก 2%\nเมื่ออัพเกรดถึงขั้น 7 ลด Damage ที่ได้รับจากมอนสเตอร์ขนาดเล็กลงอีก 1%\nเมื่ออัพเกรดถึงขั้น 9 ลด Damage ที่ได้รับจากมอนสเตอร์ขนาดเล็กลงอีก 2%\nเมื่อสวมใส่ ^32CD32Small Shadow Armor^000000 และ ^32CD32Small Weapon Shadow^000000 ร่วมกัน MaxHP +1%, MaxSP +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24073": {
+    "id": 24073,
+    "aegisName": "Medium_Shadow_Armor",
+    "name": "Medium Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ชุดเกราะที่ใส่บนชุดเกราะอีกที เพื่อเพิ่มพลังป้องกัน สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์จะลดลงไป\nลดพลังโจมตีที่ได้รับจากมอนสเตอร์ขนาดกลาง 2%\nเมื่ออัพเกรดขั้น 7, ลดพลังโจมตีที่ได้รับจากมอนสเตอร์ขนาดกลางเพิ่ม 1%\nเมื่ออัพเกรดขั้น 9, ลดพลังโจมตีที่ได้รับจากมอนสเตอร์ขนาดกลางเพิ่มอีก 2%\nเมื่อสวมใส่ ^32CD32Medium Shadow Armor^000000 กับ ^32CD32Medium Shadow Weapon^000000, MaxHP + 1%, MaxSP + 1%.\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24072": {
+    "id": 24072,
+    "aegisName": "Large_Shadow_Armor",
+    "name": "Large Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ชุดเกราะที่สามารถใส่ที่ทับชุดเกราะอีกทีได้ และจะได้รับเอฟเฟกต์ป้องกันเพิ่ม จะใส่แบบชิ้นเดียวก็ได้แต่เอฟเฟกต์จะลดลง\nลดพลังโจมตีที่ได้รับจากมอนสเตอร์ขนาดใหญ่ 2%\nเมื่ออัพเกรดขั้น 7 ขึ้นไปจะลดพลังโจมตีที่ได้รับจากมอนสเตอร์ขนาดใหญ่เพิ่มอีก 1%\nเมื่ออัพเกรดขั้น 9 ขึ้นไปจะลดพลังโจมตีที่ได้รับจากมอนสเตอร์ขนาดใหญ่เพิ่มขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Large Shadow Armor^000000 กับ ^32CD32Large Shadow Weapon^000000, MaxHP + 1%, MaxSP + 1%.\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24061": {
+    "id": 24061,
+    "aegisName": "Cadi_Shadow_Shield",
+    "name": "Cadi Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่สำหรับสวมใส่ที่แขน ช่วยเพิ่มพลังป้องกัน สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nลดความเสียหายจากมอนสเตอร์ประเภท Plant ลง 1%\nเมื่ออัพเกรด +7 ลดความเสียหายจากมอนสเตอร์ประเภท Plant ลงอีก 1%\nเมื่ออัพเกรด +9 ลดความเสียหายจากมอนสเตอร์ประเภท Plant ลงอีก 1%\nเมื่อสวมใส่ ^32CD32Cadi Shadow Shield^000000 ร่วมกับ ^32CD32Chemical Shadow Shoes^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Plant ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24060": {
+    "id": 24060,
+    "aegisName": "Requiem_Shadow_Shield",
+    "name": "Requiem Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่เล็กที่สามารถสวมใส่ที่แขนได้ สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์การป้องกันของมันจะลดน้อยลง\nลด Damage จากศัตรูประเภท Undead 1%\nเมื่ออัพเกรดถึงขั้น 7, ลด Damage จากศัตรูประเภท Undead 1% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 9, ลด Damage จากศัตรูประเภท Undead 1% เพิ่มเติม\nเมื่อสวมใส่ ^32CD32Requiem Shadow Shield^000000 ร่วมกับ ^32CD32Divine Shadow Shoes^000000, เพิ่ม EXP ที่ได้รับจากมอนสเตอร์ประเภท Undead 3%\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24059": {
+    "id": 24059,
+    "aegisName": "Flameguard_Shadow_Shield",
+    "name": "Flameguard Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่สำหรับสวมใส่ที่แขน ช่วยเพิ่มพลังป้องกัน สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nลดความเสียหายจากมอนสเตอร์ประเภท Formless ลง 1%\nเมื่ออัพเกรด +7 ลดความเสียหายจากมอนสเตอร์ประเภท Formless ลงอีก 1%\nเมื่ออัพเกรด +9 ลดความเสียหายจากมอนสเตอร์ประเภท Formless ลงอีก 1%\nเมื่อสวมใส่ ^32CD32Flameguard Shadow Shield^000000 ร่วมกับ ^32CD32Beholder Shadow Shoes^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Formless ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24058": {
+    "id": 24058,
+    "aegisName": "Satanic_Shadow_Shield",
+    "name": "Satanic Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่สำหรับสวมใส่ที่แขน ช่วยเพิ่มพลังป้องกัน สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nลดความเสียหายจากมอนสเตอร์ประเภท Angel ลง 1%\nเมื่ออัพเกรด +7 ลดความเสียหายจากมอนสเตอร์ประเภท Angel ลงอีก 1%\nเมื่ออัพเกรด +9 ลดความเสียหายจากมอนสเตอร์ประเภท Angel ลงอีก 1%\nเมื่อสวมใส่ ^32CD32Satanic Shadow Shield^000000 ร่วมกับ ^32CD32Seraphim Shadow Shoes^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Angel ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24057": {
+    "id": 24057,
+    "aegisName": "Dragoon_Shadow_Shield",
+    "name": "Dragoon Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่สำหรับสวมใส่ที่แขน ช่วยเพิ่มพลังป้องกัน สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nลดความเสียหายจากมอนสเตอร์ประเภท Dragon ลง 1%\nเมื่ออัพเกรด +7 ลดความเสียหายจากมอนสเตอร์ประเภท Dragon ลงอีก 1%\nเมื่ออัพเกรด +9 ลดความเสียหายจากมอนสเตอร์ประเภท Dragon ลงอีก 1%\nเมื่อสวมใส่ ^32CD32Dragoon Shadow Shield^000000 ร่วมกับ ^32CD32Dragoon Shadow Shoes^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Dragon ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24056": {
+    "id": 24056,
+    "aegisName": "Homers_Shadow_Shield",
+    "name": "Homers Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่ป้องกันขนาดเล็กสำหรับแขน ช่วยเพิ่มพลังป้องกันให้ผู้ส่วมใส่ได้ สามารถสวมใส่เพียงชิ้นเดียวได้แต่พลังป้องกันที่ได้รับน้อย\nลดความเสียหายจากศัตรูประเภทปลา 1%\nเมื่อตี +7 ลดความเสียหายจากศัตรูประเภทปลาลงอีก 1%\nเมื่อตี +9 ลดความเสียหายจากศัตรูประเภทปลาลงอีก 1%\nเมื่อสวมใส่ ^32CD32Homers Shadow Shield^000000 ร่วมกับ ^32CD32Fisher Shadow Shoes^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภทปลาตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24055": {
+    "id": 24055,
+    "aegisName": "Gargantua_Shadow_Shield",
+    "name": "Gargantua Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่เล็กที่สามารถสวมใส่ที่แขนได้ สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์การป้องกันของมันจะลดน้อยลง\nลด Damage จากศัตรูประเภท Insect 1%\nเมื่ออัพเกรดถึงขั้น 7, ลด Damage จากศัตรูประเภท Insect 1% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 9, ลด Damage จากศัตรูประเภท Insect 1% เพิ่มเติม\nเมื่อสวมใส่ ^32CD32Gargantua Shadow Shield^000000 ร่วมกับ ^32CD32Insecticide Shadow Shoes^000000, เพิ่ม EXP ที่ได้รับจากมอนสเตอร์ประเภท Insect 3%\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24054": {
+    "id": 24054,
+    "aegisName": "Brutal_Shadow_Shield",
+    "name": "Brutal Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่เล็กที่สามารถสวมใส่ที่แขนได้ สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์การป้องกันของมันจะลดน้อยลง\nลด Damage จากศัตรูประเภท Brute 1%\nเมื่ออัพเกรดถึงขั้น 7, ลด Damage จากศัตรูประเภท Brute 1% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 9, ลด Damage จากศัตรูประเภท Brute 1% เพิ่มเติม\nเมื่อสวมใส่ ^32CD32Brutal Shadow Shield^000000 ร่วมกับ ^32CD32Clamorous Shadow Shoes^000000, เพิ่ม EXP ที่ได้รับจากมอนสเตอร์ประเภท Brute 3%\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24052": {
+    "id": 24052,
+    "aegisName": "Cranial_Shadow_Shield",
+    "name": "Cranial Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่ป้องกันขนาดเล็กสำหรับแขน ช่วยเพิ่มพลังป้องกันให้ผู้ส่วมใส่ได้ สามารถสวมใส่เพียงชิ้นเดียวได้แต่พลังป้องกันที่ได้รับน้อย\nลดความเสียหายจากศัตรูประเภทกึ่งมนุษย์ลง 1%\nเมื่อตี +7 ลดความเสียหายจากศัตรูประเภทกึ่งมนุษย์ลงอีก 1%\nเมื่อตี +9 ลดความเสียหายจากศัตรูประเภทกึ่งมนุษย์ลงอีก 1%\nเมื่อสวมใส่ ^32CD32Cranial Shadow Shield^000000 ร่วมกับ ^32CD32Bloody Shadow Shoes^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภทกึ่งมนุษย์ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24113": {
+    "id": 24113,
+    "aegisName": "Spellflow_Shadow_Shield",
+    "name": "Spellflow Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "ลด SP ที่ใช้ในการร่ายสกิล 1%\nเมื่อ +7 ขึ้นไป เพิ่ม MaxSP 1%\n[Set] Spellflow Shield, Armor, Shadow Shoes\nสามารถร่ายเวทย์โดยไม่ถูกขัดขวาง\nเพิ่ม SP ที่ใช้ในการร่ายสกิล 40%\nลด SP ที่ใช้ในการร่ายสกิลตามผลรวมค่าตีบวกของทั้งเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "spPercent": [
+        "7===1"
+      ]
+    }
+  },
+  "24108": {
+    "id": 24108,
+    "aegisName": "Curse_Lift_Shadow_Pendant",
+    "name": "Curse Lift Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1.\nทุกๆ การอัพเกรด 1 ขั้น เพิ่มความต้านทานต่อ Curse 1%\nเมื่อสวมใส่ Stability Shadow Shield และ Curse Lift (Earring, Pendant) Shadow ร่วมกัน DEF + 5.\nเมื่อค่าอัพเกรดรวมกันมากกว่า 20 ขึ้นไป จะทำให้ไม่ติดสถานะ Curse\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Curse Lift Shadow Earring]===5"
+      ]
+    }
+  },
+  "24107": {
+    "id": 24107,
+    "aegisName": "Curse_Lift_Shadow_Earring",
+    "name": "Curse Lift Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูมงคลที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1.\nทุกๆ การอัพเกรด 1 ขั้น เพิ่มความต้านทานต่อ Curse 1%\nเมื่อสวมใส่ Stability Shadow Shield และ Curse Lift (Earring, Pendant) Shadow ร่วมกัน DEF + 5.\nเมื่อค่าอัพเกรดรวมกันมากกว่า 20 ขึ้นไป จะทำให้ไม่ติดสถานะ Curse\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24106": {
+    "id": 24106,
+    "aegisName": "Neutral_Shadow_Pendant",
+    "name": "Neutral Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1.\nเพิ่มความทนทานต่อสถานะ Stun ขึ้น 1% ทุกๆอัพเกรด 1 ขั้น\nเมื่อสวมใส่กับ Stability Shadow Shield กับ Neutral Shadow (Weapon, Earring, Pendant) , DEF + 4.\nเมื่อผลรวมขั้นอัพเกรดตั้งแต่ 30 ขึ้นไป จะไม่ได้รับสถานะ Stun อีกเลย\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24105": {
+    "id": 24105,
+    "aegisName": "Neutral_Shadow_Earring",
+    "name": "Neutral Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูมงคลที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1.\nเพิ่มความทนทานต่อสถานะ Stun ขึ้น 1% ทุกๆอัพเกรด 1 ขั้น\nเมื่อสวมใส่กับ Stability Shadow Shield กับ Neutral Shadow (Weapon, Earring, Pendant) , DEF + 4.\nเมื่อผลรวมขั้นอัพเกรดตั้งแต่ 30 ขึ้นไป จะไม่ได้รับสถานะ Stun อีกเลย\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24104": {
+    "id": 24104,
+    "aegisName": "Neutral_Shadow_Weapon",
+    "name": "Neutral Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่สวมใส่กับมือที่ถืออาวุธ เพื่อดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1.\nเพิ่มความทนทานต่อสถานะ Stun ขึ้น 1% ทุกๆอัพเกรด 2 ขั้น\nเมื่อสวมใส่กับ Stability Shadow Shield กับ Neutral Shadow (Weapon, Earring, Pendant) , DEF + 4.\nเมื่อผลรวมขั้นอัพเกรดตั้งแต่ 30 ขึ้นไป จะไม่ได้รับสถานะ Stun อีกเลย\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Neutral Shadow Earring&&Neutral Shadow Pendant]===4"
+      ]
+    }
+  },
+  "24101": {
+    "id": 24101,
+    "aegisName": "Unfrozen_Shadow_Pendant",
+    "name": "Unfrozen Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1.\nทุกๆ การอัพเกรด 1 ขั้น เพิ่มความทนทานต่อสถานะ Frozen 1%\nเมื่อสวมใส่ร่วมกับ Stability Shadow Shield และ Unfrozen Shadow (Weapon, Earring, Pendant) DEF + 4\nเมื่อค่าอัพเกรดรวมกันมีค่า 30 ขึ้นไป จะไม่โดนสถานะ Frozen\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pandant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24100": {
+    "id": 24100,
+    "aegisName": "Unfrozen_Shadow_Earring",
+    "name": "Unfrozen Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูมงคลที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF +1 \nทุก ๆ การอัพเกรด 1 ขั้น เพิ่มความต้านทานต่อสถานะ Frozen 1% \nเมื่อสวมใส่ Unfrozen Shadow Weapon/Earring/Pendant และ Stability Shadow Shield ร่วมกัน DEF +4 \nเมื่อค่าอัพเกรดรวมกันตั้งแต่ 30 ขึ้นไป จะไม่โดนสถานะ Frozen\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24099": {
+    "id": 24099,
+    "aegisName": "Unfrozen_Shadow_Weapon",
+    "name": "Unfrozen Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่สวมใส่กับมือที่ถืออาวุธ เพื่อดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1.\nทุกๆ การอัพเกรด 1 ขั้น เพิ่มความทนทานต่อสถานะ Frozen 1%\nเมื่อใช้ร่วมกับ Stability Shadow Shield และ Unfrozen Shadow (Weapon, Earring, Pendant) DEF + 4\nเมื่อค่าอัพเกรดรวมกันมีค่า 30 ขึ้นไป จะไม่โดนสถานะ Frozen\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Unfrozen Shadow Earring&&Unfrozen Shadow Pendant]===4"
+      ]
+    }
+  },
+  "24103": {
+    "id": 24103,
+    "aegisName": "Vitality_Shadow_Pendant",
+    "name": "Vitality Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1. \nทุกๆ การอัพเกรด 1 ขั้น เพิ่มความต้านทานต่อ Bleeding 1%\nเมื่อสวมใส่ Stability Shadow Shield และ Vitality (Earring, Pendant) Shadow ร่วมกัน DEF + 5. \nเมื่อค่าอัพเกรดรวมกันมากกว่า 20 ขึ้นไป จะทำให้ไม่ติดสถานะ Bleeding\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Vitality Shadow Earring]===5"
+      ]
+    }
+  },
+  "24102": {
+    "id": 24102,
+    "aegisName": "Vitality_Shadow_Earring",
+    "name": "Vitality Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูมงคลที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 1. \nทุกๆ การอัพเกรด 1 ขั้น เพิ่มความต้านทานต่อ Bleeding 1%\nเมื่อสวมใส่ Stability Shadow Shield และ Vitality (Earring, Pendant) Shadow ร่วมกัน DEF + 5. \nเมื่อค่าอัพเกรดรวมกันมากกว่า 20 ขึ้นไป จะทำให้ไม่ติดสถานะ Bleeding\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24098": {
+    "id": 24098,
+    "aegisName": "Adurate_Shadow_Shoes",
+    "name": "Adurate Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่ทับของปกติอีกชั้นหนึ่งเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nDEF +1\nเพิ่มความต้านทานต่อสถานะ Blind 1% ทุกระดับการตีบวก\n^32CD32[Set] Stability Shield, Adulate Armor, Adulate Shoes^000000 DEF +5\nหากระดับการอัพเกรดรวมของไอเทมทั้ง 3 ชิ้น มากกว่า 20 ขึ้นไป จะป้องกันสถานะ Blind\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24097": {
+    "id": 24097,
+    "aegisName": "Adurate_Shadow_Armor",
+    "name": "Adurate Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "เกราะที่สวมใส่ทับชุดปกติเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nDEF +1\nเพิ่มความต้านทานต่อสถานะ Blind 1% ทุกระดับการตีบวก\n^32CD32[Set] Stability Shield, Adulate Armor, Adulate Shoes^000000 DEF +5\nหากระดับการอัพเกรดรวมของไอเทมทั้ง 3 ชิ้น มากกว่า 20 ขึ้นไป จะป้องกันสถานะ Blind\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Adurate Shadow Shoes]===5"
+      ]
+    }
+  },
+  "24096": {
+    "id": 24096,
+    "aegisName": "Peerless_Shadow_Shoes",
+    "name": "Peerless Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่ทับของปกติอีกชั้นหนึ่งเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nDEF +1\nเพิ่มความต้านทานต่อสถานะ Silence 1% ทุกระดับการตีบวก\n^32CD32[Set] Stability Shield, Peerless Armor, Peerless Shoes^000000 DEF +5\nหากระดับการอัพเกรดรวมของไอเทมทั้ง 3 ชิ้น มากกว่า 20 ขึ้นไป จะป้องกันสถานะ Silence\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24095": {
+    "id": 24095,
+    "aegisName": "Peerless_Shadow_Armor",
+    "name": "Peerless Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "เกราะที่สวมใส่ทับชุดปกติเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nDEF +1\nเพิ่มความต้านทานต่อสถานะ Silence 1% ทุกระดับการตีบวก\n^32CD32[Set] Stability Shield, Peerless Armor, Peerless Shoes^000000 DEF +5\nหากระดับการอัพเกรดรวมของไอเทมทั้ง 3 ชิ้น มากกว่า 20 ขึ้นไป จะป้องกันสถานะ Silence\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Peerless Shadow Shoes]===5"
+      ]
+    }
+  },
+  "24094": {
+    "id": 24094,
+    "aegisName": "Insomniac_Shadow_Shoes",
+    "name": "Insomniac Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่เพิ่มเติม สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์ของมันจะลดน้อยลง\nDEF + 1.\nทุกๆการอัพเกรด 1 ขั้น เพิ่มความต้านทานต่อสถานะ Sleep 1% \nเมื่อสวมใส่ เมื่อสวมใส่ ^32CD32 Stability Shadow Shield^000000 กับ ^32CD32Insomniac Shadow (Armor, Shoes)^000000 ร่วมกัน, DEF + 5.\nหากขั้นอัพเกรดรวมมากกว่า 20 ขึ้นไป จะป้องกันสถานะ Sleeping\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24093": {
+    "id": 24093,
+    "aegisName": "Insomniac_Shadow_Armor",
+    "name": "Insomniac Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ชุดเกราะที่เพิ่มพลังป้องกันเมื่อสวมใส่เพิ่มบนเกราะอีกที สามารถใส่แบบชิ้นเดียวได้ แต่ความสามารถในการป้องกันจะลดลงไปอีก\nDEF + 1.\nทุกๆการอัพเกรด 1 ขั้น เพิ่มความต้านทานต่อสถานะ Sleep 1% \nเมื่อสวมใส่ เมื่อสวมใส่ ^32CD32 Stability Shadow Shield^000000 กับ ^32CD32Insomniac Shadow (Armor, Shoes)^000000 ร่วมกัน, DEF + 5.\nหากขั้นอัพเกรดรวมมากกว่า 20 ขึ้นไป จะป้องกันสถานะ Sleeping\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Insomniac Shadow Shoes]===5"
+      ]
+    }
+  },
+  "24092": {
+    "id": 24092,
+    "aegisName": "Plasterers_Shadow_Shoes",
+    "name": "Plasterers Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่ทับของปกติอีกชั้นหนึ่งเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nDEF +1\nเพิ่มความต้านทานต่อสถานะ Stone Curse 1% ทุกระดับการตีบวก\n^32CD32[Set] Stability Shield, Plasterers Armor, Plasterers Shoes^000000 DEF +5\nหากระดับการอัพเกรดรวมของไอเทมทั้ง 3 ชิ้น มากกว่า 20 ขึ้นไป จะป้องกันสถานะ Stone Curse\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1"
+      ]
+    }
+  },
+  "24091": {
+    "id": 24091,
+    "aegisName": "Plasterers_Shadow_Armor",
+    "name": "Plasterers Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "เกราะที่สวมใส่ทับชุดปกติเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nDEF +1\nเพิ่มความต้านทานต่อสถานะ Stone Curse 1% ทุกระดับการตีบวก\n^32CD32[Set] Stability Shield, Plasterers Armor, Plasterers Shoes^000000 DEF +5\nหากระดับการอัพเกรดรวมของไอเทมทั้ง 3 ชิ้น มากกว่า 20 ขึ้นไป จะป้องกันสถานะ Stone Curse\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1",
+        "EQUIP[Stability Shadow Shield&&Plasterers Shadow Shoes]===5"
+      ]
+    }
+  },
+  "24089": {
+    "id": 24089,
+    "aegisName": "Gemstone_Shadow_Pendant",
+    "name": "Gemstone Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่เชื่อกันว่าจะปกป้องผู้สวมใส่ พร้อมทั้งเพิ่มพูนพลังของผู้ใช้\nATK + 5\nเพิ่ม ATK +1 ทุกการอัพเกรด 2 ระดับ\n^32CD32[Set] Gemstone Armor, Shield, Shoes, Weapon, Earring, Shadow Pendant^000000\nAll Status +1\nหากระดับการอัพเกรดรวมของเซ็ตมากกว่า 45 ขึ้นไป\nยกเลิกการใช้ Gemstone ของสกิลบางชนิด แต่จะเสีย SP ในการร่ายเพิ่มขึ้น 100%\nลด SP ในการร่ายสกิลเป็น % ตามระดับการอัพเกรดรวมของเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "5",
+        "2---1"
+      ]
+    }
+  },
+  "24088": {
+    "id": 24088,
+    "aegisName": "Gemstone_Shadow_Earring",
+    "name": "Gemstone Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูศักดิ์สิทธิ์ที่เชื่อกันว่าจะปกป้องผู้สวมใส่ พร้อมทั้งเพิ่มพูนพลังของผู้ใช้\nMATK +5\nเพิ่ม MATK +1 ทุกการอัพเกรด 2 ระดับ\n^32CD32[Set] Gemstone Armor, Shield, Shoes, Weapon, Earring, Shadow Pendant^000000\nAll Status +1\nหากระดับการอัพเกรดรวมของเซ็ตมากกว่า 45 ขึ้นไป\nยกเลิกการใช้ Gemstone ของสกิลบางชนิด แต่จะเสีย SP ในการร่ายเพิ่มขึ้น 100%\nลด SP ในการร่ายสกิลเป็น % ตามระดับการอัพเกรดรวมของเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matk": [
+        "5",
+        "2---1"
+      ]
+    }
+  },
+  "24087": {
+    "id": 24087,
+    "aegisName": "Gemstone_Shadow_Weapon",
+    "name": "Gemstone Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่สวมใส่เพื่อเพิ่มพูนพลังของผู้ใช้\nHIT +5\nเพิ่ม HIT +1 ทุกการอัพเกรด 2 ระดับ\n^32CD32[Set] Gemstone Armor, Shield, Shoes, Weapon, Earring, Shadow Pendant^000000\nAll Status +1\nหากระดับการอัพเกรดรวมของเซ็ตมากกว่า 45 ขึ้นไป\nยกเลิกการใช้ Gemstone ของสกิลบางชนิด แต่จะเสีย SP ในการร่ายเพิ่มขึ้น 100%\nลด SP ในการร่ายสกิลเป็น % ตามระดับการอัพเกรดรวมของเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hit": [
+        "5",
+        "2---1"
+      ]
+    }
+  },
+  "24086": {
+    "id": 24086,
+    "aegisName": "Gemstone_Shadow_Shield",
+    "name": "Gemstone Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่เล็กติดที่แขนเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nDEF +5\nเพิ่ม DEF +1 ทุกการอัพเกรด 2 ระดับ\n^32CD32[Set] Gemstone Armor, Shield, Shoes, Weapon, Earring, Shadow Pendant^000000\nAll Status +1\nหากระดับการอัพเกรดรวมของเซ็ตมากกว่า 45 ขึ้นไป\nยกเลิกการใช้ Gemstone ของสกิลบางชนิด แต่จะเสีย SP ในการร่ายเพิ่มขึ้น 100%\nลด SP ในการร่ายสกิลเป็น % ตามระดับการอัพเกรดรวมของเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "5",
+        "2---1"
+      ]
+    }
+  },
+  "24085": {
+    "id": 24085,
+    "aegisName": "Gemstone_Shadow_Shoes",
+    "name": "Gemstone Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่ทับของปกติอีกชั้นหนึ่งเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nFLEE +5\nเพิ่ม FLEE +1 ทุกการอัพเกรด 2 ระดับ\n^32CD32[Set] Gemstone Armor, Shield, Shoes, Weapon, Earring, Shadow Pendant^000000\nAll Status +1\nหากระดับการอัพเกรดรวมของเซ็ตมากกว่า 45 ขึ้นไป\nยกเลิกการใช้ Gemstone ของสกิลบางชนิด แต่จะเสีย SP ในการร่ายเพิ่มขึ้น 100%\nลด SP ในการร่ายสกิลเป็น % ตามระดับการอัพเกรดรวมของเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "5",
+        "2---1"
+      ]
+    }
+  },
+  "24084": {
+    "id": 24084,
+    "aegisName": "Gemstone_Shadow_Armor",
+    "name": "Gemstone Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "เกราะที่สวมใส่ทับชุดปกติเพื่อเพิ่มพลังป้องกัน สามารถใส่เพียงชิ้นเดียวได้ แต่ต้องใช้เป็นเซ็ต หากต้องการคุณสมบัติพิเศษ\nCRI +5\nเพิ่ม CRI +1 ทุกการอัพเกรด 2 ระดับ\n^32CD32[Set] Gemstone Armor, Shield, Shoes, Weapon, Earring, Shadow Pendant^000000\nAll Status +1\nหากระดับการอัพเกรดรวมของเซ็ตมากกว่า 45 ขึ้นไป\nยกเลิกการใช้ Gemstone ของสกิลบางชนิด แต่จะเสีย SP ในการร่ายเพิ่มขึ้น 100%\nลด SP ในการร่ายสกิลเป็น % ตามระดับการอัพเกรดรวมของเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "cri": [
+        "5",
+        "2---1"
+      ],
+      "allStatus": [
+        "EQUIP[Gemstone Shadow Shield&&Gemstone Shadow Shoes&&Gemstone Shadow Weapon&&Gemstone Shadow Earring&&Gemstone Shadow Pendant]===1"
+      ]
+    }
+  },
+  "24082": {
+    "id": 24082,
+    "aegisName": "Malicious_Shadow_Shoes",
+    "name": "Malicious Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "Max HP+1%\nเมื่อ +7 ขึ้นไป Max HP+1%\n[SET] Malicious Shield, Armor, Shoes\nเมื่อโจมตีทางกายภาพมีโอกาส 4% ที่ได้จะได้รับ HP 2% จากความเสียหายที่ทำได้\nเพิ่ม HP ที่ได้รับ 1% ทุกๆ +5 ของผลบวกรวมไอเทมในเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "7===1"
+      ]
+    }
+  },
+  "24081": {
+    "id": 24081,
+    "aegisName": "Malicious_Shadow_Armor",
+    "name": "Malicious Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "HP+100\nเมื่อ +7 ขึ้นไป Max HP+1%\n[SET] Malicious Shield, Armor, Shoes\nเมื่อโจมตีทางกายภาพมีโอกาส 4% ที่ได้จะได้รับ HP 2% จากความเสียหายที่ทำได้\nเพิ่ม HP ที่ได้รับ 1% ทุกๆ +5 ของผลบวกรวมไอเทมในเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "7===1"
+      ]
+    }
+  },
+  "24080": {
+    "id": 24080,
+    "aegisName": "Spiritual_Shadow_Pendant",
+    "name": "Spiritual Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "Max SP+1%\nเมื่อ +7 ขึ้นไป Max SP+1%\n[SET] Spiritual Weapon, Earring, Pendant\nเมื่อโจมตีทางกายภาพมีโอกาส 1% ที่ได้จะได้รับ SP 1% จากความเสียหายที่ทำได้\nเพิ่ม SP ที่ได้รับ 1% ทุกๆ +10 ของผลบวกรวมไอเทมในเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "spPercent": [
+        "7===1"
+      ]
+    }
+  },
+  "24079": {
+    "id": 24079,
+    "aegisName": "Spiritual_Shadow_Earring",
+    "name": "Spiritual Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "SP+50\nเมื่อ +7 ขึ้นไป Max SP+1%\n[SET] Spiritual Weapon, Earring, Pendant\nเมื่อโจมตีทางกายภาพมีโอกาส 1% ที่ได้จะได้รับ SP 1% จากความเสียหายที่ทำได้\nเพิ่ม SP ที่ได้รับ 1% ทุกๆ +10 ของผลบวกรวมไอเทมในเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "spPercent": [
+        "7===1"
+      ]
+    }
+  },
+  "24078": {
+    "id": 24078,
+    "aegisName": "Spiritual_Shadow_Weapon",
+    "name": "Spiritual Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "SP regeneration+5%\nเมื่อ +7 ขึ้นไป SP regeneration+5%\n[SET] Spiritual Weapon, Earring, Pendant\nเมื่อโจมตีทางกายภาพมีโอกาส 1% ที่ได้จะได้รับ SP 1% จากความเสียหายที่ทำได้\nเพิ่ม SP ที่ได้รับ 1% ทุกๆ +10 ของผลบวกรวมไอเทมในเซ็ต\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nต้องการ Lv : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "24077": {
+    "id": 24077,
+    "aegisName": "Small_Shadow_Weapon",
+    "name": "Small Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่สวมใส่กับมือที่ถืออาวุธ เพื่อดึงศักยภาพของผู้สวมใส่ออกมา\nเพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูขนาดเล็ก 2%\nเมื่ออัพเกรดถึงขั้น 7 เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูขนาดเล็ก 1% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 9 เพิ่ม Damage ทางกายภาพ/เวทมนตร์ต่อศัตรูขนาดเล็ก 2% เพิ่มเติม\nเมื่อ ^32CD32Small Shadow Weapon^000000 สวมใส่ร่วมกับ ^32CD32Small Shadow Armor^000000, Max HP +1%, Max SP +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_size_s": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_size_s": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "hpPercent": [
+        "EQUIP[Small Shadow Armor]===1"
+      ],
+      "spPercent": [
+        "EQUIP[Small Shadow Armor]===1"
+      ]
+    }
+  },
+  "24076": {
+    "id": 24076,
+    "aegisName": "Medium_Shadow_Weapon",
+    "name": "Medium Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "สวมใส่ที่มือข้างที่มีอาวุธ เป็นถุงมือที่จะกระตุ้นความสามารถของผู้สวมใส่\nเพิ่มพลังโจมตีทางกายภาพและทางเวทย์ที่ทำต่อศัตรูขนาดกลาง 2%\nเมื่ออัพเกรดขั้น 7, เพิ่มพลังโจมตีทางกายภาพและทางเวทย์ที่ทำต่อศัตรูขนาดกลางเพิ่มอีก 1%\nเมื่ออัพเกรดขั้น 9, เพิ่มพลังโจมตีทางกายภาพและทางเวทย์ที่ทำต่อศัตรูขนาดกลางเพิ่มอีก 2%\nเมื่อสวมใส่ ^32CD32Medium Shadow Weapon^000000 กับ ^32CD32Medium Shadow Armor^000000, MaxHP + 1%, MaxSP + 1%.\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_size_m": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_size_m": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "hpPercent": [
+        "EQUIP[Medium Shadow Armor]===1"
+      ],
+      "spPercent": [
+        "EQUIP[Medium Shadow Armor]===1"
+      ]
+    }
+  },
+  "24075": {
+    "id": 24075,
+    "aegisName": "Large_Shadow_Weapon",
+    "name": "Large Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่ติดอยู่กับด้ามของอาวุธ เพื่อดึงศักยภาพของผู้สวมใส่ออกมา\nเพิ่มพลังโจมตีทางกายภาพ/ทางเวทมนตร์ที่สร้างต่อมอนสเตอร์ขนาดใหญ่ 2%\nเมื่ออัพเกรดขั้น 7 ขึ้นไปเพิ่มพลังโจมตีทางกายภาพ/เวทมนตร์ที่สร้างต่อมอนสเตอร์ขนาดใหญ่เพิ่มขึ้นอีก 1%\nเมื่ออัพเกรดขั้น 9 ขึ้นไปเพิ่มพลังโจมตีทางกายภาพ/เวทมนตร์ที่สร้างต่อมอนสเตอร์ขนาดใหญ่เพิ่มขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Large Shadow Weapon^000000 กับ ^32CD32Large Shadow Armor^000000, MaxHP + 1%, MaxSP + 1%.\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_size_l": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_size_l": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "hpPercent": [
+        "EQUIP[Large Shadow Armor]===1"
+      ],
+      "spPercent": [
+        "EQUIP[Large Shadow Armor]===1"
+      ]
+    }
+  },
+  "24071": {
+    "id": 24071,
+    "aegisName": "Dragoon_Shadow_Shoes",
+    "name": "Dragoon Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าสำหรับสวมใส่ สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nเพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Dragon ขึ้น 2%\nเมื่ออัพเกรด +7 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Dragon ขึ้นอีก 1%\nเมื่ออัพเกรด +9 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Dragon ขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Dragoon Shadow Shoes^000000 ร่วมกับ ^32CD32Dragoon Shadow Shield^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Dragon ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_dragon": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_dragon": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24070": {
+    "id": 24070,
+    "aegisName": "Divine_Shadow_Shoes",
+    "name": "Divine Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่เพิ่มเติม สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์ของมันจะลดน้อยลง\nเพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Undead 2%\nเมื่ออัพเกรดถึงขั้น 7, เพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Undead 1%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Undead 2%\nเมื่อสวมใส่ ^32CD32Divine Shadow Shoes^000000 ร่วมกับ ^32CD32Requiem Shadow Shield^000000, เพิ่ม EXP ที่ได้รับจากมอนสเตอร์ประเภท Undead 3%\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_undead": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_undead": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24069": {
+    "id": 24069,
+    "aegisName": "Beholder_Shadow_Shoes",
+    "name": "Beholder Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าสำหรับสวมใส่ สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nเพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Formless ขึ้น 2%\nเมื่ออัพเกรด +7 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Formless ขึ้นอีก 1%\nเมื่ออัพเกรด +9 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Formless ขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Beholder Shadow Shoes^000000 ร่วมกับ ^32CD32Flameguard Shadow Shield^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Formless ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_formless": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_formless": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24068": {
+    "id": 24068,
+    "aegisName": "Seraphim_Shadow_Shoes",
+    "name": "Seraphim Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าสำหรับสวมใส่ สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nเพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Angel ขึ้น 2%\nเมื่ออัพเกรด +7 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Angel ขึ้นอีก 1%\nเมื่ออัพเกรด +9 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Angel ขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Seraphim Shadow Shoes^000000 ร่วมกับ ^32CD32Satanic Shadow Shield^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Angel ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_angel": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_angel": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24067": {
+    "id": 24067,
+    "aegisName": "Fisher_Shadow_Shoes",
+    "name": "Fisher Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าสำหรับสวมใส่ สามารถสวมใส่เพียงชิ้นเดียวได้แต่พลังที่ได้รับน้อย\nเพิ่มความเสียหายที่สร้างให้มอนสเตอร์ประเภทปลาขึ้น 2%\nเมื่อตี +7 เพิ่มความเสียหายที่สร้างให้มอนสเตอร์ประเภทปลาขึ้นอีก 1%\nเมื่อตี +9 เพิ่มความเสียหายที่สร้างให้มอนสเตอร์ประเภทปลาขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Fisher Shadow Shoes^000000 ร่วมกับ ^32CD32Homers Shadow Shield^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภทปลาตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_fish": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_fish": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24066": {
+    "id": 24066,
+    "aegisName": "Insecticide_Shadow_Shoes",
+    "name": "Insecticide Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่เพิ่มเติม สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์ของมันจะลดน้อยลง\nเพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Insect 2%\nเมื่ออัพเกรดถึงขั้น 7, เพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Insect 1%\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Insect 2%\nเมื่อสวมใส่ ^32CD32Insecticide Shadow Shoes^000000 ร่วมกับ ^32CD32Gargantua Shadow Shield^000000, เพิ่ม EXP ที่ได้รับจากมอนสเตอร์ประเภท Insect 3%\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_insect": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_insect": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24065": {
+    "id": 24065,
+    "aegisName": "Clamorous_Shadow_Shoes",
+    "name": "Clamorous Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าที่สวมใส่เพิ่มเติม สามารถใช้งานแบบชิ้นเดียวได้แต่เอฟเฟกต์ของมันจะลดน้อยลง\nเพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Brute 2%\nเมื่ออัพเกรดถึงขั้น 7, เพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Brute 1% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 9, เพิ่ม Damage ที่ทำแก่มอนสเตอร์ประเภท Brute 2% เพิ่มเติม\nเมื่อสวมใส่ ^32CD32Clamorous Shadow Shoes^000000 ร่วมกับ ^32CD32Brutal Shadow Shield^000000, เพิ่ม EXP ที่ได้รับจากมอนสเตอร์ประเภท Brute 3%\nประเภท : ^777777Shadow Equipment^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_brute": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_brute": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24064": {
+    "id": 24064,
+    "aegisName": "Chemical_Shadow_Shoes",
+    "name": "Chemical Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าสำหรับสวมใส่ สามารถสวมใส่เดี่ยว ๆ ได้แต่จะได้รับพลังป้องกันน้อย\nเพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Plant ขึ้น 2%\nเมื่ออัพเกรด +7 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Plant ขึ้นอีก 1%\nเมื่ออัพเกรด +9 เพิ่มความเสียหายให้กับมอนสเตอร์ประเภท Plant ขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Chemical Shadow Shoes^000000 ร่วมกับ ^32CD32Cadi Shadow Shield^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภท Plant ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_plant": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_plant": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24062": {
+    "id": 24062,
+    "aegisName": "Bloody_Shadow_Shoes",
+    "name": "Bloody Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "รองเท้าสำหรับสวมใส่ สามารถสวมใส่เพียงชิ้นเดียวได้แต่พลังที่ได้รับน้อย\nเพิ่มความเสียหายที่สร้างให้ศัตรูประเภทกึ่งมนุษย์ขึ้น 2%\nเมื่อตี +7 เพิ่มความเสียหายที่สร้างให้ศัตรูประเภทกึ่งมนุษย์ขึ้นอีก 1%\nเมื่อตี +9 เพิ่มความเสียหายที่สร้างให้ศัตรูประเภทกึ่งมนุษย์ขึ้นอีก 2%\nเมื่อสวมใส่ ^32CD32Bloody Shadow Shoes^000000 ร่วมกับ ^32CD32Cranial Shadow Shield^000000 ในทุก ๆ ครั้งที่มอนสเตอร์ประเภทกึ่งมนุษย์ตายจะได้รับ EXP เพิ่มขึ้น 3%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "p_race_demihuman": [
+        "2",
+        "7===1",
+        "9===2"
+      ],
+      "m_race_demihuman": [
+        "2",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24051": {
+    "id": 24051,
+    "aegisName": "Athena_Shadow_Earring",
+    "name": "Athena Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูมงคลที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nDEF + 10.\nเมื่ออัพเกรดขั้น 7, เพิ่ม DEF + 10\nเมื่อสวมใส่ ^32CD32Athena Shadow Earring^000000 กับ ^32CD32Resist Spell Power Shadow Pendant^000000 ร่วมกัน, เพิ่มการทนทานต่อธาตุ Neutral 1%\nเมื่อผลรวมของขั้นอัพเกรดตั้งแต่ 15 ขึ้นไป เพิ่มการทนทารต่อธาตุ Neutral +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "10",
+        "7===10"
+      ]
+    }
+  },
+  "24050": {
+    "id": 24050,
+    "aegisName": "Wise_Shadow_Earring",
+    "name": "Wise Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูมงคล ว่ากันว่าผู้สวมใส่จะสามารถปลดปล่อยความสามารถที่มีศักยภาพออกมาได้\nSP +50.\nเมื่ออัพเกรดขั้น 7 หรือมากกว่า , เพิ่ม MSP +1%\nเมื่ออัพเกรดขั้น 9 หรือมากกว่า , เพิ่ม MSP +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ: ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "50"
+      ],
+      "spPercent": [
+        "7===1",
+        "9===1"
+      ]
+    }
+  },
+  "24049": {
+    "id": 24049,
+    "aegisName": "Hard_Shadow_Earring",
+    "name": "Hard Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูมงคล ว่ากันว่าผู้สวมใส่จะสามารถปลดปล่อยความสามารถที่มีศักยภาพออกมาได้\nHP +100.\nเมื่ออัพเกรดขั้น 7 หรือมากกว่า , เพิ่ม MHP +1%\nเมื่ออัพเกรดขั้น 9 หรือมากกว่า , เพิ่ม MHP +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ: ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "100"
+      ],
+      "hpPercent": [
+        "7===1",
+        "9===1"
+      ]
+    }
+  },
+  "24047": {
+    "id": 24047,
+    "aegisName": "Rapid_Shadow_Pendant",
+    "name": "Rapid Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nเพิ่ม ASPD 1%\nเมื่ออัพเกรดถึงขั้น 7 ขึ้นไป เพิ่ม ASPD 1% เพิ่มเติม\nเมื่ออัพเกรดถึงขั้น 9 เพิ่ม ASPD 2% เพิ่มเติม\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "1",
+        "7===1",
+        "9===2"
+      ]
+    }
+  },
+  "24046": {
+    "id": 24046,
+    "aegisName": "Resist_Spell_Power_Shadow_Pendant",
+    "name": "Resist Spell Power Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่กล่าวกันว่าปกป้องผู้สวมใส่ ดึงศักยภาพของผู้สวมใส่ออกมา\nMDEF + 3\nเมื่ออัพเกรดขั้น 7, เพิ่ม MDEF + 3\nเมื่อสวมใส่ ^32CD32Resist Spell Power Shadow Pendant^000000 กับ ^32CD32Athena Shadow Earring^000000 ร่วมกัน, เพิ่มการทนทานต่อธาตุ Neutral 1%\nเมื่อผลรวมของขั้นอัพเกรดตั้งแต่ 15 ขึ้นไป เพิ่มการทนทารต่อธาตุ Neutral อีก+1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "3",
+        "7===3"
+      ]
+    }
+  },
+  "24045": {
+    "id": 24045,
+    "aegisName": "Athletic_Shadow_Shoes",
+    "name": "Athletic Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "슈즈쉐도우",
+    "description": "AGI +1\nจะเพิ่มค่า Flee +1 ทุกๆการตีบวก\n--------\n[Set Bonus]\nAthletic Shadow Shoes\nAthletic Shadow Shield\nAGI +1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "1---1"
+      ],
+      "agi": [
+        "EQUIP[Athletic Shadow Shield]===1"
+      ]
+    }
+  },
+  "24039": {
+    "id": 24039,
+    "aegisName": "Athletic_Shadow_Shield",
+    "name": "Athletic Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "AGI +1\nเมื่อตีบวก 7 จะได้ค่า AGI +1\nเมื่อตีบวก 9 จะได้ค่า AGI +1\n--------\n[Set Bonus]\nAthletic Shadow Shoes\nAthletic Shadow Shield\nAGI +1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "7===1",
+        "9===1"
+      ]
+    }
+  },
+  "24044": {
+    "id": 24044,
+    "aegisName": "Vital_Shadow_Shield",
+    "name": "Vital Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "VIT +1\nจะเพิ่มค่า DEF +1 ทุกๆการตีบวก\n--------\n[Set Bonus]\nVital Shadow Shoes\nVital Shadow Shield\nVIT +1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "1---1"
+      ],
+      "vit": [
+        "EQUIP[Vital Shadow Shoes]===1"
+      ]
+    }
+  },
+  "24038": {
+    "id": 24038,
+    "aegisName": "Vital_Shadow_Shoes",
+    "name": "Vital Shadow Shoes",
+    "unidName": "Shows Shadow",
+    "resName": "슈즈쉐도우",
+    "description": "VIT +1\nเมื่อตีบวก 7 จะได้ค่า VIT +1\nเมื่อตีบวก 9 จะได้ค่า VIT +1\n--------\n[Set Bonus]\nVital Shadow Shoes\nVital Shadow Shield\nVIT +1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "7===1",
+        "9===1"
+      ]
+    }
+  },
+  "24043": {
+    "id": 24043,
+    "aegisName": "Dexterous_Shadow_Weapon",
+    "name": "Dexterous Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "[ถุงมือที่มีการติดอาวุธช่วยเพิ่มศักยภาพที่ซ่อนอยู่ของผู้สวมใส่\nDEX + 1.\nทุกๆการอัพเกรด +1 เพิ่ม HIT ครั้งละ +1\nเมื่อสวมใส่กับ ^32CD32Dexterous Shadow (Armor,Weapon)^000000, DEX +1\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ],
+      "hit": [
+        "1---1"
+      ]
+    }
+  },
+  "24037": {
+    "id": 24037,
+    "aegisName": "Dexterous_Shadow_Armor",
+    "name": "Dexterous Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ใส่เสื้อเกราะ 2 ชั้นทำให้เพิ่มการป้องกันได้มากขึ้น หากใส่เพียงชั้นเดียวจะได้การป้องกันน้อย\nDEX + 1.\nอัพเกรด +7, DEX + 1.\nอัพเกรด +9, DEX + 1.\nเมื่อสวมใส่กับ ^32CD32Dexterous Shadow (Armor,Weapon)^000000, DEX +1\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "1",
+        "7===1",
+        "9===1",
+        "EQUIP[Dexterous Shadow Weapon]===1"
+      ]
+    }
+  },
+  "24042": {
+    "id": 24042,
+    "aegisName": "Int_Shadow_Earring",
+    "name": "Int Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "INT +1\nจะเพิ่มค่า MATK +1 ทุกๆการตีบวก\n--------\n[Set Bonus]\nInt Shadow Earring\nInt Shadow Pendant\nINT+1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matk": [
+        "1---1"
+      ],
+      "int": [
+        "EQUIP[Int Shadow Pendant]===1"
+      ]
+    }
+  },
+  "24036": {
+    "id": 24036,
+    "aegisName": "Int_Shadow_Pendant",
+    "name": "Int Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "INT +1\nเมื่อตีบวก 7 จะได้ค่า INT +1\nเมื่อตีบวก 9 จะได้ค่า INT +1\n--------\n[Set Bonus]\nInt Shadow Earring\nInt Shadow Pendant\nINT +1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "7===1",
+        "9===1"
+      ]
+    }
+  },
+  "24041": {
+    "id": 24041,
+    "aegisName": "Power_Shadow_Pendant",
+    "name": "Power Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "Str+ 1\nเพิ่ม Max HP +10 ทุกๆ ระดับการตีบวก\nATK +1 ทุกๆ ระดับการตีบวก\n--------\n[Set Bonus]\nPower Shadow Earring\nPower Shadow Pendant\nStr+1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "1---10"
+      ],
+      "atk": [
+        "1---1"
+      ],
+      "str": [
+        "EQUIP[Power Shadow Earring]===1"
+      ]
+    }
+  },
+  "24035": {
+    "id": 24035,
+    "aegisName": "Power_Shadow_Earring",
+    "name": "Power Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "Str +1\nเพิ่ม Max HP +10 ทุกๆ ระดับการตีบวก\nถ้าตีบวก 7 จะได้รับ Str+ 1\nถ้าตีบวก 9 จะได้รับ Str+ 1\n--------\n[Set Bonus]\nPower Shadow Earring\nPower Shadow Pendant\nStr+1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "1---10"
+      ],
+      "str": [
+        "7===1",
+        "9===1"
+      ]
+    }
+  },
+  "24040": {
+    "id": 24040,
+    "aegisName": "Lucky_Shadow_Armor",
+    "name": "Lucky Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "Luk +1\nจะเพิ่มค่า Crit +1 ทุกๆการตีบวก 2 ระดับ\n--------\n[Set Bonus]\nLucky Shadow Armor\nLucky Shadow Weapon\nLuk+1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "cri": [
+        "2---1"
+      ],
+      "luk": [
+        "EQUIP[Lucky Shadow Weapon]===1"
+      ]
+    }
+  },
+  "24034": {
+    "id": 24034,
+    "aegisName": "Lucky_Shadow_Weapon",
+    "name": "Lucky Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "Luk +1\nเมื่อตีบวก 7 จะได้ค่า LUK +1\nเมื่อตีบวก 9 จะได้ค่า LUK +1\n--------\n[Set Bonus]\nLucky Shadow Armor\nLucky Shadow Weapon\nLuk+1\n--------\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon ^000000  น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "luk": [
+        "7===1",
+        "9===1"
+      ]
+    }
+  },
+  "24033": {
+    "id": 24033,
+    "aegisName": "Healing_Shadow_Weapon",
+    "name": "Healing Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่สวมใส่กับมือที่ถืออาวุธ เพื่อดึงศักยภาพของผู้สวมใส่ออกมา\nMATK +10\nเมื่ออัพเกรดถึงขั้น 7 เพิ่มปริมาณการ Heal 5%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matk": [
+        "10"
+      ]
+    }
+  },
+  "24027": {
+    "id": 24027,
+    "aegisName": "Immuned_Shadow_Armor",
+    "name": "Immuned Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ชุดเกราะที่เอาไว้ใส่ทับ\nเกราะเดิมเพื่อเพื่มพลัง\nป้องกันให้มากยิ่งขึ้น\nเพิ่มพลังป้องกัน Neutral ธาตุ 1%\n[Set] ^32CD32Athena Shadow Shield^000000, ^32CD32Immnuned Shadow Armor^000000\nเพิ่มDEFตามระดับการอัพเกรดรวมของเซ็ต\nหากระดับอัพเกรดรวมในเซ็ต มากกว่า 15 ขึ้นไป\nเพิ่มพลังป้องกัน Neutral ธาตุ 1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "EQUIP[Athena Shadow Shield]REFINE[shadowArmor,shadowShield==1]---1"
+      ]
+    }
+  },
+  "24026": {
+    "id": 24026,
+    "aegisName": "Athena_Shadow_Shield",
+    "name": "Athena Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "쉴드쉐도우",
+    "description": "โล่ขนาดเล็กที่เอาไว้สวมใส่บนแขนเพื่อเพื่มพลังป้องกันให้มากยิ่งขึ้น\nDEF +10\nอัพเกรด+7 ขึ้นไป DEF +10\n[Set] ^32CD32Athena Shadow Shield^000000, ^32CD32Immnuned Shadow Armor^000000\nเพิ่มDEFตามระดับการอัพเกรดรวมของเซ็ต\nหากระดับอัพเกรดรวมในเซ็ต มากกว่า 15 ขึ้นไป\nเพิ่มพลังป้องกัน Neutral ธาตุ 1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "10",
+        "7===10"
+      ]
+    }
+  },
+  "24024": {
+    "id": 24024,
+    "aegisName": "Breezy_Shadow_Armor",
+    "name": "Breezy Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "아머쉐도우",
+    "description": "ชุดเกราะที่เอาไว้ใส่ทับ\nเกราะเดิมเพื่อเพื่มพลัง\nป้องกันให้มากยิ่งขึ้น\nFLEE +5\nอัพเกรด+7 ขึ้นไป FLEE +10\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "flee": [
+        "5",
+        "7===10"
+      ]
+    }
+  },
+  "24022": {
+    "id": 24022,
+    "aegisName": "Magical_Shadow_Weapon",
+    "name": "Magical Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่ช่วยเพิ่มความ\nสามารถให้กับผู้สวมใส่เมื่อ\nใช้กับมือข้างที่จับอาวุธ\nMATK +10\nอัพเกรด+7 ขึ้นไป MATK +1%\n[Set] ^32CD32Magical Shadow\n(Weapon,Earring,Pendant)^000000\nเพิ่ม MATK ตามระดับการ\nอัพเกรดรวมของเซ็ตหาก\nระดับอัพเกรดรวมในเซ็ต\nมากกว่า 23 ขึ้นไป MATK +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matk": [
+        "10",
+        "EQUIP[Magical Shadow Earring&&Magical Shadow Pendant]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
+      ],
+      "matkPercent": [
+        "7===1",
+        "EQUIP[Magical Shadow Earring&&Magical Shadow Pendant]REFINE[shadowWeapon,shadowEarring,shadowPendant==23]===1"
+      ]
+    }
+  },
+  "24019": {
+    "id": 24019,
+    "aegisName": "Physical_Shadow_Weapon",
+    "name": "Physical Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "웨폰쉐도우",
+    "description": "ถุงมือที่ช่วยเพิ่มความ\nสามารถให้กับผู้สวมใส่เมื่อ\nใช้กับมือข้างที่จับอาวุธ\nATK + 10\nอัพเกรด+7 ขึ้นไป ATK +1%\n[Set] ^32CD32Physical Shadow\n(Weapon,Earring,Pendant)^000000\nเพิ่ม ATK ตามระดับการ\nอัพเกรดรวมของเซ็ต\nหากระดับอัพเกรดรวมในเซ็ต\nมากกว่า 23 ขึ้นไป ATK +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "10",
+        "EQUIP[Physical Shadow Earring&&Physical Shadow Pendant]REFINE[shadowWeapon,shadowEarring,shadowPendant==1]---1"
+      ],
+      "atkPercent": [
+        "7===1",
+        "EQUIP[Physical Shadow Earring&&Physical Shadow Pendant]REFINE[shadowWeapon,shadowEarring,shadowPendant==23]===1"
+      ]
+    }
+  },
+  "24023": {
+    "id": 24023,
+    "aegisName": "Magical_Shadow_Pendant",
+    "name": "Magical Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยคอศักดิ์สิทธิ์ที่\nเชื่อกันว่าจะช่วยเพิ่มความ\nสามารถให้กับผู้สวมใส่\nSP +50\nอัพเกรด+7 ขึ้นไป MSP +1%\n[Set] ^32CD32Magical Shadow\n(Weapon,Earring,Pendant)^000000\nเพิ่ม MATK ตามระดับการ\nอัพเกรดรวมของเซ็ตหาก\nระดับอัพเกรดรวมในเซ็ต\nมากกว่า 23 ขึ้นไป MATK +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "50"
+      ],
+      "spPercent": [
+        "7===1"
+      ]
+    }
+  },
+  "24021": {
+    "id": 24021,
+    "aegisName": "Magical_Shadow_Earring",
+    "name": "Magical Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูศักดิ์สิทธิ์ที่เชื่อ\nกันว่าจะช่วยเพิ่มความ\nสามารถให้กับผู้สวมใส่\nลด Variable Cast Time 1%\nอัพเกรด+7 ขึ้นไป ลด Variable Cast Time 2%\n[Set] ^32CD32Magical Shadow\n(Weapon,Earring,Pendant)^000000\nเพิ่ม MATK ตามระดับการ\nอัพเกรดรวมของเซ็ต\nหากระดับอัพเกรดรวมในเซ็ต\nมากกว่า 23 ขึ้นไป MATK +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vct": [
+        "1",
+        "7===2"
+      ]
+    }
+  },
+  "24020": {
+    "id": 24020,
+    "aegisName": "Physical_Shadow_Pendant",
+    "name": "Physical Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "펜던트쉐도우",
+    "description": "สร้อยศักดิ์สิทธิ์ที่เชื่อ\nกันว่าจะช่วยเพิ่มความ\nสามารถให้กับผู้สวมใส่\nHP +100\nอัพเกรด+7 ขึ้นไป MHP +1%\n[Set] ^32CD32Physical Shadow\n(Weapon,Earring,Pendant)^000000\nเพิ่ม ATK ตามระดับการ\nอัพเกรดรวมของเซ็ต\nหากระดับอัพเกรดรวมในเซ็ต\nมากกว่า 23 ขึ้นไป ATK +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "100"
+      ],
+      "hpPercent": [
+        "7===1"
+      ]
+    }
+  },
+  "24018": {
+    "id": 24018,
+    "aegisName": "Physical_Shadow_Earring",
+    "name": "Physical Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "이어링쉐도우",
+    "description": "ต่างหูศักดิ์สิทธิ์ที่เชื่อ\nกันว่าจะช่วยเพิ่มความ\nสามารถให้กับผู้สวมใส่\nASPD +1%\nอัพเกรด+7 ขึ้นไป ASPD +2%\n[Set] ^32CD32Physical Shadow\n(Weapon,Earring,Pendant)^000000\nเพิ่ม ATK ตามระดับการ\nอัพเกรดรวมของเซ็ต\nหากระดับอัพเกรดรวมในเซ็ต\nมากกว่า 23 ขึ้นไป ATK +1%\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "1",
+        "7===2"
+      ]
+    }
+  },
+  "24017": {
+    "id": 24017,
+    "aegisName": "Promotion_Shadow_Pendant",
+    "name": "Promotion Shadow Pendant",
+    "unidName": "Shadow Pendant",
+    "resName": "낡은펜던트쉐도우",
+    "description": "สร้อยคอที่ใส่เพื่อเสริมความแข็งแกร่ง\nStr +1\n*Set Bonus*\nAll Stats + 9.\n^ff0000แสดงผลเฉพาะในช่วงระยะเวลากิจกรรม.^000000\nPromotion Shadow Set\nPromotion Shadow Weapon\nPromotion Shadow Armor\nPromotion Shadow Shoes\nPromotion Shadow Shield\nPromotion Shadow Earring\nPromotion Shadow Pendant\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Pendant^000000 น้ำหนัก : ^7777770^000000\nLv. ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 530,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryLeft",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "24016": {
+    "id": 24016,
+    "aegisName": "Promotion_Shadow_Earring",
+    "name": "Promotion Shadow Earring",
+    "unidName": "Shadow Earring",
+    "resName": "낡은이어링쉐도우",
+    "description": "ต่างหูที่ใส่เพื่อเสริมความฉลาด\nInt +1\n*Set Bonus*\nAll Stats + 9.\n^ff0000แสดงผลเฉพาะในช่วงระยะเวลากิจกรรม.^000000\nPromotion Shadow Set\nPromotion Shadow Weapon\nPromotion Shadow Armor\nPromotion Shadow Shoes\nPromotion Shadow Shield\nPromotion Shadow Earring\nPromotion Shadow Pendant\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Earring^000000 นำหนัก : ^7777770^000000\nLv. ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 529,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "AccessoryRight",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "24015": {
+    "id": 24015,
+    "aegisName": "Promotion_Shadow_Shield",
+    "name": "Promotion Shadow Shield",
+    "unidName": "Shadow Shield",
+    "resName": "낡은쉴드쉐도우",
+    "description": "โล่ที่ใส่เพื่อเสริมความทนทาน\nVit +1\n*Set Bonus*\nAll Stats + 9.\n^ff0000แสดงผลเฉพาะในช่วงระยะเวลากิจกรรม.^000000\nPromotion Shadow Set\nPromotion Shadow Weapon\nPromotion Shadow Armor\nPromotion Shadow Shoes\nPromotion Shadow Shield\nPromotion Shadow Earring\nPromotion Shadow Pendant\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shield^000000 น้ำหนัก : ^7777770^000000\nLv. ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 527,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shield",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "1"
+      ]
+    }
+  },
+  "24014": {
+    "id": 24014,
+    "aegisName": "Promotion_Shadow_Shoes",
+    "name": "Promotion Shadow Shoes",
+    "unidName": "Shadow Shoes",
+    "resName": "낡은슈즈쉐도우",
+    "description": "รองเท้าที่ใส่เพื่อเสริมความเร็ว\nAgi +1\n*Set Bonus*\nAll Stats + 9.\n^ff0000แสดงผลเฉพาะในช่วงระยะเวลากิจกรรม.^000000\nPromotion Shadow Set\nPromotion Shadow Weapon\nPromotion Shadow Armor\nPromotion Shadow Shoes\nPromotion Shadow Shield\nPromotion Shadow Earring\nPromotion Shadow Pendant\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Shoes^000000 น้ำหนัก : ^7777770^000000\nLv. ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 528,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Shoes",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "24013": {
+    "id": 24013,
+    "aegisName": "Promotion_Shadow_Armor",
+    "name": "Promotion Shadow Armor",
+    "unidName": "Shadow Armor",
+    "resName": "낡은아머쉐도우",
+    "description": "เกราะป้องกันที่ใส่เพื่อเสริมโชค\nLuk +1\n*Set Bonus*\nAll Stats + 9.\n^ff0000แสดงผลเฉพาะในช่วงระยะเวลากิจกรรม.^000000\nPromotion Shadow Set\nPromotion Shadow Weapon\nPromotion Shadow Armor\nPromotion Shadow Shoes\nPromotion Shadow Shield\nPromotion Shadow Earring\nPromotion Shadow Pendant\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Armor^000000 น้ำหนัก : ^7777770^000000\nLv. ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 526,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Armor",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "luk": [
+        "1"
+      ]
+    }
+  },
+  "24012": {
+    "id": 24012,
+    "aegisName": "Promotion_Shadow_Weapon",
+    "name": "Promotion Shadow Weapon",
+    "unidName": "Shadow Weapon",
+    "resName": "낡은웨폰쉐도우",
+    "description": "ถุงมือที่ใส่เพื่อเพิ่มความแม่นยำ\nDex +1\n*Set Bonus*\nAll Stats + 9.\n^ff0000แสดงผลเฉพาะในช่วงระยะเวลากิจกรรม.^000000\nPromotion Shadow Set\nPromotion Shadow Weapon\nPromotion Shadow Armor\nPromotion Shadow Shoes\nPromotion Shadow Shield\nPromotion Shadow Earring\nPromotion Shadow Pendant\nประเภท : ^777777Shadow^000000\nตำแหน่ง : ^777777Weapon^000000 น้ำหนักt : ^7777770^000000\nLv. ทีต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 10,
+    "itemSubTypeId": 280,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Weapon",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
   }
 }
