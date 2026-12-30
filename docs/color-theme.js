@@ -9,7 +9,7 @@
   // ground = พื้นหลัง, card = กล่อง, border = เส้นขอบ, main = สีเน้น
   const THEMES = {
     default: { name: 'Default', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#81c784' },
-    dim: { name: 'Default Dim', ground: '#17212f', card: '#1f2d40', border: '#304562', main: '#346046' },
+    dim: { name: 'Default Dim', ground: '#141a25', card: '#1b2432', border: '#2a3950', main: '#81c784', light: '#a7d8a9', dark: '#6abd6e', mix: ['#346046', '#22567b', '#443268', '#70592e'] },
     candy: { name: 'Unicorn', ground: '#251d42', card: '#31275a', border: '#5b4a96', main: '#ff9ed8', light: '#ffc2e6', dark: '#f472c0', mix: ['#ff9ed8', '#c3a6ff', '#8fd8ff', '#9ff5d0'], deco: 'star' },
     strawberry: { name: 'Berry', ground: '#361b27', card: '#492433', border: '#7c3b55', main: '#ff7a93', light: '#ffa9ba', dark: '#f0506f', mix: ['#ff5c7a', '#ff9bb0', '#ffe3c2', '#9be08a'], deco: 'heart' },
     peach: { name: 'Sunset', ground: '#2c1b35', card: '#3d2447', border: '#6e3f70', main: '#ffa45c', light: '#ffc491', dark: '#f5853a', mix: ['#ffe066', '#ff9f5a', '#ff6b9d', '#a06bff'], deco: 'dot' },
@@ -44,7 +44,7 @@
     carbongreen: { name: 'Carbon Green', ground: '#0d1117', card: '#161b22', border: '#30363d', main: '#3fb950', light: '#56d364', dark: '#2ea043' },
   };
 
-  // Default Dim: เหมือน Default แต่ปุ่มที่ไม่ใช่สีเขียวเข้มลง
+  // Default Dim: เหมือน Default แต่พื้นหลังและปุ่มที่ไม่ใช่สีเขียวเข้มลง
   const btn = (c, bg) => `html .p-button.p-button-${c}:not(.p-button-outlined):not(.p-button-text){background:${bg} !important;border-color:${bg} !important;color:#e8e6e3 !important}`;
   const DIM_CSS = `${btn('info', '#22567b')}${btn('warning', '#70592e')}
 html app-ro-calculator .p-splitbutton .p-button{background:#443268 !important;border-color:#443268 !important}
@@ -198,16 +198,16 @@ html ::-webkit-scrollbar-thumb{background:linear-gradient(${a},${b},${c}) !impor
       document.getElementById('color-theme-css')?.remove();
       return;
     }
-    if (id === 'dim') {
-      addStyle().textContent = DIM_CSS;
-      return;
-    }
     if (!baseCss) {
       const res = await fetch(DIR + 'theme.css');
       if (!res.ok) return;
       baseCss = await res.text();
     }
     if (wanted !== id) return; // มีการกดสีอื่นระหว่างรอโหลด
+    if (id === 'dim') { // พื้นหลังเข้ม + ปุ่มเข้ม ไม่ใส่ลวดลาย
+      addStyle().textContent = recolor(baseCss, THEMES.dim) + DIM_CSS;
+      return;
+    }
     addStyle().textContent = recolor(baseCss, THEMES[id]) + decorate(THEMES[id]) + (id === 'xmas' ? christmas() : '');
   }
 
