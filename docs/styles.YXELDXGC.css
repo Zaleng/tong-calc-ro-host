@@ -18,6 +18,8 @@ app-equipment>.grid>.col-3>.grid>.item_label_element_converter{flex:38 1 1px!imp
 app-equipment>.grid>.col-3>.grid>.item_label_element_converter~div{flex:0 0 100%;width:100%}
 }
 
-/* compare: ดาเมจเท่ากันแสดง = */
-span:has(>.cmp_eq)>i.vs_sign::before{content:"=";font-family:var(--font-family,sans-serif)}
+/* compare: ดาเมจเท่ากันแสดงป้าย "เท่ากัน" */
+span:has(>.cmp_eq)>*{display:none!important}
+span:has(>.cmp_eq)::after{content:"เท่ากัน";display:inline-block;margin-left:.4rem;padding:0 .5rem;border:1px solid currentColor;border-radius:999px;font-size:.8rem;opacity:.7}
 td.cmp_eq{white-space:pre-line}
+td.cmp_eq::first-line{color:var(--text-color)}
