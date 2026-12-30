@@ -341793,29 +341793,6 @@
     ],
     "script": {}
   },
-  "2282": {
-    "id": 2282,
-    "aegisName": "Halo",
-    "name": "Halo",
-    "unidName": "Heaven Ring",
-    "resName": "영혼고리",
-    "description": "วงแหวนวิญญาณสำหรับผู้ที่เป็นคนดี\nลดพลังโจมตีจาก ธาตุ Holy 15%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 0,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 10,
-    "requiredLevel": null,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "2280": {
     "id": 2280,
     "aegisName": "Sakkat",
@@ -342540,29 +342517,6 @@
         "3"
       ]
     }
-  },
-  "2207": {
-    "id": 2207,
-    "aegisName": "Fancy_Flower",
-    "name": "Fancy Flower",
-    "unidName": "Flower",
-    "resName": "장식용꽃",
-    "description": "ดอกไม้ดอกเล็กสำหรับตกแต่งบนศีรษะ\nเพิ่มพลังป้องกัน Monster Race Veggie 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 0,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 10,
-    "requiredLevel": null,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "2206": {
     "id": 2206,
@@ -344975,29 +344929,6 @@
       ]
     }
   },
-  "5172": {
-    "id": 5172,
-    "aegisName": "Beret",
-    "name": "Beret",
-    "unidName": "Hat",
-    "resName": "베레모",
-    "description": "หมวกสีเขียวสว่างที่แสดงถึงความกล้าหาญ\nลดความเสียหายจากกึ่งมนุษย์ 10%\nไม่สามารถ Upgrade ได้\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 0,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 70,
-    "requiredLevel": null,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "5167": {
     "id": 5167,
     "aegisName": "Munak_Hat",
@@ -345314,29 +345245,6 @@
         "10"
       ]
     }
-  },
-  "2295": {
-    "id": 2295,
-    "aegisName": "Blinker",
-    "name": "Blinker",
-    "unidName": "Hairband",
-    "resName": "눈가리개",
-    "description": "ใช้สำหรับปิดตาสำหรับผู้ที่มีปัญหานอนไม่หลับหรือผู้ที่ไม่ต้องการเห็นอะไรที่ไม่สบายตา\nป้องกันอาการ Darkness 100%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Middle^000000 น้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
-    "slots": 0,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 10,
-    "requiredLevel": null,
-    "location": "Middle",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "2249": {
     "id": 2249,
