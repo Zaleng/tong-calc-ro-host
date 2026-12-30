@@ -17,3 +17,7 @@ app-equipment>.grid>.col-3>.grid>.col-4{flex:26 1 1px!important;width:auto!impor
 app-equipment>.grid>.col-3>.grid>.item_label_element_converter{flex:38 1 1px!important;width:auto!important;min-width:0!important}
 app-equipment>.grid>.col-3>.grid>.item_label_element_converter~div{flex:0 0 100%;width:100%}
 }
+
+/* compare: ดาเมจเท่ากันแสดง = */
+span:has(>.cmp_eq)>i.vs_sign::before{content:"=";font-family:var(--font-family,sans-serif)}
+td.cmp_eq{white-space:pre-line}
