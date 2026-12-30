@@ -64,9 +64,9 @@ html app-ro-calculator .grid:has(>*>p-listbox)>*,html app-ro-calculator .grid:ha
 html app-ro-calculator p-table{display:block;overflow-x:auto}
 html app-ro-calculator .p-dropdown-label,html app-ro-calculator .p-cascadeselect-label{font-size:.8rem;padding:.45rem .5rem}
 html app-ro-calculator .p-dropdown-clearable .p-dropdown-label{padding-right:1.8rem}
-html app-ro-calculator .item_label_shadow,html app-ro-calculator .item_label_costume,html app-ro-calculator .item_label_pet{background:var(--surface-card);border:1px solid var(--surface-border);border-left:5px solid var(--k,#8f86c9);border-radius:10px;padding:.4rem!important;margin:0 0 .6rem!important}
-html app-ro-calculator .item_label_shadow::before,html app-ro-calculator .item_label_costume::before,html app-ro-calculator .item_label_pet::before{display:block;flex:0 0 100%;width:100%;font-weight:700;font-size:.85rem;color:var(--k);margin-bottom:.3rem}
-html app-ro-calculator .item_label_pet{--k:#c3a6ff}html app-ro-calculator .item_label_pet::before{content:'Pet'}
+html app-ro-calculator .item_label_shadow,html app-ro-calculator .item_label_costume,html app-ro-calculator .item_label_pet:not(.item_template){background:var(--surface-card);border:1px solid var(--surface-border);border-left:5px solid var(--k,#8f86c9);border-radius:10px;padding:.4rem!important;margin:0 0 .6rem!important}
+html app-ro-calculator .item_label_shadow::before,html app-ro-calculator .item_label_costume::before,html app-ro-calculator .item_label_pet:not(.item_template)::before{display:block;flex:0 0 100%;width:100%;font-weight:700;font-size:.85rem;color:var(--k);margin-bottom:.3rem}
+html app-ro-calculator .item_label_pet:not(.item_template){--k:#c3a6ff}html app-ro-calculator .item_label_pet:not(.item_template)::before{content:'Pet'}
 html app-ro-calculator .item_label_costume{--k:#f2c14e}
 html app-ro-calculator .item_label_costume:not(:has(p-dropdown)){display:none!important}
 html app-ro-calculator .item_label_costume:nth-child(2)::before{content:'Costume Upper'}
@@ -87,7 +87,7 @@ html app-equipment-shadow>div>div>.refine-list{width:25%!important}
 html app-equipment-shadow>div>div>.col-8{width:100%!important}
 html app-equipment-shadow .col-8 [class*="col"]:has(>p-dropdown){flex:0 0 50%;width:50%!important;max-width:50%}
 html app-ro-calculator [class*="col"]:has(>.grid>.col-4 [inputid="character"]){width:100%!important}
-html app-ro-calculator .item_label_costume,html app-ro-calculator .item_label_pet{width:100%!important;margin-left:0!important}
+html app-ro-calculator .item_label_costume,html app-ro-calculator .item_label_pet:not(.item_template){width:100%!important;margin-left:0!important}
 html app-ro-calculator .item_label_costume>[class*="col-"]{width:50%!important}
 }`;
   // จอ PC/iPad: แยกการ์ด Costume และ Shadow เป็นหมวด (เฉพาะดีไซน์ใหม่)
@@ -98,11 +98,11 @@ html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before,html.ui-new a
 html.ui-new app-ro-calculator div:has(>.item_label_shadow)::before{content:'Shadow Equipment'}
 html.ui-new app-ro-calculator div:has(>.item_label_costume)::before{content:'Pet';order:-3}
 html.ui-new app-ro-calculator div:has(>.item_label_costume)::after{content:'Costume';order:-1;grid-column:1/-1;font-weight:700;font-size:1.1rem;padding:.4rem .8rem;border-radius:8px;background:var(--primary-color);color:var(--primary-color-text)}
-html.ui-new app-ro-calculator div>.item_label_pet{grid-column:1/-1;order:-2;justify-self:start;width:50%!important}
-html.ui-new app-ro-calculator div>.item_label_pet::before{display:none}
-html.ui-new app-ro-calculator .item_label_shadow,html.ui-new app-ro-calculator .item_label_costume,html.ui-new app-ro-calculator .item_label_pet{width:auto!important;max-width:none!important;margin:0!important;padding:.5rem!important;align-content:flex-start;background:var(--surface-card);border:1px solid var(--surface-border);border-left:5px solid var(--k,#8f86c9);border-radius:10px}
-html.ui-new app-ro-calculator .item_label_shadow::before,html.ui-new app-ro-calculator .item_label_costume::before,html.ui-new app-ro-calculator .item_label_pet::before{display:block;flex:0 0 100%;width:100%;font-weight:700;color:var(--k);margin-bottom:.35rem}
-html.ui-new app-ro-calculator .item_label_pet{--k:#c3a6ff}html.ui-new app-ro-calculator .item_label_pet::before{content:'Pet'}
+html.ui-new app-ro-calculator div>.item_label_pet:not(.item_template){grid-column:1/-1;order:-2;justify-self:start;width:50%!important}
+html.ui-new app-ro-calculator div>.item_label_pet:not(.item_template)::before{display:none}
+html.ui-new app-ro-calculator .item_label_shadow,html.ui-new app-ro-calculator .item_label_costume,html.ui-new app-ro-calculator .item_label_pet:not(.item_template){width:auto!important;max-width:none!important;margin:0!important;padding:.5rem!important;align-content:flex-start;background:var(--surface-card);border:1px solid var(--surface-border);border-left:5px solid var(--k,#8f86c9);border-radius:10px}
+html.ui-new app-ro-calculator .item_label_shadow::before,html.ui-new app-ro-calculator .item_label_costume::before,html.ui-new app-ro-calculator .item_label_pet:not(.item_template)::before{display:block;flex:0 0 100%;width:100%;font-weight:700;color:var(--k);margin-bottom:.35rem}
+html.ui-new app-ro-calculator .item_label_pet:not(.item_template){--k:#c3a6ff}html.ui-new app-ro-calculator .item_label_pet:not(.item_template)::before{content:'Pet'}
 html.ui-new app-ro-calculator .item_label_costume{--k:#f2c14e}
 html.ui-new app-ro-calculator .item_label_costume .p-dropdown-label{font-size:1rem;padding-left:.45rem;padding-right:.2rem}
 html.ui-new app-ro-calculator .item_label_costume:not(:has(p-dropdown)){display:none!important}
