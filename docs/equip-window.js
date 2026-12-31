@@ -151,8 +151,8 @@
     if (!box) return;
     const wrap = el('div', 'col-12');
     wrap.id = 'eq-open';
-    wrap.append(button('p-button p-button-sm p-button-outlined', 'Ctrl + Q', toggle));
-    wrap.firstChild.title = 'เปิดหน้าต่าง Equipment Status';
+    wrap.append(button('p-button p-button-sm p-button-outlined', 'Equipment Status', toggle));
+    wrap.firstChild.title = 'เปิดหน้าต่าง Equipment Status (Ctrl+Q)';
     box.after(wrap);
   }
 
