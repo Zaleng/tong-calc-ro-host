@@ -240923,7 +240923,7 @@
       ],
       "melee": [
         "EQUIP[Violet Halo&&Sigrun's Wing_]===5",
-        "EQUIP[Violet Halo&&Sigrun's Wing_]REFINE[garment==9]===5"
+        "EQUIP[Violet Halo&&Sigrun's Wing_]REFINE[garment==9]===10"
       ],
       "perfectHit": [
         "EQUIP[Violet Halo&&Sigrun's Wing_]REFINE[garment==7]===10"
@@ -242463,7 +242463,7 @@
       ],
       "criDmg": [
         "level:35---1",
-        "level:175===5"
+        "LEVEL[175-999]level:35---1"
       ]
     }
   },
@@ -243535,11 +243535,11 @@
         "25"
       ],
       "chance__atkPercent": [
-        "1---1"
+        "REFINE[shield==1]---1"
       ],
       "chance__hit": [
         "2",
-        "1---1"
+        "REFINE[shield==1]---1"
       ],
       "Grand Cross": [
         "EQUIP[Dark Shield]level:1---1"
@@ -309746,6 +309746,12 @@
       ],
       "hit": [
         "3"
+      ],
+      "p_size_l": [
+        "EQUIP[Rogue's Treasure]===8"
+      ],
+      "vct": [
+        "EQUIP[Rogue's Treasure]===3"
       ]
     }
   },
@@ -347617,5 +347623,41 @@
       "all"
     ],
     "script": {}
+  },
+  "2620": {
+    "id": 2620,
+    "aegisName": "Rogues_Treasure",
+    "name": "Rogue's Treasure",
+    "unidName": "Rogue's Treasure",
+    "resName": "도적의반지",
+    "description": "แหวนพิเศษสำหรับพวกโจรโดยเฉพาะ\nถ้าผู้สวมใส่มี STR พื้นฐาน 90 ขึ้นไป, HIT + 10, FLEE + 10.\nถ้าผู้สวมใส่มี AGI พื้นฐาน 90 ขึ้นไป, ATK + 10, CRI + 10.\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777Thief Cls, Ninja Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Thief",
+      "Ninja"
+    ],
+    "script": {
+      "hit": [
+        "str:90===10"
+      ],
+      "flee": [
+        "str:90===10"
+      ],
+      "atk": [
+        "agi:90===10"
+      ],
+      "cri": [
+        "agi:90===10"
+      ]
+    }
   }
 }
