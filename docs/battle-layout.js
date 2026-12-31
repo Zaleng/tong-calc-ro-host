@@ -86,20 +86,36 @@ ${D} .bt-big:empty{display:none}
 ${D} .bt-card{flex:1 1 6rem;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:.3rem .5rem;text-align:center;min-width:0}
 ${D} .bt-card small{display:block;font-size:.72rem;opacity:.7}
 ${D} .bt-card b{display:block;font-size:1.1rem;overflow-wrap:anywhere}
-${D} .bt-dmg{flex-basis:9rem}${D} .bt-dmg b{color:#7ee0a0}
-${D} .bt-dps{flex-basis:9rem}${D} .bt-dps b{font-size:1.45rem;color:#ffd666}
+${D} .bt-dmg{flex-basis:100%;border-color:rgba(126,224,160,.45)}
+${D} .bt-dmg b{font-size:2rem;line-height:1.2;color:#7ee0a0}
+${D} .bt-dps b{color:#ffd666}
 ${D} .bt-rate b{color:#ff9f43}
 
-/* มอนสเตอร์: ป้ายอยู่บนสุด ค่าป้องกันสองคอลัมน์ ค่าสถานะสามคอลัมน์ */
-${M}{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:.4rem;align-content:start;text-align:left}
-${M} > div{width:auto;padding:0;grid-column:span 6}
-${M} > div:nth-child(1){order:1}
-${M} > div:nth-child(2), ${M} > div:nth-child(3){order:2;grid-column:span 3}
-${M} > div:nth-child(6){order:3;justify-content:flex-start!important;gap:.9rem}
-${M} > div:nth-child(4), ${M} > div:nth-child(5){order:4}
-${M} > div:nth-child(n+7):nth-child(-n+10){order:0;grid-column:span 3;margin-bottom:.2rem}
+/* แถบ Monster และ Skill ใช้หน้าตาเดียวกัน */
+.battle_summary .p-inputgroup{height:2.5rem}
+.battle_summary .p-inputgroup .p-inputgroup-addon{min-width:5.5rem;justify-content:center;font-weight:700;color:var(--text-color,#e6edf3)!important;
+  background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:8px 0 0 8px}
+.battle_summary .p-inputgroup .p-dropdown, .battle_summary .p-inputgroup .p-cascadeselect{border:1px solid rgba(255,255,255,.14);background:transparent}
+.battle_summary .p-inputgroup > :last-child, .battle_summary .p-inputgroup > :last-child .p-dropdown{border-radius:0 8px 8px 0}
+.battle_summary > .col-5{padding-right:.6rem;border-right:1px solid rgba(255,255,255,.14)}
+.battle_summary > .col-7{padding-left:.6rem}
+
+/* มอนสเตอร์: รูปอยู่บน ค่าเต็มความกว้างคอลัมน์ */
+.battle_summary > .col-5 > .grid > .col-5{width:100%;min-height:9rem;padding:.4rem 0}
+.battle_summary > .col-5 > .grid > .col-7{width:100%}
+.battle_summary > .col-5 > .grid > .col-5 img{max-height:11rem!important;max-width:100%!important;width:auto!important;height:auto;object-fit:contain}
+${M}{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:.8rem;row-gap:.15rem;text-align:left}
+${M} > div{width:auto;padding:0;grid-column:span 12}
+${M} > div:nth-child(-n+5){display:flex;justify-content:space-between;align-items:center}
+${M} > div:nth-child(1){order:2;border-top:1px solid rgba(255,255,255,.18);margin-top:.35rem;padding-top:.35rem}
+${M} > div:nth-child(2), ${M} > div:nth-child(3){order:3;grid-column:span 6}
+${M} > div:nth-child(6){order:4;gap:.8rem}
+${M} > div:nth-child(6) > div{flex:1;display:flex;justify-content:space-between}
+${M} > div:nth-child(4), ${M} > div:nth-child(5){order:5;grid-column:span 6}
+${M} > div:nth-child(n+7):nth-child(-n+10){order:1;grid-column:span 3;display:flex;justify-content:center;align-items:center;white-space:nowrap}
 ${M} > div:nth-child(n+7):nth-child(-n+10) > span:first-child{border:1px solid currentColor;border-radius:99px;font-size:.75rem}
-${M} > div:nth-child(n+11){order:5;grid-column:span 2;flex-direction:column;justify-content:flex-start!important;border-top:1px solid rgba(255,255,255,.18);margin-top:.3rem;padding-top:.2rem}`;
+${M} > div:nth-child(n+11){order:6;grid-column:span 4;display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.18);margin-top:.35rem;padding-top:.35rem}
+${M} > div:nth-child(n+11) > div{display:flex;justify-content:space-between}`;
   document.head.append(style);
 
   setInterval(apply, 400);
