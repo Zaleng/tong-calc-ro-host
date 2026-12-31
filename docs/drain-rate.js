@@ -73,15 +73,40 @@
     return rows;
   }
 
+  // ---------- เช็กโบนัสคู่ ----------
+  const base = (n) => String(n).replace(/\s*\[\d+\]\s*$/, '').replace(/\s+/g, ' ').trim().toLowerCase();
+
+  // คืน { met, need } หรือ null ถ้าเช็กเองไม่ได้ (Grade, เซ็ตหลายเงื่อนไข ฯลฯ)
+  function pair(cond, worn, known) {
+    const m = cond.match(/^เมื่อ\s*(?:สวมใส่|ใส่|ใช้งาน|ใช้)(?:ร่วม|คู่)?กับ\s*(.+)$/);
+    if (!m) return null;
+    const need = m[1].split(/,?\s*(?=เมื่อ|มีโอกาส|และโจมตี)/)[0].replace(/[\s,:]+$/, '');
+    const groups = need.split(/\s*หรือ\s*/).map((g) => g.split(/\s*(?:,|และ)\s*/).map(base));
+    if (!groups.every((g) => g.every((n) => known.has(n)))) return null;
+    return { met: groups.some((g) => g.every((n) => worn.has(n))), need };
+  }
+
   // ---------- รวบรวมจากอุปกรณ์ที่สวม ----------
+  let known = null;
   function collect(c) {
     const calc = c.calculator;
     const rows = [];
     if (!calc || !calc.equipItem) return rows;
+    if (!known) known = new Set(Object.values(c.items || {}).map((i) => base(i.name)));
+    const worn = new Set([...calc.equipItem.values()].filter(Boolean).map((i) => base(i.name)));
     for (const [slot, item] of calc.equipItem) {
       if (!item) continue;
       const refine = calc.mapRefine.get(slot.replace(/(Card|Enchant)\d*$/, ''));
-      parseItem(item, refine).forEach((r, i) => rows.push({ ...r, name: item.name, key: `${slot}:${item.id}:${i}` }));
+      parseItem(item, refine).forEach((r, i) => {
+        const p = r.cond && !r.note ? pair(r.cond, worn, known) : null;
+        rows.push({
+          ...r,
+          cond: p?.met ? '' : r.cond,
+          missing: p && !p.met ? p.need : '',
+          name: item.name,
+          key: `${slot}:${item.id}:${i}`,
+        });
+      });
     }
     return rows;
   }
@@ -98,21 +123,27 @@
     if (text !== undefined) n.textContent = text;
     return n;
   };
-  const label = (type, per) => `อัตราที่จะนำ ${per}% ของ Damage ทางกายภาพ มาเป็น ${type}`;
-
+  // [type, โอกาส, % ของ Damage]
   function totals() {
     const out = [];
     for (const type of ['HP', 'SP']) {
       const on = rows.filter((r) => r.type === type && isOn(r));
       const known = on.filter((r) => r.chance !== null);
-      const unknown = on.filter((r) => r.chance === null);
       if (known.length) {
-        out.push([`${Math.min(round(known.reduce((a, r) => a + r.chance, 0)), 100)}%`,
-          label(type, round(known.reduce((a, r) => a + r.per, 0)))]);
+        out.push([type, `${Math.min(round(known.reduce((a, r) => a + r.chance, 0)), 100)}%`,
+          `${round(known.reduce((a, r) => a + r.per, 0))}%`]);
       }
-      unknown.forEach((r) => out.push(['?%', label(type, r.per)]));
+      on.filter((r) => r.chance === null).forEach((r) => out.push([type, '?', `${r.per}%`]));
     }
     return out;
+  }
+
+  // ยืม span ของช่อง Status มา จะได้สีและกรอบเหมือนแถวอื่น
+  function value(root, text) {
+    const sample = root.parentElement?.querySelector('span.summary_stat_atk');
+    const span = sample ? sample.cloneNode(false) : el('span', 'font-semibold px-1');
+    span.textContent = text;
+    return span;
   }
 
   function fill(root) {
@@ -120,10 +151,15 @@
     root.hidden = !rows.length;
     if (!rows.length) return;
     const sum = totals();
-    if (!sum.length) root.append(el('div', '', 'ดูด HP/SP: มีเงื่อนไข ดูในรายการด้านล่าง'));
-    for (const [chance, text] of sum) {
-      const line = el('div', 'dr-row');
-      line.append(el('b', '', chance), el('span', '', text));
+    if (!sum.length) {
+      const need = [...new Set(rows.map((r) => r.missing).filter(Boolean))];
+      root.append(el('div', '', need.length
+        ? `ดูด HP/SP: ยังไม่ทำงาน ต้องใส่คู่กับ ${need.join(' / ')}`
+        : 'ดูด HP/SP: ยังไม่รวมยอด เปิด "ที่มา" แล้วติ๊กข้อที่เข้าเงื่อนไข'));
+    }
+    for (const [type, chance, per] of sum) {
+      const line = el('div');
+      line.append(`Drain ${type}: `, value(root, per), ' โอกาส: ', value(root, chance));
       root.append(line);
     }
     const box = el('details');
@@ -174,8 +210,6 @@
   if (typeof document === 'undefined') return;
   const style = document.createElement('style');
   style.textContent = `
-#drain-rate .dr-row{display:flex;gap:.6rem}
-#drain-rate .dr-row b{flex:none;min-width:2.8rem;text-align:right;color:#ff9138}
 #drain-rate summary{cursor:pointer;font-size:.85rem;opacity:.8}
 #drain-rate .dr-src{display:flex;gap:.4rem;align-items:flex-start;font-size:.8rem;margin-top:.2rem;text-align:left}
 #drain-rate .dr-src input{flex:none}`;
