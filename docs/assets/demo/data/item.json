@@ -31358,6 +31358,28 @@
       ]
     }
   },
+  "18878": {
+    "id": 18878,
+    "aegisName": "Palace_Guard_Cap",
+    "name": "Palace Guard Cap [1]",
+    "unidName": "Hat",
+    "resName": "근위병의모자",
+    "description": "หมวกที่สวมใส่โดยกลุ่มผู้ปกป้องผู้ซึ่งต่อสู้อย่างห้าวหารโดยไม่เกรงกลัวลูกกระสุน\nเพิ่มความต้านทานต่อการโจมตีแบบปกติ 5%\nป้องกันการโจมตีระยะไกล 5%\nเพิ่มพลังป้องกัน Neutral 1% ทุกๆ 1 การ upgrade ตั้งแต่ +6 ขึ้นไป\nเพิ่มพลังป้องกันต่อการโจมตีระยะไกล 1% ทุกๆ 1 การ upgrade ตั้งแต่ +6 ขึ้นไป\nไม่มีวันถูกทำลาย\nประเภท : ^777777Headgear^000000 ป้องกัน : ^77777715^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^777777100^000000\nLv ที่ต้องการ : ^77777750^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 15,
+    "weight": 100,
+    "requiredLevel": 50,
+    "location": "Upper",
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "18914": {
     "id": 18914,
     "aegisName": "Kid_Deviling",
@@ -45059,12 +45081,7 @@
     "usableClass": [
       "Ninja"
     ],
-    "script": {
-      "cd__Illusion - Shadow": [
-        "2",
-        "2---1"
-      ]
-    }
+    "script": {}
   },
   "24408": {
     "id": 24408,
@@ -45272,12 +45289,7 @@
     "usableClass": [
       "StarEmperor"
     ],
-    "script": {
-      "cd__Solar, Lunar, and Stellar Record": [
-        "3",
-        "2---3"
-      ]
-    }
+    "script": {}
   },
   "24414": {
     "id": 24414,
@@ -93008,15 +93020,15 @@
     "script": {
       "melee": [
         "3",
-        "EQUIP[Sessrumnir Commemoration Ring||Sessrumnir Commemoration Ring]7"
+        "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
       ],
       "range": [
         "3",
-        "EQUIP[Sessrumnir Commemoration Ring||Sessrumnir Commemoration Ring]7"
+        "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
       ],
       "m_my_element_all": [
         "3",
-        "EQUIP[Sessrumnir Commemoration Ring||Sessrumnir Commemoration Ring]7"
+        "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
       ]
     }
   },
@@ -101768,7 +101780,7 @@
       "Vulcan Arm": [
         "EQUIP[Mastersmith Stone II (Middle)]20"
       ],
-      "Knuckle Boost": [
+      "Nuckle Boost": [
         "EQUIP[Mastersmith Stone II (Lower)]20"
       ]
     }
@@ -171575,7 +171587,7 @@
     "script": {
       "hitDmg": [
         "3",
-        "EQUIP[Hit Physical Stone (Middle)&&Hit Physical Stone (Lower)]===6"
+        "EQUIP[Hit Physical Stone (Middle)]===6"
       ]
     }
   },
@@ -316137,6 +316149,29 @@
       ]
     }
   },
+  "22037": {
+    "id": 22037,
+    "aegisName": "Hero_Ungoliant_Boots",
+    "name": "Hero Ungoliant Boots [1]",
+    "unidName": "Shoes",
+    "resName": "용사운골리안트부츠",
+    "description": "บูทที่ย้อมด้วยของเหลวจากตัว Ungoliant มีผลช่วยให้จิตใจปลอดโปร่ง และมีสมาธิ\nเมื่อใช้สกิล จะเสีย SP 5%\nหากอัปเกรดถึง 8 SP จะลดลงอีก 1% ในทุกการอัปเกรด (จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777710^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 516,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 30,
+    "requiredLevel": 160,
+    "location": null,
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "15093": {
     "id": 15093,
     "aegisName": "Hero_Plate",
@@ -324586,6 +324621,30 @@
       ]
     }
   },
+  "5162": {
+    "id": 5162,
+    "aegisName": "Bone_Helm",
+    "name": "Bone Helm [1]",
+    "unidName": "Headgear",
+    "resName": "본헬름",
+    "description": "หมวกแข็งสร้างจากกระดูก ใส่ได้ยากเนื่องจากความหนักของมัน\nที่สร้าง^FFFFFF ^000000ความมั่นใจต่อความแข็งแกร่งของมัน ได้เมื่ออยู่ในสงครามที่รุนแรง\nเพิ่มความเสียหาย 15% เมื่อถูกโจมตีด้วย Shadow ธาตุ\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^77777715^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777780^000000\nLv ที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777Swordman และ Merchant Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 15,
+    "weight": 80,
+    "requiredLevel": 70,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "Swordman",
+      "Merchant"
+    ],
+    "script": {}
+  },
   "5121": {
     "id": 5121,
     "aegisName": "Zealotus_Mask",
@@ -328325,6 +328384,29 @@
       ]
     }
   },
+  "5841": {
+    "id": 5841,
+    "aegisName": "Norn's_Winged_Hat",
+    "name": "Norn's Winged Hat [1]",
+    "unidName": "Hat",
+    "resName": "무속인의모자",
+    "description": "หมวกเล็กๆ สีแดงที่ตกแต่งด้วยขนนก มันเหมือนเคยใช้สำหรับติดต่อกับวิญญาณ\nเพิ่มพลังป้องกันต่อการโจมตีแบบเวทย์ทุกธาตุ 3%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper ^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "5789": {
     "id": 5789,
     "aegisName": "Thanatos's_Mal_Mask",
@@ -328435,6 +328517,29 @@
         "1"
       ]
     }
+  },
+  "5511": {
+    "id": 5511,
+    "aegisName": "Samambaia",
+    "name": "Samambaia [1]",
+    "unidName": "Circlet",
+    "resName": "사만바이아",
+    "description": "มงกุฎดอกไม้ที่ทำจากใบของ samambaia\nเพิ่มอัตราการฟื้นฟู SP 8%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper,Middle^000000 น้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 100,
+    "requiredLevel": 30,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   },
   "5500": {
     "id": 5500,
@@ -330680,6 +330785,29 @@
       ]
     }
   },
+  "18542": {
+    "id": 18542,
+    "aegisName": "Love_Guard",
+    "name": "Love Guard [1]",
+    "unidName": "Hat",
+    "resName": "박애의수호",
+    "description": "หมวกแฟนซี ที่ถูกนำมาใช้ในเหตุการณ์สำคัญ ภายในโบสถ์ใหญ่แห่งเมือง Prontera\nผู้สวมใส่จะได้รับผลของสกิล\n[Heal]\n[Santuary]\n[Potion Pitcher]\n[High Heal]\n[Coluseo Heal]\nเพิ่มขึ้น 5 %\nเมื่อใช้สกิลดังกล่าวใส่ตัวละครผู้เล่นอื่น ผลของสกิลดังกล่าวจะเพิ่มขึ้นเพียง 2%\nหากอัพเกรดตั้งแต่ระดับ +7 ขึ้นไป, ความแรงของสกิลดังกล่าวเพิ่มขึ้นอีก 3%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777710^000000\nใช้สำหรับ : ^777777Upper-Middle^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 10,
+    "weight": 50,
+    "requiredLevel": 10,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "18540": {
     "id": 18540,
     "aegisName": "Devil_Mask",
@@ -330735,6 +330863,29 @@
         "7===3"
       ]
     }
+  },
+  "18531": {
+    "id": 18531,
+    "aegisName": "Drooping_Pemerter",
+    "name": "Drooping Pemerter [1]",
+    "unidName": "Cap",
+    "resName": "늘어진퍼머터",
+    "description": "ตุ๊กตาที่รูปร่างเหมือนกับ permeter, มันอาจจะทำให้ท่านสับสน เพราะสร้างออกมาได้เหมือนตัวจริงมาก\nเพิ่มพลังโจมตีทางกายภาพขึ้น 20% เมื่อสร้าง damage ต่อ Solider, Permeter, Freezer, Assulter, Hearter, Tutle General\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777778^000000\nใช้สำหรับ : ^777777Upper ^000000 น้ำหนัก : ^777777100^000000\nLv ที่ต้องการ : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 8,
+    "weight": 100,
+    "requiredLevel": 10,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   },
   "5916": {
     "id": 5916,
@@ -331285,6 +331436,29 @@
         "1"
       ]
     }
+  },
+  "5143": {
+    "id": 5143,
+    "aegisName": "Kabuki_Mask",
+    "name": "Kabuki Mask [1]",
+    "unidName": "Mask",
+    "resName": "가부키가면",
+    "description": "หน้ากากพื้นเมืองของประเทศตะวันออก ใส่เพื่อหลอกให้คนอื่นกลัว\nป้องกันการติดสถานะ 'Silence' เพิ่มขึ้น 30%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper, Middle, Lower^000000 น้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 100,
+    "requiredLevel": 10,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   },
   "5139": {
     "id": 5139,
@@ -332471,6 +332645,29 @@
       ]
     }
   },
+  "410013": {
+    "id": 410013,
+    "aegisName": "EXP_Advicer",
+    "name": "EXP Advicer [1]",
+    "unidName": "Ribbon",
+    "resName": "시계탑관리자의인컴",
+    "description": "คอยช่วยเหลือให้คุณได้รับประสบการณ์ดีดีที่มากกว่าแค่คำแนะนำ\nค่าประสบการณ์ที่ได้รับจากมอนสเตอร์เพิ่มขึ้น 1%\n\nสามารถใช้ EXP Advisor Remodeling Device เพื่อเพิ่มความสามารถไอเท็มชิ้นนี้ได้\nซื้อได้ที่ ^ffffff<NAVI>^4D4DFF[Cat Hand Shop Assistant]^000000<INFO>itemmall,41,50,0,100,0,0</INFO></NAVI>^000000 ด้วย Zeny หรือ Silvervine \nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Middle ^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "400412": {
     "id": 400412,
     "aegisName": "Pink_Poo_Hat",
@@ -333577,6 +333774,75 @@
         "1"
       ]
     }
+  },
+  "19093": {
+    "id": 19093,
+    "aegisName": "Geek_Glasses",
+    "name": "Geek Glasses [1]",
+    "unidName": "Glasses",
+    "resName": "스핀글래스",
+    "description": "แว่นตาที่มีลายขดเป็นวง เมื่อใส่ดูเหมือนดวงตาของคุณจะหมุนไปรอบๆ แต่ข้อดีของมันคือคุณสามารถสวมมันและเห็นทุกอย่างได้อย่างชัดเจน โดยที่ผู้อื่นไม่รู้ว่าคุณดูอะไรอยู่\nเพิ่มความต้านทานต่อ Darkness 8%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nตำแหน่ง : ^777777Middle ^000000น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 1,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "19090": {
+    "id": 19090,
+    "aegisName": "Alarm_Mask",
+    "name": "Alarm Mask [1]",
+    "unidName": "Mask",
+    "resName": "알람가면",
+    "description": "หน้ากากที่นำมาจาก Alarm ซึ่งเป็น Monster ยอดนิยมของ Clock Tower หน้ากากนี่แข็งมากเชียวล่ะ\nเพิ่มความต้านทานต่อ Darkness 25%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nตำแหน่ง : ^777777Middle ^000000น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 10,
+    "requiredLevel": 1,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
+  "19089": {
+    "id": 19089,
+    "aegisName": "Blinker",
+    "name": "Blinker [1]",
+    "unidName": "Headband",
+    "resName": "눈가리개",
+    "description": "ใช้สำหรับปิดตาสำหรับผู้ที่มีปัญหานอนไม่หลับหรือผู้ที่ไม่ต้องการเห็นอะไรที่ไม่สบายตา\nเพิ่มความต้านทานต่อ Darkness 50%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Middle ^000000น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 1,
+    "location": "Middle",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   },
   "18993": {
     "id": 18993,
@@ -339872,6 +340138,29 @@
       ]
     }
   },
+  "5808": {
+    "id": 5808,
+    "aegisName": "Dark_Bacilium",
+    "name": "Dark Bacilium [1]",
+    "unidName": "Headgear",
+    "resName": "다크바실리움",
+    "description": "มงกุฎที่เคยสวมโดย Morocc คงมีเฉพาะคนที่เอาชนะความกลัวต่อซาตาน Morocc เท่านั้นจึงจะสวมมันได้\nป้องกันสถานะ Stone, Freeze, และ Stun เพิ่มขึ้น 20%\nทุกๆ ระดับการอัพเกรดจะเพิ่มขึ้นอีก 2%\n(แต่ การอัพเกรดมีผลถึงแค่ระดับ +10)\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777775^000000\nใช้สำหรับ : ^777777Upper, Middle, Lower^000000 น้ำหนัก : ^77777725^000000\nอาชีพ : ^777777High-Class ขั้นสอง^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 25,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "5802": {
     "id": 5802,
     "aegisName": "Upgrade_Elephant_Hat",
@@ -340377,6 +340666,29 @@
         "2"
       ]
     }
+  },
+  "5429": {
+    "id": 5429,
+    "aegisName": "Bogy_Cap",
+    "name": "Bogy Cap [1]",
+    "unidName": "Hat",
+    "resName": "도깨비모자",
+    "description": "Dokebi ตัวน้อยน่ารักที่ถือป้ายสัญลักษณ์ฉลองครบรอบ 5 ปี Thai Ragnarok Online\nALL STATUS + 5 ในช่วงเวลากิจกรรม (5 ส.ค. 2551 - 28 ต.ค. 2551)\nหลังหมดช่วงเวลากิจกรรมจะเปลี่ยนเป็นเพิ่มอัตราการฝื้นฟู HP/SP 5%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   },
   "5423": {
     "id": 5423,
@@ -340930,6 +341242,29 @@
       ]
     }
   },
+  "5351": {
+    "id": 5351,
+    "aegisName": "Sunflower",
+    "name": "Sunflower [1]",
+    "unidName": "Flower",
+    "resName": "장식용해바라기",
+    "description": "ที่คาดผม ประดับด้วยดอกทานตะวัน\nเพิ่มพลังป้องกัน Monster Race Insect 10%\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "5350": {
     "id": 5350,
     "aegisName": "Pirate_Bandana",
@@ -341101,6 +341436,29 @@
       ]
     }
   },
+  "5310": {
+    "id": 5310,
+    "aegisName": "Shining_Electric_bulb_Hiarband",
+    "name": "Shining Electric bulb Hiarband [1]",
+    "unidName": "Hairband",
+    "resName": "반짝전구머리띠",
+    "description": "ที่คาดผมที่ประดับด้วยดวงไฟเล็กๆ ทำให้รู้สึกปลอดภัยเมื่ออยู่ในที่มืด\nป้องกันสถานะ Darkness 10% สามารถใช้สกิล Sight Lv.1 ได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777773^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
+  },
   "5290": {
     "id": 5290,
     "aegisName": "Drooping_Bunny",
@@ -341265,6 +341623,29 @@
         "5"
       ]
     }
+  },
+  "5243": {
+    "id": 5243,
+    "aegisName": "Chullos",
+    "name": "Chullos [1]",
+    "unidName": "Hat",
+    "resName": "귀마개모자",
+    "description": "หมวกที่ทำจากขนสัตว์หลากหลายชนิด มีที่คลุมหูเพื่อป้องกันอากาศหนาว เป็นหมวกที่นิยมในเขตอากาศหนาวจัด\nป้องกันการติดสถานะแช่แข็ง 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper, Middle^000000 น้ำหนัก : ^77777780^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 80,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   },
   "5242": {
     "id": 5242,
@@ -341739,6 +342120,29 @@
         "-5"
       ]
     }
+  },
+  "5167": {
+    "id": 5167,
+    "aegisName": "Munak_Hat",
+    "name": "Munak Hat [1]",
+    "unidName": "Hat",
+    "resName": "무낙모자",
+    "description": "หมวกทรงจีนขนาดใหญ่ที่ผีดิบ Munak สวมใส่ไว้ตลอดเวลา มียันต์แปะอยู่ที่ด้านหน้า\nเพิ่มพลังป้องกัน Monster Race Undead 10%\nไม่สามารถ Upgrade ได้\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777775^000000\nใช้สำหรับ :\n^777777Upper,Middle,Lower^000000\nน้ำหนัก : ^77777730^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 512,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 5,
+    "weight": 30,
+    "requiredLevel": null,
+    "location": "Upper",
+    "compositionPos": null,
+    "canGrade": false,
+    "usableClass": [
+      "all"
+    ],
+    "script": {}
   },
   "5163": {
     "id": 5163,
@@ -347256,237 +347660,631 @@
       ]
     }
   },
-  "4992": {
-    "id": 4992,
-    "aegisName": "HP_Absorption1_Robe",
-    "name": "HP Absorption 1 (Garment)",
-    "unidName": "HP Absorption 1 (Garment)",
-    "resName": "¹¦¾È¼®",
-    "description": "มีโอกาส 1% ที่จะนำ 1% ของ Physical Damage ที่สร้างความเสียหายต่อศัตรู มาเป็น HP ของตนเอง",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 74,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 0,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {}
-  },
-  "4993": {
-    "id": 4993,
-    "aegisName": "SP_Absorption1_Robe",
-    "name": "SP Absorption 1 (Garment)",
-    "unidName": "SP Absorption 1 (Garment)",
-    "resName": "Çª¸¥¹¦¾È¼®",
-    "description": "มีโอกาส 1% ที่จะนำ 1% ของ Physical Damage ที่สร้างความเสียหายต่อศัตรู มาเป็น SP ของตนเอง",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 74,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 0,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {}
-  },
-  "29013": {
-    "id": 29013,
-    "aegisName": "HP_Absorption3_Top",
-    "name": "HP Absorption 3 (Upper)",
-    "unidName": "HP Absorption 3 (Upper)",
-    "resName": "¹¦¾È¼®",
-    "description": "เมื่อทำการโจมตีกายภาพ มีโอกาส 1% ที่จะฟื้นฟู HP ของตนเอง 3% จากดาเมจที่ทำได้",
+  "6636": {
+    "id": 6636,
+    "aegisName": null,
+    "name": "STR Stone (Upper)",
+    "unidName": "STR Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน STR\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nSTR + 1.",
     "slots": 0,
     "itemTypeId": 6,
     "itemSubTypeId": 71,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 0,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {}
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
   },
-  "29032": {
-    "id": 29032,
-    "aegisName": "SP_Absorption1_Top",
-    "name": "SP Absorption 1 (Upper)",
-    "unidName": "SP Absorption 1 (Upper)",
-    "resName": "Çª¸¥¹¦¾È¼®",
-    "description": "เมื่อทำการโจมตีกายภาพ มีโอกาส 1% ที่จะฟื้นฟู SP ของตนเอง 1% จากดาเมจที่ทำได้",
+  "6637": {
+    "id": 6637,
+    "aegisName": null,
+    "name": "INT Stone (Upper)",
+    "unidName": "INT Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน INT\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nINT + 1.",
     "slots": 0,
     "itemTypeId": 6,
     "itemSubTypeId": 71,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 0,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {}
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
   },
-  "310662": {
-    "id": 310662,
-    "aegisName": "HP_Absorption_Robe_D",
-    "name": "HP Absorption (Dual)",
-    "unidName": "HP Absorption (Dual)",
-    "resName": "¹¦¾È¼®",
-    "description": "มีโอกาส 1% ที่จะนำ 1% ของ Physical Damage ที่สร้างความเสียหายต่อศัตรู มาเป็น HP ของตนเอง",
+  "6638": {
+    "id": 6638,
+    "aegisName": null,
+    "name": "AGI Stone (Upper)",
+    "unidName": "AGI Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน AGI\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nAGI + 1.",
     "slots": 0,
     "itemTypeId": 6,
-    "itemSubTypeId": 76,
+    "itemSubTypeId": 71,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 0,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {}
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
   },
-  "310663": {
-    "id": 310663,
-    "aegisName": "SP_Absorption_Robe_D",
-    "name": "SP Absorption (Dual)",
-    "unidName": "SP Absorption (Dual)",
-    "resName": "Çª¸¥¹¦¾È¼®",
-    "description": "มีโอกาส 1% ที่จะนำ 1% ของ Damage ทางกายภาพที่ทำต่อศัตรูมาเป็น SP ของตัวเอง",
+  "6639": {
+    "id": 6639,
+    "aegisName": null,
+    "name": "DEX Stone (Upper)",
+    "unidName": "DEX Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน DEX\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nDEX + 1.",
     "slots": 0,
     "itemTypeId": 6,
-    "itemSubTypeId": 76,
+    "itemSubTypeId": 71,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 0,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
-    "script": {}
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
   },
-  "4234": {
-    "id": 4234,
-    "aegisName": "Anolian_Card",
-    "name": "Anolian Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "มีโอกาสที่จะใช้ Level 1 Improve Concentration คู่ต่อสู้ เมื่อได้รับ Physical Damage\nถ้าผู้ใช้มี Level 10 Improve Concentration จะร่าย Level Level 10 Improve Concentration แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+  "6640": {
+    "id": 6640,
+    "aegisName": null,
+    "name": "VIT Stone (Upper)",
+    "unidName": "VIT Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน VIT\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nVIT + 1.",
     "slots": 0,
     "itemTypeId": 6,
-    "itemSubTypeId": 0,
+    "itemSubTypeId": 71,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 1,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
-    "compositionPos": 16,
-    "script": {}
+    "compositionPos": 65535,
+    "script": {
+      "vit": [
+        "1"
+      ]
+    }
   },
-  "4299": {
-    "id": 4299,
-    "aegisName": "Clock_Card",
-    "name": "Clock Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "มีโอกาสที่จะร่าย Level 3 Guard ใส่ผู้ใช้ เมื่อได้รับ Physical Damage\nถ้าผู้ใช้มี Level 10 Guard จะร่าย Level 10 Guard แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+  "6641": {
+    "id": 6641,
+    "aegisName": null,
+    "name": "LUK Stone (Upper)",
+    "unidName": "LUK Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน LUK\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nLUK + 1.",
     "slots": 0,
     "itemTypeId": 6,
-    "itemSubTypeId": 0,
+    "itemSubTypeId": 71,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 1,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
-    "compositionPos": 16,
-    "script": {}
+    "compositionPos": 65535,
+    "script": {
+      "luk": [
+        "1"
+      ]
+    }
   },
-  "4313": {
-    "id": 4313,
-    "aegisName": "Punk_Card",
-    "name": "Punk Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "เพิ่มโอกาสที่จะร่าย Level 1 Quagmire รอบตัวผู้ใช้ เมื่อได้รับ Physical Damage\nถ้าผู้ใช้มี Skill Level 5 Quagmire, จะร่าย Level 5 Quagmire แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+  "6945": {
+    "id": 6945,
+    "aegisName": null,
+    "name": "STR Stone (Middle)",
+    "unidName": "STR Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน STR\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nSTR + 1.",
     "slots": 0,
     "itemTypeId": 6,
-    "itemSubTypeId": 0,
+    "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 1,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
-    "compositionPos": 4,
-    "script": {}
+    "compositionPos": 65535,
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
   },
-  "4311": {
-    "id": 4311,
-    "aegisName": "Permeter_Card",
-    "name": "Permeter Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "ลดพลังโจมตี 15 % จากการโจมตี Dark ธาตุ\nลดพลังโจมตี 15 % จากการโจมตี Undead ธาตุ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+  "6946": {
+    "id": 6946,
+    "aegisName": null,
+    "name": "INT Stone (Middle)",
+    "unidName": "INT Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน INT\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nINT + 1.",
     "slots": 0,
     "itemTypeId": 6,
-    "itemSubTypeId": 0,
+    "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 1,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
-    "compositionPos": 769,
-    "script": {}
+    "compositionPos": 65535,
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
   },
-  "4206": {
-    "id": 4206,
-    "aegisName": "Myst_Case_Card",
-    "name": "Myst Case Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "ทำให้มีโอกาสได้รับ Item 'Gift Box' เมื่อสามารถกำจัด Monster ได้\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+  "6947": {
+    "id": 6947,
+    "aegisName": null,
+    "name": "AGI Stone (Middle)",
+    "unidName": "AGI Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน AGI\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nAGI + 1.",
     "slots": 0,
     "itemTypeId": 6,
-    "itemSubTypeId": 0,
+    "itemSubTypeId": 72,
     "itemLevel": null,
     "attack": null,
     "defense": null,
-    "weight": 1,
+    "weight": 10,
     "requiredLevel": null,
     "location": null,
-    "compositionPos": 769,
-    "script": {}
+    "compositionPos": 65535,
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
   },
-  "1558": {
-    "id": 1558,
-    "aegisName": "Girls_Diary_1",
-    "name": "Girl's Diary [1]",
-    "unidName": "Book",
-    "resName": "소녀의일기장",
-    "description": "ไดอารี่ของเด็กสาว ดูเหมือนจะเขียนถึงชีวิตประจำวัน แต่เขียนด้วยตัวหนังสือที่อ่านไม่ออก\nเพิ่ม Damage ต่อมอนสเตอร์ Bongun 150%\nประเภท : ^777777Book^000000      พลังโจมตี : ^77777760^000000\nน้ำหนัก : ^77777730^000000\nเลเวลของอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^77777740^000000\nอาชีพที่ใส่ได้ : ^777777Priest/Sage/Star Gladiator^000000",
-    "slots": 1,
-    "itemTypeId": 1,
-    "itemSubTypeId": 271,
-    "itemLevel": 4,
-    "attack": 60,
+  "6948": {
+    "id": 6948,
+    "aegisName": null,
+    "name": "DEX Stone (Middle)",
+    "unidName": "DEX Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน DEX\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nDEX + 1.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 72,
+    "itemLevel": null,
+    "attack": null,
     "defense": null,
-    "weight": 30,
-    "requiredLevel": 40,
+    "weight": 10,
+    "requiredLevel": null,
     "location": null,
-    "compositionPos": null,
-    "usableClass": [
-      "Priest",
-      "Sage",
-      "StarGladiator"
-    ],
-    "script": {}
+    "compositionPos": 65535,
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "6949": {
+    "id": 6949,
+    "aegisName": null,
+    "name": "VIT Stone (Middle)",
+    "unidName": "VIT Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน VIT\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nVIT + 1.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 72,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "vit": [
+        "1"
+      ]
+    }
+  },
+  "6950": {
+    "id": 6950,
+    "aegisName": null,
+    "name": "LUK Stone (Middle)",
+    "unidName": "LUK Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หิน LUK\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nLUK + 1.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 72,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "luk": [
+        "1"
+      ]
+    }
+  },
+  "6644": {
+    "id": 6644,
+    "aegisName": null,
+    "name": "HIT Stone (Lower)",
+    "unidName": "HIT Stone (Lower)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินเพิ่ม HIT ให้ดีขึ้น\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Lower\nHIT + 1.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 73,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "hit": [
+        "1"
+      ]
+    }
+  },
+  "6645": {
+    "id": 6645,
+    "aegisName": null,
+    "name": "FLEE Stone (Lower)",
+    "unidName": "FLEE Stone (Lower)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินเพิ่ม FLEE ให้ดีขึ้น\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Lower\nFLEE + 1.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 73,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "flee": [
+        "1"
+      ]
+    }
+  },
+  "6716": {
+    "id": 6716,
+    "aegisName": null,
+    "name": "CRI Stone (Upper)",
+    "unidName": "CRI Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "Stone สำหรับเพิ่มโอกาสในการตี Critical\nจะเพิ่มค่าความสามารถด้านล่างนี้ ที่ Slot ของ Upper Costume\nCRI + 1.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 71,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "cri": [
+        "1"
+      ]
+    }
+  },
+  "6717": {
+    "id": 6717,
+    "aegisName": null,
+    "name": "MaxHP Stone (Middle)",
+    "unidName": "MaxHP Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "Stone เพิ่มค่า MaxHP\nจะเพิ่มค่าความสามารถด้านล่างนี้ ที่ Slot ของ Middle Costume\nMaxHP + 50.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 72,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "hp": [
+        "50"
+      ]
+    }
+  },
+  "6718": {
+    "id": 6718,
+    "aegisName": null,
+    "name": "MaxSP Stone (Lower)",
+    "unidName": "MaxSP Stone (Lower)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "Stone เพิ่มค่า Max SP\nจะเพิ่มค่าความสามารถด้านล่างนี้ ที่ Slot ของ Lower Costume\nMaxSP + 10.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 73,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "sp": [
+        "10"
+      ]
+    }
+  },
+  "6743": {
+    "id": 6743,
+    "aegisName": null,
+    "name": "HP Stone (Middle)",
+    "unidName": "HP Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินเพิ่ม HP\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nMaxHP + 1%",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 72,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "hpPercent": [
+        "1"
+      ]
+    }
+  },
+  "6744": {
+    "id": 6744,
+    "aegisName": null,
+    "name": "SP Stone (Middle)",
+    "unidName": "SP Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินเพิ่ม SP\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Middle\nMaxSP + 1%",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 72,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "spPercent": [
+        "1"
+      ]
+    }
+  },
+  "6951": {
+    "id": 6951,
+    "aegisName": null,
+    "name": "HP Stone (Lower)",
+    "unidName": "HP Stone (Lower)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินเพิ่ม HP\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Lower\nMaxHP + 1%",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 73,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "hpPercent": [
+        "1"
+      ]
+    }
+  },
+  "6790": {
+    "id": 6790,
+    "aegisName": null,
+    "name": "Large Stone (Upper)",
+    "unidName": "Large Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินได้เปรียบพวกศัตรูขนาดใหญ่\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nเพิ่ม Damage ที่สร้างต่อศัตรูขนาดใหญ่ 1%",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 71,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "p_size_l": [
+        "1"
+      ]
+    }
+  },
+  "6791": {
+    "id": 6791,
+    "aegisName": null,
+    "name": "Medium Stone (Upper)",
+    "unidName": "Medium Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินได้เปรียบพวกศัตรูขนาดกลาง\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nเพิ่ม Damage ที่สร้างต่อศัตรูขนาดกลาง 1%",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 71,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "p_size_m": [
+        "1"
+      ]
+    }
+  },
+  "6792": {
+    "id": 6792,
+    "aegisName": null,
+    "name": "Small Stone (Upper)",
+    "unidName": "Small Stone (Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินได้เปรียบพวกศัตรูขนาดเล็ก\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Upper\nเพิ่ม Damage ที่สร้างต่อศัตรูขนาดเล็ก 1%",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 71,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "p_size_s": [
+        "1"
+      ]
+    }
+  },
+  "6908": {
+    "id": 6908,
+    "aegisName": null,
+    "name": "ASPD Stone(Garment)",
+    "unidName": "ASPD Stone(Garment)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินเพิ่ม ASPD\nได้รับค่าความสามารถตามด้านล่างนี้ ตรงช่องของ Costume ส่วน Garment\nASPD + 1.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 74,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "aspd": [
+        "1"
+      ]
+    }
+  },
+  "25068": {
+    "id": 25068,
+    "aegisName": null,
+    "name": "ASPD Stone(Upper)",
+    "unidName": "ASPD Stone(Upper)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "Stone เพิ่ม ASPD\nติดตั้งความสามารถด้านล่างนี้ที่ Slot ของ Costume Upper\nASPD + 1",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 71,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "aspd": [
+        "1"
+      ]
+    }
+  },
+  "25001": {
+    "id": 25001,
+    "aegisName": null,
+    "name": "DEF Stone (Middle)",
+    "unidName": "DEF Stone (Middle)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินที่เพิ่มพลังป้องกันสูง\nได้ค่าความสามารถด้านล้างนี้ที่ Slot ของ Costume Middle\nDEF + 20.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 72,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "def": [
+        "20"
+      ]
+    }
+  },
+  "25014": {
+    "id": 25014,
+    "aegisName": null,
+    "name": "MDEF Stone (Lower)",
+    "unidName": "MDEF Stone (Lower)",
+    "resName": "¿µÈ¥ÀÇÁ¶°¢",
+    "description": "หินที่เพิ่มพลังป้องกันทางเวทย์สูง\nได้ค่าความสามารถด้านล้างนี้ที่ Slot ของ Costume Lower\nMDEF + 4.\nDEF Stone(Middle) เมื่อใส่ด้วยกัน, จะเพิ่มค่าความสามารถด้านล่างนี้\nHIT + 5, FLEE + 5.",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 73,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 65535,
+    "script": {
+      "mdef": [
+        "4"
+      ],
+      "hit": [
+        "EQUIP[DEF Stone (Middle)]===5"
+      ],
+      "flee": [
+        "EQUIP[DEF Stone (Middle)]===5"
+      ]
+    }
   }
 }
