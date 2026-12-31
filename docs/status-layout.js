@@ -77,7 +77,7 @@
 
   const style = document.createElement('style');
   style.textContent = `
-.st-char .st-title{font-size:.72rem;font-weight:700;letter-spacing:.04em;opacity:.65;border-bottom:1px solid rgba(255,255,255,.18);margin:0 0 .3rem;padding:0;text-align:left;width:100%;flex:0 0 100%}
+.st-char .st-title{font-size:.72rem;font-weight:700;letter-spacing:.04em;color:var(--primary-color,#81c784);border-bottom:1px solid color-mix(in srgb,var(--primary-color,#81c784) 45%,transparent);margin:0 0 .3rem;padding:0;text-align:left;width:100%;flex:0 0 100%}
 .st-char .p-inputgroup{min-height:2.3rem}
 .st-char .p-inputtext, .st-char .p-inputgroup-addon, .st-char .p-dropdown, .st-char .p-button{border-radius:8px!important}
 .st-char .p-inputgroup-addon{font-weight:700;background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.14)!important;margin-right:.25rem;justify-content:center}
@@ -93,7 +93,7 @@
 .damage_table td[class*="battle_row_"]{background:transparent!important;text-align:right;font-variant-numeric:tabular-nums}
 .damage_table th:not(:first-child){text-align:right}
 .damage_table th:not(:first-child) *{justify-content:flex-end}
-.damage_table td.battle_row_skillDmg, .damage_table td[class*="battle_row_skillM"]{color:#7ee0a0;font-weight:700}
+.damage_table td.battle_row_skillDmg, .damage_table td[class*="battle_row_skillM"]{color:var(--primary-color,#81c784);font-weight:700}
 .damage_table tbody tr:hover td:not([class*="property_"]){background:rgba(255,255,255,.07)!important}
 
 /* หัวแผง Skills / Consumables และกลุ่มข้างใน */
@@ -107,14 +107,14 @@
 .select_skill .p-selectbutton .p-button{justify-content:center;background:rgba(0,0,0,.18)!important;border-color:rgba(255,255,255,.12)!important}
 .select_skill .p-selectbutton .p-button:last-child{border-radius:0 8px 8px 0}
 .select_skill .p-selectbutton .p-button.p-highlight[aria-label="No"]{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.12)!important;color:#aab4c2!important}
-.select_skill .p-selectbutton .p-button.p-highlight[aria-label="Yes"]{background:rgba(126,224,160,.22)!important;border-color:#7ee0a0!important;color:#7ee0a0!important}
+.select_skill .p-selectbutton .p-button.p-highlight[aria-label="Yes"]{background:color-mix(in srgb,var(--primary-color,#81c784) 22%,transparent)!important;border-color:var(--primary-color,#81c784)!important;color:var(--primary-color,#81c784)!important}
 html .select_skill .p-inputgroup:has(>p-selectbutton .p-selectbutton:empty)>.p-inputgroup-addon{background:transparent!important;color:var(--primary-color,#81c784)!important;
   border:0!important;border-bottom:1px solid var(--primary-color,#81c784)!important;border-radius:0}
 
 /* Consumables: กรอบมนและไฮไลต์ตัวที่เลือก */
 .consumable .p-listbox{background:transparent;border:1px solid rgba(255,255,255,.12);border-radius:8px;margin:0 .2rem .35rem}
 .consumable .p-listbox .p-listbox-item{border-radius:6px;margin:1px 3px;padding:.35rem .5rem;border:1px solid transparent}
-.consumable .p-listbox .p-listbox-item.p-highlight{background:rgba(126,224,160,.18)!important;border-color:#7ee0a0;color:#7ee0a0!important}
+.consumable .p-listbox .p-listbox-item.p-highlight{background:color-mix(in srgb,var(--primary-color,#81c784) 18%,transparent)!important;border-color:var(--primary-color,#81c784);color:var(--primary-color,#81c784)!important}
 .consumable .p-accordion-content > button{box-sizing:border-box;width:calc(100% - .4rem)!important;margin:0 .2rem .5rem!important}
 .select_skill .p-selectbutton .p-button{flex:1 1 0;padding-left:.4rem;padding-right:.4rem}
 .select_skill .p-inputgroup{flex-wrap:nowrap}
@@ -123,7 +123,7 @@ html .select_skill .p-inputgroup:has(>p-selectbutton .p-selectbutton:empty)>.p-i
 .select_skill .p-inputgroup > p-dropdown .p-dropdown{width:100%}
 .select_skill .p-selectbutton .p-button{border-radius:0!important}
 .select_skill .p-selectbutton .p-button:last-child{border-radius:0 8px 8px 0!important}
-.st-col .st-head{font-size:.72rem;font-weight:700;letter-spacing:.04em;opacity:.65;border-bottom:1px solid rgba(255,255,255,.18);margin:.3rem 0 .1rem;padding:0;text-align:left}
+.st-col .st-head{font-size:.72rem;font-weight:700;letter-spacing:.04em;color:var(--primary-color,#81c784);border-bottom:1px solid color-mix(in srgb,var(--primary-color,#81c784) 45%,transparent);margin:.3rem 0 .1rem;padding:0;text-align:left}
 .st-col .hp-sp-section{border:0!important;margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important}
 .st-col *:not(button):not(input){background-color:transparent!important}`;
   document.head.append(style);

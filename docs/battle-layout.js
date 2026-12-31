@@ -89,15 +89,15 @@
 ${D} *:not(button):not(input), ${M} *:not(button){background-color:transparent!important}
 ${D} .divider{display:none}
 ${D} .bt-moved{display:none!important}
-${D} .bt-head{font-size:.75rem;font-weight:700;letter-spacing:.04em;opacity:.65;border-bottom:1px solid rgba(255,255,255,.18);margin:.45rem 0 .15rem;padding:0;text-align:left}
+${D} .bt-head{font-size:.75rem;font-weight:700;letter-spacing:.04em;color:var(--primary-color,#81c784);border-bottom:1px solid color-mix(in srgb,var(--primary-color,#81c784) 45%,transparent);margin:.45rem 0 .15rem;padding:0;text-align:left}
 ${D} .bt-head[hidden]{display:none}
 ${D} .bt-big{display:flex;flex-wrap:wrap;gap:.4rem;padding:.2rem 0}
 ${D} .bt-big:empty{display:none}
 ${D} .bt-card{flex:1 1 6rem;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:.3rem .5rem;text-align:center;min-width:0}
 ${D} .bt-card small{display:block;font-size:.72rem;opacity:.7}
 ${D} .bt-card b{display:block;font-size:1.1rem;overflow-wrap:anywhere}
-${D} .bt-dmg{flex-basis:100%;border-color:rgba(126,224,160,.45)}
-${D} .bt-dmg b{font-size:2rem;line-height:1.2;color:#7ee0a0}
+${D} .bt-dmg{flex-basis:100%;border-color:color-mix(in srgb,var(--primary-color,#81c784) 45%,transparent)}
+${D} .bt-dmg b{font-size:2rem;line-height:1.2;color:var(--primary-color,#81c784)}
 ${D} .bt-dps b{color:#ffd666}
 ${D} .bt-rate b{color:#ff9f43}
 
