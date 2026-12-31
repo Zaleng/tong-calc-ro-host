@@ -52,31 +52,12 @@
     head.append(trait);
   }
 
-  // อ่านสีธาตุของแต่ละ class ครั้งเดียว แล้วใช้เป็นจุดหน้าชื่อมอนสเตอร์
-  const colors = new Map();
-  function elementDots() {
-    for (const td of document.querySelectorAll('.damage_table td[class*="property_"]')) {
-      const cls = [...td.classList].find((c) => c.startsWith('property_'));
-      if (!colors.has(cls)) {
-        const probe = document.createElement('span');
-        probe.className = cls;
-        td.closest('app-ro-calculator').querySelector('.damage_table').append(probe);
-        // span ลูกใหม่ไม่มี attribute ของ Angular จึงยืมจากช่องจริง
-        for (const a of td.attributes) if (a.name.startsWith('_ng')) probe.setAttribute(a.name, '');
-        colors.set(cls, getComputedStyle(probe).backgroundColor);
-        probe.remove();
-      }
-      if (td.style.getPropertyValue('--el') !== colors.get(cls)) td.style.setProperty('--el', colors.get(cls));
-    }
-  }
-
   function apply() {
     const first = {
       left: find(document, 'Alt+Q Atk'),
       right: find(document, 'Alt+Q Matk'),
     };
     if (!first.left || !first.right) return;
-    elementDots();
     leftSide();
     hpHead();
     for (const [start, title, side] of GROUPS) {
@@ -109,14 +90,11 @@
 .st-char .p-button-warning{color:#ffc36b!important}
 .st-char .p-splitbutton .p-button{color:#c8b0ff!important}
 .st-char .p-splitbutton .p-splitbutton-defaultbutton{margin-right:0}
-/* ตารางมอนสเตอร์: สีธาตุเป็นจุดหน้าชื่อ แทนการระบายทั้งช่อง */
-.damage_table td[class*="property_"]{background:transparent!important;color:var(--text-color,#e6edf3)!important}
-.damage_table td[class*="property_"]::before{content:'';display:inline-block;width:.6rem;height:.6rem;margin-right:.45rem;border-radius:50%;background:var(--el,transparent);border:1px solid rgba(255,255,255,.45)}
 .damage_table td[class*="battle_row_"]{background:transparent!important;text-align:right;font-variant-numeric:tabular-nums}
 .damage_table th:not(:first-child){text-align:right}
 .damage_table th:not(:first-child) *{justify-content:flex-end}
 .damage_table td.battle_row_skillDmg, .damage_table td[class*="battle_row_skillM"]{color:#7ee0a0;font-weight:700}
-.damage_table tbody tr:hover td{background:rgba(255,255,255,.07)!important}
+.damage_table tbody tr:hover td:not([class*="property_"]){background:rgba(255,255,255,.07)!important}
 
 /* หัวแผง Skills / Consumables และกลุ่มข้างใน */
 .consumable .p-accordion-content, .select_skill .p-accordion-content{padding:.5rem!important}
