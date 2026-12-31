@@ -8609,25 +8609,6 @@
       ]
     }
   },
-  "4212": {
-    "id": 4212,
-    "aegisName": "Bongun_Card",
-    "name": "Bongun Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "มีโอกาสที่จะร่าย Level 1 Bash ใส่คู่ต่อสู้ เมื่อโจมตีด้วย Physical Damage\nSkill นี้จะผลัก ศัตรูออกไป 5 Cell\nโดน Munak โจมตีแรงขึ้น 100%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 136,
-    "script": {}
-  },
   "4214": {
     "id": 4214,
     "aegisName": "Bloody_Murderer_Card",
@@ -21743,28 +21724,6 @@
       ]
     }
   },
-  "5364": {
-    "id": 5364,
-    "aegisName": "Dark_Snake_Lord_Hat",
-    "name": "Dark Snake Lordl Hat [1]",
-    "unidName": "Hat",
-    "resName": "",
-    "description": "หมวกที่ Dark Snake Lord สวมใส่ ให้ความรู้สึกเหมือนจักรพรรดิ์เมื่อสวมหมวกนี้\nเมื่อเอาชนะมอนสเตอร์มีโอกาสที่จะดรอป 'Siege Supply Box'\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^777777150^000000\nอาชีพที่สวมใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 4,
-    "weight": 50,
-    "requiredLevel": 150,
-    "location": "Upper",
-    "compositionPos": null,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "5389": {
     "id": 5389,
     "aegisName": "Angel_Spirit",
@@ -34332,28 +34291,6 @@
         "REFINE[11]ACTIVE_SKILL[Esma]30"
       ]
     }
-  },
-  "19404": {
-    "id": 19404,
-    "aegisName": "Biting_Off_Rideword",
-    "name": "Biting Rideword [1]",
-    "unidName": "Hat",
-    "resName": "라이드워드",
-    "description": "^ff0000ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nไอเท็มที่ทำเลียนแบบ Rideword Hat สุดฮิต แต่เพราะความสามารถที่เหนือชั้นกว่า Rideword Hat กว่ามาก จึงทำให้เหล่านักผจญภัยทั้งหลายอยากได้มาครอบครอง!\n^ffffff_^000000\nเมื่อสวมใส่จะเสีย 10 HP ทุก 5 วินาที\nเมื่อโจมตีทางกายภาพ, จะมีโอกาส 4% ที่จะได้รับ 2% ของ Damage ในการโจมตีศัตรูมาฟื้นฟู HP  \nเมื่อโจมตีทางกายภาพ, จะมีโอกาส 4% ที่จะได้รับ 2% ของ Damage ในการโจมตีศัตรูมาฟื้นฟู SP  \nเมื่อโจมตีทางเวท, จะมีโอกาส 4% ที่จะฟื้นฟู 300 HP ทุกๆ 1วินาที 4 ครั้ง  \nเมื่อโจมตีทางเวท, จะมีโอกาส 4% ที่จะฟื้นฟู 70 SP ทุกๆ 1วินาที 4 ครั้ง  \nประเภท : ^777777Helm^000000 พลังป้องกัน : ^7777773^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 3,
-    "weight": 0,
-    "requiredLevel": 99,
-    "location": "Upper",
-    "compositionPos": null,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "19428": {
     "id": 19428,
@@ -76122,25 +76059,6 @@
       ]
     }
   },
-  "29331": {
-    "id": 29331,
-    "aegisName": "Racing_E_Sorcer1",
-    "name": "Racing (Sorcerer) Lv1",
-    "unidName": "Racing (Sorcerer) Lv1",
-    "resName": "얼어붙은피부조각",
-    "description": "^800080เอฟเฟกต์จะใช้ได้ก็ต่อเมื่อถูกเสริมพลังให้กับ Racing Cap(Sorcerer)^000000\nเมื่อโจมตีทางกายภาพระยะใกล้, มีโอกาสเล็กน้อยที่จะ Auto Spell [Frost Nova] Lv.1",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": null,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": null,
-    "script": {}
-  },
   "29332": {
     "id": 29332,
     "aegisName": "Racing_E_Sorcer2",
@@ -85533,46 +85451,6 @@
         "7===5"
       ]
     }
-  },
-  "300099": {
-    "id": 300099,
-    "aegisName": "Silva_Papilia_Card",
-    "name": "Silva Papilia Card",
-    "unidName": "Silva Papilia Card",
-    "resName": "이름없는카드",
-    "description": "ลด Damage ที่ได้รับจากศัตรูทั่วไป 20%\nเพิ่มปริมาณ Heal ที่ได้รับ 15%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 32,
-    "cardPrefix": "of Minor Guard",
-    "script": {}
-  },
-  "300100": {
-    "id": 300100,
-    "aegisName": "Gran_Papilia_Card",
-    "name": "Gran Papilia Card",
-    "unidName": "Gran Papilia Card",
-    "resName": "이름없는카드",
-    "description": "ลด Damage ที่ได้รับจากศัตรูประเภท Boss 25%\nเพิ่มปริมาณ Heal ที่ได้รับ 30%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 32,
-    "cardPrefix": "of Major Guard",
-    "script": {}
   },
   "300101": {
     "id": 300101,
@@ -113514,27 +113392,6 @@
         "11===45"
       ]
     }
-  },
-  "310849": {
-    "id": 310849,
-    "aegisName": "Summer_Cool_Lv3",
-    "flavorText": null,
-    "name": "Summer Breeze Lv.3",
-    "unidName": null,
-    "resName": "수자리스크롤",
-    "unidResName": null,
-    "description": "เพิ่ม Damage ทางเวทมนตร์ทุกธาตุ 15%\n^ffffff_^000000\n^ff0000(ความสามารถของ Enchant Option จะถูกลบออกหลังจากกิจกรรมสิ้นสุดลง)^000000\n^ffffff_^000000",
-    "slots": 0,
-    "itemTypeId": 11,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 0,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 65535,
-    "script": {}
   },
   "310851": {
     "id": 310851,
@@ -317756,7 +317613,11 @@
     "usableClass": [
       "Mechanic"
     ],
-    "script": {}
+    "script": {
+      "Arm Cannon": [
+        "EQUIP[Upgrade Part - Engine&&Upgrade Part - Booster&&Upgrade Part - Gun Barrel]50"
+      ]
+    }
   },
   "2007": {
     "id": 2007,
@@ -320292,7 +320153,14 @@
     "usableClass": [
       "all"
     ],
-    "script": {}
+    "script": {
+      "hp": [
+        "USED[Mage||Archer||Acolyte]level:1---5"
+      ],
+      "sp": [
+        "USED[Swordman||Merchant||Thief]jobLevel:1---2"
+      ]
+    }
   },
   "28745": {
     "id": 28745,
@@ -322983,29 +322851,6 @@
       ]
     }
   },
-  "18941": {
-    "id": 18941,
-    "aegisName": "Hunting_Cap_of_Gust",
-    "name": "Hunting Cap of Gust [1]",
-    "unidName": "Hat",
-    "resName": "돌풍의헌팅캡",
-    "description": "หมวกนักล่าที่ผนึกพลังของเทพศักดิ์สิทธิ์แห่งวายุ\nไม่สามารถทำลายได้\nลดความทนทานต่อพลังโจมตีธาตุ Earth 10%\nเพิ่มความทนทานต่อพลังโจมตีธาตุ Wind 10%\nเมื่อถูกโจมตีทางกายภาพ/เวท มีโอกาสที่ศัตรูจะติดสถานะ Fear\nเมื่อสวมใส่ร่วมกับ Shining Trapezohedron, ลด Damage ทางกายภาพระยะไกล 5%\nลด Damage ทางเวท 5%\nเมื่อถูกโจมตีทางกายภาพ/เวท มีโอกาส SP -30\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nตำแหน่ง : ^777777Upper ^000000น้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^77777790^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 0,
-    "requiredLevel": 90,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "18940": {
     "id": 18940,
     "aegisName": "Alive_Ten_Gallon_Hat_Of_Flame",
@@ -323795,29 +323640,6 @@
       ]
     }
   },
-  "19114": {
-    "id": 19114,
-    "aegisName": "Sting_Silk_Ribbon",
-    "name": "Sting Silk Ribbon [1]",
-    "unidName": "Ribbon",
-    "resName": "스팅실크리본",
-    "description": "ริบบิ้นคุณภาพดีทำจากผ้าไหมนุ่ม สวมใส่แล้วรู้สึกมีชีวิตชีวา\nเพิ่มความต้านทานต่อธาตุ Earth 20%\n―――――――――――――\nเมื่ออัพเกรดตั้งแต่ 5 ขึ้นไป\nลด Damage ที่ได้รับจากมอนสเตอร์ขนาดเล็ก, กลาง, ใหญ่ 2%\n―――――――――――――\nเมื่ออัพเกรดตั้งแต่ 7 ขึ้นไป\nลด Damage ที่ได้รับจากมอนสเตอร์ขนาดเล็ก, กลาง, ใหญ่ ลงอีก 3%\n―――――――――――――\nเมื่อสวมใส่ร่วมกับ Scarlet Rose\nลด Damage ที่ได้รับจากมอนสเตอร์ขนาดเล็ก, กลาง, ใหญ่ 5%\n―――――――――――――\nเมื่อใช้กับ Sting Card\nลด Damage ที่ได้รับจากมอนสเตอร์ขนาดเล็ก, กลาง, ใหญ่ 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777715^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 15,
-    "weight": 30,
-    "requiredLevel": 70,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "18891": {
     "id": 18891,
     "aegisName": "Husky_Hat",
@@ -323935,30 +323757,6 @@
         "1"
       ]
     }
-  },
-  "18768": {
-    "id": 18768,
-    "aegisName": "Enhanced_Bone_Helm",
-    "name": "Enhanced Bone Helm [1]",
-    "unidName": "Headgear",
-    "resName": "본헬름",
-    "description": "หมวกสุดแกร่งที่ทำมาจากกระดูก มันหนักมาก แต่การป้องกันดีเยี่ยม\nได้รับความเสียหายจากธาตุความมืดเพิ่มขึ้น 15%\nเพิ่มพลังป้องกันประเภทไร้ธาตุ 2%\nเมื่ออัพเกรดถึง +7 เพิ่มพลังป้องกันประเภทไร้ธาตุ 2%\nเมื่ออัพเกรดถึง +9 เพิ่มพลังป้องกันประเภทไร้ธาตุ 2%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777715^000000\nตำแหน่ง : ^777777Upper^000000 น้ำหนัก : ^77777780^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพที่ใส่ได้ : ^777777Swordman Cls/Merchant Cls^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 15,
-    "weight": 80,
-    "requiredLevel": 70,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "Swordman",
-      "Merchant"
-    ],
-    "script": {}
   },
   "18631": {
     "id": 18631,
@@ -324786,31 +324584,6 @@
         "2"
       ]
     }
-  },
-  "5363": {
-    "id": 5363,
-    "aegisName": "Helm_Of_Abyss",
-    "name": "Helm Of Abyss [1]",
-    "unidName": "Headgear",
-    "resName": "심연의투구",
-    "description": "หมวกของ Knight of Abyss ทนรับการโจมตีหนักได้ดี แต่ทนรับการโจมตีเบาๆ ไม่ดี\nความเสียหายจากประเภทบอสลดลง 10%\nความเสียหายจากมอนสเตอร์ปกติเพิ่มขึ้น 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777779^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^777777100^000000\nRequired Level : ^77777770^000000\nอาชีพ : ^777777Swordman / Merchant / Thief Cls^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 9,
-    "weight": 100,
-    "requiredLevel": 70,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "Swordman",
-      "Merchant",
-      "Thief"
-    ],
-    "script": {}
   },
   "5358": {
     "id": 5358,
@@ -325920,29 +325693,6 @@
       ]
     }
   },
-  "5343": {
-    "id": 5343,
-    "aegisName": "Telling_Doll_Hat",
-    "name": "Telling Doll Hat [1]",
-    "unidName": "Cap",
-    "resName": "테일링인형모자",
-    "description": "สุดยอดไอเทม! หมวกตุ๊กตา Kafra Telling! เธอเป็นตัวอย่างของผู้หญิงที่ขยันและทำงานเก่ง ดังนั้นเธอจึงเป็นที่ชื่นชอบมากที่สุดของผู้ใช้บริการในกลุ่ม Kafra\nลดค่าความเสียหายจากกึ่งมนุษย์ 5%\nเพิ่มความสามารถในการฟื้นฟู HP10% เมื่อใช้ White Potion หรือ White Slim Potion\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 1,
-    "weight": 50,
-    "requiredLevel": 60,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "5342": {
     "id": 5342,
     "aegisName": "Sorin_Doll_Hat",
@@ -325969,52 +325719,6 @@
         "50"
       ]
     }
-  },
-  "5341": {
-    "id": 5341,
-    "aegisName": "Glaris_Doll_Hat",
-    "name": "Glaris Doll Hat [1]",
-    "unidName": "Cap",
-    "resName": "글라리스인형모자",
-    "description": "สุดยอดไอเทม! หมวกตุ๊กตา Kafra Glaris! ด้วยรูปลักษณ์ที่ดูมีอายุ ทำให้ผู้ที่ใช้บริการกับเธอส่วนใหญ่มักเรียกเธอว่าคุณครู\nลดค่าความเสียหายจากกึ่งมนุษย์ 5%\nฟื้น HP 50 เมื่อกำจัดมอนสเตอร์ด้วยเวทมนตร์\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 1,
-    "weight": 50,
-    "requiredLevel": 60,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "5340": {
-    "id": 5340,
-    "aegisName": "Defolty_Doll_Hat",
-    "name": "Defolty Doll Hat [1]",
-    "unidName": "Cap",
-    "resName": "디포르테인형모자",
-    "description": "สุดยอดไอเทม! หมวกตุ๊กตา Kafra Defolty! ผู้คนมากมายมาใช้บริการ Kafra storage มากกว่า 20 ครั้งต่อวันก็เพราะรอยยิ้มของเธอ\nลดค่าความเสียหายจากกึ่งมนุษย์ 5%\nมีโอกาสร่ายสกิล Angelus Lv 10 เมื่อถูกโจมตีแบบประชิด\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777771^000000\nใช้สำหรับ : ^777777Upper^000000\nน้ำหนัก : ^77777750^000000\nLv ที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 1,
-    "weight": 50,
-    "requiredLevel": 60,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "5174": {
     "id": 5174,
@@ -327402,29 +327106,6 @@
       ]
     }
   },
-  "5790": {
-    "id": 5790,
-    "aegisName": "Holy_Mom_Love",
-    "name": "Holy Mom Love [1]",
-    "unidName": "Cap",
-    "resName": "트라이앵글룬캡",
-    "description": "หมวกที่เต็มเปี่ยมไปด้วยความรัก มันจะคอยปกป้อง และ อวยพรแก่คุณ อยู่เสมอๆ\nDamage ที่ได้รับจาก Demi-Human monsters และ Undead Monsters เพิ่มขึ้น 5%\nเมื่อโจมตีทางกายภาพ, มีโอกาสเล็กน้อยที่จะร่ายสกิล [Blessing Lv1] ใส่คู่ต่อสู้\nประเภท : ^777777Headgear^000000\nพลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper-Middle ^000000\nน้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777745^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 50,
-    "requiredLevel": 45,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "5538": {
     "id": 5538,
     "aegisName": "Tucan_Hat",
@@ -327941,29 +327622,6 @@
       ]
     }
   },
-  "5208": {
-    "id": 5208,
-    "aegisName": "Rideword_Hat",
-    "name": "Rideword Hat [1]",
-    "unidName": "Hat",
-    "resName": "라이드워드",
-    "description": "หมวกที่ทำขึ้นเหมือนหนังสือเวทมนตร์ที่ชอบโจมตีผู้คน\nทุกการโจมตีทางกายภาพมีโอกาส 5% ที่จะได้รับ 8% ของค่าความเสียหายที่โจมตีศัตรูมาฟื้น HP\nทุกการโจมตีทางกายภาพมีโอกาส 1% ที่จะได้รับ 4% ของค่าความเสียหายที่โจมตีศัตรูมาฟื้น SP\nผู้สวมใส่จะเสีย 10 HP ทุก 5 วินาที\nSlot : ^7777771^000000\nประเภท : ^777777Headgear^000000\nใช้สำหรับ : ^777777Upper^000000\nพลังป้องกัน : ^7777773^000000\nน้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777740^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 3,
-    "weight": 30,
-    "requiredLevel": 40,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "5177": {
     "id": 5177,
     "aegisName": "Mythical_Lion_Mask",
@@ -328286,7 +327944,18 @@
     "usableClass": [
       "all"
     ],
-    "script": {}
+    "script": {
+      "p_final": [
+        "SPAWN[c_tower1||c_tower2||c_tower3||c_tower4||alde_dun01||alde_dun02||alde_dun03||alde_dun04||c_tower2_||c_tower3_]15",
+        "SPAWN[c_tower1||c_tower2||c_tower3||c_tower4||alde_dun01||alde_dun02||alde_dun03||alde_dun04||c_tower2_||c_tower3_]7===15",
+        "SPAWN[c_tower1||c_tower2||c_tower3||c_tower4||alde_dun01||alde_dun02||alde_dun03||alde_dun04||c_tower2_||c_tower3_]9===20"
+      ],
+      "m_final": [
+        "SPAWN[c_tower1||c_tower2||c_tower3||c_tower4||alde_dun01||alde_dun02||alde_dun03||alde_dun04||c_tower2_||c_tower3_]15",
+        "SPAWN[c_tower1||c_tower2||c_tower3||c_tower4||alde_dun01||alde_dun02||alde_dun03||alde_dun04||c_tower2_||c_tower3_]7===15",
+        "SPAWN[c_tower1||c_tower2||c_tower3||c_tower4||alde_dun01||alde_dun02||alde_dun03||alde_dun04||c_tower2_||c_tower3_]9===20"
+      ]
+    }
   },
   "19128": {
     "id": 19128,
@@ -331049,29 +330718,6 @@
       ]
     }
   },
-  "18727": {
-    "id": 18727,
-    "aegisName": "Sedora_Hat",
-    "name": "Sedora Hat [1]",
-    "unidName": "Hat",
-    "resName": "세도라의모자",
-    "description": "หมวกที่สร้างมาจาก Sedora hood มีปุ่มขนาดใหญ่สองปุ่มด้านบนเป็นจุดเด่น\nความเสียหายจาก fish monsters ลดลง 5%\nอัตตราการฟื้นฟูจาก item sushi หรือ sashimi เพิ่มขึ้น 50%\nหากอัพเกรดตั้งแต่ระดับ +7 เป็นต้นไป, อัตตราการฟื้นฟู HP จากการใช้ item sashimi เพิ่มขึ้นอีก 100%\nหากสวมใส่คู่กับ Sea Otter Card เพิ่มอัตตราการฟื้นฟู HP จากการใช้ item sashimi ขึ้นอีก 50%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^77777713^000000\nตำแหน่ง : ^777777Upper ^000000 น้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 13,
-    "weight": 30,
-    "requiredLevel": 10,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "18569": {
     "id": 18569,
     "aegisName": "Soft_Sheep_Hat",
@@ -331665,29 +331311,6 @@
       ]
     }
   },
-  "5258": {
-    "id": 5258,
-    "aegisName": "Afro_Wig",
-    "name": "Afro Wig [1]",
-    "unidName": "Hat",
-    "resName": "아프로가발",
-    "description": "วิกผมทรง afro ทรงที่วัยรุ่นส่วนใหญ่ชื่นชอบ เมื่อคุณสวมมันไว้จะทำให้คุณรู้สึกอยากเต้น\nมีโอกาสร่ายสกิล First-Aid เมื่อโจมตีแบบประชิด\nลดการโจมตีจากมอนสเตอร์จำพวกไร้ธาตุ 1%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777770^000000\nใช้สำหรับ : ^777777Upper,Middle^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 0,
-    "weight": 10,
-    "requiredLevel": 10,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "5225": {
     "id": 5225,
     "aegisName": "Holy_Marcher_Hat",
@@ -331822,29 +331445,6 @@
     "attack": null,
     "defense": 5,
     "weight": 100,
-    "requiredLevel": 10,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "5140": {
-    "id": 5140,
-    "aegisName": "Charming_Ribbon",
-    "name": "Charming Ribbon [1]",
-    "unidName": "Accessory",
-    "resName": "예쁜리본",
-    "description": "โบสีแดงที่ตกแต่งด้วยหัวใจสีชมพู\nลด damage จากการโจมตีของมอนสเตอร์ประเภท Undead และ Demon 5%\nไม่สามารถอัพเกรดได้\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777772^000000\nใช้สำหรับ : ^777777Upper^000000 น้ำหนัก : ^77777740^000000\nLv ที่ต้องการ : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 2,
-    "weight": 40,
     "requiredLevel": 10,
     "location": "Upper",
     "compositionPos": null,
@@ -333754,7 +333354,11 @@
     "usableClass": [
       "all"
     ],
-    "script": {}
+    "script": {
+      "chance__m_my_element_holy": [
+        "10"
+      ]
+    }
   },
   "19251": {
     "id": 19251,
@@ -339377,29 +338981,6 @@
         "1"
       ]
     }
-  },
-  "5151": {
-    "id": 5151,
-    "aegisName": "Note_Headphone",
-    "name": "Note Headphone [1]",
-    "unidName": "Headgear",
-    "resName": "음표헤드폰",
-    "description": "หูฟังสุดเจ๋งที่ถูกตกแต่งด้วยตัวโน๊ต\nลดโอกาสในการได้รับผลจากสกิล Frost Joke และ Scream 10%\nประเภท : ^777777Headgear^000000 พลังป้องกัน : ^7777774^000000\nใช้สำหรับ : ^777777Upper, Middle, Lower^000000\nน้ำหนัก : ^77777720^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 512,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 4,
-    "weight": 20,
-    "requiredLevel": null,
-    "location": "Upper",
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "5146": {
     "id": 5146,
@@ -347402,30 +346983,11 @@
     "usableClass": [
       "all"
     ],
-    "script": {}
-  },
-  "27178": {
-    "id": 27178,
-    "aegisName": "Gaster_Card",
-    "name": "Gaster Card",
-    "unidName": "Gaster Card",
-    "resName": "이름없는카드",
-    "description": "ลดความเสียหายที่ได้รับจาก Monster ทั่วไป 25%\nเพิ่มความเสียหายที่ได้รับจาก Boss Monster 50%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 32,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
+    "script": {
+      "chance__def": [
+        "300"
+      ]
+    }
   },
   "27160": {
     "id": 27160,
@@ -347453,121 +347015,6 @@
         "1---2"
       ]
     }
-  },
-  "27110": {
-    "id": 27110,
-    "aegisName": "Furious_Gazeti_Card",
-    "name": "Furious Gazeti Card",
-    "unidName": "Furious Gazeti Card",
-    "resName": "이름없는카드",
-    "description": "ลดความเสียหายทางกายภาพระยะไกลที่ได้รับ 20%\nเมื่อใช้ร่วมกับ Furious Snowier Card, ลด Damage ที่ได้รับจากศัตรูขนาดเล็ก 20%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 16,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "27017": {
-    "id": 27017,
-    "aegisName": "Scrap_Robots_Card",
-    "name": "Scrap Robots Card",
-    "unidName": "Scrap Robots Card",
-    "resName": "이름없는카드",
-    "description": "ลดความเสียหาย ทางเวทย์และกายภาพ ที่ได้รับจากมอนสเตอร์ Formless ลง 10%\nเมื่ออัพเกรดขั้น 7ขึ้นไป, ลดความเสียหาย ทางเวทย์,กายภาพ ที่ได้รับจากมอนสเตอร์ Formless ลงอีก 5%\nมีโอกาสได้รับไอเท็ม Screw, Iron, Deformed Steel Plate, Used Iron Plate เมื่อกำจัดมอนสเตอร์ได้\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 4,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "4632": {
-    "id": 4632,
-    "aegisName": "Owl_Marquees_Card",
-    "name": "Owl Marquees Card",
-    "unidName": "Owl Marquees Card",
-    "resName": "이름없는카드",
-    "description": "เมื่อโจมตีทางกายภาพ มีโอกาส 2% มีโอกาสใช้สกิล Whirlwind Lv.1 โดยอัตโนมัติ\nถ้าเรียนรู้ Whirlwind Lv.5 แล้ว จะใช้งาน Lv.5 แทน\nเมื่อใช้ร่วมกับ Owl Viscount Card จะมีโอกาส 2% ที่จะใช้สกิล Lord of Vermilion Lv.1 เมื่อทำการโจมตีทางกายภาพ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Accessory^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 136,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "4630": {
-    "id": 4630,
-    "aegisName": "Nightmare_Time_Keeper_Card",
-    "name": "Nightmare Time Keeper Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "เมื่อได้รับความเสียหายทั้งทางกายภาพและเวทมนตร์ มีโอกาส 3%ที่ จะทำให้ศัตรูรอบตัวผู้ใช้ในระยะ 11x11 ช่อง ติดสถานะ Curse\nเมื่อใส่กับ Arc Elder Card โอกาสติดสถานะจะเพิ่มขึ้น เพิ่มเป็น 5%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shoes^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 64,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "4580": {
-    "id": 4580,
-    "aegisName": "Dark_Guardian_Kades_Card",
-    "name": "Dark Guardian Kades Card",
-    "unidName": "Dark Guardian Kades Card",
-    "resName": "이름없는카드",
-    "description": "ลดความเสียหายจากการโดนโจมตีธาตุ Fire, Water, Earth, Wind, Shadow และ Undead ลดลง 50%\nได้รับความเสียหายจากการโจมตีธาตุ Ghost และ Holy เพิ่มขึ้น 100%\nประเภท : ^777777Card^000000\nใส่กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 4,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "4541": {
     "id": 4541,
@@ -347622,29 +347069,6 @@
     ],
     "script": {}
   },
-  "4523": {
-    "id": 4523,
-    "aegisName": "Pot_Dofle_Card",
-    "name": "Pot Dofle Card",
-    "unidName": "Pot Dofle Card",
-    "resName": "이름없는카드",
-    "description": "เปลี่ยนชุดเกราะให้เป็น ธาตุ water\nลดค่าความเสียหายลง 10% จาก sea monsters\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 16,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "4512": {
     "id": 4512,
     "aegisName": "Parus_Card",
@@ -347662,29 +347086,6 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 769,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "4500": {
-    "id": 4500,
-    "aegisName": "Sealed_Orc_Lord_Card",
-    "name": "Sealed Orc Lord Card",
-    "unidName": "Sealed Orc Lord Card",
-    "resName": "이름없는카드",
-    "description": "สะท้อนความเสียหายจากการโจมตีดระยะประชิดได้ 15%\nหากอัพเกรดตั้งแต่ระดับ +15 ขึ้นไป สะท้อนความเสียหายจากการโจมตีดระยะประชิดได้ 25%\nประเภท : ^777777Card ^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 16,
     "canGrade": false,
     "usableClass": [
       "all"
@@ -347718,29 +347119,6 @@
       ]
     }
   },
-  "4491": {
-    "id": 4491,
-    "aegisName": "Sealed_Sniper_Card",
-    "name": "Sealed Sniper Card",
-    "unidName": "Sealed Sniper Card",
-    "resName": "이름없는카드",
-    "description": "ทุกครั้งที่โจมตีทางกายภาพ จะมีโอกาส 5% ที่จะได้รับการฟื้นค่า HP 10% จากค่าความเสียหาย ที่ทำกับฝ่ายตรงข้าม แต่จะไม่สามารถฟื้นฟูค่า HP ได้ตามปกติ\nหากอัพเกรดตั้งแต่ระดับ +15 ขึ้นไป การฟื้นค่า HP จากค่าความเสียหาย ที่ทำกับฝ่ายตรงข้าม เพิ่มขึ้นอีก 5%\nประเภท : ^777777Card ^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 0,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "4484": {
     "id": 4484,
     "aegisName": "Sealed_Mistress_Card",
@@ -347758,29 +347136,6 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 769,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "4483": {
-    "id": 4483,
-    "aegisName": "Sealed_Dracula_Card",
-    "name": "Sealed Dracula Card",
-    "unidName": "Sealed Dracula Card",
-    "resName": "이름없는카드",
-    "description": "มีโอกาสได้ SP คืน 5% ของ Damage ที่คุณทำได้ (โอกาสสำเร็จ 5%) เมื่อโจมตีทางกายภาพ หากอัพเกรดตั้งแต่ระดับ +15 ขึ้นไป เพิ่มโอกาสสำเร็จเป็น 7%\nประเภท : ^777777Card^000000\nตำแหน่ง : ^777777weapon^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 0,
     "canGrade": false,
     "usableClass": [
       "all"
@@ -347836,29 +347191,6 @@
         "WEAPON_TYPE[bow||gun]===15"
       ]
     }
-  },
-  "4400": {
-    "id": 4400,
-    "aegisName": "Aliza_Card",
-    "name": "Aliza Card",
-    "unidName": "Aliza Card",
-    "resName": "이름없는카드",
-    "description": "มีโอกาสร่ายสกิล\nWink of Charm\nเมื่อถูกโจมตีทางกายภาพ\nถ้าถูกใช้โดย Dancer\nหรือ Gypsy จะเพิ่มโอกาส\nมากขึ้น 10%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 16,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "4373": {
     "id": 4373,
@@ -347947,29 +347279,6 @@
       ]
     }
   },
-  "4323": {
-    "id": 4323,
-    "aegisName": "Garm_Bebe_Card",
-    "name": "Garm Bebe Card",
-    "unidName": "Garm Bebe Card",
-    "resName": "이름없는카드",
-    "description": "มีโอกาสที่จะร่าย Level 3 Frost Diver ใส่คู่ต่อสู้ เมื่อโจมตีด้วย Physical Damage\nถ้าใช้ร่วมกับ Garm Card, จะเพิ่มโอกาสที่จะร่ายสูงขึ้นมาก\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Weapon^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 0,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "4278": {
     "id": 4278,
     "aegisName": "Gibbet_Card",
@@ -348046,29 +347355,6 @@
         "10"
       ]
     }
-  },
-  "4253": {
-    "id": 4253,
-    "aegisName": "Alice_Card",
-    "name": "Alice Card",
-    "unidName": "Alice Card",
-    "resName": "이름없는카드",
-    "description": "ลดพลังโจมตีจาก Boss monsters ลง 40%\nได้รับความเสียหายจาก Monster ทั่วไป เพิ่มขึ้น 40 %\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 32,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "4249": {
     "id": 4249,
@@ -348286,29 +347572,6 @@
       ]
     }
   },
-  "4135": {
-    "id": 4135,
-    "aegisName": "Orc_Lord_Card",
-    "name": "Orc Lord Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "สะท้อนความเสียหายจากการโจมตีดระยะประชิดได้ 30%\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 16,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
   "4128": {
     "id": 4128,
     "aegisName": "Golden_Thiefbug_Card",
@@ -348349,29 +347612,6 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 136,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
-  },
-  "4045": {
-    "id": 4045,
-    "aegisName": "Horn_Card",
-    "name": "Horn Card",
-    "unidName": "Card",
-    "resName": "이름없는카드",
-    "description": "ลดค่าความเสียหาย 35%จากการโจมตีระยะไกล (ไม่รวมเวทมนตร์)\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Shield^000000\nน้ำหนัก : ^7777771^000000",
-    "slots": 0,
-    "itemTypeId": 6,
-    "itemSubTypeId": 0,
-    "itemLevel": null,
-    "attack": null,
-    "defense": null,
-    "weight": 1,
-    "requiredLevel": null,
-    "location": null,
-    "compositionPos": 32,
     "canGrade": false,
     "usableClass": [
       "all"
