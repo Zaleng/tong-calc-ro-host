@@ -45059,7 +45059,7 @@
     "usableClass": [
       "Ninja"
     ],
-    "script": {}
+    "script": {"cd__Illusion - Shadow": ["2", "2---1"]}
   },
   "24408": {
     "id": 24408,
@@ -45267,7 +45267,7 @@
     "usableClass": [
       "StarEmperor"
     ],
-    "script": {}
+    "script": {"cd__Solar, Lunar, and Stellar Record": ["3", "2---3"]}
   },
   "24414": {
     "id": 24414,
@@ -316126,29 +316126,6 @@
         "13===1"
       ]
     }
-  },
-  "22037": {
-    "id": 22037,
-    "aegisName": "Hero_Ungoliant_Boots",
-    "name": "Hero Ungoliant Boots [1]",
-    "unidName": "Shoes",
-    "resName": "용사운골리안트부츠",
-    "description": "บูทที่ย้อมด้วยของเหลวจากตัว Ungoliant มีผลช่วยให้จิตใจปลอดโปร่ง และมีสมาธิ\nเมื่อใช้สกิล จะเสีย SP 5%\nหากอัปเกรดถึง 8 SP จะลดลงอีก 1% ในทุกการอัปเกรด (จนถึงเลเวล 13)\nประเภท : ^777777Shoes^000000 ป้องกัน : ^77777710^000000\nน้ำหน้ก : ^77777730^000000\nเลเวลที่ต้องการ : ^777777160^000000\nติดตั้ง: ^777777 ทุกอาชีพ ^000000",
-    "slots": 1,
-    "itemTypeId": 2,
-    "itemSubTypeId": 516,
-    "itemLevel": null,
-    "attack": null,
-    "defense": 10,
-    "weight": 30,
-    "requiredLevel": 160,
-    "location": null,
-    "compositionPos": null,
-    "canGrade": false,
-    "usableClass": [
-      "all"
-    ],
-    "script": {}
   },
   "15093": {
     "id": 15093,
