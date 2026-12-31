@@ -13,6 +13,13 @@
   // อ่านเฉพาะข้อความที่เห็นจริง (ค่าที่ซ่อนของโหมดเปรียบเทียบจะไม่ติดมา)
   const seen = (n) => (n.innerText || '').replace(/\s+/g, ' ').trim();
 
+  // ดาเมจเกิน 100 ล้าน: ย่อเป็นล้านไว้ในวงเล็บ เช่น (1,243M)
+  function million(value) {
+    const nums = (value.match(/\d[\d,]*/g) || []).map((v) => Number(v.replace(/,/g, '')));
+    const big = nums.filter((n) => n > 1e8);
+    return big.length ? `(${big.map((n) => `${Math.floor(n / 1e6).toLocaleString('en-US')}M`).join(' - ')})` : '';
+  }
+
   // แถวบนตัวใหญ่: Skill damage / DPS / Skill/s
   function summary(root) {
     const rows = [...root.querySelectorAll('app-calc-value')].map((v) => v.parentElement);
@@ -38,6 +45,8 @@
     big.replaceChildren(...data.map(([name, value]) => {
       const card = el('div', name === 'DPS' ? 'bt-card bt-dps' : name === 'Skill/s' ? 'bt-card bt-rate' : 'bt-card bt-dmg');
       card.append(el('small', '', name), el('b', '', value));
+      const short = card.classList.contains('bt-dmg') && million(value);
+      if (short) card.lastChild.append(el('span', 'bt-m', short));
       return card;
     }));
   }
@@ -76,6 +85,7 @@
   const M = 'app-battle-monster-summary > .grid';
   const style = document.createElement('style');
   style.textContent = `
+.bt-card .bt-m{display:block;font-size:.6em;font-weight:600;opacity:.8;line-height:1.2}
 ${D} *:not(button):not(input), ${M} *:not(button){background-color:transparent!important}
 ${D} .divider{display:none}
 ${D} .bt-moved{display:none!important}
