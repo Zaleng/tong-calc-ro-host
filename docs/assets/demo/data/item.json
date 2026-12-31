@@ -348237,5 +348237,533 @@
         "LEVEL[120]===2"
       ]
     }
+  },
+  "490124": {
+    "id": 490124,
+    "aegisName": null,
+    "name": "Eden Group Magic Ring",
+    "unidName": "Accessory",
+    "resName": "À©µå¸µ",
+    "description": "แหวนเวทมนตร์ที่มอบให้เฉพาะสมาชิกของ Eden Group\nMATK + 2%, การร่ายไม่ถูกขัด\nเมื่อสวมใส่ร่วมกับ Eden Group Necklace ลดระยะเวลาร่ายแบบคงที่ 0.2 วินาที,\nหาก Base Lv.30 ขึ้นไป MATK + 1% เพิ่มเติม, ลดระยะเวลาร่ายแบบแปรผัน 2%\nหาก Base Lv.45 ขึ้นไป MATK + 1% เพิ่มเติม, ลดระยะเวลาร่ายแบบแปรผันลงอีก 3%\nหาก Base Lv.85 ขึ้นไป MATK + 1% เพิ่มเติม, ลดระยะเวลาร่ายแบบแปรผันลงอีก 5%\nประเภท : ^777777Accessory (Left)^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลเกราะ : ^7777771^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 10,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "2",
+        "LEVEL[30]===1",
+        "LEVEL[45]===1",
+        "LEVEL[85]===1"
+      ],
+      "vct": [
+        "LEVEL[30]===2",
+        "LEVEL[45]===3",
+        "LEVEL[85]===5"
+      ],
+      "fct": [
+        "EQUIP[Eden Group Necklace]===0.2"
+      ]
+    }
+  },
+  "490123": {
+    "id": 490123,
+    "aegisName": null,
+    "name": "Eden Group Glove",
+    "unidName": "Accessory",
+    "resName": "±ÇÅõ»çÀÇ±Û·¯ºê",
+    "description": "ถุงมือที่มอบให้เฉพาะสมาชิกของ Eden Group\nสามารถใช้สกิล Heal เลเวล 1 ได้, ASPD + 10%\nประเภท : ^777777Accessory (Right)^000000 \nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลเกราะ : ^7777771^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 10,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "10"
+      ]
+    }
+  },
+  "490122": {
+    "id": 490122,
+    "aegisName": null,
+    "name": "Eden Group Ring",
+    "unidName": "Accessory",
+    "resName": "ÃÊ·Ï¹ÝÁö",
+    "description": "แหวนที่มอบให้เฉพาะสมาชิกของ Eden Group\nATK + 2%, การร่ายไม่ถูกขัด\nเมื่อสวมใส่ร่วมกับ Eden Group Glove ลดระยะเวลาร่ายแบบคงที่ 0.2 วินาที,\nหาก Base Lv.30 ขึ้นไป ATK + 1% เพิ่มเติม, ASPD + 2%\nหาก Base Lv.45 ขึ้นไป ATK + 1% เพิ่มเติม, ASPD + 3% เพิ่มเติม\nหาก Base Lv.85 ขึ้นไป ATK + 1% เพิ่มเติม, ASPD + 5% เพิ่มเติม\nประเภท : ^777777Accessory (Left)^000000 \nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลเกราะ : ^7777771^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 10,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "2",
+        "LEVEL[30]===1",
+        "LEVEL[45]===1",
+        "LEVEL[85]===1"
+      ],
+      "aspdPercent": [
+        "LEVEL[30]===2",
+        "LEVEL[45]===3",
+        "LEVEL[85]===5"
+      ],
+      "fct": [
+        "EQUIP[Eden Group Glove]===0.2"
+      ]
+    }
+  },
+  "490033": {
+    "id": 490033,
+    "aegisName": null,
+    "name": "Fallen Angel's Tear [1]",
+    "unidName": "Accessory",
+    "resName": "¿©½ÅÀÇ´«¹°",
+    "description": "อัญมณีที่เกิดจากการรวมตัวของหยาดน้ำตาของเทวดาตกสวรรค์  \nATK+6%, MATK+6%, Hit+15.\nเมื่อใส่ร่วมกับ Fallen Angel Wing ที่อัพเกรดถึงขั้น 9 ขึ้นไป  \nเพิ่มพลังป้องกัน Stone และ Curse +40%.\nเมื่อใส่ร่วมกับ Fallen Angel Hairband ที่อัพเกรดถึงขั้น 9 ขึ้นไป  \nลดระยะเวลาร่ายแบบผันแปร 5% \nเมื่อใส่ร่วมกับ Fallen Angel Armor ที่อัพเกรดถึงขั้น 9 ขึ้นไป  \nMaxHp+8%.\nประเภท: ^777777Accessory^000000  พลังป้องกัน: ^7777770^000000\nน้ำหนัก: ^77777710^000000\nเลเวลที่ต้องการ: ^77777730^000000\nอาชีพที่ใส่ได้: ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 30,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "6"
+      ],
+      "matkPercent": [
+        "6"
+      ],
+      "hit": [
+        "15"
+      ]
+    }
+  },
+  "32252": {
+    "id": 32252,
+    "aegisName": null,
+    "name": "High Adventurer Clip [1]",
+    "unidName": "Accessory",
+    "resName": "Å¬¸³",
+    "description": "Clip สำหรับนักผจญภัยระดับสูงที่พร้อมจะเริ่มการท้าทายครั้งใหม่\nASPD +5%, ลดระยะเวลาร่ายแบบแปรผัน 5%\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777772^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "aspdPercent": [
+        "5"
+      ],
+      "vct": [
+        "5"
+      ]
+    }
+  },
+  "32206": {
+    "id": 32206,
+    "aegisName": null,
+    "name": "Prontera Army Glove [1]",
+    "unidName": "Accessory",
+    "resName": "Prta_Mil_Glove",
+    "description": "ถุงมือที่แจกจ่ายโดยกองกำลังเมือง Prontera ซึ่งบ่งบอกถึงจิตใจที่ไม่ท้อถอยของผู้สวมใส่\n\nVIT +5, MDEF +5\nลด Damage ที่ได้รับจาก Player 3%\n―――――――――――――\nASPD +5%\n―――――――――――――\nลด Damage ที่ได้รับจากการโจมตีธาตุ Fire, Water, Wind, Earth 5%\nประเภท : ^777777Accessory (Left)^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "5"
+      ],
+      "mdef": [
+        "5"
+      ],
+      "aspdPercent": [
+        "5"
+      ]
+    }
+  },
+  "28593": {
+    "id": 28593,
+    "aegisName": null,
+    "name": "Angel Poring Ring",
+    "unidName": "Accessory",
+    "resName": "½ºÇÇ¸®Ãò¾ó¸µ",
+    "description": "แหวนที่กล่าวขานกันว่าเป็นพรของนางฟ้า Poring ทำให้รู้สึกอยากใส่ทันทีเมื่อได้มอง\n\nAll State + 1\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777775^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "allStatus": [
+        "1"
+      ]
+    }
+  },
+  "28592": {
+    "id": 28592,
+    "aegisName": null,
+    "name": "Angel Poring Earrings [1]",
+    "unidName": "Accessory",
+    "resName": "»þ¸ÕÀÌ¾î¸µ",
+    "description": "ต่างหูที่กล่าวขานกันว่าเป็นพรของนางฟ้า Poring ทำให้รู้สึกอยากใส่ทันทีเมื่อได้มอง\n\nMHP + 3%, MSP + 3%\nเมื่อสวมใส่กับ Angel Poring Ring,\nATK + 20, MATK + 20\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777775^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "3"
+      ],
+      "spPercent": [
+        "3"
+      ],
+      "atk": [
+        "EQUIP[Angel Poring Ring]===20"
+      ],
+      "matk": [
+        "EQUIP[Angel Poring Ring]===20"
+      ]
+    }
+  },
+  "28523": {
+    "id": 28523,
+    "aegisName": null,
+    "name": "Ring of Disaster",
+    "unidName": "Accessory",
+    "resName": "¼¼ÀÌÇÁÆ¼¸µ",
+    "description": "แหวนที่มีลวดลายในอัญมณีปรากฏชัดแจ้ง\nมีข่าวลือแพร่สะพัดในหมู่นักผจญภัยว่าหากคุณสวมใส่มัน จะทำให้เกิดโชคร้าย\n\nMSP+150.\n\nประเภท : ^777777Accessory(Left)^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777771^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 1,
+    "requiredLevel": 10,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "150"
+      ]
+    }
+  },
+  "28522": {
+    "id": 28522,
+    "aegisName": null,
+    "name": "Ring of Fallen",
+    "unidName": "Accessory",
+    "resName": "Á¤½Å·ÂÀÇ¹ÝÁö",
+    "description": "ลองฟังดูเหมือนจะได้ยินเสียงงึมงำบางอย่าง\nมีข่าวลือแพร่สะพัดในหมู่นักผจญภัยว่าหากคุณฟังเสียงกระซิบของแหวน ความมืดมิดจะครอบงำในใจของคุณ\n\nMHP+200.\nDEX + 1.\n\nประเภท : ^777777Accessory(Right)^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777771^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 1,
+    "requiredLevel": 10,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "200"
+      ],
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "28511": {
+    "id": 28511,
+    "aegisName": null,
+    "name": "Time Keeper Ring",
+    "unidName": "Accessory",
+    "resName": "¹Îµé·¹¹ÝÁö",
+    "description": "^ff0000ไอเท็มชนิดนี้ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nแหวนสำหรับผู้คุมเวลา\nดูเหมือนว่าจะทำให้ความสบายใจกลับคืนมา\n\nMHP + 50.\nทุกๆ BaseLv 2 MHP เพิ่มขึ้นทีละ 15\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่สวมใส่ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "50",
+        "level:2---15"
+      ]
+    }
+  },
+  "28496": {
+    "id": 28496,
+    "aegisName": null,
+    "name": "Vigilante's Badge (R) [1]",
+    "unidName": "Accessory",
+    "resName": "¶ô½ºÅ¸¹îÁö",
+    "description": "^ff0000ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nเข็มกลัดสมาชิกกลุ่ม Vigilante\nเมื่อ Base INT มากกว่า 90 ขึ้นไป MATK +3%\nเมื่อ Base DEX มากกว่า 90 ขึ้นไป ลดระยะเวลาการร่าย 5%\nเมื่อ Base VIT มากกว่า 90 ขึ้นไป MHP +1000\nประเภท : ^777777Accessory (Right)^000000พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 510,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "int:90===3"
+      ],
+      "vct": [
+        "dex:90===5"
+      ],
+      "hp": [
+        "vit:90===1000"
+      ]
+    }
+  },
+  "28495": {
+    "id": 28495,
+    "aegisName": null,
+    "name": "Vigilante's Badge (L) [1]",
+    "unidName": "Accessory",
+    "resName": "¶ô½ºÅ¸¹îÁö",
+    "description": "^ff0000ไม่สามารถแลกเปลี่ยนกับผู้เล่นคนอื่นได้^000000\nเข็มกลัดสมาชิกกลุ่ม Vigilante\nเมื่อ Base STR มากกว่า 90 ขึ้นไป ATK +3%\nเมื่อ Base DEX มากกว่า 90 ขึ้นไป เพิ่มพลังโจมตีระยะไกล 3%\nเมื่อ Base VIT มากกว่า 90 ขึ้นไป MHP +1000\nประเภท : ^777777Accessory (Left)^000000พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^777777100^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "str:90===3"
+      ],
+      "range": [
+        "dex:90===3"
+      ],
+      "hp": [
+        "vit:90===1000"
+      ]
+    }
+  },
+  "28305": {
+    "id": 28305,
+    "aegisName": null,
+    "name": "Vesper Core 04 [1]",
+    "unidName": "Accessory",
+    "resName": "º£½ºÆÛÄÚ¾î",
+    "description": "ชิ้นส่วนของ Vesper มีพลังเวทย์ที่จะช่วยเรื่องความแม่นยำกักเก็บไว้อยู่ภายใน\nMDEF + 3, DEX + 3  HIT + 10\n\nประเภท : ^777777Accessory^000000  พลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777Rebirth Class 2^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "mdef": [
+        "3"
+      ],
+      "dex": [
+        "3"
+      ],
+      "hit": [
+        "10"
+      ]
+    }
+  },
+  "28304": {
+    "id": 28304,
+    "aegisName": null,
+    "name": "Vesper Core 03 [1]",
+    "unidName": "Accessory",
+    "resName": "º£½ºÆÛÄÚ¾î",
+    "description": "ชิ้นส่วนของ Vesper มีพลังเวทย์ที่จะช่วยทำให้ตัวคุณว่องไวกักเก็บอยู่ภายใน\nMDEF + 3, AGI +3  FLEE + 5\n\nประเภท : ^777777Accessory^000000  พลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777Rebirth Class 2^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "mdef": [
+        "3"
+      ],
+      "agi": [
+        "3"
+      ],
+      "flee": [
+        "5"
+      ]
+    }
+  },
+  "28303": {
+    "id": 28303,
+    "aegisName": null,
+    "name": "Vesper Core 02 [1]",
+    "unidName": "Accessory",
+    "resName": "º£½ºÆÛÄÚ¾î",
+    "description": "ชิ้นส่วนของ Vesper มีพลังเวทย์ที่จะช่วยให้แข็งแกร่งกักเก็บอยู่ภายใน \nMDEF + 3, STR +3  ATK + 10\n\n\nประเภท : ^777777Accessory^000000  พลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777Rebirth Class 2^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "mdef": [
+        "3"
+      ],
+      "str": [
+        "3"
+      ],
+      "atk": [
+        "10"
+      ]
+    }
+  },
+  "28302": {
+    "id": 28302,
+    "aegisName": null,
+    "name": "Vesper Core 01 [1]",
+    "unidName": "Accessory",
+    "resName": "º£½ºÆÛÄÚ¾î",
+    "description": "ชิ้นส่วนของ Vesper มีพลังเวทย์ที่จะคอยเรียกสติกักเก็บอยู่ภายใน \nMDEF + 3, INT + 2 , MAX SP + 5%.\n\nประเภท : ^777777Accessory^000000  พลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพที่ใส่ได้ : ^777777Rebirth Class 2^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "mdef": [
+        "3"
+      ],
+      "int": [
+        "2"
+      ],
+      "spPercent": [
+        "5"
+      ]
+    }
   }
 }
