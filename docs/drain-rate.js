@@ -142,7 +142,7 @@
 
   // ยืม span ของช่อง Status มา จะได้สีและกรอบเหมือนแถวอื่น
   function value(root, text) {
-    const sample = root.parentElement?.querySelector('span.summary_stat_atk');
+    const sample = document.querySelector('span.summary_stat_atk');
     const span = sample ? sample.cloneNode(false) : el('span', 'font-semibold px-1');
     span.textContent = text;
     return span;
@@ -186,15 +186,14 @@
   let open = false;
   let dirty = true;
   function render() {
-    // หาช่อง Status จากบรรทัด "HitPhysical:"
+    // วางไว้ในกรอบ HP/SP
     let root = document.getElementById('drain-rate');
     if (!root) {
-      const anchor = [...document.querySelectorAll('div.col-12')]
-        .find((d) => [...d.childNodes].some((n) => n.nodeType === 3 && n.textContent.includes('HitPhysical:')));
-      if (!anchor) return;
+      const box = document.querySelector('.hp-sp-section');
+      if (!box) return;
       root = el('div', 'col-12');
       root.id = 'drain-rate';
-      anchor.parentElement.append(root);
+      box.append(root);
       dirty = true;
     }
     if (dirty) { fill(root); dirty = false; }
@@ -212,6 +211,7 @@
   if (typeof document === 'undefined') return;
   const style = document.createElement('style');
   style.textContent = `
+#drain-rate{text-align:left;padding:.25rem 0 0}
 #drain-rate summary{cursor:pointer;font-size:.85rem;opacity:.8}
 #drain-rate .dr-src{display:flex;gap:.4rem;align-items:flex-start;font-size:.8rem;margin-top:.2rem;text-align:left}
 #drain-rate .dr-src input{flex:none}`;

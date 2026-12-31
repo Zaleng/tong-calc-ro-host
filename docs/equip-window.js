@@ -142,12 +142,10 @@
     else if (e.key === 'Escape' && win) close();
   });
 
-  // ปุ่มอยู่ใต้กรอบ HP/SP ฝั่งขวาของ Status
+  // ปุ่มอยู่ใต้กรอบ HP/SP กว้างเท่ากรอบ
   function place() {
     if (document.getElementById('eq-open')) return;
-    const hp = [...document.querySelectorAll('div.col-12')]
-      .find((d) => [...d.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim() === 'HP:'));
-    const box = hp?.parentElement?.parentElement;
+    const box = document.querySelector('.hp-sp-section');
     if (!box) return;
     const wrap = el('div', 'col-12');
     wrap.id = 'eq-open';
@@ -165,8 +163,8 @@
 
   const style = document.createElement('style');
   style.textContent = `
-#eq-open{display:flex;justify-content:center}
-#eq-open button{width:auto}
+#eq-open{padding-left:0;padding-right:0}
+#eq-open button{width:100%;justify-content:center}
 #eq-window{position:fixed;z-index:2500;top:50%;left:50%;transform:translate(-50%,-50%);width:min(420px,96vw);height:min(640px,85vh);display:flex;flex-direction:column;
   background:var(--surface-overlay,#1f2d40);color:var(--text-color,#e6edf3);border:1px solid var(--surface-border,#304562);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.55)}
 #eq-window .eq-bar{display:flex;justify-content:space-between;align-items:center;padding:.3rem .7rem;font-weight:700;cursor:move;touch-action:none;border-bottom:1px solid var(--surface-border,#304562)}
