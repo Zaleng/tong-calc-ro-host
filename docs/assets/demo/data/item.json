@@ -349318,5 +349318,882 @@
         "20"
       ]
     }
+  },
+  "2828": {
+    "id": 2828,
+    "aegisName": null,
+    "name": "Upgrade Clip [1]",
+    "unidName": "Accessory",
+    "resName": "°­È­Å¬¸³",
+    "description": "Clip ที่ถูกเคลือบผสมผสาน Elunium กับทองเข้าด้วยกัน ตามสัดส่วนทองคำ\nMHP + 3%. MSP + 50.\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hpPercent": [
+        "3"
+      ],
+      "sp": [
+        "50"
+      ]
+    }
+  },
+  "2810": {
+    "id": 2810,
+    "aegisName": null,
+    "name": "Special Cooler [1]",
+    "unidName": "Accessory",
+    "resName": "³Ã°¢ÀåÄ¡",
+    "description": "ส่วนประกอบที่มีไว้สำหรับสกิลของ Mechanic Magic Gear, Cool Emergency\nDEX + 1\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777250^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 250,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "2809": {
+    "id": 2809,
+    "aegisName": null,
+    "name": "High Quality Cooler [1]",
+    "unidName": "Accessory",
+    "resName": "³Ã°¢ÀåÄ¡",
+    "description": "ส่วนประกอบที่มีไว้สำหรับสกิลของ Mechanic Magic Gear, Cool Emergency \nDEX + 1\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777250^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 250,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "2808": {
+    "id": 2808,
+    "aegisName": null,
+    "name": "Camouflage Generator [1]",
+    "unidName": "Accessory",
+    "resName": "±¤ÇÐ¹ÌÃ¤¹ß»ý±â",
+    "description": "เกราะป้องกันที่มีไว้สำหรับสกิลของ Magic Gear Skill, Stealth Field\nAGI + 3\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777100^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 100,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "agi": [
+        "3"
+      ]
+    }
+  },
+  "2806": {
+    "id": 2806,
+    "aegisName": null,
+    "name": "Barrier Builder [1]",
+    "unidName": "Accessory",
+    "resName": "¹è¸®¾î»ý¼º±â",
+    "description": "ส่วนประกอบที่มีไว้สำหรับสกิลของ Mechanic Magic Gear, Neutral Barrier\nDEX + 1\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777773^000000\nน้ำหนัก : ^777777800^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 800,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "2805": {
+    "id": 2805,
+    "aegisName": null,
+    "name": "Magnetic Field Generator [1]",
+    "unidName": "Accessory",
+    "resName": "ÀÚ±âÀåÇÊµå»ý¼º±â",
+    "description": "ส่วนประกอบที่มีไว้สำหรับสกิลของ Mechanic Magic Gear, Magnetic Field\nDEX + 1\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777600^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 600,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "2804": {
+    "id": 2804,
+    "aegisName": null,
+    "name": "Cooling Device [1]",
+    "unidName": "Accessory",
+    "resName": "³Ã°¢ÀåÄ¡",
+    "description": "ส่วนประกอบที่มีไว้สำหรับสกิลของ Mechanic Magic Gear, Emergency Cool\nDEX + 1\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777250^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 250,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "2803": {
+    "id": 2803,
+    "aegisName": null,
+    "name": "Shape Shifter [1]",
+    "unidName": "Accessory",
+    "resName": "¼ÎÀÌÇÁ½¬ÇÁÅÍ",
+    "description": "เครื่องประดับที่มีไว้สำหรับใช้สกิลของ Mechanic Magic Gear, Shape Shift\nINT + 3\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777750^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 50,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "int": [
+        "3"
+      ]
+    }
+  },
+  "2801": {
+    "id": 2801,
+    "aegisName": null,
+    "name": "Hovering Booster [1]",
+    "unidName": "Accessory",
+    "resName": "È£¹ö¸µºÎ½ºÅÍ",
+    "description": "ส่วนประกอบที่มีไว้สำหรับสกิลของ Mechanic Magic Gear, Hovering\nAGI + 1\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^777777200^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 200,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "2800": {
+    "id": 2800,
+    "aegisName": null,
+    "name": "Accelerator [1]",
+    "unidName": "Accessory",
+    "resName": "°¡¼ÓÀåÄ¡",
+    "description": "ชิ้นส่วนที่มีไว้ใช้สำหรับสกิลของ Mechanic Magic Gear, Acceleration\nAGI + 2\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Mechanic only^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 99,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Mechanic"
+    ],
+    "script": {
+      "agi": [
+        "2"
+      ]
+    }
+  },
+  "2794": {
+    "id": 2794,
+    "aegisName": null,
+    "name": "Magic Stone Ring [1]",
+    "unidName": "Accessory",
+    "resName": "¸¶·Â¼®¹ÝÁö",
+    "description": "^ff0000Item ไม่สามารถแลกเปลี่ยนกับผู้อื่นได้^000000\nวงแหวนสีฟ้าประทับด้วยมนตราแห่ง rune คุณรับรู้ได้ถึงพลังงานลึกลับที่หลั่งไหลออกมาจาก rune\nSTR + 2\nประเภท : ^777777Accessory^000000 พลังพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777799^000000\nอาชีพ : ^777777Rune Knight^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 0,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "RuneKnight"
+    ],
+    "script": {
+      "str": [
+        "2"
+      ]
+    }
+  },
+  "2790": {
+    "id": 2790,
+    "aegisName": null,
+    "name": "Bradium Brooch [1]",
+    "unidName": "Accessory",
+    "resName": "ºê¶óµð¿òºê·ÎÄ¡",
+    "description": "เข็มกลัดที่ทำขึ้นจาก Bradium Ore\nFLEE +4, AGI + 1\nหากตัวละครมีค่า AGI พื้นฐาน เท่ากับ 120\nเพิ่ม CRIT + 4\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777Hi-Class ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 60,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "flee": [
+        "4"
+      ],
+      "agi": [
+        "1"
+      ],
+      "cri": [
+        "agi:120===4"
+      ]
+    }
+  },
+  "2789": {
+    "id": 2789,
+    "aegisName": null,
+    "name": "Bradium Ring [1]",
+    "unidName": "Accessory",
+    "resName": "ºê¶óµð¿ò¸µ",
+    "description": "แหวนที่ทำขึ้นจาก Bradium Ore\nATK + 5, STR + 1, VIT + 1\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777Hi-Class ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 60,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "atk": [
+        "5"
+      ],
+      "str": [
+        "1"
+      ],
+      "vit": [
+        "1"
+      ]
+    }
+  },
+  "2788": {
+    "id": 2788,
+    "aegisName": null,
+    "name": "Bradium Earring [1]",
+    "unidName": "Accessory",
+    "resName": "ºê¶óµð¿òÀÌ¾î¸µ",
+    "description": "ต่างหูที่ใส่แล้วรู้สึกอบอุ่นทำขึ้นจาก Bradium Ore\nMATK + 5, INT + 1, DEX + 1\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777760^000000\nอาชีพ : ^777777Hi-Class ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 60,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "matk": [
+        "5"
+      ],
+      "int": [
+        "1"
+      ],
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "2787": {
+    "id": 2787,
+    "aegisName": null,
+    "name": "Waterdrop Brooch [1]",
+    "unidName": "Accessory",
+    "resName": "¹°¹æ¿ïºê·ÎÄ¡",
+    "description": "เข็มกลัดที่ทำขึ้นจากหยดน้ำตาของ Aqua Elemental\nลดความเสียหายจากธาตุน้ำ 5%\nMHP + 1%, MDEF + 2\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777775^000000\nอาชีพ : ^777777Hi-Class ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 75,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "hpPercent": [
+        "1"
+      ],
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "2783": {
+    "id": 2783,
+    "aegisName": null,
+    "name": "Eye Stone Ring [1]",
+    "unidName": "Accessory",
+    "resName": "´«±¸½½¹ÝÁö",
+    "description": "แหวนที่มีลูกปัดเล็กๆ อยู่ข้างใน รู้สึกเหมือนลูกปัดกำลังจ้องมองคุณอยู่\nCRI + 2, MSP + 25\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "cri": [
+        "2"
+      ],
+      "sp": [
+        "25"
+      ]
+    }
+  },
+  "2771": {
+    "id": 2771,
+    "aegisName": null,
+    "name": "Merchant Figure",
+    "unidName": "Accessory",
+    "resName": "»óÀÎÇÇ±Ô¾î",
+    "description": "โมเดล Merchant\nSTR + 1, และเพิ่ม CRI +5 เมื่อใส่โดย Merchant class\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "str": [
+        "1"
+      ]
+    }
+  },
+  "2770": {
+    "id": 2770,
+    "aegisName": null,
+    "name": "Thief Figure",
+    "unidName": "Accessory",
+    "resName": "µµµÏÇÇ±Ô¾î",
+    "description": "โมเดล Thief\nAGI + 1, และเพิ่ม ASPD + 3% เมื่อใส่โดย Thief class\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "1"
+      ]
+    }
+  },
+  "2769": {
+    "id": 2769,
+    "aegisName": null,
+    "name": "Archer Figure",
+    "unidName": "Accessory",
+    "resName": "±Ã¼öÇÇ±Ô¾î",
+    "description": "โมเดล Archer\nDEX + 1, และเพิ่ม ATK + 10 เมื่อใส่โดย Archer class\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "1"
+      ]
+    }
+  },
+  "2768": {
+    "id": 2768,
+    "aegisName": null,
+    "name": "Mage Figure",
+    "unidName": "Accessory",
+    "resName": "¸¶¼ú»çÇÇ±Ô¾î",
+    "description": "โมเดล Mage\nINT + 1, และเพิ่ม SP Recovery 5% เมื่อใส่โดย Mage class\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "2767": {
+    "id": 2767,
+    "aegisName": null,
+    "name": "Acolyte Figure",
+    "unidName": "Accessory",
+    "resName": "º¹»çÇÇ±Ô¾î",
+    "description": "โมเดล Acolyte\nINT + 1, และเพิ่ม SP + 50 เมื่อใส่โดย Acolyte class\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "1"
+      ]
+    }
+  },
+  "2766": {
+    "id": 2766,
+    "aegisName": null,
+    "name": "Swordman Figure",
+    "unidName": "Accessory",
+    "resName": "°Ë»çÇÇ±Ô¾î",
+    "description": "โมเดล Swordman\nVIT + 1,และเพิ่ม DEF + 2 เมื่อใส่โดย Swordman class\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "vit": [
+        "1"
+      ]
+    }
+  },
+  "2751": {
+    "id": 2751,
+    "aegisName": null,
+    "name": "Academy Badge",
+    "unidName": "Accessory",
+    "resName": "¾ÆÄ«µ¥¹Ì¹îÁö",
+    "description": "เข็มกลัดที่ได้รับเมื่อจบหลักสูตรจากโรงเรียนเวทมนตร์ด้วยคะแนนที่สูงมาก\nแค่ของที่ไว้อวดกันสำหรับนักเรียนที่เรียนเวทย์งั้นหรือ?\nInt + 2, MHP + 100\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "hp": [
+        "100"
+      ]
+    }
+  },
+  "2749": {
+    "id": 2749,
+    "aegisName": null,
+    "name": "Linen Glove [1]",
+    "unidName": "Accessory",
+    "resName": "¸®³Ù±Û·¯ºê",
+    "description": "ถุงมือที่ทำจากวัสดุที่คุณไม่เคยเห็นมาก่อน\nมันเบาและสวมใส่พอดีมืออย่างมาก\nAGI + 2, DEX + 1, MDEF + 1\nเมื่อสวมใส่คู่กับ Improved Tights, Perfect Dodge +5\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777771^000000 น้ำหนัก : ^77777712^000000\nเลเวลที่ต้องการ : ^77777790^000000\nอาชีพ : ^777777High-Class ขั้นสอง^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 12,
+    "requiredLevel": 90,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "agi": [
+        "2"
+      ],
+      "dex": [
+        "1"
+      ],
+      "mdef": [
+        "1"
+      ],
+      "perfectDodge": [
+        "EQUIP[Improved Tights]===5"
+      ]
+    }
+  },
+  "2745": {
+    "id": 2745,
+    "aegisName": null,
+    "name": "Pinguicula Corsage [1]",
+    "unidName": "Accessory",
+    "resName": "ÇÉ±ÍÅ§¶óÄÚ¸£»çÁÖ",
+    "description": "ช่อดอกไม้ขนาดเล็ก ที่จัดเรียงเหมือนไว้อย่างสวยงาม\nMDEF + 2, SP + 25\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^77777720^000000\nอาชีพ : ^777777High-Class ขั้นสอง^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "mdef": [
+        "2"
+      ],
+      "sp": [
+        "25"
+      ]
+    }
+  },
+  "2743": {
+    "id": 2743,
+    "aegisName": null,
+    "name": "Angelic Ring",
+    "unidName": "Accessory",
+    "resName": "¾ØÁ©¸¯¸µ",
+    "description": "แหวนที่มีพลังศักดิ์สิทธิ์บรรจุไว้ เพิ่มพลังให้กับผู้สวมใส่\nINT + 2, DEX + 1\nเมื่อพลังของแหวนแสดงผล จะทำให้สกิล Heal, Potion Pitcher, Sanctuary สกิลต่างๆ ที่เพิ่ม HP มีประสิทธิภาพเพิ่มขึ้น 20% เป็นเวลา 3 วินาที\nMDEF + 2\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777770^000000\nอาชีพ : ^777777High-Class ขั้นสอง^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 70,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "dex": [
+        "1"
+      ],
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "2736": {
+    "id": 2736,
+    "aegisName": null,
+    "name": "Navel Ring",
+    "unidName": "Accessory",
+    "resName": "¹è²ÅÂî",
+    "description": "ห่วงเจาะสะดือ, แสดงถึงความเป็นผู้นำในแฟชั่น\nDex + 3, Luk + 3, Mdef + 2\nประเภท : ^777777Accessory^000000\nDef : ^7777770^000000 น้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777775^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น novice Cls^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "3"
+      ],
+      "luk": [
+        "3"
+      ],
+      "mdef": [
+        "2"
+      ]
+    }
+  },
+  "2733": {
+    "id": 2733,
+    "aegisName": null,
+    "name": "Sheriff Badge",
+    "unidName": "Accessory",
+    "resName": "ÀüÅõÈÖÀå",
+    "description": "เข็มกลัดที่มอบให้กับนักรบผู้กล้าหาญ\nATK + 5%, MATK + 5% CRI + 10 MHP + 300 MSP + 80\nมีโอกาสทำให้ศัตรูติดสถานะ darkness เมื่อโจมตีระยะไกล\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777771^000000 น้ำหนัก : ^7777770^000000\nเลเวลที่ต้องการ : ^77777780^000000\nอาชีพ : ^777777Gunslinger^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 0,
+    "requiredLevel": 80,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Gunslinger",
+      "Rebellion",
+      "NightWatch"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "matkPercent": [
+        "5"
+      ],
+      "cri": [
+        "10"
+      ],
+      "hp": [
+        "300"
+      ],
+      "sp": [
+        "80"
+      ]
+    }
+  },
+  "2732": {
+    "id": 2732,
+    "aegisName": null,
+    "name": "Morroc Ring [1]",
+    "unidName": "Accessory",
+    "resName": "Á×À½ÀÇ°í¸®",
+    "description": "หนึ่งในของขวัญสำหรับสมาชิกกองกำลังรักษาดินแดน\nCRI + 5\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777775^000000\nเลเวลที่ต้องการ : ^77777780^000000\nอาชีพ : ^777777ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 5,
+    "requiredLevel": 80,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "cri": [
+        "5"
+      ]
+    }
+  },
+  "2730": {
+    "id": 2730,
+    "aegisName": null,
+    "name": "Seal of Continental Guard [1]",
+    "unidName": "Accessory",
+    "resName": "ÄÁÆ¼³ÙÅ»°¡µåÀÎÀå",
+    "description": "หนึ่งในของขวัญสำหรับสมาชิกกองกำลังรักษาดินแดน\nMHP + 50\nเพิ่มความเร็วในการโจมตี 3%\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777775^000000\nเลเวลที่ต้องการ : ^77777780^000000\nอาชีพ : ^777777Hi-Class ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 5,
+    "requiredLevel": 80,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "hp": [
+        "50"
+      ],
+      "aspdPercent": [
+        "3"
+      ]
+    }
+  },
+  "2728": {
+    "id": 2728,
+    "aegisName": null,
+    "name": "Cursed Hand [1]",
+    "unidName": "Accessory",
+    "resName": "ÀúÁÖ¹ÞÀº¼Õ",
+    "description": "กระดูกมือที่แห้งแล้ว ดูมีพลังลึกลับซ่อนอยู่\nมีโอกาส 3% ที่จะร่ายสกิล fatal wound Lv 1 เมื่อโจมตีแบบประชิด\nHit + 10, Increases HP recovery by 20%.\nประเภท : ^777777Accessory(Left)^000000\nพลังป้องกัน : ^7777770^000000 น้ำหนัก : ^7777775^000000\nเลเวลที่ต้องการ : ^77777780^000000\nอาชีพ : ^777777Hi-Class ทุกอาชีพ ยกเว้น Novice Cls^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 511,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 5,
+    "requiredLevel": 80,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Hi-Class"
+    ],
+    "script": {
+      "hit": [
+        "10"
+      ]
+    }
   }
 }
