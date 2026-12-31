@@ -1,15 +1,79 @@
-/* equip-window.js - ปุ่ม Ctrl + Q เปิดหน้าต่าง Equipment แสดงอุปกรณ์ที่สวมอยู่ */
+/* equip-window.js - ปุ่ม Ctrl + Q เปิดหน้าต่าง Equipment Status (โบนัสรวมจากอุปกรณ์) */
 (() => {
-  const TABS = {
-    General: [['headUpper', 'Upper'], ['headMiddle', 'Middle'], ['headLower', 'Lower'], ['armor', 'Armor'],
-      ['weapon', 'Weapon'], ['shield', 'Shield'], ['garment', 'Garment'], ['boot', 'Boot'],
-      ['accRight', 'Acc. Right'], ['accLeft', 'Acc. Left'], ['ammo', 'Ammo'], ['pet', 'Pet']],
-    Costume: [['costumeUpper', 'Upper'], ['costumeMiddle', 'Middle'], ['costumeLower', 'Lower'], ['costumeGarment', 'Garment']],
-    Shadow: [['shadowWeapon', 'Weapon'], ['shadowShield', 'Shield'], ['shadowArmor', 'Armor'], ['shadowBoot', 'Boot'],
-      ['shadowEarring', 'Earring'], ['shadowPendant', 'Pendant']],
-  };
+  const TABS = ['View All', 'Status', 'Ability', 'Combat', 'Race', 'Skill', 'Special'];
+  const RACE = { all: 'ทุกเผ่า', formless: 'Formless', undead: 'Undead', brute: 'Brute', plant: 'Plant', insect: 'Insect',
+    fish: 'Fish', demon: 'Demon', demihuman: 'Demi-Human', angel: 'Angel', dragon: 'Dragon' };
+  const ELEMENT = { all: 'ทุกธาตุ', neutral: 'Neutral', water: 'Water', earth: 'Earth', fire: 'Fire', wind: 'Wind',
+    poison: 'Poison', holy: 'Holy', dark: 'Dark', ghost: 'Ghost', undead: 'Undead' };
+  const SIZE = { all: 'ทุกขนาด', s: 'ขนาดเล็ก', m: 'ขนาดกลาง', l: 'ขนาดใหญ่' };
+  const CLASS = { all: 'ทุกประเภท', normal: 'ประเภททั่วไป', boss: 'ประเภท Boss' };
+
+  // [key, ชื่อที่แสดง, หน่วย] เรียงตามลำดับในเกม
+  const FIXED = { Status: [], Ability: [], Combat: [], Race: [], Special: [] };
+  const add = (tab, list) => list.forEach(([key, label, unit = '']) => FIXED[tab].push([key, label, unit]));
+  add('Status', ['str', 'agi', 'vit', 'int', 'dex', 'luk'].map((k) => [k, k.toUpperCase()]));
+  add('Status', [['pAtk', 'P.ATK'], ['sMatk', 'S.MATK'], ['res', 'RES'], ['mres', 'MRES'], ['cRate', 'C.Rate'], ['hplus', 'H.Plus']]);
+  add('Status', ['pow', 'sta', 'wis', 'spl', 'con', 'crt'].map((k) => [k, k.toUpperCase()]));
+  add('Ability', [['hp', 'MAXHP'], ['sp', 'MAXSP'], ['hpPercent', 'MAXHP', '%'], ['spPercent', 'MAXSP', '%'], ['hit', 'HIT'],
+    ['flee', 'FLEE'], ['perfectDodge', 'Perfect Dodge'], ['cri', 'CRI'], ['aspd', 'ASPD'], ['aspdPercent', 'ASPD', '%'],
+    ['atkPercent', 'ATK', '%'], ['atk', 'ATK'], ['matkPercent', 'MATK', '%'], ['matk', 'MATK'], ['def', 'DEF'],
+    ['defPercent', 'DEF', '%'], ['softDef', 'Soft DEF'], ['softDefPercent', 'Soft DEF', '%'], ['mdef', 'MDEF'],
+    ['mdefPercent', 'MDEF', '%'], ['softMdef', 'Soft MDEF'], ['softMdefPercent', 'Soft MDEF', '%'],
+    ['vct', 'ลดระยะเวลาร่ายแบบแปรผัน', '%'], ['vct_inc', 'เพิ่มระยะเวลาร่ายแบบแปรผัน', '%'],
+    ['acd', 'ลด Global Cooldown', '%'], ['fct', 'ลดระยะเวลาร่ายแบบคงที่', 'วิ'], ['fctPercent', 'ลดระยะเวลาร่ายแบบคงที่', '%']]);
+  add('Combat', [['range', 'Damage ทางกายภาพระยะไกล', '%'], ['melee', 'Damage ทางกายภาพระยะใกล้', '%'],
+    ['criDmg', 'Critical Damage', '%'], ['dmg', 'Damage', '%'], ['p_final', 'Damage ทางกายภาพสุดท้าย', '%'],
+    ['m_final', 'Damage ทางเวทมนตร์สุดท้าย', '%'], ['flatDmg', 'Damage เพิ่มเติม'], ['hitDmg', 'Damage ต่อ Hit']]);
+  for (const [k, n] of Object.entries(SIZE)) add('Combat', [[`p_size_${k}`, `Damage ทางกายภาพต่อศัตรู${n}`, '%']]);
+  for (const [k, n] of Object.entries(SIZE)) add('Combat', [[`m_size_${k}`, `Damage ทางเวทมนตร์ต่อศัตรู${n}`, '%']]);
+  for (const [k, n] of Object.entries(CLASS)) add('Combat', [[`p_class_${k}`, `Damage ทางกายภาพต่อศัตรู${n}`, '%'],
+    [`m_class_${k}`, `Damage ทางเวทมนตร์ต่อศัตรู${n}`, '%']]);
+  for (const [k, n] of Object.entries(ELEMENT)) add('Race', [[`p_element_${k}`, `Damage ทางกายภาพต่อศัตรูธาตุ ${n}`, '%'],
+    [`m_element_${k}`, `Damage ทางเวทมนตร์ต่อศัตรูธาตุ ${n}`, '%'], [`m_my_element_${k}`, `Damage ทางเวทมนตร์ธาตุ ${n}`, '%']]);
+  for (const [k, n] of Object.entries(RACE)) add('Race', [[`p_race_${k}`, `Damage ทางกายภาพต่อศัตรูเผ่า ${n}`, '%'],
+    [`m_race_${k}`, `Damage ทางเวทมนตร์ต่อศัตรูเผ่า ${n}`, '%']]);
+  for (const [prefix, text] of [['p_pene', 'เพิกเฉยต่อพลังป้องกันทางกายภาพ'], ['m_pene', 'เพิกเฉยต่อพลังป้องกันทางเวทมนตร์']]) {
+    for (const [k, n] of Object.entries(RACE)) add('Race', [[`${prefix}_race_${k}`, `${text}ของเผ่า ${n}`, '%']]);
+    for (const [k, n] of Object.entries(CLASS)) add('Race', [[`${prefix}_class_${k}`, `${text}ของศัตรู${n}`, '%']]);
+  }
+  for (const [prefix, text] of [['pene_res', 'เพิกเฉยต่อความต้านทานทางกายภาพ'], ['pene_mres', 'เพิกเฉยต่อความต้านทานทางเวทมนตร์']]) {
+    add('Race', [[prefix, text, '%']]);
+    for (const [k, n] of Object.entries(RACE)) add('Race', [[`${prefix}_race_${k}`, `${text}ของเผ่า ${n}`, '%']]);
+  }
+  add('Special', [['exp', 'EXP ที่ได้รับจากมอนสเตอร์', '%'], ['drop', 'อัตรา Drop', '%'], ['perfectHit', 'Perfect Hit', '%'],
+    ['ignore_size_penalty', 'ไม่สนใจ Size Penalty']]);
+
+  // key ที่ไม่ต้องแสดง (allStatus/allTrait ถูกรวมเข้าแต่ละค่าแล้ว)
+  const HIDE = new Set(['refine', 'weight', 'allStatus', 'allTrait', ...Object.values(FIXED).flat().map((r) => r[0])]);
+  // ชื่อสกิลขึ้นต้นด้วยตัวพิมพ์ใหญ่ ส่วน key ภายในของตัวคำนวณไม่ใช่
+  const isSkill = (k) => /^((cd|vct|fct|acd|fix_vct)__)?[A-Z]/.test(k);
+
+  const num = (v) => Math.round(v * 100) / 100;
+  const show = (v, unit) => (unit === 'วิ' ? `${num(v).toFixed(2)}วิ` : `${v > 0 ? '+' : ''}${num(v)}${unit}`);
+
+  function rows(name) {
+    const total = comp?.calculator?.totalEquipStatus || {};
+    if (name === 'View All') return TABS.slice(1).flatMap(rows);
+    if (name === 'Skill') {
+      return Object.entries(total).filter(([k, v]) => !HIDE.has(k) && isSkill(k) && typeof v === 'number' && v)
+        .map(([k, v]) => {
+          const [type, skill] = k.includes('__') ? k.split('__') : ['', k];
+          if (!type) return [show(v, '%'), `เพิ่ม Damage สกิล ${skill}`];
+          const what = { cd: 'Cooldown', vct: 'ร่ายแปรผัน', fct: 'ร่ายคงที่', acd: 'Delay', fix_vct: 'ร่ายแปรผัน' }[type];
+          return [`${num(v)}${type === 'vct' ? '%' : 'วิ'}`, `ลด ${what} สกิล ${skill}`];
+        });
+    }
+    const out = FIXED[name].filter(([k]) => total[k]).map(([k, label, unit]) => [show(total[k], unit), label]);
+    if (name === 'Special') {
+      for (const [type, chance, per] of window.roDrainTotals?.() || []) {
+        out.push([chance, `อัตราที่จะนำ ${per} ของ Damage ทางกายภาพ มาเป็น ${type}`]);
+      }
+    }
+    return out;
+  }
+
   let comp = null;
-  let tab = 'General';
+  let tab = 'View All';
   let win = null;
 
   const el = (tag, cls, text) => {
@@ -24,65 +88,27 @@
     b.onclick = onclick;
     return b;
   };
-  const icon = (item) => {
-    const img = el('img');
-    img.alt = '';
-    img.src = `assets/demo/images/items/${item.id}.png`;
-    img.onerror = () => { img.style.visibility = 'hidden'; };
-    return img;
-  };
-
-  // การ์ดและ enchant ของช่องนั้น
-  function extras(map, slot) {
-    const cap = slot.replace(/^costume/, '');
-    const re = slot === 'weapon' || !slot.startsWith('costume')
-      ? new RegExp(`^${slot}(Card|Enchant)\\d*$`)
-      : new RegExp(`^costumeEnchant${cap}\\d*$`);
-    return [...map].filter(([k, v]) => v && re.test(k)).map(([, v]) => v);
-  }
-
-  function cell(slot, label) {
-    const calc = comp?.calculator;
-    const map = calc?.equipItem || new Map();
-    let item = map.get(slot);
-    let slotName = label;
-    // อาวุธมือซ้ายใช้ช่องเดียวกับโล่
-    if (slot === 'shield' && !item && map.get('leftWeapon')) { slot = 'leftWeapon'; item = map.get(slot); slotName = 'Left Weapon'; }
-    const box = el('div', 'eq-cell');
-    const pic = el('div', 'eq-pic');
-    if (item) pic.append(icon(item));
-    const info = el('div', 'eq-info');
-    const sub = extras(map, slot);
-    if (item) {
-      const refine = calc.mapRefine.get(slot);
-      const grade = calc.mapGrade?.get(slot);
-      const g = typeof grade === 'string' && grade ? `[${grade}] ` : '';
-      info.append(el('div', 'eq-name', `${g}${refine ? `+${refine} ` : ''}${item.name}`));
-    } else {
-      info.append(el('div', 'eq-empty', slotName));
-    }
-    for (const s of sub) {
-      const line = el('div', 'eq-sub');
-      line.append(icon(s), el('span', '', s.name));
-      info.append(line);
-    }
-    box.title = slotName;
-    box.append(pic, info);
-    return box;
-  }
-
   function draw() {
     if (!win) return;
+    const scroll = win.querySelector('.eq-list')?.scrollTop || 0;
     const bar = el('div', 'eq-bar');
-    bar.append(el('span', '', 'Equipment'), button('eq-close', '×', close));
+    bar.append(el('span', '', 'Equipment Status'), button('eq-close', '×', close));
     bar.onpointerdown = drag;
     const tabs = el('div', 'eq-tabs');
-    for (const name of Object.keys(TABS)) {
-      tabs.append(button(name === tab ? 'on' : '', name, () => { tab = name; draw(); }));
+    for (const name of TABS) {
+      tabs.append(button(name === tab ? 'on' : '', name, () => { tab = name; win.querySelector('.eq-list').scrollTop = 0; draw(); }));
     }
-    const grid = el('div', 'eq-grid');
-    for (const [slot, label] of TABS[tab]) grid.append(cell(slot, label));
-    win.replaceChildren(bar, tabs, grid);
+    const list = el('div', 'eq-list');
+    for (const [value, label] of rows(tab)) {
+      const line = el('div', 'eq-row');
+      line.append(el('b', '', value), el('span', '', label));
+      list.append(line);
+    }
+    if (!list.childNodes.length) list.append(el('div', 'eq-none', 'ไม่มีโบนัสในหมวดนี้'));
+    const main = el('div', 'eq-main');
+    main.append(tabs, list);
+    win.replaceChildren(bar, main);
+    list.scrollTop = scroll;
   }
 
   function drag(e) {
@@ -106,7 +132,7 @@
     win = el('div');
     win.id = 'eq-window';
     win.setAttribute('role', 'dialog');
-    win.setAttribute('aria-label', 'Equipment');
+    win.setAttribute('aria-label', 'Equipment Status');
     document.body.append(win);
     draw();
   }
@@ -126,7 +152,7 @@
     const wrap = el('div', 'col-12');
     wrap.id = 'eq-open';
     wrap.append(button('p-button p-button-sm p-button-outlined', 'Ctrl + Q', toggle));
-    wrap.firstChild.title = 'เปิดหน้าต่าง Equipment';
+    wrap.firstChild.title = 'เปิดหน้าต่าง Equipment Status';
     box.after(wrap);
   }
 
@@ -141,23 +167,20 @@
   style.textContent = `
 #eq-open{display:flex;justify-content:center}
 #eq-open button{width:auto}
-#eq-window{position:fixed;z-index:2500;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,96vw);max-height:90vh;overflow:auto;
+#eq-window{position:fixed;z-index:2500;top:50%;left:50%;transform:translate(-50%,-50%);width:min(420px,96vw);height:min(640px,85vh);display:flex;flex-direction:column;
   background:var(--surface-overlay,#1f2d40);color:var(--text-color,#e6edf3);border:1px solid var(--surface-border,#304562);border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.55)}
 #eq-window .eq-bar{display:flex;justify-content:space-between;align-items:center;padding:.3rem .7rem;font-weight:700;cursor:move;touch-action:none;border-bottom:1px solid var(--surface-border,#304562)}
 #eq-window button{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer}
 #eq-window .eq-close{font-size:1.3rem;line-height:1}
-#eq-window .eq-tabs{display:flex;gap:.25rem;padding:.3rem .5rem 0}
-#eq-window .eq-tabs button{padding:.2rem .7rem;border-bottom:2px solid transparent}
-#eq-window .eq-tabs button.on{border-color:var(--primary-color,#81c784);font-weight:700}
-#eq-window .eq-grid{display:grid;grid-template-columns:1fr 1fr;gap:.35rem;padding:.5rem}
-#eq-window .eq-cell{display:flex;gap:.4rem;min-height:44px;padding:.3rem;border:1px solid var(--surface-border,#304562);border-radius:4px;font-size:.8rem}
-#eq-window .eq-pic{flex:none;width:32px}
-#eq-window .eq-pic img{width:32px;height:32px;object-fit:contain}
-#eq-window .eq-info{min-width:0;overflow-wrap:anywhere}
-#eq-window .eq-name{font-weight:600}
-#eq-window .eq-empty{opacity:.45}
-#eq-window .eq-sub{display:flex;gap:.25rem;align-items:center;opacity:.85}
-#eq-window .eq-sub img{width:16px;height:16px;object-fit:contain}`;
+#eq-window .eq-main{display:flex;flex:1;min-height:0}
+#eq-window .eq-tabs{flex:none;display:flex;flex-direction:column;border-right:1px solid var(--surface-border,#304562);overflow:auto}
+#eq-window .eq-tabs button{padding:.55rem .5rem;font-size:.8rem;text-align:left;border-left:3px solid transparent}
+#eq-window .eq-tabs button.on{border-left-color:var(--primary-color,#81c784);font-weight:700;background:rgba(127,127,127,.18)}
+#eq-window .eq-list{flex:1;overflow:auto;font-size:.85rem}
+#eq-window .eq-row{display:flex;gap:.6rem;padding:.12rem .5rem}
+#eq-window .eq-row:nth-child(odd){background:rgba(127,127,127,.12)}
+#eq-window .eq-row b{flex:none;width:4rem;text-align:right;color:#6cb6ff}
+#eq-window .eq-none{padding:.6rem;opacity:.6}`;
   document.head.append(style);
 
   setInterval(() => { if (comp) place(); }, 800);

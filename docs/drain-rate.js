@@ -138,6 +138,8 @@
     return out;
   }
 
+  window.roDrainTotals = totals; // ใช้ในหน้าต่าง Equipment Status
+
   // ยืม span ของช่อง Status มา จะได้สีและกรอบเหมือนแถวอื่น
   function value(root, text) {
     const sample = root.parentElement?.querySelector('span.summary_stat_atk');
