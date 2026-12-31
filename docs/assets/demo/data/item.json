@@ -45059,7 +45059,12 @@
     "usableClass": [
       "Ninja"
     ],
-    "script": {"cd__Illusion - Shadow": ["2", "2---1"]}
+    "script": {
+      "cd__Illusion - Shadow": [
+        "2",
+        "2---1"
+      ]
+    }
   },
   "24408": {
     "id": 24408,
@@ -45267,7 +45272,12 @@
     "usableClass": [
       "StarEmperor"
     ],
-    "script": {"cd__Solar, Lunar, and Stellar Record": ["3", "2---3"]}
+    "script": {
+      "cd__Solar, Lunar, and Stellar Record": [
+        "3",
+        "2---3"
+      ]
+    }
   },
   "24414": {
     "id": 24414,
@@ -92998,15 +93008,15 @@
     "script": {
       "melee": [
         "3",
-        "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
+        "EQUIP[Sessrumnir Commemoration Ring||Sessrumnir Commemoration Ring]7"
       ],
       "range": [
         "3",
-        "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
+        "EQUIP[Sessrumnir Commemoration Ring||Sessrumnir Commemoration Ring]7"
       ],
       "m_my_element_all": [
         "3",
-        "EQUIP[Sessrumnir Commemoration Ring||(No event) Sessrumnir Commemoration Ring]7"
+        "EQUIP[Sessrumnir Commemoration Ring||Sessrumnir Commemoration Ring]7"
       ]
     }
   },
@@ -101758,7 +101768,7 @@
       "Vulcan Arm": [
         "EQUIP[Mastersmith Stone II (Middle)]20"
       ],
-      "Nuckle Boost": [
+      "Knuckle Boost": [
         "EQUIP[Mastersmith Stone II (Lower)]20"
       ]
     }
@@ -171565,7 +171575,7 @@
     "script": {
       "hitDmg": [
         "3",
-        "EQUIP[Hit Physical Stone (Middle)]===6"
+        "EQUIP[Hit Physical Stone (Middle)&&Hit Physical Stone (Lower)]===6"
       ]
     }
   },
@@ -347358,6 +347368,125 @@
     "requiredLevel": null,
     "location": null,
     "compositionPos": 65535,
+    "script": {}
+  },
+  "4234": {
+    "id": 4234,
+    "aegisName": "Anolian_Card",
+    "name": "Anolian Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะใช้ Level 1 Improve Concentration คู่ต่อสู้ เมื่อได้รับ Physical Damage\nถ้าผู้ใช้มี Level 10 Improve Concentration จะร่าย Level Level 10 Improve Concentration แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {}
+  },
+  "4299": {
+    "id": 4299,
+    "aegisName": "Clock_Card",
+    "name": "Clock Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "มีโอกาสที่จะร่าย Level 3 Guard ใส่ผู้ใช้ เมื่อได้รับ Physical Damage\nถ้าผู้ใช้มี Level 10 Guard จะร่าย Level 10 Guard แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Armor^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 16,
+    "script": {}
+  },
+  "4313": {
+    "id": 4313,
+    "aegisName": "Punk_Card",
+    "name": "Punk Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "เพิ่มโอกาสที่จะร่าย Level 1 Quagmire รอบตัวผู้ใช้ เมื่อได้รับ Physical Damage\nถ้าผู้ใช้มี Skill Level 5 Quagmire, จะร่าย Level 5 Quagmire แทน\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Garment^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 4,
+    "script": {}
+  },
+  "4311": {
+    "id": 4311,
+    "aegisName": "Permeter_Card",
+    "name": "Permeter Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ลดพลังโจมตี 15 % จากการโจมตี Dark ธาตุ\nลดพลังโจมตี 15 % จากการโจมตี Undead ธาตุ\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
+  "4206": {
+    "id": 4206,
+    "aegisName": "Myst_Case_Card",
+    "name": "Myst Case Card",
+    "unidName": "Card",
+    "resName": "이름없는카드",
+    "description": "ทำให้มีโอกาสได้รับ Item 'Gift Box' เมื่อสามารถกำจัด Monster ได้\nประเภท : ^777777Card^000000\nใช้กับ : ^777777Headgear^000000\nน้ำหนัก : ^7777771^000000",
+    "slots": 0,
+    "itemTypeId": 6,
+    "itemSubTypeId": 0,
+    "itemLevel": null,
+    "attack": null,
+    "defense": null,
+    "weight": 1,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": 769,
+    "script": {}
+  },
+  "1558": {
+    "id": 1558,
+    "aegisName": "Girls_Diary_1",
+    "name": "Girl's Diary [1]",
+    "unidName": "Book",
+    "resName": "소녀의일기장",
+    "description": "ไดอารี่ของเด็กสาว ดูเหมือนจะเขียนถึงชีวิตประจำวัน แต่เขียนด้วยตัวหนังสือที่อ่านไม่ออก\nเพิ่ม Damage ต่อมอนสเตอร์ Bongun 150%\nประเภท : ^777777Book^000000      พลังโจมตี : ^77777760^000000\nน้ำหนัก : ^77777730^000000\nเลเวลของอาวุธ : ^7777774^000000\nเลเวลที่ต้องการ : ^77777740^000000\nอาชีพที่ใส่ได้ : ^777777Priest/Sage/Star Gladiator^000000",
+    "slots": 1,
+    "itemTypeId": 1,
+    "itemSubTypeId": 271,
+    "itemLevel": 4,
+    "attack": 60,
+    "defense": null,
+    "weight": 30,
+    "requiredLevel": 40,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Priest",
+      "Sage",
+      "StarGladiator"
+    ],
     "script": {}
   }
 }
