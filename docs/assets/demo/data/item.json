@@ -348765,5 +348765,558 @@
         "5"
       ]
     }
+  },
+  "2999": {
+    "id": 2999,
+    "aegisName": null,
+    "name": "RWC Silver Brooch",
+    "unidName": "Accessory",
+    "resName": "RWCÀººê·ÎÄ¡",
+    "description": "RWC Silver Brooch สำหรับผู้เข้าร่วม RWC\nMHP + 300, MSP + 30.\nหากสวมใส่คู่กับ RWC Gold Brooch ได้รับ ATK + 10%, MATK + 10%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "300"
+      ],
+      "sp": [
+        "30"
+      ]
+    }
+  },
+  "2997": {
+    "id": 2997,
+    "aegisName": null,
+    "name": "RWC Gold Brooch [1]",
+    "unidName": "Accessory",
+    "resName": "RWC±Ýºê·ÎÄ¡",
+    "description": "RWC Gold Brooch สำหรับผู้เข้าร่วม RWC\nATK + 20, MATK + 20.\nหากสวมใส่คู่กับ RWC Silver Brooch ได้รับ ATK + 10%, MATK + 10%.\nประเภท : ^777777Accessory^000000 ป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atk": [
+        "20"
+      ],
+      "matk": [
+        "20"
+      ],
+      "atkPercent": [
+        "EQUIP[RWC Silver Brooch]===10"
+      ],
+      "matkPercent": [
+        "EQUIP[RWC Silver Brooch]===10"
+      ]
+    }
+  },
+  "2969": {
+    "id": 2969,
+    "aegisName": null,
+    "name": "RWC Memorial Pendant [1]",
+    "unidName": "Accessory",
+    "resName": "RWC±â³äÆæ´øÆ®",
+    "description": "Gold Pendant ที่มอบพลังอันยิ่งใหญ่\nให้กับผู้สวมใส่ ไว้สำหรับ\nการเฉลิมฉลอง RWC 2012\nMATK + 1%\n^008a00เมื่อสวมใส่คู่กันกับ\nRWC Memorial Ring^000000\nจะได้รับ ATK + 4%, MATK + 4%\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "1"
+      ]
+    }
+  },
+  "2968": {
+    "id": 2968,
+    "aegisName": null,
+    "name": "RWC Memorial Pendant",
+    "unidName": "Accessory",
+    "resName": "RWC±â³äÆæ´øÆ®",
+    "description": "Gold Pendant ที่มอบพลังอันยิ่งใหญ่\nให้กับผู้สวมใส่ ไว้สำหรับ\nการเฉลิมฉลอง RWC 2012\nMATK + 1%\n^008a00เมื่อสวมใส่คู่กันกับ\nRWC Memorial Ring^000000\nจะได้รับ ATK + 4%, MATK + 4%\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "matkPercent": [
+        "1"
+      ]
+    }
+  },
+  "2967": {
+    "id": 2967,
+    "aegisName": null,
+    "name": "RWC Memorial Ring [1]",
+    "unidName": "Accessory",
+    "resName": "RWC±â³ä¹ÝÁö",
+    "description": "Gold Ring ที่มอบพลังอันยิ่งใหญ่\nให้กับผู้สวมใส่ ไว้สำหรับ\nการเฉลิมฉลอง RWC 2012\nATK + 1%\n^008a00เมื่อสวมใส่คู่กันกับ\nRWC Memorial Pendant^000000\nจะได้รับ ATK + 4%, MATK + 4%\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "1",
+        "EQUIP[RWC Memorial Pendant]===4"
+      ],
+      "matkPercent": [
+        "EQUIP[RWC Memorial Pendant]===4"
+      ]
+    }
+  },
+  "2966": {
+    "id": 2966,
+    "aegisName": null,
+    "name": "RWC Memorial Ring",
+    "unidName": "Accessory",
+    "resName": "RWC±â³ä¹ÝÁö",
+    "description": "Gold Ring ที่มอบพลังอันยิ่งใหญ่\nให้กับผู้สวมใส่ ไว้สำหรับ\nการเฉลิมฉลอง RWC 2012\nATK + 1%\n^008a00เมื่อสวมใส่คู่กันกับ\nRWC Memorial Pendant^000000\nจะได้รับ ATK + 4%, MATK + 4%\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^7777771^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 1,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "1",
+        "EQUIP[RWC Memorial Pendant]===4"
+      ],
+      "matkPercent": [
+        "EQUIP[RWC Memorial Pendant]===4"
+      ]
+    }
+  },
+  "5823": {
+    "id": 5823,
+    "aegisName": null,
+    "name": "Love Arrow",
+    "unidName": "Accessory",
+    "resName": "»ç¶ûÀÇÈ­»ì",
+    "description": "ว่ากันว่าคนที่ถูกศรที่คิวปิดยิงใส่จะตกหลุมรักคนที่ถึงแม้เพิ่งจะเคยพบกันเป็นครั้งแรก\nDEX + 5, AGI + 5\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777772^000000\nน้ำหนัก : ^77777710^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 2,
+    "weight": 10,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "dex": [
+        "5"
+      ],
+      "agi": [
+        "5"
+      ]
+    }
+  },
+  "5817": {
+    "id": 5817,
+    "aegisName": null,
+    "name": "Valentine Emblem",
+    "unidName": "Accessory",
+    "resName": "¼¼ÀÌÇÁÆ¼¸µ",
+    "description": "สัญลักษณ์พิเศษที่มอบให้กับตัวละครที่โดดเด่นที่สุด\nATK + 5% MATK + 3% All Status +2 Flee +10 ASPD +1\nเพิ่มความสามารถของสกิล Heal, Potion Pitcher และยาฟื้นพลังต่างๆ 10% เมื่อผู้ใช้สวมใส่ไอเทมชิ้นนี้\nMDEF + 3\n(ไอเทมนี้มีอายุการใช้งาน 365 วันหลังจากที่ทำการเปิดกล่อง)\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777773^000000\nน้ำหนัก : ^7777770^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 3,
+    "weight": 0,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "5"
+      ],
+      "matkPercent": [
+        "3"
+      ],
+      "allStatus": [
+        "2"
+      ],
+      "flee": [
+        "10"
+      ],
+      "aspd": [
+        "1"
+      ],
+      "mdef": [
+        "3"
+      ]
+    }
+  },
+  "2978": {
+    "id": 2978,
+    "aegisName": null,
+    "name": "Kind Heart [1]",
+    "unidName": "Accessory",
+    "resName": "»ó³ÉÇÑ¸¶À½",
+    "description": "อัญมณีที่ส่องแสงอบอุ่น อ่อนโยน มีพลังเวทแห่งความปราถนาดีอยู่ในนั้น\nMHP +500, ฟื้นพลัง 300HP ทุกๆ 10 วินาที\nเมื่อใช้งานร่วมกับ Hurt Mind จะทำให้เกิดผลของ Heart of abandoned doll\nประเภท : ^777777Accessory^000000\nป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nLv : ^777777110^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": null,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "hp": [
+        "500"
+      ]
+    }
+  },
+  "2976": {
+    "id": 2976,
+    "aegisName": null,
+    "name": "Red Lantern [1]",
+    "unidName": "Accessory",
+    "resName": "ÀÌ»óÇÑ·£ÅÏ",
+    "description": "ตะเกียงสีแดงที่ดูน่ากลัว\nMSP -300, สามารถใช้ Skill Sight Lv.1\nเมื่อกำจัดมอนสเตอร์ จะมีโอกาสได้รับ Alcohol, Detrimindexta และ Karvodailnirol\nประเภท : ^777777Accessory^000000\nป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777720^000000\nLv : ^777777100^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 20,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "sp": [
+        "-300"
+      ]
+    }
+  },
+  "2959": {
+    "id": 2959,
+    "aegisName": null,
+    "name": "Fidelity Necklace [1]",
+    "unidName": "Accessory",
+    "resName": "ÃæÀýÀÇ¸ñ°ÉÀÌ",
+    "description": "สร้อยคอสุนัขที่แสดงถึงการมีเจ้าของ\nAGI + 2\nลดความเสียหายจากมอนสเตอร์ประเภท animal 3%\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777730^000000\nเลเวลที่ต้องการ : ^77777750^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 30,
+    "requiredLevel": 50,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "agi": [
+        "2"
+      ]
+    }
+  },
+  "2956": {
+    "id": 2956,
+    "aegisName": null,
+    "name": "Advanced Safety Ring [1]",
+    "unidName": "Accessory",
+    "resName": "¼¼ÀÌÇÁÆ¼¸µ",
+    "description": "แหวนเวทมนตร์เพิ่มพลังป้องกันให้กับผู้สวมใส่\nDEF + 10 , MDEF + 5, All State + 1.\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : ^77777750^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ ยกเว้น Novice^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 50,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "def": [
+        "10"
+      ],
+      "mdef": [
+        "5"
+      ],
+      "allStatus": [
+        "1"
+      ]
+    }
+  },
+  "2898": {
+    "id": 2898,
+    "aegisName": null,
+    "name": "Black Rosary [1]",
+    "unidName": "Accessory",
+    "resName": "°ËÀº·ÎÀÚ¸®",
+    "description": "สร้อยสีดำที่ทำจากแร่บริสุทธิ์สีดำที่หายาก\nMdef +15.\nประเภท : ^777777Accessory^000000\nป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^77777790^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 90,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "15"
+      ]
+    }
+  },
+  "2891": {
+    "id": 2891,
+    "aegisName": null,
+    "name": "Black Wing Brooch",
+    "unidName": "Accessory",
+    "resName": "°ËÀº³¯°³ÀÇºê·ÎÄ¡",
+    "description": "ปีกสีดำที่ช่วยเพิ่มสมาธิให้กับผู้ใช้ และสร้างวิสัยทัศน์ที่ชัดเจน\nINT + 2, Perfect Dodge +3\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^777777100^000000\nอาชีพ : ^777777Ranger^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "Ranger"
+    ],
+    "script": {
+      "int": [
+        "2"
+      ],
+      "perfectDodge": [
+        "3"
+      ]
+    }
+  },
+  "2887": {
+    "id": 2887,
+    "aegisName": null,
+    "name": "Nab Ring",
+    "unidName": "Accessory",
+    "resName": "³ªºêÀÇ¸µ",
+    "description": "เครื่องประดับ ที่บ่งบอกถึงการเป็นนักฆ่า\nATK + 10, MATK + 20\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^777777100^000000\nอาชีพ : ^777777Guillotine Cross^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "GuillotineCross"
+    ],
+    "script": {
+      "atk": [
+        "10"
+      ],
+      "matk": [
+        "20"
+      ]
+    }
+  },
+  "2886": {
+    "id": 2886,
+    "aegisName": null,
+    "name": "Sapha Ring",
+    "unidName": "Accessory",
+    "resName": "»ç¹ÙÈåÀÇ¸µ",
+    "description": "แหวนที่เป็นที่รู้จักกันดี ในโลกแห่งความมืด\nCRI +3, เมื่อใช้งาน Dark Illusion ลดปริมาณการใช้ SP ลง 5\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nLv ที่ต้องการ : ^777777100^000000\nอาชีพ : ^777777Guillotine Cross^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 10,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "GuillotineCross"
+    ],
+    "script": {
+      "cri": [
+        "3"
+      ]
+    }
+  },
+  "2883": {
+    "id": 2883,
+    "aegisName": null,
+    "name": "Ur's Seal [1]",
+    "unidName": "Accessory",
+    "resName": "¿ì¸£ÀÇÀÎÀå",
+    "description": "เครื่องประดับ ที่ถูกสร้างขึ้น Ur Runestone บริสูทธิ์\nMHP + 2%\nลดค่าการใช้ SP ของสกิล Spiral Pierce และ Hundred Spears ลง 5\nประเภท : ^777777Accessory^000000\nพลังป้องกัน : ^7777774^000000\nน้ำหนัก : ^77777720^000000\nLv ที่ต้องการ : ^777777100^000000\nอาชีพ : ^777777Rune Knight^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 4,
+    "weight": 20,
+    "requiredLevel": 100,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "RuneKnight"
+    ],
+    "script": {
+      "hpPercent": [
+        "2"
+      ]
+    }
+  },
+  "2876": {
+    "id": 2876,
+    "aegisName": null,
+    "name": "Spica Necklace",
+    "unidName": "Accessory",
+    "resName": "½ºÇÇÄ«ÀÇ¸ñ°ÉÀÌ",
+    "description": "สร้อยคอดีไซน์น่ารักที่ Spica ชอบเช่นกัน\nเพิ่มความต้านทานต่อธาตุ Water 5%\nMDEF + 1\nประเภท : ^777777Accessory^000000  พลังป้องกัน : ^7777771^000000\nน้ำหนัก : ^77777720^000000\nเลเวลที่ต้องการ : ^77777710^000000\nอาชีพที่ใส่ได้ : ^777777ทุกอาชีพ^000000",
+    "slots": 0,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 1,
+    "weight": 20,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "mdef": [
+        "1"
+      ]
+    }
+  },
+  "2871": {
+    "id": 2871,
+    "aegisName": null,
+    "name": "Bravery Emblem [1]",
+    "unidName": "Accessory",
+    "resName": "ÀüÅõÈÖÀå",
+    "description": "เครื่องประดับศักดิ์สิทธิ์ ที่เหล่านักรบสวมใส่ก่อนออกศึก\nATK + 3%, MATK + 3%\nMHP + 50, MSP + 20\nประเภท : ^777777Accessory^000000 พลังป้องกัน : ^7777770^000000\nน้ำหนัก : ^77777710^000000\nเลเวลที่ต้องการ : : ^77777760^000000\nอาชีพ : ^777777ทุกอาชีพ^000000",
+    "slots": 1,
+    "itemTypeId": 2,
+    "itemSubTypeId": 517,
+    "itemLevel": null,
+    "attack": null,
+    "defense": 0,
+    "weight": 0,
+    "requiredLevel": null,
+    "location": null,
+    "compositionPos": null,
+    "usableClass": [
+      "all"
+    ],
+    "script": {
+      "atkPercent": [
+        "3"
+      ],
+      "matkPercent": [
+        "3"
+      ],
+      "hp": [
+        "50"
+      ],
+      "sp": [
+        "20"
+      ]
+    }
   }
 }
