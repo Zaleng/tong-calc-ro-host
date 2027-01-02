@@ -63,7 +63,16 @@
     h.hidden = row.hidden;
   }
 
+  // Design แบบ Classic (ตั้งค่าใน new-ui.js) ใช้ Battle Summary แบบเดิม
+  function restore() {
+    style.disabled = true;
+    document.querySelectorAll('app-battle-dmg-summary .bt-big, app-battle-dmg-summary .bt-head').forEach((n) => n.remove());
+    document.querySelectorAll('.bt-moved').forEach((n) => n.classList.remove('bt-moved'));
+  }
+
   function apply() {
+    if (!document.documentElement.classList.contains('ui-new')) return restore();
+    style.disabled = false;
     const root = document.querySelector('app-battle-dmg-summary > .grid');
     if (!root) return;
     const rows = [...root.children].filter((n) => !n.classList.contains('bt-head') && !n.classList.contains('bt-big'));
@@ -129,4 +138,6 @@ ${M} > div:nth-child(n+11) > div{display:flex;justify-content:space-between}`;
   document.head.append(style);
 
   setInterval(apply, 400);
+  // สลับ Design แล้วเปลี่ยนทันที
+  new MutationObserver(apply).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
 })();
