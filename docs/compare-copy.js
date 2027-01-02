@@ -33,7 +33,7 @@
         btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'cmp-copy';
-        btn.innerHTML = '<i class="pi pi-copy"></i> คัดลอกของที่ใส่อยู่';
+        btn.innerHTML = '<i class="pi pi-copy"></i> Copy equipped';
         box.querySelector('app-equipment').parentElement.style.position = 'relative';
         box.querySelector('app-equipment').after(btn);
         btn.addEventListener('click', () => (zone || window.Zone.current).run(() => copy(btn.dataset.slot)));
