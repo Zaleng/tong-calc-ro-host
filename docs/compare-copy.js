@@ -32,8 +32,9 @@
       if (!btn) {
         btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'cmp-copy p-button p-button-sm p-button-outlined';
-        btn.textContent = 'คัดลอกของที่ใส่อยู่';
+        btn.className = 'cmp-copy';
+        btn.innerHTML = '<i class="pi pi-copy"></i> คัดลอกของที่ใส่อยู่';
+        box.querySelector('app-equipment').parentElement.style.position = 'relative';
         box.querySelector('app-equipment').after(btn);
         btn.addEventListener('click', () => (zone || window.Zone.current).run(() => copy(btn.dataset.slot)));
       }
@@ -52,7 +53,14 @@
   };
 
   const style = document.createElement('style');
-  style.textContent = '.cmp-copy{margin:.25rem 0 .25rem auto;display:block}';
+  style.textContent = `
+.cmp-copy{position:absolute;top:0;right:.5rem;display:inline-flex;align-items:center;gap:.35rem;height:1.3rem;padding:0 .6rem;
+  font:inherit;font-size:.75rem;line-height:1;cursor:pointer;color:var(--text-color,#e6edf3);background:rgba(127,127,127,.16);
+  border:1px solid var(--surface-border,#304562);border-radius:999px}
+.cmp-copy i{font-size:.7rem}
+.cmp-copy:hover:enabled{border-color:var(--primary-color,#81c784);color:var(--primary-color,#81c784)}
+.cmp-copy:focus-visible{outline:2px solid var(--primary-color,#81c784);outline-offset:1px}
+.cmp-copy:disabled{opacity:.4;cursor:default}`;
   document.head.append(style);
   setInterval(() => { if (comp) place(); }, 500);
 })();
